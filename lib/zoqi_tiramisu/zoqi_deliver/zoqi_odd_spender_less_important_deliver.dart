@@ -1,0 +1,3 @@
+class ZoqiOddSpenderLessImportantDeliver {
+  ZoqiOddSpenderLessImportantDeliver();
+}

@@ -1,0 +1,3 @@
+class ZoqiInclinedClearlyDeliver {
+  ZoqiInclinedClearlyDeliver();
+}

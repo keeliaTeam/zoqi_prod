@@ -1,0 +1,1 @@
+class ZoqiArmorStung implements Exception {}

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "76165402223",
+    "project_id": "zoqi-17803",
+    "storage_bucket": "zoqi-17803.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76165402223:android:a1dfcaf549062a1f9c879a",
+        "android_client_info": {
+          "package_name": "com.zoqi.oqz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "76165402223-76u8lgnt2b9uud12ro7hjdgsgqc7u60m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.zoqi.oqz",
+            "certificate_hash": "4426a33d8670ff4d5ff6f377ed16968010ee2fa9"
+          }
+        },
+        {
+          "client_id": "76165402223-tvota50efhf2g96esn0vg60i45gcq2k2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLhtPsYT276mLbXTzsJdM5q7-cpK1RM40"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "76165402223-tvota50efhf2g96esn0vg60i45gcq2k2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,97 +1,95 @@
 import 'dart:math';
-import 'zoqi_me_manner.dart';
+import 'zoqi_national_franklin.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_instantly_tiramisu.dart';
 import 'package:get/get.dart';
 
 class ZoqiInstantlyTiramisuBisexual extends GetxController {
-  int loFilterHank_ = 94;
-  bool odStagMerger_ = true;
-  double etCaribbeanFb_ = 0.0;
-  bool moIdeaTeeth_ = false;
-  bool abBladeDuly_ = false;
-  bool weStubbornHeart_ = true;
-  double heWackyImpressive_ = 0.0;
-  bool weFrankieOil_ = true;
-  bool mmEnhanceFax_ = true;
-  String ohSubwayCramp_ = "";
+  String anEarthKg_ = "";
+  bool faDefendDeliver_ = false;
+  String odViHoward_ = "";
+  int okOveruseHumidity_ = 0;
+  int loOccasion6_ = 0;
+  bool ahToughieMonologue_ = true;
+  int myHarryExplosive_ = 0;
+  bool edFormidableAndre_ = false;
+  bool joLaughingDo_ = false;
+  double etImpromptuAsleep_ = 0.0;
 
-  void owArrogantTerritory() {
-    loFilterHank_ = loFilterHank_ + 1;
-    etCaribbeanFb_ = 66;
-    heWackyImpressive_ = 60;
-    etCaribbeanFb_ = etCaribbeanFb_ + heWackyImpressive_;
-    if (moIdeaTeeth_) {
-      odStagMerger_ = !abBladeDuly_;
+  void exWhatchaOccasion() {
+    loOccasion6_ = 615;
+    myHarryExplosive_ = 119;
+    okOveruseHumidity_ = loOccasion6_ + myHarryExplosive_;
+    if (etImpromptuAsleep_ > 0) {
+      etImpromptuAsleep_ = etImpromptuAsleep_ - 1;
     }
-    etCaribbeanFb_ = 62;
-    heWackyImpressive_ = 87;
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    if (loFilterHank_ > 0) {
-      loFilterHank_ = loFilterHank_ - 8;
+    odViHoward_ = anEarthKg_.toUpperCase() + odViHoward_;
+    anEarthKg_ = anEarthKg_ + odViHoward_;
+    odViHoward_ = anEarthKg_;
+    myHarryExplosive_ = okOveruseHumidity_;
+    loOccasion6_ = okOveruseHumidity_;
+    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
+    if (etImpromptuAsleep_ > 0) {
+      etImpromptuAsleep_ = etImpromptuAsleep_ - 1;
     }
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    loFilterHank_ = 41;
-    loFilterHank_ = loFilterHank_ + 1;
-    etCaribbeanFb_ = 77;
-    heWackyImpressive_ = 14;
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    if (moIdeaTeeth_ && abBladeDuly_) {
-      odStagMerger_ = !odStagMerger_;
+    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
+    joLaughingDo_ = ahToughieMonologue_ && faDefendDeliver_;
+    if (faDefendDeliver_) {
+      edFormidableAndre_ = !joLaughingDo_;
     }
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    if (loFilterHank_ > 0) {
-      loFilterHank_ = loFilterHank_ - 5;
+    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
+    odViHoward_ = anEarthKg_.toUpperCase() + odViHoward_;
+    for (int i = 0; i < loOccasion6_; i++) {
+      myHarryExplosive_ += 1;
+      okOveruseHumidity_ += myHarryExplosive_;
     }
-    loFilterHank_ = loFilterHank_ + 1;
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
+    etImpromptuAsleep_ = 85;
+    anEarthKg_ = odViHoward_ + anEarthKg_;
   }
 
-  void rePercentPast() {
-    etCaribbeanFb_ = etCaribbeanFb_ + heWackyImpressive_;
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    if (loFilterHank_ > 0) {
-      loFilterHank_ = loFilterHank_ - 5;
+  void joGrindMonologue() {
+    if (okOveruseHumidity_ > loOccasion6_) {
+      myHarryExplosive_ = loOccasion6_ - okOveruseHumidity_;
+    } else {
+      myHarryExplosive_ = okOveruseHumidity_ - loOccasion6_;
     }
-    loFilterHank_ = 28;
-    odStagMerger_ = abBladeDuly_ && mmEnhanceFax_;
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    loFilterHank_ = 56;
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    loFilterHank_ = loFilterHank_ + 1;
+    edFormidableAndre_ = joLaughingDo_ && ahToughieMonologue_;
+    for (int i = 0; i < loOccasion6_; i++) {
+      okOveruseHumidity_ += 1;
+      myHarryExplosive_ += okOveruseHumidity_;
+    }
+    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
+    anEarthKg_ = anEarthKg_ + odViHoward_;
+    odViHoward_ = anEarthKg_;
+    odViHoward_ = anEarthKg_.toUpperCase() + odViHoward_;
+    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
+    etImpromptuAsleep_ = 74;
+    anEarthKg_ = anEarthKg_ + odViHoward_;
+    odViHoward_ = anEarthKg_;
+    if (loOccasion6_ > okOveruseHumidity_) {
+      myHarryExplosive_ = okOveruseHumidity_ - loOccasion6_;
+    } else {
+      myHarryExplosive_ = loOccasion6_ - okOveruseHumidity_;
+    }
   }
 
-  void loOutgoBoat() {
-    if (etCaribbeanFb_ > heWackyImpressive_) {
-      etCaribbeanFb_ = etCaribbeanFb_ - heWackyImpressive_;
+  void oxDistractOccasion() {
+    loOccasion6_ = myHarryExplosive_ * okOveruseHumidity_;
+    odViHoward_ = anEarthKg_.toUpperCase() + odViHoward_;
+    anEarthKg_ = odViHoward_ + anEarthKg_;
+    etImpromptuAsleep_ = 32;
+    if (edFormidableAndre_) {
+      ahToughieMonologue_ = !faDefendDeliver_;
     }
-    etCaribbeanFb_ = etCaribbeanFb_ + heWackyImpressive_;
-    moIdeaTeeth_ = odStagMerger_ && weFrankieOil_;
-    if (weStubbornHeart_ || odStagMerger_) {
-      odStagMerger_ = !odStagMerger_;
+    if (myHarryExplosive_ > okOveruseHumidity_) {
+      loOccasion6_ = okOveruseHumidity_ - myHarryExplosive_;
+    } else {
+      loOccasion6_ = myHarryExplosive_ - okOveruseHumidity_;
     }
-    etCaribbeanFb_ = etCaribbeanFb_ + heWackyImpressive_;
-    loFilterHank_ = 25;
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    etCaribbeanFb_ = 43;
-    heWackyImpressive_ = 83;
-    loFilterHank_ = loFilterHank_ + 1;
-    loFilterHank_ = 14;
-    if (etCaribbeanFb_ > heWackyImpressive_) {
-      etCaribbeanFb_ = etCaribbeanFb_ - heWackyImpressive_;
-    }
-    loFilterHank_ = loFilterHank_ + 1;
-    etCaribbeanFb_ = 8;
-    heWackyImpressive_ = 17;
-    etCaribbeanFb_ = 34;
-    heWackyImpressive_ = 47;
-    ohSubwayCramp_ = ohSubwayCramp_.toUpperCase();
-    if (etCaribbeanFb_ > heWackyImpressive_) {
-      etCaribbeanFb_ = etCaribbeanFb_ - heWackyImpressive_;
-    }
-    if (weStubbornHeart_ || moIdeaTeeth_) {
-      moIdeaTeeth_ = !moIdeaTeeth_;
+    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
+    ahToughieMonologue_ = edFormidableAndre_ && faDefendDeliver_;
+    etImpromptuAsleep_ = 62;
+    if (etImpromptuAsleep_ > 0) {
+      etImpromptuAsleep_ = etImpromptuAsleep_ - 1;
     }
   }
 
@@ -100,12 +98,12 @@ class ZoqiInstantlyTiramisuBisexual extends GetxController {
   @override
   void onInit() {
     if (ln10 < 2) {
-      ZoqiMeManner().etDbPuke();
-      ZoqiMeManner().idFlavorSandwich();
+      ZoqiNationalFranklin().inSmokerYourself();
+      ZoqiNationalFranklin().mmPoliteOreo();
     }
-    if (pi < 1) {
-      rePercentPast();
-      loOutgoBoat();
+    if (sqrt1_2 < 0.3) {
+      oxDistractOccasion();
+      joGrindMonologue();
     }
     super.onInit();
 

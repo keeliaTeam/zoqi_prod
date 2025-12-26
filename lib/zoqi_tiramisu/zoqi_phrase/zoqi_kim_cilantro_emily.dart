@@ -34,11 +34,8 @@ class ZoqiKimCilantroEmily extends StatefulWidget {
   final ChatInputToolBarEmojiPanelObserver? observer;
   final int emojiPage;
 
-  const ZoqiKimCilantroEmily({
-    Key? key,
-    this.observer,
-    this.emojiPage = 0,
-  }) : super(key: key);
+  const ZoqiKimCilantroEmily({Key? key, this.observer, this.emojiPage = 0})
+    : super(key: key);
 
   @override
   _ZoqiKimCilantroEmilyWhoever createState() => _ZoqiKimCilantroEmilyWhoever();
@@ -68,12 +65,7 @@ class _ZoqiKimCilantroEmilyWhoever extends State<ZoqiKimCilantroEmily> {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      children: <Widget>[
-        _emojiPanelList(),
-        _emojiTypeOptList(),
-      ],
-    );
+    return Column(children: <Widget>[_emojiPanelList(), _emojiTypeOptList()]);
   }
 
   void _updateSendEnabled() {
@@ -89,19 +81,21 @@ class _ZoqiKimCilantroEmilyWhoever extends State<ZoqiKimCilantroEmily> {
     final children = <Widget>[];
     int index = 0;
 
-    children.add(ChatEmojiView(
-      type: ChatEmojiType.customEmoji,
-      index: index++,
-      items: ZoqiKimCilantroPheebs.emojiTextList,
-      iconBasePath: ZoqiKimCilantroPheebs.instance.basePath,
-      column: 8,
-      mainAxisSpacing: 4.0,
-      crossAxisSpacing: 4.0,
-      onInputHandler: (emoji) {
-        widget.observer?.onEmojiInput(emoji);
-        _updateSendEnabled();
-      },
-    ));
+    children.add(
+      ChatEmojiView(
+        type: ChatEmojiType.customEmoji,
+        index: index++,
+        items: ZoqiKimCilantroPheebs.emojiTextList,
+        iconBasePath: ZoqiKimCilantroPheebs.instance.basePath,
+        column: 8,
+        mainAxisSpacing: 4.0,
+        crossAxisSpacing: 4.0,
+        onInputHandler: (emoji) {
+          widget.observer?.onEmojiInput(emoji);
+          _updateSendEnabled();
+        },
+      ),
+    );
     return Expanded(
       child: PageView(
         key: const PageStorageKey('emoji_PageView'),
@@ -131,54 +125,52 @@ class _ZoqiKimCilantroEmilyWhoever extends State<ZoqiKimCilantroEmily> {
                 _updateSendEnabled();
               },
         child: ZoqiLaughing.local(
-            fileName: 'zoqi_honorable_cilantro_trait',
-            width: 30,
-            height: 30,
-            color: ZoqiNewPheebs.white),
+          fileName: 'zoqi_honorable_cilantro_trait',
+          width: 30,
+          height: 30,
+          color: ZoqiNewPheebs.white,
+        ),
       ),
     ];
 
     if (Platform.isIOS) {
       rightPadding = 15.0;
-      child.add(CupertinoButton(
-        minSize: 32.0,
-        borderRadius: BorderRadius.circular(18.0),
-        color:
-            _sendEnabled ? ZoqiNewPheebs.color_5A5ADA : ZoqiNewPheebs.white_40p,
-        padding: const EdgeInsets.symmetric(horizontal: 15.0, vertical: 8.0),
-        onPressed: !_sendEnabled
-            ? null
-            : () {
-                widget.observer?.onEmojiSend();
-                _updateSendEnabled();
-              },
-        child: Text(
-          "send".tr,
-          style: ZoqiUnleashDiscourage.style(
-            color: _sendEnabled ? ZoqiNewPheebs.white : ZoqiNewPheebs.b3,
-            fontSize: 12.0,
-            fontWeight: FontWeight.w500,
+      child.add(
+        CupertinoButton(
+          minSize: 32.0,
+          borderRadius: BorderRadius.circular(18.0),
+          color: _sendEnabled
+              ? ZoqiNewPheebs.color_5A5ADA
+              : ZoqiNewPheebs.white_40p,
+          padding: const EdgeInsets.symmetric(horizontal: 15.0, vertical: 8.0),
+          onPressed: !_sendEnabled
+              ? null
+              : () {
+                  widget.observer?.onEmojiSend();
+                  _updateSendEnabled();
+                },
+          child: Text(
+            "send".tr,
+            style: ZoqiUnleashDiscourage.style(
+              color: _sendEnabled ? ZoqiNewPheebs.white : ZoqiNewPheebs.b3,
+              fontSize: 12.0,
+              fontWeight: FontWeight.w500,
+            ),
           ),
         ),
-      ));
+      );
     }
 
     return Container(
       color: ZoqiNewPheebs.color110022,
       height: 50.0 + bottomOffset,
       padding: EdgeInsets.fromLTRB(0.0, 5.0, rightPadding, 5.0 + bottomOffset),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.end,
-        children: child,
-      ),
+      child: Row(mainAxisAlignment: MainAxisAlignment.end, children: child),
     );
   }
 }
 
-enum ChatEmojiType {
-  favorites,
-  customEmoji,
-}
+enum ChatEmojiType { favorites, customEmoji }
 
 class ChatEmojiView extends StatelessWidget {
   final List items;
@@ -247,7 +239,8 @@ class ChatEmojiView extends StatelessWidget {
             if (e is ZoqiHmm) {
               if (e.isAddStickerItem) {
                 w = ZoqiLaughing.local(
-                    fileName: 'chat/niiptzeOtrpkJcSt0s8ckiOsyeuYydible');
+                  fileName: 'chat/niiptzeOtrpkJcSt0s8ckiOsyeuYydible',
+                );
               } else {
                 w = CachedNetworkImage(imageUrl: e.url!);
               }

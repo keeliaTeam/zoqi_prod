@@ -59,7 +59,7 @@ class ZoqiArmyHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     });
   }
 
-  Future<List<ZoqiKimArmy>> modelsByIds(List<int> ids) async {
+  Future<List<ZoqiKimArmy>> modelsByIds(Iterable<int> ids) async {
     return transaction(() async {
       List<ZoqiKimArmy> models = [];
       for (final id in ids) {

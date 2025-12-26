@@ -34,7 +34,8 @@ class ZoqiTequilaArmyDependHitlerStrangely {
   String? gift_icon;
 
   static ZoqiTequilaArmyDependHitlerStrangely fromJson(
-      Map<String, dynamic> json) {
+    Map<String, dynamic> json,
+  ) {
     return ZoqiTequilaArmyDependHitlerStrangely()
       ..duration = ZoqiMisplacePheebs.intDef(json, "duration", 0)
       ..gift_icon = ZoqiMisplacePheebs.strDef(json, "gift_icon", "");

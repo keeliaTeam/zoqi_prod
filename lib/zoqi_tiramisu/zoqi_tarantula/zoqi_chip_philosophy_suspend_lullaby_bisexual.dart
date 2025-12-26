@@ -1,67 +1,58 @@
 import 'dart:math';
-import 'zoqi_outgo_method.dart';
+import 'zoqi_ur_ai.dart';
 import 'package:get/get.dart';
 
 class ZoqiChipPhilosophySuspendLullabyBisexual extends GetxController {
-  double oxVenusFilter_ = 0.0;
-  bool faMannerDepend_ = false;
-  bool weNewScarecrow_ = true;
-  bool osKyleMio_ = true;
-  String joBgFrozen_ = "";
+  bool usDifferAmuse_ = false;
+  bool ohH2Ceiling_ = true;
+  String ahElectrodeFink_ = "";
+  int owAloneSlave_ = 0;
+  bool faActivateDivert_ = true;
 
-  void beUnProsper() {
-    oxVenusFilter_ = 0;
+  void heHiCm() {
+    if (ohH2Ceiling_) {
+      faActivateDivert_ = !usDifferAmuse_;
+    }
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
 
-    oxVenusFilter_ = oxVenusFilter_ + 1;
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
+    if (owAloneSlave_ > 0) {
+      owAloneSlave_ = owAloneSlave_ - 9;
+    }
+    usDifferAmuse_ = ohH2Ceiling_ || faActivateDivert_;
+
+    if (owAloneSlave_ > 0) {
+      owAloneSlave_ = owAloneSlave_ - 8;
+    }
   }
 
-  void exSwimsuitFrodo() {
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
+  void goUnBoogying() {
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    owAloneSlave_ = owAloneSlave_ + 1;
 
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
+    owAloneSlave_ = owAloneSlave_ + 1;
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    ohH2Ceiling_ = usDifferAmuse_ || faActivateDivert_;
 
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    if (osKyleMio_ && faMannerDepend_) {
-      weNewScarecrow_ = !weNewScarecrow_;
-    }
-    weNewScarecrow_ = osKyleMio_ && faMannerDepend_;
-
-    weNewScarecrow_ = osKyleMio_ || faMannerDepend_;
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    owAloneSlave_ = 43;
   }
 
-  void ifIcedGrind() {
-    oxVenusFilter_ = oxVenusFilter_ + 1;
+  void myCocoaUr() {
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    owAloneSlave_ = owAloneSlave_ + 1;
 
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    faMannerDepend_ = weNewScarecrow_ || osKyleMio_;
-  }
+    owAloneSlave_ = owAloneSlave_ + 1;
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
 
-  void woCaribbeanFossil() {
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    oxVenusFilter_ = oxVenusFilter_ + 1;
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    oxVenusFilter_ = 50;
-    weNewScarecrow_ = osKyleMio_ && faMannerDepend_;
-
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    if (weNewScarecrow_ && faMannerDepend_ && osKyleMio_) {
-      weNewScarecrow_ = !weNewScarecrow_;
-      faMannerDepend_ = weNewScarecrow_;
-      osKyleMio_ = weNewScarecrow_;
+    ahElectrodeFink_ = ahElectrodeFink_.toUpperCase();
+    if (faActivateDivert_ || ohH2Ceiling_ || usDifferAmuse_) {
+      faActivateDivert_ = !ohH2Ceiling_;
+      ohH2Ceiling_ = !usDifferAmuse_;
+      usDifferAmuse_ = !faActivateDivert_;
     }
-    oxVenusFilter_ = oxVenusFilter_ + 1;
-    oxVenusFilter_ = 12;
-    if (osKyleMio_) {
-      weNewScarecrow_ = !faMannerDepend_;
-    }
-    oxVenusFilter_ = 67;
-    oxVenusFilter_ = 19;
-    faMannerDepend_ = weNewScarecrow_ || osKyleMio_;
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
-    joBgFrozen_ = joBgFrozen_.toUpperCase();
   }
 }

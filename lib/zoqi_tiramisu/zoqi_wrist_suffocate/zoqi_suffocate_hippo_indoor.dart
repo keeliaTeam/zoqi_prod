@@ -14,8 +14,10 @@ class ZoqiSuffocateHippoIndoor {
     var records = json['records'];
     if (records != null) {
       list.records = (records as List<dynamic>?)!
-          .map((e) =>
-              ZoqiAbrahamHippoGentleman.fromJson(e as Map<String, dynamic>))
+          .map(
+            (e) =>
+                ZoqiAbrahamHippoGentleman.fromJson(e as Map<String, dynamic>),
+          )
           .toList();
     }
 
@@ -25,8 +27,8 @@ class ZoqiSuffocateHippoIndoor {
   }
 
   Map<String, dynamic> toJson() => <String, dynamic>{
-        'page': page,
-        'hasMore': hasMore,
-        'records': records,
-      };
+    'page': page,
+    'hasMore': hasMore,
+    'records': records,
+  };
 }

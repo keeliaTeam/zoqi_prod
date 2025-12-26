@@ -21,8 +21,11 @@ class ZoqiArmorThrob<T extends GeneratedMessage> {
 
   void success(Message rawEmployee) {
     T? t = ZoqiArmorNearlyVenus.parse(rawEmployee);
-    ZoqiViolation<T> emp =
-        ZoqiViolation(rawEmployee.messageCate, rawEmployee.messageType, t);
+    ZoqiViolation<T> emp = ZoqiViolation(
+      rawEmployee.messageCate,
+      rawEmployee.messageType,
+      t,
+    );
 
     if (emp.message != null) {
     } else {}

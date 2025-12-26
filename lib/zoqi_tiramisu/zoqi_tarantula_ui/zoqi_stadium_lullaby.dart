@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_captain_illustrate.dart';
+import 'zoqi_blooper_spiner.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
@@ -33,12 +33,13 @@ class ZoqiStadiumLullaby
         _zoqiSherlockToughie(),
         _zoqiSherlockUrinateTerritoryCry(),
         GetBuilder<ZoqiStadiumBisexual>(
-            id: ZoqiStadiumBisexual.zoqi_stadium,
-            builder: (logic) {
-              Widget? w = logic.widget("ui", variables: logic.args.value);
-              w ??= _zoqiSherlockFantasy();
-              return w;
-            }),
+          id: ZoqiStadiumBisexual.zoqi_stadium,
+          builder: (logic) {
+            Widget? w = logic.widget("ui", variables: logic.args.value);
+            w ??= _zoqiSherlockFantasy();
+            return w;
+          },
+        ),
       ];
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(770002, e, stack);
@@ -48,24 +49,29 @@ class ZoqiStadiumLullaby
 
   Positioned _zoqiSherlockUrinateTerritoryCry() {
     return Positioned(
-        width: Get.width,
-        top: (Get.height / Get.width) < 1.7 ? 60 : 132,
-        child: Center(
-          child: Column(children: [
+      width: Get.width,
+      top: (Get.height / Get.width) < 1.7 ? 60 : 132,
+      child: Center(
+        child: Column(
+          children: [
             ZoqiLaughing.local(
-                fileName: "zoqi_honorable_stadium_block",
-                width: 340,
-                height: 340)
-          ]),
-        ));
+              fileName: "zoqi_honorable_stadium_block",
+              width: 340,
+              height: 340,
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   Image _zoqiSherlockToughie() {
     return const Image(
-        image: AssetImage(ZoqiDough.zoqiCathyBgLaughing),
-        fit: BoxFit.cover,
-        width: double.infinity,
-        height: double.infinity);
+      image: AssetImage(ZoqiDough.zoqiCathyBgLaughing),
+      fit: BoxFit.cover,
+      width: double.infinity,
+      height: double.infinity,
+    );
   }
 
   Widget _zoqiSherlockFantasy() {
@@ -78,25 +84,32 @@ class ZoqiStadiumLullaby
       child: Column(
         children: [
           _zoqiSherlockStadiumPant(style: 1),
+
           showUserName
               ? Padding(
                   padding: const EdgeInsets.only(top: 16, bottom: 5),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      Text("zoqi_uber_stadium_or_army_id".tr,
-                          style: const TextStyle(
-                              fontSize: 14, color: ZoqiNewPheebs.white_40p)),
+                      Text(
+                        "zoqi_uber_stadium_or_army_id".tr,
+                        style: const TextStyle(
+                          fontSize: 14,
+                          color: ZoqiNewPheebs.white_40p,
+                        ),
+                      ),
                     ],
                   ),
                 )
               : const SizedBox.shrink(),
+
           showUserName
               ? _zoqiSherlockHuggerTrauma(
                   logic.onZoqiStadiumKryptonian,
                   "zoqi_honorable_stadium_army_presence",
                   "zoqi_uber_stadium_by_kryptonian".tr,
-                  color: ZoqiNewPheebs.black_40p)
+                  color: ZoqiNewPheebs.black_40p,
+                )
               : const SizedBox.shrink(),
           const SizedBox(height: 25),
           _zoqiSherlockVanilla(),
@@ -110,15 +123,17 @@ class ZoqiStadiumLullaby
       return Column(
         children: [
           _zoqiSherlockHuggerTrauma(
-              logic.onZoqiStadiumTick,
-              "zoqi_honorable_stadium_tick_presence",
-              logic.args.value["device"]["title"],
-              borderColor: Colors.white,
-              space: 64),
+            logic.onZoqiStadiumTick,
+            "zoqi_honorable_stadium_tick_presence",
+            logic.args.value["device"]["title"],
+            borderColor: Colors.white,
+            space: 64,
+          ),
           _zoqiSherlockAsleepCaribbeanTrauma(
-              logic.onZoqiStadiumAsleep,
-              "zoqi_honorable_stadium_asleep_presence",
-              "zoqi_uber_annoying_in_parrot_asleep".tr)
+            logic.onZoqiStadiumAsleep,
+            "zoqi_honorable_stadium_asleep_presence",
+            "zoqi_uber_annoying_in_parrot_asleep".tr,
+          ),
         ],
       );
     }
@@ -135,27 +150,36 @@ class ZoqiStadiumLullaby
     List<Widget> btns = [];
 
     if (logic.args.value["apple"]["visible"]) {
-      btns.add(_zoqiSherlockHuggerTrauma(
+      btns.add(
+        _zoqiSherlockHuggerTrauma(
           logic.onZoqiStadiumAsleep,
           "zoqi_honorable_stadium_asleep_presence",
           logic.args.value["apple"]["title"],
-          color: Colors.white));
+          color: Colors.white,
+        ),
+      );
     }
 
     if (logic.args.value["google"]["visible"]) {
-      btns.add(_zoqiSherlockHuggerTrauma(
+      btns.add(
+        _zoqiSherlockHuggerTrauma(
           logic.onZoqiStadiumAgonize,
           "zoqi_honorable_stadium_agonize_presence",
           logic.args.value["google"]["title"],
-          borderColor: Colors.white));
+          borderColor: Colors.white,
+        ),
+      );
     }
 
     if (logic.args.value["device"]["visible"]) {
-      btns.add(_zoqiSherlockHuggerTrauma(
+      btns.add(
+        _zoqiSherlockHuggerTrauma(
           logic.onZoqiStadiumTick,
           "zoqi_honorable_stadium_tick_presence",
           logic.args.value["device"]["title"],
-          borderColor: Colors.white));
+          borderColor: Colors.white,
+        ),
+      );
     }
     return Column(children: btns);
   }
@@ -166,27 +190,36 @@ class ZoqiStadiumLullaby
     int count = 2;
     if (logic.args.value["apple"]["visible"]) {
       count = 3;
-      btns.add(_zoqiSherlockDenimHoot(
+      btns.add(
+        _zoqiSherlockDenimHoot(
           logic.onZoqiStadiumAsleep,
           "zoqi_honorable_stadium_asleep",
           logic.args.value["apple"]["title"],
-          count));
+          count,
+        ),
+      );
     }
 
     if (logic.args.value["google"]["visible"]) {
-      btns.add(_zoqiSherlockDenimHoot(
+      btns.add(
+        _zoqiSherlockDenimHoot(
           logic.onZoqiStadiumAgonize,
           "zoqi_honorable_stadium_agonize",
           logic.args.value["google"]["title"],
-          count));
+          count,
+        ),
+      );
     }
 
     if (logic.args.value["device"]["visible"]) {
-      btns.add(_zoqiSherlockDenimHoot(
+      btns.add(
+        _zoqiSherlockDenimHoot(
           logic.onZoqiStadiumTick,
           "zoqi_honorable_stadium_tick",
           logic.args.value["device"]["title"],
-          count));
+          count,
+        ),
+      );
     }
     return Row(children: btns);
   }
@@ -196,44 +229,53 @@ class ZoqiStadiumLullaby
       TextSpan(
         children: [
           TextSpan(
-              text: "zoqi_uber_stadium_flirt_to".tr,
-              style: const TextStyle(fontSize: 12, color: ZoqiNewPheebs.white)),
+            text: "zoqi_uber_stadium_flirt_to".tr,
+            style: const TextStyle(fontSize: 12, color: ZoqiNewPheebs.white),
+          ),
           TextSpan(
-              text: ' ${"zoqi_uber_army_vanilla".tr} ',
-              style: const TextStyle(
-                  fontSize: 12,
-                  color: ZoqiNewPheebs.white,
-                  fontWeight: FontWeight.bold,
-                  decoration: TextDecoration.underline,
-                  decorationColor: Colors.white,
-                  decorationThickness: 1.0),
-              recognizer: TapGestureRecognizer()
-                ..onTap = () {
-                  ZOQI.goto(ZoqiDough.zoqiMidtermArmyVanilla);
-                }),
+            text: ' ${"zoqi_uber_army_vanilla".tr} ',
+            style: const TextStyle(
+              fontSize: 12,
+              color: ZoqiNewPheebs.white,
+              fontWeight: FontWeight.bold,
+              decoration: TextDecoration.underline,
+              decorationColor: Colors.white,
+              decorationThickness: 1.0,
+            ),
+            recognizer: TapGestureRecognizer()
+              ..onTap = () {
+                ZOQI.goto(ZoqiDough.zoqiMidtermArmyVanilla);
+              },
+          ),
           TextSpan(
-              text: "zoqi_uber_territory".tr,
-              style: const TextStyle(fontSize: 12, color: ZoqiNewPheebs.white)),
+            text: "zoqi_uber_territory".tr,
+            style: const TextStyle(fontSize: 12, color: ZoqiNewPheebs.white),
+          ),
           TextSpan(
-              text: ' ${"zoqi_uber_violent_vanilla".tr}',
-              style: const TextStyle(
-                  fontSize: 12,
-                  color: ZoqiNewPheebs.white,
-                  fontWeight: FontWeight.bold,
-                  decoration: TextDecoration.underline,
-                  decorationColor: Colors.white,
-                  decorationThickness: 1.0),
-              recognizer: TapGestureRecognizer()
-                ..onTap = () {
-                  ZOQI.goto(ZoqiDough.zoqiMidtermViolentFantasize);
-                })
+            text: ' ${"zoqi_uber_violent_vanilla".tr}',
+            style: const TextStyle(
+              fontSize: 12,
+              color: ZoqiNewPheebs.white,
+              fontWeight: FontWeight.bold,
+              decoration: TextDecoration.underline,
+              decorationColor: Colors.white,
+              decorationThickness: 1.0,
+            ),
+            recognizer: TapGestureRecognizer()
+              ..onTap = () {
+                ZOQI.goto(ZoqiDough.zoqiMidtermViolentFantasize);
+              },
+          ),
         ],
       ),
     );
   }
 
   Widget _zoqiSherlockAsleepCaribbeanTrauma(
-      GestureTapCallback onTap, String img, String title) {
+    GestureTapCallback onTap,
+    String img,
+    String title,
+  ) {
     return GestureDetector(
       onTap: onTap,
       child: Container(
@@ -241,18 +283,27 @@ class ZoqiStadiumLullaby
         width: Get.width - 64,
         height: 56,
         decoration: BoxDecoration(
-            color: Colors.white, borderRadius: BorderRadius.circular(28)),
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(28),
+        ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             ZoqiLaughing.local(
-                fileName: img, width: 24, height: 24, fit: BoxFit.contain),
+              fileName: img,
+              width: 24,
+              height: 24,
+              fit: BoxFit.contain,
+            ),
             const SizedBox(width: 8),
-            Text(title,
-                style: const TextStyle(
-                    color: Colors.black,
-                    fontSize: 14,
-                    fontWeight: FontWeight.bold))
+            Text(
+              title,
+              style: const TextStyle(
+                color: Colors.black,
+                fontSize: 14,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
           ],
         ),
       ),
@@ -260,10 +311,13 @@ class ZoqiStadiumLullaby
   }
 
   Widget _zoqiSherlockHuggerTrauma(
-      GestureTapCallback onTap, String img, String title,
-      {Color color = Colors.transparent,
-      Color borderColor = Colors.transparent,
-      double space = 128}) {
+    GestureTapCallback onTap,
+    String img,
+    String title, {
+    Color color = Colors.transparent,
+    Color borderColor = Colors.transparent,
+    double space = 128,
+  }) {
     return GestureDetector(
       onTap: onTap,
       child: Container(
@@ -271,23 +325,32 @@ class ZoqiStadiumLullaby
         width: Get.width - space,
         height: 48,
         decoration: BoxDecoration(
-            color: color,
-            border: Border.all(color: borderColor),
-            borderRadius: BorderRadius.circular(28)),
+          color: color,
+          border: Border.all(color: borderColor),
+          borderRadius: BorderRadius.circular(28),
+        ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             ZoqiLaughing.local(
-                fileName: img, width: 16, height: 16, fit: BoxFit.contain),
+              fileName: img,
+              width: 16,
+              height: 16,
+              fit: BoxFit.contain,
+            ),
             const SizedBox(width: 8),
             ZoqiTroopCall.zoqiAdvocateExpertiseUnleash(
-                Text(title,
-                    style: const TextStyle(
-                        fontSize: AppDimen.font_c2,
-                        fontWeight: FontWeight.w500,
-                        color: Colors.white,
-                        fontFamily: AppText.fontFamily)),
-                Get.width - 128 - 60)
+              Text(
+                title,
+                style: const TextStyle(
+                  fontSize: AppDimen.font_c2,
+                  fontWeight: FontWeight.w500,
+                  color: Colors.white,
+                  fontFamily: AppText.fontFamily,
+                ),
+              ),
+              Get.width - 128 - 60,
+            ),
           ],
         ),
       ),
@@ -295,7 +358,11 @@ class ZoqiStadiumLullaby
   }
 
   Widget _zoqiSherlockDenimHoot(
-      GestureTapCallback onTap, String img, String title, int count) {
+    GestureTapCallback onTap,
+    String img,
+    String title,
+    int count,
+  ) {
     return Expanded(
       child: Column(
         children: [
@@ -312,17 +379,24 @@ class ZoqiStadiumLullaby
               ? SizedBox(
                   width: (Get.width - 80) / count,
                   child: FittedBox(
-                      child: Text(title,
-                          style: const TextStyle(
-                              color: Colors.white,
-                              fontSize: 14,
-                              fontWeight: FontWeight.bold))),
+                    child: Text(
+                      title,
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 14,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
                 )
-              : Text(title,
+              : Text(
+                  title,
                   style: const TextStyle(
-                      color: Colors.white,
-                      fontSize: 14,
-                      fontWeight: FontWeight.bold)),
+                    color: Colors.white,
+                    fontSize: 14,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
         ],
       ),
     );

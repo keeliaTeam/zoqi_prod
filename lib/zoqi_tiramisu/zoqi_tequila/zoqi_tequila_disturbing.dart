@@ -57,7 +57,7 @@ class ZoqiTequilaDisturbing {
       "progress": progress,
       "relativePath": relativePath,
       "gif_url": gifUrl,
-      "url": url
+      "url": url,
     };
   }
 }

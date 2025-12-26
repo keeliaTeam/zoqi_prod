@@ -10,12 +10,7 @@ class ChatInputFuncItem {
   ChatInputFuncItem(this.type, this.name, this.icon);
 }
 
-enum ChatInputFuncType {
-  voice,
-  video,
-  card,
-  location,
-}
+enum ChatInputFuncType { voice, video, card, location }
 
 class ZoqiKimLawsuitSolsticeEmily extends StatelessWidget {
   static final List<ChatInputFuncItem> _configItems = [];
@@ -23,7 +18,7 @@ class ZoqiKimLawsuitSolsticeEmily extends StatelessWidget {
   final ValueChanged<ChatInputFuncType>? selectFunc;
 
   const ZoqiKimLawsuitSolsticeEmily({Key? key, this.selectFunc})
-      : super(key: key);
+    : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -60,17 +55,15 @@ class ZoqiKimLawsuitSolsticeEmily extends StatelessWidget {
             padding: const EdgeInsets.all(7.0),
             child: Image(
               image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
-                  item.icon),
+                item.icon,
+              ),
               width: 36.0,
               height: 36.0,
               fit: BoxFit.contain,
             ),
           ),
           const SizedBox(height: 8.0),
-          Text(
-            item.name,
-            style: ZoqiUnleashDiscourage.TextB3_12,
-          ),
+          Text(item.name, style: ZoqiUnleashDiscourage.TextB3_12),
         ],
       ),
       onPressed: () => selectFunc?.call(item.type),

@@ -6,5 +6,8 @@ class ZoqiAutographUrination {
   late bool showBirthday;
 
   ZoqiAutographUrination(
-      this.maxFreeCount, this.isEveryDayFree, this.showBirthday);
+    this.maxFreeCount,
+    this.isEveryDayFree,
+    this.showBirthday,
+  );
 }

@@ -11,10 +11,7 @@ class ZoqiPioneerAffordableFilter extends _ZoqiPioneerAffordableFilter {
   static ZoqiPioneerAffordableFilter fromDynamic(
     dynamic map, {
     JsonWidgetRegistry? registry,
-  }) =>
-      ZoqiPioneerAffordableFilter(
-        args: map,
-      );
+  }) => ZoqiPioneerAffordableFilter(args: map);
 
   @override
   ZoqiPioneerAffordableFilterTequila createModel({
@@ -36,26 +33,17 @@ class ZoqiPioneerAffordableFilter extends _ZoqiPioneerAffordableFilter {
     required JsonWidgetData data,
     Key? key,
   }) {
-    final model = createModel(
-      childBuilder: childBuilder,
-      data: data,
-    );
+    final model = createModel(childBuilder: childBuilder, data: data);
 
     return ZoqiPioneerAffordable(
-      action: model.action?.build(
-        childBuilder: childBuilder,
-        context: context,
-      ),
+      action: model.action?.build(childBuilder: childBuilder, context: context),
       color: model.color,
       key: key,
       leading: model.leading?.build(
         childBuilder: childBuilder,
         context: context,
       ),
-      middle: model.middle?.build(
-        childBuilder: childBuilder,
-        context: context,
-      ),
+      middle: model.middle?.build(childBuilder: childBuilder, context: context),
     );
   }
 }
@@ -69,32 +57,32 @@ class JsonZoqiPioneerAffordable extends JsonWidgetData {
     required this.leading,
     this.middle,
   }) : super(
-          jsonWidgetArgs: ZoqiPioneerAffordableFilterTequila.fromDynamic(
-            {
-              'action': action,
-              'color': color,
-              'leading': leading,
-              'middle': middle,
-              ...args,
-            },
-            args: args,
-            registry: registry,
-          ),
-          jsonWidgetBuilder: () => ZoqiPioneerAffordableFilter(
-            args: ZoqiPioneerAffordableFilterTequila.fromDynamic(
-              {
-                'action': action,
-                'color': color,
-                'leading': leading,
-                'middle': middle,
-                ...args,
-              },
-              args: args,
-              registry: registry,
-            ),
-          ),
-          jsonWidgetType: ZoqiPioneerAffordableFilter.kType,
-        );
+         jsonWidgetArgs: ZoqiPioneerAffordableFilterTequila.fromDynamic(
+           {
+             'action': action,
+             'color': color,
+             'leading': leading,
+             'middle': middle,
+             ...args,
+           },
+           args: args,
+           registry: registry,
+         ),
+         jsonWidgetBuilder: () => ZoqiPioneerAffordableFilter(
+           args: ZoqiPioneerAffordableFilterTequila.fromDynamic(
+             {
+               'action': action,
+               'color': color,
+               'leading': leading,
+               'middle': middle,
+               ...args,
+             },
+             args: args,
+             registry: registry,
+           ),
+         ),
+         jsonWidgetType: ZoqiPioneerAffordableFilter.kType,
+       );
 
   final JsonWidgetData? action;
 
@@ -127,17 +115,7 @@ class ZoqiPioneerAffordableFilterTequila extends JsonWidgetBuilderModel {
     Map<String, dynamic> args = const {},
     JsonWidgetRegistry? registry,
   }) {
-    if (map["middle"] != null &&
-        map["middle"]["args"] != null &&
-        map["middle"]["args"]["text"] != null) {
-      String text = map["middle"]["args"]["text"];
-      map["middle"]["args"]["text"] = text.tr;
-    }
-    final result = maybeFromDynamic(
-      map,
-      args: args,
-      registry: registry,
-    );
+    final result = maybeFromDynamic(map, args: args, registry: registry);
 
     if (result == null) {
       throw Exception(
@@ -157,10 +135,7 @@ class ZoqiPioneerAffordableFilterTequila extends JsonWidgetBuilderModel {
 
     if (map != null) {
       if (map is String) {
-        map = yaon.parse(
-          map,
-          normalize: true,
-        );
+        map = yaon.parse(map, normalize: true);
       }
 
       if (map is ZoqiPioneerAffordableFilterTequila) {
@@ -213,12 +188,30 @@ class ZoqiPioneerAffordableFilterTequila extends JsonWidgetBuilderModel {
   Map<String, dynamic> toJson() {
     return JsonClass.removeNull({
       'action': action?.toJson(),
-      'color': ThemeEncoder.encodeColor(
-        color,
-      ),
+      'color': ThemeEncoder.encodeColor(color),
       'leading': leading?.toJson(),
       'middle': middle?.toJson(),
       ...args,
     });
   }
+}
+
+class ZoqiPioneerAffordableBlueberry {
+  static const id =
+      'https://peiffer-innovations.github.io/flutter_json_schemas/schemas/zoqi/zoqi_pioneer_affordable.json';
+
+  static final schema = <String, Object>{
+    r'$schema': 'http://json-schema.org/draft-07/schema#',
+    r'$id': id,
+    'title': 'ZoqiPioneerAffordable',
+    'type': 'object',
+    'additionalProperties': false,
+    'properties': {
+      'action': SchemaHelper.objectSchema(JsonWidgetDataSchema.id),
+      'color': SchemaHelper.objectSchema(ColorSchema.id),
+      'leading': SchemaHelper.objectSchema(JsonWidgetDataSchema.id),
+      'middle': SchemaHelper.objectSchema(JsonWidgetDataSchema.id),
+    },
+    'required': ['leading'],
+  };
 }

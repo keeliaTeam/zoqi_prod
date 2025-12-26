@@ -46,11 +46,15 @@ class ZoqiArmy {
 class ZoqiKimChipArmy extends ZoqiArmy {
   ZoqiTequilaFlavor? country;
 
-  ZoqiKimChipArmy(User user, Country country, int price,
-      {String tags = "",
-      String language = "",
-      int weight = 0,
-      int height = 0}) {
+  ZoqiKimChipArmy(
+    User user,
+    Country country,
+    int price, {
+    String tags = "",
+    String language = "",
+    int weight = 0,
+    int height = 0,
+  }) {
     uid = user.uid.toInt();
     ucode = ZoqiScaredPheebs.stringToInt(user.ucode) ?? 0;
     nickName = user.nickName;
@@ -70,10 +74,10 @@ class ZoqiKimChipArmy extends ZoqiArmy {
   }
 
   Map<String, dynamic> toJson() => <String, dynamic>{
-        "uid": uid,
-        "ucode": ucode,
-        "nickName": nickName,
-        "avatarUrl": avatarUrl,
-        "price": price,
-      };
+    "uid": uid,
+    "ucode": ucode,
+    "nickName": nickName,
+    "avatarUrl": avatarUrl,
+    "price": price,
+  };
 }

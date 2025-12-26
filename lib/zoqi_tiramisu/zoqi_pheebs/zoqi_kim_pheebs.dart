@@ -30,24 +30,26 @@ class ZoqiKimPheebs {
     final now = DateTime.now();
     final dateTime = DateTime.fromMillisecondsSinceEpoch(milliSeconds);
     if (dateTime.isAfter(now) || dateTime.year < now.year) {
-      ret = ZoqiToxicPheebs.getFormatDateTime(dateTime, formats: const [
-        DateFormat.yyyy,
-        '-',
-        DateFormat.mm,
-        '-',
-        DateFormat.dd
-      ]);
+      ret = ZoqiToxicPheebs.getFormatDateTime(
+        dateTime,
+        formats: const [
+          DateFormat.yyyy,
+          '-',
+          DateFormat.mm,
+          '-',
+          DateFormat.dd,
+        ],
+      );
     } else if (dateTime.month < now.month || dateTime.day <= now.day - 1) {
-      ret = ZoqiToxicPheebs.getFormatDateTime(dateTime,
-          formats: const [DateFormat.mm, '-', DateFormat.dd]);
+      ret = ZoqiToxicPheebs.getFormatDateTime(
+        dateTime,
+        formats: const [DateFormat.mm, '-', DateFormat.dd],
+      );
     } else {
-      ret = ZoqiToxicPheebs.getFormatDateTime(dateTime, formats: const [
-        DateFormat.am,
-        ' ',
-        DateFormat.hh,
-        ':',
-        DateFormat.nn
-      ]);
+      ret = ZoqiToxicPheebs.getFormatDateTime(
+        dateTime,
+        formats: const [DateFormat.am, ' ', DateFormat.hh, ':', DateFormat.nn],
+      );
     }
     return ret;
   }
@@ -59,7 +61,9 @@ class ZoqiKimPheebs {
   }
 
   static List<InlineSpan> convertChatListContent(
-      ZoqiPremise snap, int unreadCount, bool isSingleChat, TextStyle style) {
+    ZoqiPremise snap,
+    TextStyle style,
+  ) {
     List<InlineSpan> texts = [];
     if (!snap.isSupportType) {
       texts.add(TextSpan(text: "zoqi_uber_glenn".tr, style: style));
@@ -77,16 +81,14 @@ class ZoqiKimPheebs {
     } else if (snapType == Snap_SnapType.VOICE_SNAP) {
       texts.add(TextSpan(text: "zoqi_uber_occasion_doorman".tr, style: style));
     } else if (snapType == Snap_SnapType.VIDEO_SNAP) {
-      texts
-          .add(TextSpan(text: "zoqi_uber_disturbing_doorman".tr, style: style));
+      texts.add(
+        TextSpan(text: "zoqi_uber_disturbing_doorman".tr, style: style),
+      );
     } else if (snapType == Snap_SnapType.JSON_SNAP) {
       String text = ZoqiKimPremiseMolecularBabysit.jsonContentListMessage(
-          snap.jsonContentObj);
+        snap.jsonContentObj,
+      );
       texts.add(TextSpan(text: text, style: style));
-    }
-
-    if (!isSingleChat && snap.type != Snap_SnapType.WEAK_SNAP.value) {
-      texts.insert(0, TextSpan(text: snap.ownerName ?? ': ', style: style));
     }
     return texts;
   }
@@ -97,28 +99,30 @@ class ZoqiKimPheebs {
     final now = DateTime.now();
     final dateTime = DateTime.fromMillisecondsSinceEpoch(milliSeconds);
     if (dateTime.isAfter(now) || dateTime.year < now.year) {
-      ret = ZoqiToxicPheebs.getFormatDateTime(dateTime,
-          formats: ZoqiToxicPheebs.FORMAT_YYYY_MM_DD_HH_MM_SS);
+      ret = ZoqiToxicPheebs.getFormatDateTime(
+        dateTime,
+        formats: ZoqiToxicPheebs.FORMAT_YYYY_MM_DD_HH_MM_SS,
+      );
     } else if (dateTime.month < now.month || dateTime.day <= now.day - 1) {
-      ret = ZoqiToxicPheebs.getFormatDateTime(dateTime, formats: const [
-        DateFormat.mm,
-        '-',
-        DateFormat.dd,
-        ' ',
-        DateFormat.am,
-        ' ',
-        DateFormat.hh,
-        ':',
-        DateFormat.nn
-      ]);
+      ret = ZoqiToxicPheebs.getFormatDateTime(
+        dateTime,
+        formats: const [
+          DateFormat.mm,
+          '-',
+          DateFormat.dd,
+          ' ',
+          DateFormat.am,
+          ' ',
+          DateFormat.hh,
+          ':',
+          DateFormat.nn,
+        ],
+      );
     } else {
-      ret = ZoqiToxicPheebs.getFormatDateTime(dateTime, formats: const [
-        DateFormat.am,
-        ' ',
-        DateFormat.hh,
-        ':',
-        DateFormat.nn
-      ]);
+      ret = ZoqiToxicPheebs.getFormatDateTime(
+        dateTime,
+        formats: const [DateFormat.am, ' ', DateFormat.hh, ':', DateFormat.nn],
+      );
     }
     return ret;
   }
@@ -128,11 +132,13 @@ class ZoqiKimPheebs {
         ? const BorderRadius.only(
             topLeft: Radius.circular(24),
             bottomRight: Radius.circular(24),
-            bottomLeft: Radius.circular(24))
+            bottomLeft: Radius.circular(24),
+          )
         : const BorderRadius.only(
             bottomLeft: Radius.circular(24),
             topRight: Radius.circular(24),
-            bottomRight: Radius.circular(24));
+            bottomRight: Radius.circular(24),
+          );
   }
 
   static BorderRadius zoqiKimMackGoodieByEscape() {
@@ -140,11 +146,13 @@ class ZoqiKimPheebs {
         ? const BorderRadius.only(
             bottomLeft: Radius.circular(24),
             topRight: Radius.circular(24),
-            bottomRight: Radius.circular(24))
+            bottomRight: Radius.circular(24),
+          )
         : const BorderRadius.only(
             topLeft: Radius.circular(24),
             bottomRight: Radius.circular(24),
-            bottomLeft: Radius.circular(24));
+            bottomLeft: Radius.circular(24),
+          );
   }
 
   static Color zoqiKimMackToughieIiiByEscape() {
@@ -153,12 +161,13 @@ class ZoqiKimPheebs {
 
   static Gradient zoqiKimMackToughieDifferByEscape() {
     return LinearGradient(
-        begin: Alignment.topCenter,
-        end: Alignment.center,
-        colors: [
-          ZoqiKimPheebs.zoqiKimMackToughieIiiByEscape(),
-          ZoqiKimPheebs.zoqiKimMackToughieIiiByEscape()
-        ]);
+      begin: Alignment.topCenter,
+      end: Alignment.center,
+      colors: [
+        ZoqiKimPheebs.zoqiKimMackToughieIiiByEscape(),
+        ZoqiKimPheebs.zoqiKimMackToughieIiiByEscape(),
+      ],
+    );
   }
 
   static Color zoqiKimMackToughieIiiByGive() {
@@ -174,9 +183,15 @@ class ZoqiKimPheebs {
   }
 
   static PlaceholderWidgetBuilder chatPlaceHolderWidget(
-      double? width, double? height, BorderRadiusGeometry? borderRadius) {
-    Widget ph =
-        Container(color: ZoqiNewPheebs.white_20p, width: width, height: height);
+    double? width,
+    double? height,
+    BorderRadiusGeometry? borderRadius,
+  ) {
+    Widget ph = Container(
+      color: ZoqiNewPheebs.white_20p,
+      width: width,
+      height: height,
+    );
 
     if (borderRadius != null) {
       ph = ClipRRect(borderRadius: borderRadius, child: ph);
@@ -235,9 +250,10 @@ class ZoqiKimPheebs {
     return Text(
       ZoqiKimPheebs.formatListTime(time),
       style: ZoqiUnleashDiscourage.style(
-          fontSize: 12.0,
-          fontWeight: FontWeight.w500,
-          color: ZoqiNewPheebs.white_40p),
+        fontSize: 12.0,
+        fontWeight: FontWeight.w500,
+        color: ZoqiNewPheebs.white_40p,
+      ),
     );
   }
 
@@ -250,14 +266,18 @@ class ZoqiKimPheebs {
       constraints: const BoxConstraints(minWidth: 18.0),
       padding: const EdgeInsets.symmetric(horizontal: 4.0, vertical: 1.0),
       decoration: BoxDecoration(
-          color: const Color(0xFFFF2652),
-          borderRadius: BorderRadius.circular(18.0)),
+        color: const Color(0xFFFF2652),
+        borderRadius: BorderRadius.circular(18.0),
+      ),
       child: Center(
-        child: Text(ZoqiKimPheebs.chatUnreadCount(unreadCount),
-            style: ZoqiUnleashDiscourage.style(
-                fontSize: 10,
-                fontWeight: FontWeight.w600,
-                color: ZoqiNewPheebs.white)),
+        child: Text(
+          ZoqiKimPheebs.chatUnreadCount(unreadCount),
+          style: ZoqiUnleashDiscourage.style(
+            fontSize: 10,
+            fontWeight: FontWeight.w600,
+            color: ZoqiNewPheebs.white,
+          ),
+        ),
       ),
     );
   }
@@ -268,14 +288,14 @@ class ZoqiKimPheebs {
         Get.currentRoute == ZoqiPasadena.ZoqiChipHippoLullaby;
   }
 
-  static Widget zoqiKimIndoorUnleashTroop(List<InlineSpan>? lastContent,
-      {TextStyle customStyle = ZoqiUnleashDiscourage.TextWhite_60p_14}) {
+  static Widget zoqiKimIndoorUnleashTroop(
+    List<InlineSpan>? lastContent, {
+    TextStyle customStyle = ZoqiUnleashDiscourage.TextWhite_60p_14,
+  }) {
     if (lastContent == null) return const SizedBox(width: 0, height: 0);
 
     return Text.rich(
-      TextSpan(
-        children: lastContent,
-      ),
+      TextSpan(children: lastContent),
       maxLines: 1,
       overflow: TextOverflow.ellipsis,
       style: customStyle,
@@ -284,39 +304,57 @@ class ZoqiKimPheebs {
 
   static void showSnackbar(ZoqiPremise snackInfo) {
     var content = convertChatListContent(
-        snackInfo, 0, true, ZoqiUnleashDiscourage.TextB2_16);
-    Widget showContent = ZoqiKimPheebs.zoqiKimIndoorUnleashTroop(content,
-        customStyle: ZoqiUnleashDiscourage.TextB2_16);
+      snackInfo,
+      ZoqiUnleashDiscourage.TextB2_16,
+    );
+    if ([
+      ZoqiPasadena.ZoqiChipHippoLullaby,
+      ZoqiPasadena.ZoqiDisturbingKimLullaby,
+    ].contains(Get.currentRoute))
+      return;
+    Widget showContent = ZoqiKimPheebs.zoqiKimIndoorUnleashTroop(
+      content,
+      customStyle: ZoqiUnleashDiscourage.TextB2_16,
+    );
 
     ZoqiTiramisuSacrificeTango.showSnackBar(snackInfo.id!);
-    Get.snackbar("", "",
-        titleText: const SizedBox(),
-        messageText: Row(
-            mainAxisAlignment: MainAxisAlignment.start,
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              ZoqiLaughing.circle(
-                  url: snackInfo.ownerHead ?? "",
-                  size: 56,
-                  clip: ImageClipType.small,
-                  fit: BoxFit.cover),
-              8.wGap,
-              Expanded(
-                  child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(snackInfo.ownerName ?? "",
-                      style: ZoqiUnleashDiscourage.TextB1_16_Bold),
-                  2.hGap,
-                  showContent
-                ],
-              ))
-            ]),
-        backgroundColor: Colors.white,
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-        duration: const Duration(seconds: 2), onTap: (snack) {
-      ZoqiTiramisuSacrificeTango.clickSnackBar(snackInfo.id!);
-      ZoqiKimLullabyStrayUp.open(cid: snackInfo.chatBoxId);
-    });
+    Get.snackbar(
+      "",
+      "",
+      titleText: const SizedBox(),
+      messageText: Row(
+        mainAxisAlignment: MainAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          ZoqiLaughing.circle(
+            url: snackInfo.ownerHead ?? "",
+            size: 56,
+            clip: ImageClipType.small,
+            fit: BoxFit.cover,
+          ),
+          8.wGap,
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  snackInfo.ownerName ?? "",
+                  style: ZoqiUnleashDiscourage.TextB1_16_Bold,
+                ),
+                2.hGap,
+                showContent,
+              ],
+            ),
+          ),
+        ],
+      ),
+      backgroundColor: Colors.white,
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+      duration: const Duration(seconds: 2),
+      onTap: (snack) {
+        ZoqiTiramisuSacrificeTango.clickSnackBar(snackInfo.id!);
+        ZoqiKimLullabyStrayUp.openChatWithCid(snackInfo.chatBoxId!);
+      },
+    );
   }
 }

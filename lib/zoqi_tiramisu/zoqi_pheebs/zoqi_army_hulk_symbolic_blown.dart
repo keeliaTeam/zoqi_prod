@@ -24,7 +24,7 @@ enum ZoqiArmyHulkSymbolicBlown {
   bool isBusy() {
     return [
       ZoqiArmyHulkSymbolicBlown.on_call,
-      ZoqiArmyHulkSymbolicBlown.no_disturb
+      ZoqiArmyHulkSymbolicBlown.no_disturb,
     ].contains(this);
   }
 }

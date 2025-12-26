@@ -21,8 +21,9 @@ class ZoqiTequilaMumbleBust {
     dynamic urls = json['urls'];
     if (urls != null) {
       win.urls = (urls! as List<dynamic>)
-          .map((e) =>
-              ZoqiTequilaJugheadFollow.fromJson(e as Map<String, dynamic>))
+          .map(
+            (e) => ZoqiTequilaJugheadFollow.fromJson(e as Map<String, dynamic>),
+          )
           .toList();
     }
     return win;

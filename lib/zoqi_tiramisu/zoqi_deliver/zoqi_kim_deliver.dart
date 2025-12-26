@@ -19,12 +19,7 @@ class ZoqiKimDeliver {
   final List<int>? chatIds;
   final Map<String, List>? affects;
 
-  ZoqiKimDeliver(
-    this.type, {
-    this.object,
-    this.chatIds,
-    this.affects,
-  });
+  ZoqiKimDeliver(this.type, {this.object, this.chatIds, this.affects});
 
   @override
   String toString() {

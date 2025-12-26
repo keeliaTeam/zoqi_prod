@@ -20,16 +20,31 @@ class ZoqiTequilaTiramisuArmorTire {
   factory ZoqiTequilaTiramisuArmorTire.fromJson(Map<String, dynamic> json) {
     return ZoqiTequilaTiramisuArmorTire()
       ..host = ZoqiMisplacePheebs.str(json, StringTranslate.e2z("bhoist"))
-      ..port =
-          ZoqiMisplacePheebs.intDef(json, StringTranslate.e2z("fpoirt"), 9068)
-      ..weight =
-          ZoqiMisplacePheebs.intDef(json, StringTranslate.e2z("fwebignht"), 100)
-      ..delayMessageTimeoutMills =
-          ZoqiMisplacePheebs.intDef(json, "delayMessageTimeoutMills", 10000)
-      ..keepAliveIntervalMills =
-          ZoqiMisplacePheebs.intDef(json, "keepAliveIntervalMills", 8000)
-      ..sendBufferBatchSize =
-          ZoqiMisplacePheebs.intDef(json, "sendBufferBatchSize", 10);
+      ..port = ZoqiMisplacePheebs.intDef(
+        json,
+        StringTranslate.e2z("fpoirt"),
+        9068,
+      )
+      ..weight = ZoqiMisplacePheebs.intDef(
+        json,
+        StringTranslate.e2z("fwebignht"),
+        100,
+      )
+      ..delayMessageTimeoutMills = ZoqiMisplacePheebs.intDef(
+        json,
+        "delayMessageTimeoutMills",
+        10000,
+      )
+      ..keepAliveIntervalMills = ZoqiMisplacePheebs.intDef(
+        json,
+        "keepAliveIntervalMills",
+        8000,
+      )
+      ..sendBufferBatchSize = ZoqiMisplacePheebs.intDef(
+        json,
+        "sendBufferBatchSize",
+        10,
+      );
   }
 
   Map<String, dynamic> toJson() {

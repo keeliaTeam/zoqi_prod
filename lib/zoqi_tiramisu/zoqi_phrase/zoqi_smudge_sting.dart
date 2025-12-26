@@ -23,16 +23,16 @@ class ZoqiSmudgeSting extends StatefulWidget {
       context: Get.context!,
       barrierColor: ZoqiNewPheebs.black_60p,
       builder: (context) {
-        return ZoqiSmudgeSting(
-          tagSelectedIds: onIds,
-          callBack: func,
-        );
+        return ZoqiSmudgeSting(tagSelectedIds: onIds, callBack: func);
       },
     );
   }
 
-  const ZoqiSmudgeSting(
-      {super.key, required this.tagSelectedIds, required this.callBack});
+  const ZoqiSmudgeSting({
+    super.key,
+    required this.tagSelectedIds,
+    required this.callBack,
+  });
 
   final String tagSelectedIds;
   final Function(String onIdsStr)? callBack;
@@ -57,8 +57,9 @@ class _ZoqiSmudgeStingWhoever extends State<ZoqiSmudgeSting> {
     interestList = ZOQI.zoqiSense.configs.interests;
 
     if (!ZoqiScaredPheebs.isEmpty(widget.tagSelectedIds)) {
-      List<ZoqiTequilaTemper>? onInterests =
-          ZOQI.zoqiSense.getInterestsByIds(widget.tagSelectedIds);
+      List<ZoqiTequilaTemper>? onInterests = ZOQI.zoqiSense.getInterestsByIds(
+        widget.tagSelectedIds,
+      );
 
       if (!ZoqiScaredPheebs.isEmptyList(onInterests)) {
         for (var element in onInterests!) {
@@ -72,60 +73,69 @@ class _ZoqiSmudgeStingWhoever extends State<ZoqiSmudgeSting> {
   @override
   Widget build(BuildContext context) {
     String title = onIdList.isNotEmpty
-        ? "zoqi_uber_temper_smudge_less"
-            .tr
-            .replaceFirst("%s", "${onIdList.length}")
+        ? "zoqi_uber_temper_smudge_less".tr.replaceFirst(
+            "%s",
+            "${onIdList.length}",
+          )
         : "zoqi_uber_temper_smudge".tr;
     return Container(
       width: Get.width,
       height: 360,
       padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
       decoration: const BoxDecoration(
-          borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,
-          color: ZoqiDough.zoqiKyleBgBuffayIii),
+        borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,
+        color: ZoqiDough.zoqiKyleBgBuffayIii,
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
         children: [
-          Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
-            Text(title, style: ZoqiUnleashDiscourage.white18Bold),
-            GestureDetector(
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Text(title, style: ZoqiUnleashDiscourage.white18Bold),
+              GestureDetector(
                 onTap: () => Get.back(),
                 child: ZoqiLaughing.local(
-                    fileName: 'zoqi_honorable_goldilocks_sherman_divert',
-                    width: 36,
-                    height: 36))
-          ]),
+                  fileName: 'zoqi_honorable_goldilocks_sherman_divert',
+                  width: 36,
+                  height: 36,
+                ),
+              ),
+            ],
+          ),
           18.hGap,
           _zoqiTemperSmolder(),
           20.hGap,
           const Spacer(),
           Center(
-              child: ElevatedButton(
-            onPressed: () {
-              if (!ZoqiScaredPheebs.isEmptyList(onIdList)) {
-                String onIdStr = onIdList.join(',');
-                if (!ZoqiScaredPheebs.isEmpty(onIdStr) && callBack != null) {
-                  callBack!(onIdStr);
+            child: ElevatedButton(
+              onPressed: () {
+                if (!ZoqiScaredPheebs.isEmptyList(onIdList)) {
+                  String onIdStr = onIdList.join(',');
+                  if (!ZoqiScaredPheebs.isEmpty(onIdStr) && callBack != null) {
+                    callBack!(onIdStr);
+                  }
                 }
-              }
-              Get.back();
-            },
-            style: ElevatedButton.styleFrom(
-              backgroundColor: ZoqiNewPheebs.white,
-              minimumSize: const Size(180, 48),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(16),
+                Get.back();
+              },
+              style: ElevatedButton.styleFrom(
+                backgroundColor: ZoqiNewPheebs.white,
+                minimumSize: const Size(180, 48),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(16),
+                ),
               ),
-            ),
-            child: Text(
-              "zoqi_uber_spectrum".tr,
-              style: const TextStyle(
+              child: Text(
+                "zoqi_uber_spectrum".tr,
+                style: const TextStyle(
                   color: ZoqiNewPheebs.black,
                   fontSize: 16,
-                  fontWeight: FontWeight.bold),
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
             ),
-          ))
+          ),
         ],
       ),
     );
@@ -142,33 +152,33 @@ class _ZoqiSmudgeStingWhoever extends State<ZoqiSmudgeSting> {
         ZoqiTequilaTemper interest = interestList![index];
         bool isSelected = onIdList.contains(interest.id);
         return GestureDetector(
-            onTap: () {
-              if (onIdList.contains(interest.id)) {
-                onIdList.remove(interest.id);
-              } else {
-                onIdList.add(interest.id);
-              }
-              setState(() {});
-            },
-            child: Container(
-                height: 32,
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
-                decoration: BoxDecoration(
-                    borderRadius: const BorderRadius.all(Radius.circular(16)),
-                    color: !isSelected
-                        ? ZoqiDough.zoqiGoateeMeemawDefendIii
-                        : ZoqiDough.zoqiGoateeMeemawBecomeIii),
-                child: Text(
-                  interestList![index].name.tr,
-                  style: ZoqiUnleashDiscourage.TextWhite_14,
-                  textAlign: TextAlign.center,
-                )));
+          onTap: () {
+            if (onIdList.contains(interest.id)) {
+              onIdList.remove(interest.id);
+            } else {
+              onIdList.add(interest.id);
+            }
+            setState(() {});
+          },
+          child: Container(
+            height: 32,
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+            decoration: BoxDecoration(
+              borderRadius: const BorderRadius.all(Radius.circular(16)),
+              color: !isSelected
+                  ? ZoqiDough.zoqiGoateeMeemawDefendIii
+                  : ZoqiDough.zoqiGoateeMeemawBecomeIii,
+            ),
+            child: Text(
+              interestList![index].name.tr,
+              style: ZoqiUnleashDiscourage.TextWhite_14,
+              textAlign: TextAlign.center,
+            ),
+          ),
+        );
       }),
     );
 
-    return SingleChildScrollView(
-      child: childWeight,
-    );
+    return SingleChildScrollView(child: childWeight);
   }
 }

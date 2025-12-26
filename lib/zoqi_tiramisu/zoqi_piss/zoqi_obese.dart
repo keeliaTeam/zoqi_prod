@@ -65,10 +65,18 @@ class ZoqiObese {
     eventBus.fire(event);
   }
 
-  StreamSubscription<T> listen<T>(void Function(T event)? onData,
-      {Function? onError, void Function()? onDone, bool? cancelOnError}) {
-    return eventBus.on<T>().listen(onData,
-        onError: onError, onDone: onDone, cancelOnError: cancelOnError);
+  StreamSubscription<T> listen<T>(
+    void Function(T event)? onData, {
+    Function? onError,
+    void Function()? onDone,
+    bool? cancelOnError,
+  }) {
+    return eventBus.on<T>().listen(
+      onData,
+      onError: onError,
+      onDone: onDone,
+      cancelOnError: cancelOnError,
+    );
   }
 
   late ZoqiEureka zoqiEureka;
@@ -128,10 +136,13 @@ class ZoqiObese {
     deviceService.initAdjust();
     ZoqiTiramisuSacrificeTango.zoqiOnTiramisuOptimalUp();
 
-    zoqiShieldBrainy(cachedConfig);
-
     await refreshZoqiSense(
-        quickRefresh: false, onResume: false, cachedConfig: cachedConfig);
+      quickRefresh: false,
+      onResume: false,
+      cachedConfig: cachedConfig,
+    );
+
+    ZoqiBrainyTango.instance.init(zoqiSense.getPushKey());
 
     ZoqiRTCTango.instance.init();
 
@@ -145,10 +156,11 @@ class ZoqiObese {
     eventBus.on<AlertNotify>().listen((event) {
       if (event.hasMsg()) {
         Get.defaultDialog(
-            title: "",
-            middleText: event.msg,
-            onConfirm: Get.back,
-            titleStyle: const TextStyle(fontSize: 1));
+          title: "",
+          middleText: event.msg,
+          onConfirm: Get.back,
+          titleStyle: const TextStyle(fontSize: 1),
+        );
       }
     });
     eventBus.on<PopupNotify>().listen((event) {
@@ -157,14 +169,18 @@ class ZoqiObese {
           ZoqiTroopCall.alert(title: event.title, middleText: event.msg);
           break;
         case PopupNotify_PopupNotifyType.COMMON_SNACKBAR:
-          Get.snackbar(event.title, event.msg,
-              icon: ZoqiConcernedLaughing(url: event.icon),
-              backgroundColor: Colors.white);
+          Get.snackbar(
+            event.title,
+            event.msg,
+            icon: ZoqiConcernedLaughing(url: event.icon),
+            backgroundColor: Colors.white,
+          );
           break;
         case PopupNotify_PopupNotifyType.COIN_REWARD:
-          Get.toNamed(ZoqiPasadena.ZoqiExplosivePlaywrightLullaby,
-              arguments:
-                  ZoqiExplosivePlaywrightKinda(event.title, event.msg.tr));
+          Get.toNamed(
+            ZoqiPasadena.ZoqiExplosivePlaywrightLullaby,
+            arguments: ZoqiExplosivePlaywrightKinda(event.title, event.msg.tr),
+          );
           break;
         default:
           ZoqiTroopCall.alert(title: event.title, middleText: event.msg);
@@ -188,9 +204,15 @@ class ZoqiObese {
     if (routeUrl.startsWith("/")) {
       ZOQI.toNamed(routeUrl);
     } else if (routeUrl.startsWith("http")) {
-      ZOQI.toNamed(ZoqiPasadena.ZoqiMotorizeLullaby,
-          arguments: ZoqiMotorizeUrination("", routeUrl,
-              showHtmlTitle: true, showNavbar: true));
+      ZOQI.toNamed(
+        ZoqiPasadena.ZoqiMotorizeLullaby,
+        arguments: ZoqiMotorizeUrination(
+          "",
+          routeUrl,
+          showHtmlTitle: true,
+          showNavbar: true,
+        ),
+      );
     } else if (routeUrl.startsWith("xhttp")) {
       String url = routeUrl.substring(1);
       try {
@@ -369,16 +391,17 @@ class ZoqiObese {
     );
   }
 
-  Future<void> refreshZoqiSense(
-      {bool quickRefresh = false,
-      bool onResume = false,
-      ZoqiSuffocateSense? cachedConfig}) async {
+  Future<void> refreshZoqiSense({
+    bool quickRefresh = false,
+    bool onResume = false,
+    ZoqiSuffocateSense? cachedConfig,
+  }) async {
     cachedConfig ??= zoqiEureka.respConfig();
 
-    ZoqiSuffocateSense freshConfig =
-        await _refreshZoqiSuffocateSense(cachedConfig, quickRefresh);
-
-    zoqiShieldBrainy(freshConfig);
+    ZoqiSuffocateSense freshConfig = await _refreshZoqiSuffocateSense(
+      cachedConfig,
+      quickRefresh,
+    );
 
     ZoqiUberAnxiety().updateWithUpgradeResponse(freshConfig.i18ns);
 
@@ -397,8 +420,9 @@ class ZoqiObese {
           .toList()
       ..imageSize = freshConfig.imageSize;
 
-    int prevAppConfigVersion =
-        cachedConfig != null ? cachedConfig.configs.version : 0;
+    int prevAppConfigVersion = cachedConfig != null
+        ? cachedConfig.configs.version
+        : 0;
     if (onResume) {
       if (prevAppConfigVersion != freshConfig.configs.version) {
         fire(zoqiSense.configs);
@@ -407,7 +431,9 @@ class ZoqiObese {
   }
 
   Future<ZoqiSuffocateSense> _refreshZoqiSuffocateSense(
-      ZoqiSuffocateSense? cfg, bool quickRefresh) async {
+    ZoqiSuffocateSense? cfg,
+    bool quickRefresh,
+  ) async {
     ZoqiTequilaCoupleScold clientInfo = deviceService.getClientInfo();
 
     int i18nVersion = 0;
@@ -448,9 +474,15 @@ class ZoqiObese {
         params["client_info"] = clientInfo.toJsonString();
       }
 
-      ZoqiSuffocateSense? rsp = await http.rest(apiId, params, (p) {
-        return ZoqiSuffocateSense.fromJson(p);
-      }, autoToastOnError: cfg == null, timeout: timeout);
+      ZoqiSuffocateSense? rsp = await http.rest(
+        apiId,
+        params,
+        (p) {
+          return ZoqiSuffocateSense.fromJson(p);
+        },
+        autoToastOnError: cfg == null,
+        timeout: timeout,
+      );
 
       if (rsp != null) {
         if (cfg != null) {
@@ -519,27 +551,36 @@ class ZoqiObese {
   }
 
   Future<void> onZoqiMeg() async {
-    await ZOQI.http.submit(2015, {},
-        showLoadingUI: true,
-        autoToastOnError: true,
-        timeout: const Duration(seconds: 3));
+    await ZOQI.http.submit(
+      2015,
+      {},
+      showLoadingUI: true,
+      autoToastOnError: true,
+      timeout: const Duration(seconds: 3),
+    );
     ZOQI.fire(ZoqiStadiumHippo(ZoqiStadiumSalvage.LOGOUT));
   }
 
   Future<void> onZoqiAyeBelief() async {
-    await ZOQI.http.submit(2016, {},
-        showLoadingUI: true,
-        autoToastOnError: true,
-        timeout: const Duration(seconds: 3));
+    await ZOQI.http.submit(
+      2016,
+      {},
+      showLoadingUI: true,
+      autoToastOnError: true,
+      timeout: const Duration(seconds: 3),
+    );
     ZOQI.fire(ZoqiStadiumHippo(ZoqiStadiumSalvage.LOGOUT));
   }
 
   Future<void> onZoqiMe() async {
     ZoqiSuffocateStadium? resp = await ZOQI.http.rest(
-        2020, {}, (p0) => ZoqiSuffocateStadium.fromJson(p0),
-        showLoadingUI: false,
-        autoToastOnError: false,
-        timeout: const Duration(seconds: 3));
+      2020,
+      {},
+      (p0) => ZoqiSuffocateStadium.fromJson(p0),
+      showLoadingUI: false,
+      autoToastOnError: false,
+      timeout: const Duration(seconds: 3),
+    );
     if (resp != null) {
       _zoqiSpectrumSuffocateStadium(resp);
     }
@@ -577,8 +618,9 @@ class ZoqiObese {
       zoqiArmyMonologue!.hadPaid = psh.hadPaid;
     }
     if (psh.type == 0 || psh.type == 3) {
-      zoqiArmyMonologue!.vipExpire =
-          DateTime.fromMillisecondsSinceEpoch(psh.vipExpire.toInt());
+      zoqiArmyMonologue!.vipExpire = DateTime.fromMillisecondsSinceEpoch(
+        psh.vipExpire.toInt(),
+      );
     }
 
     if (psh.type == 0 || psh.type == 4) {
@@ -593,8 +635,9 @@ class ZoqiObese {
             ..diamondAmount = uc.diamondAmount.toInt()
             ..status = uc.status.toInt()
             ..vipDuration = uc.vipDuration.toInt()
-            ..expireTime =
-                DateTime.fromMillisecondsSinceEpoch(uc.expireTime.toInt());
+            ..expireTime = DateTime.fromMillisecondsSinceEpoch(
+              uc.expireTime.toInt(),
+            );
           coupons.add(c);
         }
         zoqiArmyMonologue!.coupons = coupons;
@@ -612,8 +655,10 @@ class ZoqiObese {
     fire(ZoqiArmyMonologueImportantHippo(zoqiArmyMonologue!));
   }
 
-  Future<dynamic> callPlatformMethod(String methodName,
-      [dynamic arguments]) async {
+  Future<dynamic> callPlatformMethod(
+    String methodName, [
+    dynamic arguments,
+  ]) async {
     try {
       return await methodChannel?.invokeMethod(methodName, arguments);
     } catch (e, stack) {
@@ -653,11 +698,12 @@ class ZoqiObese {
 void initCustom() {
   if (Platform.isIOS) {
     FlutterAihelp().initQA(
-        ZOQI.user().ucode,
-        ZOQI.user().nickName,
-        ZoqiDough.zoqiAiDazzleSimple,
-        ZoqiDough.zoqiAiDazzleId,
-        ZoqiDough.zoqiAiDazzleDavis);
+      ZOQI.user().ucode,
+      ZOQI.user().nickName,
+      ZoqiDough.zoqiAiDazzleSimple,
+      ZoqiDough.zoqiAiDazzleId,
+      ZoqiDough.zoqiAiDazzleDavis,
+    );
   } else {
     ZOQI.callPlatformMethod("showQA", <String, dynamic>{
       'ucode': ZOQI.user().ucode,
@@ -667,12 +713,6 @@ void initCustom() {
       'qa_app_key': ZoqiDough.zoqiAiDazzleDavis,
       'qa_app_show_dialog': "0",
     });
-  }
-}
-
-void zoqiShieldBrainy(ZoqiSuffocateSense? cfg) {
-  if (cfg != null) {
-    ZoqiBrainyTango.instance.init(cfg.pushConfig);
   }
 }
 
@@ -686,13 +726,16 @@ class ZoqiPubGranite extends LogFilter {
 }
 
 final Logger logger = Logger(
-    filter: ZoqiPubGranite(),
-    printer: HybridPrinter(ZoqiAyeShirt(),
-        error: PrettyPrinter(
-          methodCount: 10,
-          errorMethodCount: 8,
-          lineLength: 80,
-          colors: true,
-          printEmojis: false,
-          printTime: true,
-        )));
+  filter: ZoqiPubGranite(),
+  printer: HybridPrinter(
+    ZoqiAyeShirt(),
+    error: PrettyPrinter(
+      methodCount: 10,
+      errorMethodCount: 8,
+      lineLength: 80,
+      colors: true,
+      printEmojis: false,
+      printTime: true,
+    ),
+  ),
+);

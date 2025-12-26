@@ -46,8 +46,10 @@ class ZoqiKimCilantroPheebs {
         String tempText = text.substring(start, m.start);
         returnText += tempText;
       }
-      ZoqiScaredPheebs.nullSafe<String>(match,
-          notNullBlock: (obj) => returnText += obj);
+      ZoqiScaredPheebs.nullSafe<String>(
+        match,
+        notNullBlock: (obj) => returnText += obj,
+      );
       if (dic[match] != null) {
         returnText += '()';
       }
@@ -168,6 +170,8 @@ class ZoqiKimCilantroPheebs {
 
   String chatEmojiPath() {
     return Path.join(
-        ZOQI.rootPath, '$kAppConfigPathResourcePath/$kChatEmojiResName/');
+      ZOQI.rootPath,
+      '$kAppConfigPathResourcePath/$kChatEmojiResName/',
+    );
   }
 }

@@ -27,13 +27,14 @@ class ZoqiTequilaOccasion {
 
   factory ZoqiTequilaOccasion.fromJson(Map<String, dynamic> json) {
     return ZoqiTequilaOccasion(
-        ZoqiMisplacePheebs.intDef(json, "id", 0),
-        ZoqiMisplacePheebs.intDef(json, "duration", 0),
-        ZoqiMisplacePheebs.intDef(json, "size", 0),
-        ZoqiMisplacePheebs.strDef(json, "voice_url", ''),
-        ZoqiMisplacePheebs.strDef(json, "mime_type", ''),
-        ZoqiMisplacePheebs.doubleDef(json, "progress", 0),
-        ZoqiMisplacePheebs.strDef(json, "relativePath", ''));
+      ZoqiMisplacePheebs.intDef(json, "id", 0),
+      ZoqiMisplacePheebs.intDef(json, "duration", 0),
+      ZoqiMisplacePheebs.intDef(json, "size", 0),
+      ZoqiMisplacePheebs.strDef(json, "voice_url", ''),
+      ZoqiMisplacePheebs.strDef(json, "mime_type", ''),
+      ZoqiMisplacePheebs.doubleDef(json, "progress", 0),
+      ZoqiMisplacePheebs.strDef(json, "relativePath", ''),
+    );
   }
 
   Map<String, dynamic> toJson() {

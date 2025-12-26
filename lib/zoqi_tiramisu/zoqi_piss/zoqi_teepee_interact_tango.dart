@@ -32,8 +32,11 @@ class ZoqiTeepeeInteractTango {
     await audioPlayer.play(volume: 1, DeviceFileSource(file.path));
   }
 
-  Future<AudioPlayer> startPlayAssertAudio(String fileName,
-      {bool loop = false, double volume = 1}) async {
+  Future<AudioPlayer> startPlayAssertAudio(
+    String fileName, {
+    bool loop = false,
+    double volume = 1,
+  }) async {
     AudioPlayer assertPlayer = AudioPlayer();
     if (loop) {
       assertPlayer.setReleaseMode(ReleaseMode.loop);
@@ -41,6 +44,7 @@ class ZoqiTeepeeInteractTango {
       assertPlayer.setReleaseMode(ReleaseMode.release);
     }
     await assertPlayer.play(volume: volume, AssetSource(fileName));
+    audioPlayer = assertPlayer;
     return assertPlayer;
   }
 
@@ -62,6 +66,10 @@ class ZoqiTeepeeInteractTango {
 
   pausePlayAudio() async {
     await audioPlayer.pause();
+  }
+
+  Future<void> resumeAudio() async {
+    await audioPlayer.resume();
   }
 
   destory() {

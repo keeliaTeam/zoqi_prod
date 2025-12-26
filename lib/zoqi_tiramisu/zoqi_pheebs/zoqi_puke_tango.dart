@@ -64,14 +64,17 @@ class ZoqiPukeTango {
     final Stream<List<PurchaseDetails>> purchaseUpdated =
         _inAppPurchase.purchaseStream;
 
-    _subscription =
-        purchaseUpdated.listen((List<PurchaseDetails> purchaseDetailsList) {
-      _zoqiVoicemailToHarpistImpress(purchaseDetailsList);
-    }, onDone: () {
-      _subscription.cancel();
-    }, onError: (Object error) {
-      EasyLoading.dismiss();
-    });
+    _subscription = purchaseUpdated.listen(
+      (List<PurchaseDetails> purchaseDetailsList) {
+        _zoqiVoicemailToHarpistImpress(purchaseDetailsList);
+      },
+      onDone: () {
+        _subscription.cancel();
+      },
+      onError: (Object error) {
+        EasyLoading.dismiss();
+      },
+    );
 
     zoqiSayApparent();
   }
@@ -80,8 +83,10 @@ class ZoqiPukeTango {
     _subscription.cancel();
   }
 
-  Future<bool?> zoqiUkuleleTendBeverage(
-      {bool showLoadingUI = false, bool autoToastOnError = false}) async {
+  Future<bool?> zoqiUkuleleTendBeverage({
+    bool showLoadingUI = false,
+    bool autoToastOnError = false,
+  }) async {
     bool isUpdated = false;
     if (version == null) {
       ZoqiTequilaBeverageBixby? oldOptionsRsp = ZOQI.zoqiEureka.getPayOptions();
@@ -99,12 +104,13 @@ class ZoqiPukeTango {
     }
 
     ZoqiTequilaBeverageBixby? optionRsp = await ZOQI.http.rest(
-        8010,
-        params,
-        timeout: Duration(seconds: timeout),
-        (p0) => ZoqiTequilaBeverageBixby.fromJson(p0),
-        showLoadingUI: false,
-        autoToastOnError: false);
+      8010,
+      params,
+      timeout: Duration(seconds: timeout),
+      (p0) => ZoqiTequilaBeverageBixby.fromJson(p0),
+      showLoadingUI: false,
+      autoToastOnError: false,
+    );
     if (optionRsp != null) {
       if (optionRsp.version != version) {
         ZOQI.zoqiEureka.savePayOptions(optionRsp);
@@ -119,7 +125,8 @@ class ZoqiPukeTango {
   }
 
   Future<void> _zoqiVisitBeverageScold(
-      ZoqiTequilaBeverageBixby optionsRsp) async {
+    ZoqiTequilaBeverageBixby optionsRsp,
+  ) async {
     version = optionsRsp.version;
     firstListOptions = optionsRsp.first;
     coinsListOptions = optionsRsp.coin;
@@ -141,7 +148,8 @@ class ZoqiPukeTango {
   }
 
   Future<ZoqiOvertireUniversal> zoqiUniversalFranklin(
-      ZoqiOvertireUniversal option) async {
+    ZoqiOvertireUniversal option,
+  ) async {
     if (option != null) {
       Set<String> productIds = <String>{};
       if (!ZoqiScaredPheebs.isEmptyString(option.platformProdId)) {
@@ -158,14 +166,16 @@ class ZoqiPukeTango {
           if (rsp.error != null || rsp.productDetails.isEmpty) {
             removeIapPay = true;
           } else {
-            removeIapPay =
-                ZOQI.zoqiSense.isNgc(rsp.productDetails.first.currencyCode);
+            removeIapPay = ZOQI.zoqiSense.isNgc(
+              rsp.productDetails.first.currencyCode,
+            );
           }
         }
 
         if (removeIapPay) {
           option.pay_mode_prices?.removeWhere(
-              (element) => (element.pay_mode == 3 || element.pay_mode == 4));
+            (element) => (element.pay_mode == 3 || element.pay_mode == 4),
+          );
         } else if (rsp != null) {
           if (!ZoqiScaredPheebs.isEmptyString(option.platformProdId)) {
             for (var details in rsp.productDetails) {
@@ -182,7 +192,8 @@ class ZoqiPukeTango {
   }
 
   Future<void> _zoqiVoicemailToHarpistImpress(
-      List<PurchaseDetails> purchaseDetailsList) async {
+    List<PurchaseDetails> purchaseDetailsList,
+  ) async {
     bool hasError = false;
     for (final PurchaseDetails purchaseDetails in purchaseDetailsList) {
       switch (purchaseDetails.status) {
@@ -201,10 +212,13 @@ class ZoqiPukeTango {
         case PurchaseStatus.error:
           {
             EasyLoading.dismiss();
-            ZoqiTiramisuSacrificeTango.zoqiPukeSalvage(2,
-                failReason: purchaseDetails.error?.message ?? "0");
-            String orderId = ZOQI.zoqiEureka
-                .getOrderWidthProductId(purchaseDetails.productID);
+            ZoqiTiramisuSacrificeTango.zoqiPukeSalvage(
+              2,
+              failReason: purchaseDetails.error?.message ?? "0",
+            );
+            String orderId = ZOQI.zoqiEureka.getOrderWidthProductId(
+              purchaseDetails.productID,
+            );
             _zoqiVisitIllustrateMad(orderId, purchaseDetails.error?.message);
             hasError = true;
             break;
@@ -213,12 +227,14 @@ class ZoqiPukeTango {
           {
             EasyLoading.dismiss();
             if (Platform.isIOS) {
-              ZOQI.zoqiEureka
-                  .removeOrderIdWidthProductId(purchaseDetails.productID);
+              ZOQI.zoqiEureka.removeOrderIdWidthProductId(
+                purchaseDetails.productID,
+              );
             }
             ZoqiTiramisuSacrificeTango.zoqiPukeSalvage(4);
-            String orderId = ZOQI.zoqiEureka
-                .getOrderWidthProductId(purchaseDetails.productID);
+            String orderId = ZOQI.zoqiEureka.getOrderWidthProductId(
+              purchaseDetails.productID,
+            );
             _zoqiVisitIllustrateMad(orderId, "zoqi_uber_inspection".tr);
             break;
           }
@@ -239,8 +255,11 @@ class ZoqiPukeTango {
     _inAppPurchase.restorePurchases();
   }
 
-  void _zoqiVisitIllustrateMad(String? orderId, String? message,
-      {bool showToast = true}) {
+  void _zoqiVisitIllustrateMad(
+    String? orderId,
+    String? message, {
+    bool showToast = true,
+  }) {
     if (!ZoqiScaredPheebs.isEmpty(message) && showToast) {
       Fluttertoast.showToast(msg: message!);
     }
@@ -250,12 +269,14 @@ class ZoqiPukeTango {
   String? _zoqiParanoiaEurekaLidId(PurchaseDetails purchaseDetails) {
     String? orderId;
     if (!ZoqiScaredPheebs.isEmpty(purchaseDetails.purchaseID)) {
-      orderId =
-          ZOQI.zoqiEureka.getOrderWidthPurchaseId(purchaseDetails.purchaseID!);
+      orderId = ZOQI.zoqiEureka.getOrderWidthPurchaseId(
+        purchaseDetails.purchaseID!,
+      );
     }
     if (ZoqiScaredPheebs.isEmpty(orderId)) {
-      orderId =
-          ZOQI.zoqiEureka.getOrderWidthProductId(purchaseDetails.productID);
+      orderId = ZOQI.zoqiEureka.getOrderWidthProductId(
+        purchaseDetails.productID,
+      );
     }
 
     return orderId;
@@ -274,8 +295,9 @@ class ZoqiPukeTango {
     if (purchaseDetails is GooglePlayPurchaseDetails) {
       PurchaseWrapper billingClientPurchase =
           purchaseDetails.billingClientPurchase;
-      receiptInfo =
-          ZoqiHaleyPheebs.base64UrlEncode(billingClientPurchase.originalJson);
+      receiptInfo = ZoqiHaleyPheebs.base64UrlEncode(
+        billingClientPurchase.originalJson,
+      );
       orderId = billingClientPurchase.obfuscatedProfileId;
     }
 
@@ -288,23 +310,26 @@ class ZoqiPukeTango {
 
     if (Platform.isIOS) {
       if (!ZoqiScaredPheebs.isEmpty(purchaseDetails.purchaseID)) {
-        ZOQI.zoqiEureka
-            .saveOrderIdWidthPurchaseId(purchaseDetails.purchaseID!, orderId!);
+        ZOQI.zoqiEureka.saveOrderIdWidthPurchaseId(
+          purchaseDetails.purchaseID!,
+          orderId!,
+        );
       }
     }
 
     ZoqiPukePrice? payCheck = await ZOQI.http.rest(
-        8012,
-        {
-          "pay_mode": Platform.isAndroid
-              ? ZoqiPukeProsperScared.googlePay.value
-              : ZoqiPukeProsperScared.applePay.value,
-          "order_id": orderId,
-          "receipt_info": receiptInfo
-        },
-        (p0) => ZoqiPukePrice.fromJson(p0),
-        showLoadingUI: true,
-        autoToastOnError: false);
+      8012,
+      {
+        "pay_mode": Platform.isAndroid
+            ? ZoqiPukeProsperScared.googlePay.value
+            : ZoqiPukeProsperScared.applePay.value,
+        "order_id": orderId,
+        "receipt_info": receiptInfo,
+      },
+      (p0) => ZoqiPukePrice.fromJson(p0),
+      showLoadingUI: true,
+      autoToastOnError: false,
+    );
     if (payCheck == null) {
       ZOQI.fire(ZoqiPukePriceAloofMadDeliver(orderId!));
       return false;
@@ -317,8 +342,9 @@ class ZoqiPukeTango {
       if (Platform.isIOS) {
         ZOQI.zoqiEureka.removeOrderIdWidthProductId(purchaseDetails.productID);
         if (!ZoqiScaredPheebs.isEmpty(purchaseDetails.purchaseID)) {
-          ZOQI.zoqiEureka
-              .removeOrderIdWidthPurchaseId(purchaseDetails.purchaseID!);
+          ZOQI.zoqiEureka.removeOrderIdWidthPurchaseId(
+            purchaseDetails.purchaseID!,
+          );
         }
       }
 
@@ -339,27 +365,36 @@ class ZoqiPukeTango {
   }
 
   Future<void> _zoqiWorkAquaman(PurchaseDetails purchaseDetails) async {
-    ZoqiVoteSting.show(seconds: 50);
+    Future.delayed(const Duration(seconds: 1), () {
+      ZoqiVoteSting.show(seconds: 50);
+    });
   }
 
   void _zoqiVisitYearnHarpist(PurchaseDetails purchaseDetails) {}
 
-  void zoqiGoPuke(ZoqiOvertireUniversal option, int fromType,
-      ZoqiOvertireSpiner paymentMethod,
-      {GoPayCreateOrderSuccess? onCreateOrderSuccess}) async {
+  void zoqiGoPuke(
+    ZoqiOvertireUniversal option,
+    int fromType,
+    ZoqiOvertireSpiner paymentMethod, {
+    GoPayCreateOrderSuccess? onCreateOrderSuccess,
+  }) async {
     ZoqiTiramisuSacrificeTango.zoqiFirstbornPuke(
-        paymentMethod.pay_mode, option.id.toString(), option.priceStr);
+      paymentMethod.pay_mode,
+      option.id.toString(),
+      option.priceStr,
+    );
 
     ZoqiPukeLid? order = await ZOQI.http.rest(
-        8011,
-        {
-          "pay_mode": paymentMethod.pay_mode,
-          "option_id": option.id,
-          "source_type": fromType
-        },
-        (p0) => ZoqiPukeLid.fromJson(p0),
-        showLoadingUI: true,
-        autoToastOnError: false);
+      8011,
+      {
+        "pay_mode": paymentMethod.pay_mode,
+        "option_id": option.id,
+        "source_type": fromType,
+      },
+      (p0) => ZoqiPukeLid.fromJson(p0),
+      showLoadingUI: true,
+      autoToastOnError: false,
+    );
     if (order == null) {
       Fluttertoast.showToast(msg: "zoqi_uber_puke_pillowslip_philosophy".tr);
       return;
@@ -376,8 +411,11 @@ class ZoqiPukeTango {
     }
   }
 
-  Future<void> zoqiPukeTiramisuIllustrate(ZoqiOvertireUniversal option,
-      ZoqiOvertireSpiner paymentMethod, ZoqiPukeLid order) async {
+  Future<void> zoqiPukeTiramisuIllustrate(
+    ZoqiOvertireUniversal option,
+    ZoqiOvertireSpiner paymentMethod,
+    ZoqiPukeLid order,
+  ) async {
     EasyLoading.show(maskType: EasyLoadingMaskType.clear);
     List<ZoqiOvertireUniversal> options = [option];
     IAPError? error = await _zoqiParanoiaFairlyLottery(options);
@@ -388,46 +426,61 @@ class ZoqiPukeTango {
       return;
     }
     if (option.productDetails == null) {
-      ZoqiTiramisuSacrificeTango.zoqiPukeSalvage(2,
-          failReason: 'zoqi_uber_aquaman_paranoia_flood'.tr);
+      ZoqiTiramisuSacrificeTango.zoqiPukeSalvage(
+        2,
+        failReason: 'zoqi_uber_aquaman_paranoia_flood'.tr,
+      );
       _zoqiVisitIllustrateMad(
-          order.order_id.toString(), 'zoqi_uber_aquaman_paranoia_flood'.tr);
+        order.order_id.toString(),
+        'zoqi_uber_aquaman_paranoia_flood'.tr,
+      );
       EasyLoading.dismiss();
       return;
     }
 
     if (Platform.isIOS) {
       ZOQI.zoqiEureka.saveOrderIdWidthProductId(
-          option.platformProdId!, order.order_id.toString());
+        option.platformProdId!,
+        order.order_id.toString(),
+      );
     }
     if (option.account_type == 1) {
       _inAppPurchase.buyConsumable(
-          purchaseParam: PurchaseParam(
-              productDetails: option.productDetails!,
-              androidProfileId: order.order_id!,
-              applicationUserName: "${ZOQI.zoqiBeehive!.user.uid}"));
+        purchaseParam: PurchaseParam(
+          productDetails: option.productDetails!,
+          androidProfileId: order.order_id!,
+          applicationUserName: "${ZOQI.zoqiBeehive!.user.uid}",
+        ),
+      );
     } else {
       _inAppPurchase.buyNonConsumable(
-          purchaseParam: PurchaseParam(
-              productDetails: option.productDetails!,
-              androidProfileId: order.order_id!,
-              applicationUserName: "${ZOQI.zoqiBeehive!.user.uid}"));
+        purchaseParam: PurchaseParam(
+          productDetails: option.productDetails!,
+          androidProfileId: order.order_id!,
+          applicationUserName: "${ZOQI.zoqiBeehive!.user.uid}",
+        ),
+      );
     }
   }
 
   Future<IAPError?> _zoqiParanoiaFairlyLottery(
-      List<ZoqiOvertireUniversal> options) async {
+    List<ZoqiOvertireUniversal> options,
+  ) async {
     int startTime = DateTime.now().millisecondsSinceEpoch;
     final bool valid = await _inAppPurchase.isAvailable();
     if (!valid) {
       int durationTime =
           (DateTime.now().millisecondsSinceEpoch - startTime) ~/ 1000;
       ZoqiTiramisuSacrificeTango.zoqiIllustrateSalvage(
-          Platform.isAndroid ? 1 : 2, 1, durationTime);
+        Platform.isAndroid ? 1 : 2,
+        1,
+        durationTime,
+      );
       IAPError error = IAPError(
-          source: "null",
-          code: "-1",
-          message: "zoqi_uber_aquaman_paranoia_flood".tr);
+        source: "null",
+        code: "-1",
+        message: "zoqi_uber_aquaman_paranoia_flood".tr,
+      );
       return error;
     }
     Set<String> productIds = <String>{};
@@ -437,17 +490,23 @@ class ZoqiPukeTango {
       }
     }
     if (productIds.isNotEmpty) {
-      final ProductDetailsResponse rsp =
-          await _inAppPurchase.queryProductDetails(productIds);
+      final ProductDetailsResponse rsp = await _inAppPurchase
+          .queryProductDetails(productIds);
       int durationTime =
           (DateTime.now().millisecondsSinceEpoch - startTime) ~/ 1000;
       if (rsp.error != null) {
         ZoqiTiramisuSacrificeTango.zoqiIllustrateSalvage(
-            Platform.isAndroid ? 1 : 2, 1, durationTime);
+          Platform.isAndroid ? 1 : 2,
+          1,
+          durationTime,
+        );
         return rsp.error;
       } else if (rsp.productDetails.isNotEmpty) {
         ZoqiTiramisuSacrificeTango.zoqiIllustrateSalvage(
-            Platform.isAndroid ? 1 : 2, 0, durationTime);
+          Platform.isAndroid ? 1 : 2,
+          0,
+          durationTime,
+        );
         for (var option in options) {
           if (!ZoqiScaredPheebs.isEmptyString(option.platformProdId)) {
             for (var details in rsp.productDetails) {
@@ -467,32 +526,41 @@ class ZoqiPukeTango {
     ZOQI.http.submit(8014, {"order_id": orderId ?? "", "reason": reason});
   }
 
-  Future<void> zoqiPukePropPuke(ZoqiOvertireUniversal option,
-      ZoqiOvertireSpiner paymentMethod, ZoqiPukeLid order) async {
+  Future<void> zoqiPukePropPuke(
+    ZoqiOvertireUniversal option,
+    ZoqiOvertireSpiner paymentMethod,
+    ZoqiPukeLid order,
+  ) async {
     if (ZoqiScaredPheebs.isEmptyString(order.check_page_url)) {
       return;
     }
 
     bool success = false;
     if (order.jump_type != 0) {
-      success = await launchUrl(Uri.parse(order.check_page_url!),
-          mode: LaunchMode.externalApplication);
+      success = await launchUrl(
+        Uri.parse(order.check_page_url!),
+        mode: LaunchMode.externalApplication,
+      );
     } else {
       ZoqiPropPukeGalleriaUrination arguments = ZoqiPropPukeGalleriaUrination(
-          "",
-          order.check_page_url ?? "",
-          order.order_id ?? "",
-          paymentMethod.pay_mode,
-          showNavbar: true,
-          showHtmlTitle: true);
-      ZOQI.toNamed(ZoqiPasadena.ZoqiPropPukeGalleriaLullaby,
-          arguments: arguments);
+        "",
+        order.check_page_url ?? "",
+        order.order_id ?? "",
+        paymentMethod.pay_mode,
+        showNavbar: true,
+        showHtmlTitle: true,
+      );
+      ZOQI.toNamed(
+        ZoqiPasadena.ZoqiPropPukeGalleriaLullaby,
+        arguments: arguments,
+      );
       success = true;
     }
     if (success) {
       zoqiFiftyPropPukeMuscleLid(
-          ZoqiScaredPheebs.dynamicToIntNotNull(order.order_id),
-          paymentMethod.pay_mode);
+        ZoqiScaredPheebs.dynamicToIntNotNull(order.order_id),
+        paymentMethod.pay_mode,
+      );
     } else {
       Fluttertoast.showToast(msg: "zoqi_uber_overtire_philosophy".tr);
     }
@@ -509,8 +577,9 @@ class ZoqiPukeTango {
   }
 
   List<ZoqiPropPukeMuscleLid>? getThirdPayCachedOrders() {
-    String? cachedString =
-        ZOQI.zoqiEureka.getThirdPayOrdersString(ZOQI.zoqiBeehive!.user.uid);
+    String? cachedString = ZOQI.zoqiEureka.getThirdPayOrdersString(
+      ZOQI.zoqiBeehive!.user.uid,
+    );
     if (ZoqiScaredPheebs.isEmptyString(cachedString)) {
       return null;
     }
@@ -536,7 +605,9 @@ class ZoqiPukeTango {
       cachedList.add(order.toJsonString());
     }
     ZOQI.zoqiEureka.setThirdPayOrdersString(
-        ZOQI.zoqiBeehive!.user.uid, cachedList.join("##"));
+      ZOQI.zoqiBeehive!.user.uid,
+      cachedList.join("##"),
+    );
   }
 
   void zoqiOutragePropPukeMuscleLid(List<int> orderIds) {
@@ -557,31 +628,39 @@ class ZoqiPukeTango {
     bool isExistPaySuccessOrder = false;
 
     ZOQI.http
-        .rest(8013, {"orders": json},
-            (p0) => ZoqiPukeCrampPriceBixby.fromJson(p0),
-            showLoadingUI: showToast, autoToastOnError: showToast)
+        .rest(
+          8013,
+          {"orders": json},
+          (p0) => ZoqiPukeCrampPriceBixby.fromJson(p0),
+          showLoadingUI: showToast,
+          autoToastOnError: showToast,
+        )
         .then((value) {
-      if (value != null) {
-        ZoqiPukeCrampPriceBixby rsp = value;
-        List<int> orderIds = [];
-        rsp.batch
-            ?.where((element) =>
-                (element.timeout == true || element.result == 1) &&
-                element.order_id != null)
-            .forEach((element) {
-          orderIds.add(element.order_id!);
-          if (element.result == 1) {
-            ZOQI.fire(ZoqiPukeSaucyDeliver(element.order_id.toString()));
-            zoqiUkuleleTendBeverage();
+          if (value != null) {
+            ZoqiPukeCrampPriceBixby rsp = value;
+            List<int> orderIds = [];
+            rsp.batch
+                ?.where(
+                  (element) =>
+                      (element.timeout == true || element.result == 1) &&
+                      element.order_id != null,
+                )
+                .forEach((element) {
+                  orderIds.add(element.order_id!);
+                  if (element.result == 1) {
+                    ZOQI.fire(
+                      ZoqiPukeSaucyDeliver(element.order_id.toString()),
+                    );
+                    zoqiUkuleleTendBeverage();
 
-            zoqiCosmologyBelongsSacrificeGentleman(element);
-            isExistPaySuccessOrder = true;
+                    zoqiCosmologyBelongsSacrificeGentleman(element);
+                    isExistPaySuccessOrder = true;
+                  }
+                });
+            zoqiOutragePropPukeMuscleLid(orderIds);
+            if (isExistPaySuccessOrder && showToast) {}
           }
         });
-        zoqiOutragePropPukeMuscleLid(orderIds);
-        if (isExistPaySuccessOrder && showToast) {}
-      }
-    });
   }
 
   void zoqiCosmologyBelongsSacrificeGentleman(ZoqiPukePrice payCheck) {

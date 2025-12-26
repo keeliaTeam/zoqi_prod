@@ -1,8 +1,16 @@
+import 'dart:math' as logger;
+
 import 'package:zoqi/zoqi_tiramisu/zoqi_db/zoqi_kim_joey_honey.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_db/zoqi_partially_policeman.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_partially.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_activate.dart';
 import 'package:drift/drift.dart';
 import '../zoqi_tequila/zoqi_kim_army.dart';
+import '../zoqi_tequila/zoqi_premise.dart';
+import '../zoqi_dough.dart';
+import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
+import '../zoqi_piss/zoqi_obese.dart';
+import '../zoqi_pheebs/zoqi_kim_pheebs.dart';
 import '../proto/im_object.pbenum.dart';
 import 'zoqi_premise_honey.dart';
 import 'zoqi_army_honey.dart';
@@ -23,9 +31,12 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
   final ZoqiArmyHoney _userDao;
   final ZoqiKimJoeyHoney _chatBoxMemberDao;
 
-  ZoqiKimBurritoHoney(ZoqiKimGentlemanMonitor db, this._snapDao, this._userDao,
-      this._chatBoxMemberDao)
-      : super(db);
+  ZoqiKimBurritoHoney(
+    ZoqiKimGentlemanMonitor db,
+    this._snapDao,
+    this._userDao,
+    this._chatBoxMemberDao,
+  ) : super(db);
 
   Future saveOrUpdateModels(List<ZoqiKimBurrito>? models) async {
     if (models == null || models.isEmpty) return;
@@ -70,6 +81,151 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     });
   }
 
+  Future saveOrUpdateChatBoxes(List<ZoqiKimBurrito>? boxes) async {
+    if (boxes == null || boxes.isEmpty) return;
+    return transaction(() async {
+      for (final m in boxes) {
+        final e = await modelById(m.id);
+        if (e == null) {
+          var toSave = _modelToEntityCompanion(m);
+          if (toSave != null) {
+            await into(zoqiKimBurritoPoliceman).insert(toSave);
+          }
+        } else {
+          var updateVo = _modelToEntityCompanion(m, e);
+          if (updateVo != null) {
+            await update(zoqiKimBurritoPoliceman).replace(updateVo);
+          }
+        }
+      }
+    });
+  }
+
+  Future updateChatBoxes(List<ZoqiKimBurrito>? boxes) async {
+    if (boxes == null || boxes.isEmpty) return;
+    return transaction(() async {
+      for (final m in boxes) {
+        var updateVo = _modelToEntityCompanion(m);
+        if (updateVo != null) {
+          await update(zoqiKimBurritoPoliceman).replace(updateVo);
+        }
+      }
+    });
+  }
+
+  Future<List<ZoqiKimBurrito>?> queryChatBoxesForChatList(
+    int time,
+    int pageSize,
+  ) async {
+    final whereSegments = <String>[];
+    final variables = <Variable>[];
+
+    if (time > 0) {
+      whereSegments.add('box.update_time < ?');
+      variables.add(Variable<int>(time));
+    }
+
+    final whereClause = whereSegments.isEmpty
+        ? ''
+        : 'WHERE ${whereSegments.join(' AND ')}';
+
+    final sql =
+        '''
+      SELECT 
+        box.id,
+        box.type,
+        box.name,
+        box.owner,
+        box.weight,
+        box.muted,
+        box.unread_count,
+        box.update_time,
+        box.has_chat,
+        box.partner_id,
+        box.last_snap_type,
+        box.last_snap_text_content,
+        box.last_snap_json_content,
+        box.last_snap_create_time,
+        u.uid,
+        u.nick_name,
+        u.avatar_url
+      FROM zoqi_kim_burrito_policeman box
+      LEFT JOIN zoqi_army_policeman u ON u.uid = box.partner_id
+      $whereClause
+      ORDER BY box.weight DESC, update_time DESC
+      LIMIT ?
+    ''';
+
+    variables.add(Variable<int>(pageSize));
+
+    final rows = await customSelect(
+      sql,
+      variables: variables,
+      readsFrom: {zoqiKimBurritoPoliceman, attachedDatabase.zoqiArmyPoliceman},
+    ).get();
+
+    if (rows.isEmpty) return [];
+
+    final chatBoxes = <ZoqiKimBurrito>[];
+    for (final row in rows) {
+      chatBoxes.add(_parseChatBoxFromRow(row));
+    }
+    return chatBoxes;
+  }
+
+  ZoqiKimBurrito _parseChatBoxFromRow(QueryRow row) {
+    final chatBox = ZoqiKimBurrito()
+      ..id = row.read<int>('id')
+      ..type = row.read<int?>('type')
+      ..name = row.read<String?>('name')
+      ..owner = row.read<int?>('owner')
+      ..weight = row.read<int?>('weight')
+      ..muted = row.read<bool?>('muted')
+      ..unreadCount = row.read<int?>('unread_count')
+      ..updateTime = row.read<int?>('update_time')
+      ..hasChat = row.read<bool?>('has_chat')
+      ..partnerId = row.read<int?>('partner_id');
+
+    final uid = row.read<int?>('uid');
+    final nickName = row.read<String?>('nick_name') ?? '';
+    final avatarUrl = row.read<String?>('avatar_url') ?? '';
+    if (uid != null) {
+      chatBox.chatUser = ZoqiKimArmy()
+        ..uid = uid
+        ..nickName = nickName
+        ..avatarUrl = avatarUrl;
+    }
+
+    final snapType = row.read<int?>('last_snap_type');
+    final snapTextContent = row.read<String?>('last_snap_text_content');
+    final snapJsonContent = row.read<String?>('last_snap_json_content');
+    final snapCreateTime = row.read<int?>('last_snap_create_time');
+
+    chatBox.lastSnapType = snapType;
+    chatBox.lastSnapTextContent = snapTextContent;
+    chatBox.lastSnapJsonContent = snapJsonContent;
+    chatBox.lastSnapCreateTime = snapCreateTime;
+
+    if (chatBox.id != null && (snapCreateTime != null && snapCreateTime > 0)) {
+      final snap = ZoqiPremise()
+        ..chatBoxId = chatBox.id
+        ..type = snapType
+        ..textContent = snapTextContent
+        ..jsonContent = snapJsonContent
+        ..createTime = snapCreateTime;
+      chatBox.lastContent = ZoqiKimPheebs.convertChatListContent(
+        snap,
+        ZoqiUnleashDiscourage.chatListDisplayNameTextStyle,
+      );
+      if (chatBox.updateTime != null) {
+        chatBox.updateTime = logger.max(chatBox.updateTime!, snapCreateTime);
+      }
+      chatBox.displayTime = chatBox.updateTime;
+    }
+
+    return chatBox;
+  }
+
   Future<bool> canDeleteChatBoxMember(int uid) async {
     return _chatBoxMemberDao.hasMemberChatBox(uid);
   }
@@ -87,18 +243,28 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
 
   Future<ZoqiKimBurrito?> _modelByEntity(zoqi_partially_policeman? e) async {
     if (e == null) return null;
-    final m = _modelFromEntity(e);
-    List<zoqi_kim_joey_policeman> memberIds =
-        await _chatBoxMemberDao.entitiesForChatBox(e.id);
-    List<int> ids = memberIds.map((e) => e.uid).toList();
-    m?.members = await _userDao.modelsByIds(ids);
-    m?.unreadCount =
-        await _snapDao.countOfNewModelsForChatBox(m.id, m.lastReadSnapTime);
+    final rows = await customSelect(
+      '''
+      SELECT * FROM zoqi_kim_burrito_policeman
+      WHERE id = ?
+      LIMIT 1
+      ''',
+      variables: [Variable<int>(e.id)],
+      readsFrom: {zoqiKimBurritoPoliceman},
+    ).get();
+    if (rows.isEmpty) return null;
+    final entity = zoqiKimBurritoPoliceman.map(rows.first.data);
+    final m = _modelFromEntity(entity);
+    if (m != null && m.partnerId != null && m.partnerId! > 0) {
+      m.chatUser = await _userDao.modelById(m.partnerId);
+    }
     return m;
   }
 
-  ZoqiKimBurritoPolicemanHappen? _modelToEntityCompanion(ZoqiKimBurrito? m,
-      [ZoqiKimBurrito? e]) {
+  ZoqiKimBurritoPolicemanHappen? _modelToEntityCompanion(
+    ZoqiKimBurrito? m, [
+    ZoqiKimBurrito? e,
+  ]) {
     if (m == null) return null;
     if (e != null) {
       if (m.lastReadSnapTime == null ||
@@ -124,20 +290,37 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
       qrCodeURL: m.qrCodeURL != null ? Value(m.qrCodeURL) : Value.absent(),
       weight: m.weight != null ? Value(m.weight!) : Value.absent(),
       muted: m.muted != null ? Value(m.muted!) : Value.absent(),
-      unreadCount:
-          m.unreadCount != null ? Value(m.unreadCount!) : Value.absent(),
+      unreadCount: m.unreadCount != null
+          ? Value(m.unreadCount!)
+          : Value.absent(),
       updateTime: m.updateTime != null ? Value(m.updateTime!) : Value.absent(),
-      additionalInfo:
-          m.additionalInfo != null ? Value(m.additionalInfo) : Value.absent(),
+      additionalInfo: m.additionalInfo != null
+          ? Value(m.additionalInfo)
+          : Value.absent(),
       desc: m.desc != null ? Value(m.desc) : Value.absent(),
-      serviceChat:
-          m.serviceChat != null ? Value(m.serviceChat!) : Value.absent(),
+      serviceChat: m.serviceChat != null
+          ? Value(m.serviceChat!)
+          : Value.absent(),
       hasChat: m.hasChat != null ? Value(m.hasChat!) : Value.absent(),
       lastReadSnapTime: m.lastReadSnapTime != null
           ? Value(m.lastReadSnapTime!)
           : Value.absent(),
-      clearCacheTime:
-          m.clearCacheTime != null ? Value(m.clearCacheTime!) : Value.absent(),
+      clearCacheTime: m.clearCacheTime != null
+          ? Value(m.clearCacheTime!)
+          : Value.absent(),
+      partnerId: m.partnerId != null ? Value(m.partnerId!) : const Value(0),
+      lastSnapType: m.lastSnapType != null
+          ? Value(m.lastSnapType!)
+          : Value.absent(),
+      lastSnapTextContent: m.lastSnapTextContent != null
+          ? Value(m.lastSnapTextContent)
+          : Value.absent(),
+      lastSnapJsonContent: m.lastSnapJsonContent != null
+          ? Value(m.lastSnapJsonContent)
+          : Value.absent(),
+      lastSnapCreateTime: m.lastSnapCreateTime != null
+          ? Value(m.lastSnapCreateTime!)
+          : Value.absent(),
     );
   }
 
@@ -159,7 +342,12 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
       ..serviceChat = e.serviceChat
       ..hasChat = e.hasChat
       ..lastReadSnapTime = e.lastReadSnapTime
-      ..clearCacheTime = e.clearCacheTime;
+      ..clearCacheTime = e.clearCacheTime
+      ..partnerId = e.partnerId
+      ..lastSnapType = e.lastSnapType
+      ..lastSnapTextContent = e.lastSnapTextContent
+      ..lastSnapJsonContent = e.lastSnapJsonContent
+      ..lastSnapCreateTime = e.lastSnapCreateTime;
   }
 
   Future deleteModels(List<ZoqiKimBurrito> models) async {
@@ -192,16 +380,58 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     });
   }
 
-  Future<List<ZoqiKimBurrito>?> modelsByIds(List<int>? ids) async {
+  Future<List<ZoqiKimBurrito>?> queryChatBoxesByIds(Iterable<int>? ids) async {
     if (ids == null || ids.isEmpty) return null;
-    return transaction(() async {
-      List<ZoqiKimBurrito> models = [];
-      for (final id in ids) {
-        final m = await modelById(id);
-        if (m != null) models.add(m);
-      }
-      return models;
-    });
+    return queryChatBoxesByIdsWithSnapshots(ids);
+  }
+
+  Future<List<ZoqiKimBurrito>?> queryChatBoxesByIdsWithSnapshots(
+    Iterable<int> ids,
+  ) async {
+    if (ids.isEmpty) return null;
+
+    final validIds = ids.where((id) => id > 0).toList();
+    if (validIds.isEmpty) return null;
+
+    final placeholders = List.generate(validIds.length, (_) => '?').join(',');
+    final variables = validIds.map((id) => Variable<int>(id)).toList();
+
+    final sql =
+        '''
+      SELECT 
+        box.id,
+        box.type,
+        box.owner,
+        box.weight,
+        box.muted,
+        box.unread_count,
+        box.update_time,
+        box.has_chat,
+        box.partner_id,
+        box.last_snap_type,
+        box.last_snap_text_content,
+        box.last_snap_json_content,
+        box.last_snap_create_time,
+        u.uid,
+        u.nick_name,
+        u.avatar_url
+      FROM zoqi_kim_burrito_policeman box
+      LEFT JOIN zoqi_army_policeman u ON u.uid = box.partner_id
+      WHERE box.id IN (${placeholders})
+      ORDER BY box.weight DESC, box.update_time DESC
+    ''';
+
+    final rows = await customSelect(
+      sql,
+      variables: variables,
+      readsFrom: {zoqiKimBurritoPoliceman, attachedDatabase.zoqiArmyPoliceman},
+    ).get();
+
+    final chatBoxes = <ZoqiKimBurrito>[];
+    for (final row in rows) {
+      chatBoxes.add(_parseChatBoxFromRow(row));
+    }
+    return chatBoxes;
   }
 
   Future<List<ZoqiKimBurrito>?> modelsByType() async {
@@ -211,8 +441,11 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
   }
 
   Future<List<ZoqiKimBurrito>?> modelsByRetrieval(
-      int weight, int retrievalTypes,
-      {int time = 0, int pageSize = 20}) async {
+    int weight,
+    int retrievalTypes, {
+    int time = 0,
+    int pageSize = 20,
+  }) async {
     final query = select(zoqiKimBurritoPoliceman)
       ..where((e) {
         Expression<bool>? ret;
@@ -247,7 +480,8 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
   }
 
   Future<List<ZoqiKimBurrito>?> _modelsByEntities(
-      List<zoqi_partially_policeman>? es) async {
+    List<zoqi_partially_policeman>? es,
+  ) async {
     if (es == null || es.isEmpty) return null;
     List<ZoqiKimBurrito> ms = [];
     for (final e in es) {
@@ -263,10 +497,12 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
       if (e == null || (!hasChat && e.weight >= weight)) return;
       final updateSql = update(zoqiKimBurritoPoliceman)
         ..where((e) => e.id.equals(id));
-      await updateSql.write(ZoqiKimBurritoPolicemanHappen(
-        hasChat: hasChat ? const Value(true) : const Value.absent(),
-        weight: e.weight < weight ? Value(weight) : const Value.absent(),
-      ));
+      await updateSql.write(
+        ZoqiKimBurritoPolicemanHappen(
+          hasChat: hasChat ? const Value(true) : const Value.absent(),
+          weight: e.weight < weight ? Value(weight) : const Value.absent(),
+        ),
+      );
     });
   }
 
@@ -281,8 +517,9 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     return transaction(() async {
       final updateSql = update(zoqiKimBurritoPoliceman)
         ..where((e) => e.id.isIn(ids) & e.hasChat.equals(false));
-      await updateSql
-          .write(const ZoqiKimBurritoPolicemanHappen(hasChat: Value(true)));
+      await updateSql.write(
+        const ZoqiKimBurritoPolicemanHappen(hasChat: Value(true)),
+      );
     });
   }
 
@@ -293,10 +530,130 @@ class ZoqiKimBurritoHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
         final updateSql = update(zoqiKimBurritoPoliceman)
           ..where((e) => e.id.equals(id));
         await updateSql.write(
-            ZoqiKimBurritoPolicemanHappen(lastReadSnapTime: Value(time)));
+          ZoqiKimBurritoPolicemanHappen(lastReadSnapTime: Value(time)),
+        );
         return true;
       }
       return false;
     });
+  }
+
+  Future<Map<int, int>> backfillNewFieldsOnFirstLoad(
+    Iterable<int> boxIds,
+  ) async {
+    try {
+      Map<int, int> partnerIdMap = await batchFindParentIdsByChatMemberDB(
+        boxIds,
+      );
+      if (partnerIdMap.isNotEmpty) {
+        await attachedDatabase.batch((batch) {
+          for (final entry in partnerIdMap.entries) {
+            final chatBoxId = entry.key;
+            final partnerId = entry.value;
+            if (partnerId > 0) {
+              batch.update(
+                zoqiKimBurritoPoliceman,
+                ZoqiKimBurritoPolicemanHappen(partnerId: Value(partnerId)),
+                where: (tbl) => tbl.id.equals(chatBoxId),
+              );
+            }
+          }
+        });
+      }
+      return partnerIdMap;
+    } catch (e, stack) {
+      ZoqiTiramisuSacrificeTango.zoqiPassportAye(10084, e, stack);
+    }
+    return {};
+  }
+
+  Future<Map<int, int>> batchFindParentIdsByChatMemberDB(
+    Iterable<int> chatBoxIds,
+  ) async {
+    if (chatBoxIds.isEmpty) return {};
+
+    final currentUid = ZOQI.uid();
+    final validIds = chatBoxIds.where((id) => id > 0).toList();
+    if (validIds.isEmpty) return {};
+
+    final placeholders = List.generate(validIds.length, (_) => '?').join(',');
+    final variables = validIds.map((id) => Variable<int>(id)).toList();
+    variables.add(Variable<int>(currentUid));
+
+    try {
+      final memberRows = await customSelect(
+        '''
+            SELECT cid, uid FROM zoqi_kim_joey_policeman 
+            WHERE cid IN (${placeholders}) AND uid != ?
+            ''',
+        variables: variables,
+        readsFrom: {attachedDatabase.zoqiKimJoeyPoliceman},
+      ).get();
+
+      final result = <int, int>{};
+      for (final row in memberRows) {
+        final cid = row.read<int>('cid');
+        final uid = row.read<int>('uid');
+        if (!result.containsKey(cid)) {
+          result[cid] = uid;
+        }
+      }
+      return result;
+    } catch (e, stack) {
+      return {};
+    }
+  }
+
+  Future<ZoqiKimBurrito?> modelByPartnerId(int? partnerId) async {
+    if (partnerId == null || partnerId == 0) return null;
+    final rows = await customSelect(
+      '''
+      SELECT * FROM zoqi_kim_burrito_policeman
+      WHERE partner_id = ?
+      LIMIT 1
+      ''',
+      variables: [Variable<int>(partnerId)],
+      readsFrom: {zoqiKimBurritoPoliceman},
+    ).get();
+    if (rows.isEmpty) return null;
+    final entity = zoqiKimBurritoPoliceman.map(rows.first.data);
+    return _modelByEntity(entity);
+  }
+
+  Future<void> updateChatBoxMember(ZoqiKimArmy user) async {
+    await _userDao.saveOrUpdateModels([user]);
+  }
+
+  Future<void> deleteChatboxWithSnapsData(int chatBoxId) async {
+    if (chatBoxId <= 0) return;
+    await transaction(() async {
+      await _snapDao.deleteModelsForChatBox(chatBoxId);
+      await customStatement(
+        'DELETE FROM zoqi_kim_burrito_policeman WHERE id = ?',
+        [chatBoxId],
+      );
+    });
+  }
+
+  Future<bool> resetModelUnread(int id) async {
+    return transaction(() async {
+      final affected = await customUpdate(
+        'UPDATE zoqi_kim_burrito_policeman SET unread_count = 0 WHERE id = ?',
+        variables: [Variable.withInt(id)],
+        updates: {db.zoqiKimBurritoPoliceman},
+      );
+      if (affected > 0) {
+        return true;
+      }
+      return false;
+    });
+  }
+
+  Future<int> totalUnreadCount() async {
+    final result = await customSelect(
+      'SELECT SUM(unread_count) AS total_unread FROM zoqi_kim_burrito_policeman',
+    ).getSingleOrNull();
+    final total = result?.data['total_unread'] as int?;
+    return total ?? 0;
   }
 }

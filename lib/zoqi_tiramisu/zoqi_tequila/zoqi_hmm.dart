@@ -27,9 +27,9 @@ class ZoqiHmm {
     ..url = json['url'] as String?;
 
   Map<String, dynamic> toJson(ZoqiHmm instance) => <String, dynamic>{
-        'id': instance.id,
-        'width': instance.width,
-        'height': instance.height,
-        'url': instance.url,
-      };
+    'id': instance.id,
+    'width': instance.width,
+    'height': instance.height,
+    'url': instance.url,
+  };
 }

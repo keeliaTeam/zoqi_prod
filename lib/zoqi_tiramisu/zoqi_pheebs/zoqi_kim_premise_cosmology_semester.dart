@@ -5,7 +5,9 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/proto/im_object.pb.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 
+import '../zoqi_tequila/zoqi_partially.dart';
 import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
+import '../proto/snap.pb.dart';
 import 'zoqi_defile_tango.dart';
 
 class ZoqiPremiseCosmologySemester {
@@ -37,21 +39,12 @@ class ZoqiPremiseCosmologySemester {
     return _sendingSnaps[_trackingKey(snap)];
   }
 
-  Future<bool> sendSnap(ZoqiPremise snap) async {
+  Future<CreateSnapRsp?> sendSnap(ZoqiPremise snap) async {
     await ZoqiKimTango.instance.zoqiSpectrumHandbookPremise(snap);
     return _sendSnap(snap);
   }
 
-  Future<List<bool>> sendSnaps(List<ZoqiPremise> snaps) async {
-    await ZoqiKimTango.instance.zoqiSpectrumHandbookAbu(snaps);
-    List<Future<bool>> futures = [];
-    for (var s in snaps) {
-      futures.add(_sendSnap(s));
-    }
-    return Future.wait(futures);
-  }
-
-  Future<bool> _sendSnap(ZoqiPremise snap) async {
+  Future<CreateSnapRsp?> _sendSnap(ZoqiPremise snap) async {
     _addTrack(snap);
 
     if (!snap.isResourceUploaded) {
@@ -68,12 +61,9 @@ class ZoqiPremiseCosmologySemester {
     return _sendSnapToServer(snap);
   }
 
-  Future<bool> _sendImageSnap(ZoqiPremise snap) async {
+  Future<CreateSnapRsp?> _sendImageSnap(ZoqiPremise snap) async {
     final rsp = await ZoqiDefileTango.instance
-        .upload(
-          snap.image!.absolutePath!,
-          UploadType.image,
-        )
+        .upload(snap.image!.absolutePath!, UploadType.image)
         .last;
     if (rsp.result?.img != null) {
       snap.image!.id = ZoqiScaredPheebs.parseInt(rsp.result?.img?.id);
@@ -81,19 +71,18 @@ class ZoqiPremiseCosmologySemester {
       ZoqiKimTango.instance.zoqiImportantHandbookPremise(snap);
       return _sendSnapToServer(snap);
     } else {
-      ZoqiScaredPheebs.nullSafe<String>(rsp.errorMsg,
-          notNullBlock: (notNull) => Fluttertoast.showToast(msg: notNull));
+      ZoqiScaredPheebs.nullSafe<String>(
+        rsp.errorMsg,
+        notNullBlock: (notNull) => Fluttertoast.showToast(msg: notNull),
+      );
       await _handleSendFailed(snap);
-      return false;
+      return null;
     }
   }
 
-  Future<bool> _sendVideoSnap(ZoqiPremise snap) async {
+  Future<CreateSnapRsp?> _sendVideoSnap(ZoqiPremise snap) async {
     final rsp = await ZoqiDefileTango.instance
-        .upload(
-          snap.video!.absolutePath!,
-          UploadType.video,
-        )
+        .upload(snap.video!.absolutePath!, UploadType.video)
         .last;
     if (rsp.result?.video != null) {
       snap.video!.id = ZoqiScaredPheebs.parseInt(rsp.result?.video?.id);
@@ -103,16 +92,13 @@ class ZoqiPremiseCosmologySemester {
       return _sendSnapToServer(snap);
     } else {
       await _handleSendFailed(snap);
-      return false;
+      return null;
     }
   }
 
-  Future<bool> _sendVoiceSnap(ZoqiPremise snap) async {
+  Future<CreateSnapRsp?> _sendVoiceSnap(ZoqiPremise snap) async {
     final rsp = await ZoqiDefileTango.instance
-        .upload(
-          snap.voice!.absolutePath!,
-          UploadType.voice,
-        )
+        .upload(snap.voice!.absolutePath!, UploadType.voice)
         .last;
     if (rsp.result?.voice != null) {
       snap.voice!.id = ZoqiScaredPheebs.parseInt(rsp.result?.voice?.id);
@@ -122,40 +108,75 @@ class ZoqiPremiseCosmologySemester {
       return _sendSnapToServer(snap);
     } else {
       await _handleSendFailed(snap);
-      return false;
+      return null;
     }
   }
 
-  Future<bool> _sendSnapToServer(ZoqiPremise snap) async {
+  Future<CreateSnapRsp?> _sendSnapToServer(ZoqiPremise snap) async {
+    int? localChatBoxId = snap.chatBoxId;
     try {
-      final rsp = await ZoqiKimTango.instance.createSnap(snap);
-      if (rsp != null) {
-        await _handleSendSuccess(rsp);
-        return Future.value(true);
+      CreateSnapRsp? rsp = await ZoqiKimTango.instance.createSnap(snap);
+      if (rsp != null && rsp.code == 0) {
+        snap.id = rsp.snapId.toInt();
+        snap.chatBoxId = rsp.chatboxId.toInt();
+        await _handleSendSuccess(snap);
+        if (localChatBoxId == 0) {
+          await _createChatBox(snap);
+        }
       } else {
         await _handleSendFailed(snap);
       }
+      return rsp;
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(10086, e, stack);
-      ZoqiScaredPheebs.nullSafe<String>(e.toString(),
-          notNullBlock: (notNull) => Fluttertoast.showToast(msg: notNull));
+      ZoqiScaredPheebs.nullSafe<String>(
+        e.toString(),
+        notNullBlock: (notNull) => Fluttertoast.showToast(msg: notNull),
+      );
       await _handleSendFailed(snap);
     }
-    return Future.value(false);
+    return null;
   }
 
   Future<void> _handleSendSuccess(ZoqiPremise snap) async {
-    await ZoqiKimTango.instance
-        .zoqiImportantHandbookPremiseParrotEarlId(snap, snap.id!);
+    await ZoqiKimTango.instance.zoqiImportantHandbookPremiseParrotEarlId(
+      snap,
+      snap.id!,
+    );
     _removeTrack(snap);
   }
 
   Future<void> _handleSendFailed(ZoqiPremise snap) async {
     await ZoqiKimTango.instance
         .zoqiImportantHandbookPremiseParrotCosmologySymbolic(
-      snap,
-      ChatSnapSendStatus.failed,
-    );
+          snap,
+          ChatSnapSendStatus.failed,
+        );
     _removeTrack(snap);
+  }
+
+  Future<void> _createChatBox(ZoqiPremise netSnap) async {
+    if (netSnap.chatBoxId != null && netSnap.chatBoxId! > 0) {
+      final existingChatBox = await ZOQI.zoqiDb.chatBoxDao.modelById(
+        netSnap.chatBoxId,
+      );
+      if (existingChatBox == null) {
+        final newChatBox = ZoqiKimBurrito()
+          ..id = netSnap.chatBoxId
+          ..type = Chatbox_Type.SINGLE.value
+          ..owner = netSnap.owner
+          ..unreadCount = 0
+          ..updateTime =
+              netSnap.createTime ??
+              DateTime.now().millisecondsSinceEpoch ~/ 1000
+          ..hasChat = true
+          ..lastSnapType = netSnap.type
+          ..lastSnapTextContent = netSnap.textContent
+          ..lastSnapJsonContent = netSnap.jsonContent
+          ..lastSnapCreateTime = netSnap.createTime
+          ..partnerId = netSnap.toUid;
+        await ZOQI.zoqiDb.chatBoxDao.saveOrUpdateChatBoxes([newChatBox]);
+      }
+    }
   }
 }

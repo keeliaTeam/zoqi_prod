@@ -3,7 +3,7 @@ part of 'zoqi_suspect.dart';
 class ZoqiSuspectFilter extends _ZoqiSuspectFilter {
   const ZoqiSuspectFilter({required super.args});
 
-  static const kType = 'visibility';
+  static const kType = 'zoqi_suspect';
 
   @override
   String get type => kType;
@@ -11,10 +11,7 @@ class ZoqiSuspectFilter extends _ZoqiSuspectFilter {
   static ZoqiSuspectFilter fromDynamic(
     dynamic map, {
     JsonWidgetRegistry? registry,
-  }) =>
-      ZoqiSuspectFilter(
-        args: map,
-      );
+  }) => ZoqiSuspectFilter(args: map);
 
   @override
   ZoqiSuspectFilterTequila createModel({
@@ -36,18 +33,12 @@ class ZoqiSuspectFilter extends _ZoqiSuspectFilter {
     required JsonWidgetData data,
     Key? key,
   }) {
-    final model = createModel(
-      childBuilder: childBuilder,
-      data: data,
-    );
+    final model = createModel(childBuilder: childBuilder, data: data);
 
     return ZoqiSuspect(
       key: key,
       visible: model.visible,
-      child: model.child.build(
-        childBuilder: childBuilder,
-        context: context,
-      ),
+      child: model.child.build(childBuilder: childBuilder, context: context),
     );
   }
 }
@@ -59,28 +50,20 @@ class JsonZoqiSuspect extends JsonWidgetData {
     required this.visible,
     required this.child,
   }) : super(
-          jsonWidgetArgs: ZoqiSuspectFilterTequila.fromDynamic(
-            {
-              'visible': visible,
-              'child': child,
-              ...args,
-            },
-            args: args,
-            registry: registry,
-          ),
-          jsonWidgetBuilder: () => ZoqiSuspectFilter(
-            args: ZoqiSuspectFilterTequila.fromDynamic(
-              {
-                'visible': visible,
-                'child': child,
-                ...args,
-              },
-              args: args,
-              registry: registry,
-            ),
-          ),
-          jsonWidgetType: ZoqiSuspectFilter.kType,
-        );
+         jsonWidgetArgs: ZoqiSuspectFilterTequila.fromDynamic(
+           {'visible': visible, 'child': child, ...args},
+           args: args,
+           registry: registry,
+         ),
+         jsonWidgetBuilder: () => ZoqiSuspectFilter(
+           args: ZoqiSuspectFilterTequila.fromDynamic(
+             {'visible': visible, 'child': child, ...args},
+             args: args,
+             registry: registry,
+           ),
+         ),
+         jsonWidgetType: ZoqiSuspectFilter.kType,
+       );
 
   final bool visible;
 
@@ -103,11 +86,7 @@ class ZoqiSuspectFilterTequila extends JsonWidgetBuilderModel {
     Map<String, dynamic> args = const {},
     JsonWidgetRegistry? registry,
   }) {
-    final result = maybeFromDynamic(
-      map,
-      args: args,
-      registry: registry,
-    );
+    final result = maybeFromDynamic(map, args: args, registry: registry);
 
     if (result == null) {
       throw Exception(
@@ -127,10 +106,7 @@ class ZoqiSuspectFilterTequila extends JsonWidgetBuilderModel {
 
     if (map != null) {
       if (map is String) {
-        map = yaon.parse(
-          map,
-          normalize: true,
-        );
+        map = yaon.parse(map, normalize: true);
       }
 
       if (map is ZoqiSuspectFilterTequila) {
@@ -140,10 +116,7 @@ class ZoqiSuspectFilterTequila extends JsonWidgetBuilderModel {
         map = registry.processArgs(map, <String>{}).value;
         result = ZoqiSuspectFilterTequila(
           args,
-          visible: JsonClass.parseBool(
-            map['visible'],
-            whenNull: false,
-          ),
+          visible: JsonClass.parseBool(map['visible'], whenNull: false),
           child: () {
             dynamic parsed = JsonWidgetData.fromDynamic(
               map['child'],
@@ -152,7 +125,8 @@ class ZoqiSuspectFilterTequila extends JsonWidgetBuilderModel {
 
             if (parsed == null) {
               throw Exception(
-                  'Null value encountered for required parameter: [child].');
+                'Null value encountered for required parameter: [child].',
+              );
             }
             return parsed;
           }(),
@@ -187,5 +161,6 @@ class ZoqiSuspectBlueberry {
       'visible': SchemaHelper.boolSchema,
       'child': SchemaHelper.objectSchema(JsonWidgetDataSchema.id),
     },
+    'required': ['visible', 'child'],
   };
 }

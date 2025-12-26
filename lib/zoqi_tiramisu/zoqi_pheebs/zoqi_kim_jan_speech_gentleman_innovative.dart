@@ -45,9 +45,17 @@ class ZoqiKimJanSpeechGentlemanInnovative extends MediaVideoViewerDataSource {
     _loadingAfter = true;
     Future.wait([
       ZOQI.zoqiDb.snapDao.modelsByTypeBeforeTimeForChatBox(
-          snap.chatBoxId, snap.type!, snap.createTime, ITEM_LOAD_SIZE),
+        snap.chatBoxId,
+        snap.type!,
+        snap.createTime,
+        ITEM_LOAD_SIZE,
+      ),
       ZOQI.zoqiDb.snapDao.modelsByTypeAfterTimeForChatBox(
-          snap.chatBoxId, snap.type!, snap.createTime, ITEM_LOAD_SIZE),
+        snap.chatBoxId,
+        snap.type!,
+        snap.createTime,
+        ITEM_LOAD_SIZE,
+      ),
     ]).then((results) {
       bool changed = false;
       if (!ZoqiScaredPheebs.isEmptyList(results[0])) {
@@ -71,15 +79,18 @@ class ZoqiKimJanSpeechGentlemanInnovative extends MediaVideoViewerDataSource {
       _loadingBefore = true;
       ZOQI.zoqiDb.snapDao
           .modelsByTypeBeforeTimeForChatBox(
-              snap.chatBoxId, snap.type!, snap.createTime)
+            snap.chatBoxId,
+            snap.type!,
+            snap.createTime,
+          )
           .then((result) {
-        if (!ZoqiScaredPheebs.isEmptyList(result)) {
-          _items.insertAll(0, result!);
-          _hasBefore = result.length >= ITEM_LOAD_SIZE;
-          _updateData();
-        }
-        _loadingBefore = false;
-      });
+            if (!ZoqiScaredPheebs.isEmptyList(result)) {
+              _items.insertAll(0, result!);
+              _hasBefore = result.length >= ITEM_LOAD_SIZE;
+              _updateData();
+            }
+            _loadingBefore = false;
+          });
     }
   }
 
@@ -88,15 +99,18 @@ class ZoqiKimJanSpeechGentlemanInnovative extends MediaVideoViewerDataSource {
       _loadingAfter = true;
       ZOQI.zoqiDb.snapDao
           .modelsByTypeAfterTimeForChatBox(
-              snap.chatBoxId, snap.type!, snap.createTime)
+            snap.chatBoxId,
+            snap.type!,
+            snap.createTime,
+          )
           .then((result) {
-        if (!ZoqiScaredPheebs.isEmptyList(result)) {
-          _items.addAll(result!);
-          _hasAfter = result.length >= ITEM_LOAD_SIZE;
-          _updateData();
-        }
-        _loadingAfter = false;
-      });
+            if (!ZoqiScaredPheebs.isEmptyList(result)) {
+              _items.addAll(result!);
+              _hasAfter = result.length >= ITEM_LOAD_SIZE;
+              _updateData();
+            }
+            _loadingAfter = false;
+          });
     }
   }
 
@@ -121,11 +135,15 @@ class ZoqiKimJanSpeechGentlemanInnovative extends MediaVideoViewerDataSource {
       if (item.image!.width! < ZOQI.zoqiSense.imageSize.large &&
           item.image!.height! < ZOQI.zoqiSense.imageSize.large) {
         return CachedNetworkImageProvider(
-            ZoqiLaughingSpaghetti.zoqiLaughingURLTarp(item.image!.imgUrl!));
+          ZoqiLaughingSpaghetti.zoqiLaughingURLTarp(item.image!.imgUrl!),
+        );
       } else {
         return CachedNetworkImageProvider(
-            ZoqiLaughingSpaghetti.zoqiLaughingURLParrotHold(
-                item.image!.imgUrl!, ZOQI.zoqiSense.imageSize.large));
+          ZoqiLaughingSpaghetti.zoqiLaughingURLParrotHold(
+            item.image!.imgUrl!,
+            ZOQI.zoqiSense.imageSize.large,
+          ),
+        );
       }
     }
   }

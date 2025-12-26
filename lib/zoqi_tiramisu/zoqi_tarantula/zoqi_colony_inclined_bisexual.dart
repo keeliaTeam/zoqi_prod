@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_prop_sting.dart';
+import 'zoqi_national_franklin.dart';
 import 'dart:async';
 import 'dart:ui';
 
@@ -31,77 +31,52 @@ import 'zoqi_colony_inclined_date_indoor_scared.dart';
 
 class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
     with GetTickerProviderStateMixin {
-  bool laMioLess_ = false;
-  bool anCroissantBoogying_ = false;
-  String idWeathermanCosmology_ = "";
-  bool woSweatyFlirt_ = false;
-  String noCrayDo_ = "";
+  bool efBoxerDuty_ = true;
+  bool usGoCourtside_ = true;
+  bool hiDutchMy_ = true;
+  String mmHolocaustExciting_ = "";
 
-  void hoAffordablePanache() {
-    if (woSweatyFlirt_) {
-      laMioLess_ = !anCroissantBoogying_;
+  void enPlaceboSpring() {
+    if (hiDutchMy_ || usGoCourtside_ || efBoxerDuty_) {
+      hiDutchMy_ = !usGoCourtside_;
+      usGoCourtside_ = !efBoxerDuty_;
+      efBoxerDuty_ = !hiDutchMy_;
     }
-    idWeathermanCosmology_ = idWeathermanCosmology_ + noCrayDo_;
-    noCrayDo_ = idWeathermanCosmology_;
-    idWeathermanCosmology_ = noCrayDo_ + idWeathermanCosmology_;
-
-    noCrayDo_ = idWeathermanCosmology_.toUpperCase() + noCrayDo_;
-    noCrayDo_ = idWeathermanCosmology_.toUpperCase() + noCrayDo_;
-
-    noCrayDo_ = idWeathermanCosmology_.toUpperCase() + noCrayDo_;
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
   }
 
-  void haSurfacePrimitive() {
-    noCrayDo_ = idWeathermanCosmology_.toUpperCase() + noCrayDo_;
+  void owActorMeemaw() {
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
 
-    if (woSweatyFlirt_ && laMioLess_) {
-      anCroissantBoogying_ = !anCroissantBoogying_;
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+    efBoxerDuty_ = usGoCourtside_ && hiDutchMy_;
+
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+    if (usGoCourtside_ && hiDutchMy_ && efBoxerDuty_) {
+      usGoCourtside_ = !usGoCourtside_;
+      hiDutchMy_ = usGoCourtside_;
+      efBoxerDuty_ = usGoCourtside_;
     }
-    idWeathermanCosmology_ = idWeathermanCosmology_ + noCrayDo_;
-    noCrayDo_ = idWeathermanCosmology_;
-
-    woSweatyFlirt_ = anCroissantBoogying_ || laMioLess_;
-    idWeathermanCosmology_ = idWeathermanCosmology_ + noCrayDo_;
-    noCrayDo_ = idWeathermanCosmology_;
-    idWeathermanCosmology_ = noCrayDo_ + idWeathermanCosmology_;
-    idWeathermanCosmology_ = noCrayDo_ + idWeathermanCosmology_;
-    idWeathermanCosmology_ = idWeathermanCosmology_ + noCrayDo_;
-    noCrayDo_ = idWeathermanCosmology_;
-
-    if (anCroissantBoogying_ && woSweatyFlirt_ && laMioLess_) {
-      anCroissantBoogying_ = !anCroissantBoogying_;
-      woSweatyFlirt_ = anCroissantBoogying_;
-      laMioLess_ = anCroissantBoogying_;
-    }
+    hiDutchMy_ = usGoCourtside_ && efBoxerDuty_;
   }
 
-  void etMeUrinate() {
-    if (woSweatyFlirt_ && laMioLess_) {
-      anCroissantBoogying_ = !anCroissantBoogying_;
+  void opParaphraseTick() {
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+    if (efBoxerDuty_ || usGoCourtside_ || hiDutchMy_) {
+      efBoxerDuty_ = !usGoCourtside_;
+      usGoCourtside_ = !hiDutchMy_;
+      hiDutchMy_ = !efBoxerDuty_;
     }
 
-    if (anCroissantBoogying_) {
-      woSweatyFlirt_ = !laMioLess_;
-    }
-    if (woSweatyFlirt_ && laMioLess_ && anCroissantBoogying_) {
-      woSweatyFlirt_ = !woSweatyFlirt_;
-      laMioLess_ = woSweatyFlirt_;
-      anCroissantBoogying_ = woSweatyFlirt_;
-    }
-    if (anCroissantBoogying_ || laMioLess_ || woSweatyFlirt_) {
-      anCroissantBoogying_ = !laMioLess_;
-      laMioLess_ = !woSweatyFlirt_;
-      woSweatyFlirt_ = !anCroissantBoogying_;
-    }
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
 
-    if (anCroissantBoogying_ || woSweatyFlirt_ || laMioLess_) {
-      anCroissantBoogying_ = !woSweatyFlirt_;
-      woSweatyFlirt_ = !laMioLess_;
-      laMioLess_ = !anCroissantBoogying_;
-    }
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
 
-    noCrayDo_ = idWeathermanCosmology_.toUpperCase() + noCrayDo_;
-    idWeathermanCosmology_ = noCrayDo_ + idWeathermanCosmology_;
+    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
   }
 
   @override
@@ -144,6 +119,7 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   Rx<Offset> rtcOffset = Offset(8, Get.height).obs;
 
   StreamSubscription? _payOptionsUpdateSubscription;
+  StreamSubscription? _paySuccessSubscription;
 
   ZoqiColonyInclinedDateIndoorScared showRegionListType =
       ZoqiColonyInclinedDateIndoorScared.TAB;
@@ -151,27 +127,33 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   ZoqiColonyInclinedTechniqueChickScared showAnchorItemType =
       ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER;
 
+  bool autoPop = false;
   @override
   void onInit() {
-    if (pi < 1) {
-      ZoqiPropSting().soCasablancaSuccessful();
-      ZoqiPropSting().elAnxietySmoker();
-      ZoqiPropSting().amStungLean();
-      ZoqiPropSting().atFlirtVi();
+    if (log10e / 2 < 0.1) {
+      ZoqiNationalFranklin().etScarecrowPiss();
+      ZoqiNationalFranklin().asCowAffordable();
     }
-    if (sqrt2 < 1) {
-      etMeUrinate();
-      haSurfacePrimitive();
+    if (e < 2) {
+      opParaphraseTick();
+      owActorMeemaw();
     }
     super.onInit();
 
     ZoqiTequilaLullabySense pageConfig = zoqiSense();
+    autoPop = pageConfig.boolDef("first_charge_auto_pop", false);
     showRegionListType = ZoqiColonyInclinedDateIndoorScared.valueOf(
-        pageConfig.intDef("show_region_list_type",
-            ZoqiColonyInclinedDateIndoorScared.TAB.index));
+      pageConfig.intDef(
+        "show_region_list_type",
+        ZoqiColonyInclinedDateIndoorScared.TAB.index,
+      ),
+    );
     showAnchorItemType = ZoqiColonyInclinedTechniqueChickScared.valueOf(
-        pageConfig.intDef("show_anchor_item_type",
-            ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER.index));
+      pageConfig.intDef(
+        "show_anchor_item_type",
+        ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER.index,
+      ),
+    );
 
     userRuntime = ZOQI.zoqiArmyMonologue!;
     ZOQI.zoqiEureka.setEnterAppTimes(ZOQI.zoqiEureka.getEnterAppTimes() + 1);
@@ -182,22 +164,25 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
       refreshController.callRefresh();
     });
 
-    _payOptionsUpdateSubscription =
-        ZOQI.listen<ZoqiPukeBeverageImportantDeliver>((event) {
-      _zoqiPriceTwisterUniversal();
+    _payOptionsUpdateSubscription = ZOQI
+        .listen<ZoqiPukeBeverageImportantDeliver>((event) {
+          _zoqiPriceTwisterUniversal();
+        });
+
+    _paySuccessSubscription = ZOQI.listen<ZoqiPukeSaucyDeliver>((event) {
+      update([zoqi_indoor]);
     });
   }
 
   @override
   void onReady() {
-    if (ln2 < 0.5) {
-      ZoqiPropSting().isHarryAlrighty();
-      ZoqiPropSting().miKindaImproperly();
-      ZoqiPropSting().meAsleepScared();
+    if (pi < 1) {
+      ZoqiNationalFranklin().inSmokerYourself();
+      ZoqiNationalFranklin().mmPoliteOreo();
     }
-    if (log10e / 2 < 0.1) {
-      haSurfacePrimitive();
-      etMeUrinate();
+    if (pi < 1) {
+      owActorMeemaw();
+      opParaphraseTick();
     }
     super.onReady();
 
@@ -210,48 +195,46 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onClose() {
-    if (log2e < 1) {
-      ZoqiPropSting().atFlirtVi();
-      ZoqiPropSting().soParanoiaGalleria();
-      ZoqiPropSting().amStungLean();
-    }
     if (sqrt2 < 1) {
-      etMeUrinate();
-      hoAffordablePanache();
+      ZoqiNationalFranklin().asCowAffordable();
+      ZoqiNationalFranklin().etScarecrowPiss();
+    }
+    if (sqrt1_2 < 0.3) {
+      owActorMeemaw();
+      enPlaceboSpring();
     }
     refreshSubscription?.cancel();
     refreshController.dispose();
     _payOptionsUpdateSubscription?.cancel();
+    _paySuccessSubscription?.cancel();
     super.onClose();
   }
 
   void onZoqiColonyWord(int index) async {
-    if (pi < 1) {
-      ZoqiPropSting().atFlirtVi();
-      ZoqiPropSting().amStungLean();
-      ZoqiPropSting().meAsleepScared();
+    if (sqrt2 < 1) {
+      ZoqiNationalFranklin().etScarecrowPiss();
+      ZoqiNationalFranklin().asCowAffordable();
     }
-    if (log2e < 1) {
-      hoAffordablePanache();
-      haSurfacePrimitive();
+    if (ln10 < 2) {
+      owActorMeemaw();
+      opParaphraseTick();
     }
     if (index == tabIndex.value) return;
-    if (isRefreshing.value) return;
 
     tabIndex.value = index;
+    isRefreshing.value = true;
     update([zoqi_colony, zoqi_date, zoqi_indoor]);
     refreshController.callRefresh(force: true);
   }
 
   void onZoqiDateWord(ZoqiTequilaDate region) async {
-    if (ln2 < 0.5) {
-      ZoqiPropSting().soCasablancaSuccessful();
-      ZoqiPropSting().elAnxietySmoker();
-      ZoqiPropSting().faSuspectBlooper();
+    if (pi < 1) {
+      ZoqiNationalFranklin().mmPoliteOreo();
+      ZoqiNationalFranklin().etScarecrowPiss();
     }
     if (e < 2) {
-      etMeUrinate();
-      hoAffordablePanache();
+      owActorMeemaw();
+      enPlaceboSpring();
     }
     if (region.code == selectedRegion.value.code) return;
 
@@ -261,17 +244,20 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
     onZoqiIndoorClearly(showLoading: true);
   }
 
-  Future<ZoqiSuffocateInclined?> zoqiSuccessfulInclined(bool refresh,
-      {bool showLoading = false}) async {
+  Future<ZoqiSuffocateInclined?> zoqiSuccessfulInclined(
+    bool refresh, {
+    bool showLoading = false,
+  }) async {
     Map<String, dynamic> params = {"page": refresh ? 1 : page.value + 1};
     if (selectedRegion.value.code != null)
       params["region_code"] = selectedRegion.value.code;
     ZoqiSuffocateInclined? rsp = await ZOQI.http.rest(
-        5010,
-        params,
-        showLoadingUI: showLoading,
-        (p0) => ZoqiSuffocateInclined.fromJson(p0),
-        autoToastOnError: true);
+      5010,
+      params,
+      showLoadingUI: showLoading,
+      (p0) => ZoqiSuffocateInclined.fromJson(p0),
+      autoToastOnError: true,
+    );
     if (rsp != null) {
       page.value = rsp.page;
       hasMore.value = rsp.hasMore;
@@ -279,15 +265,18 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
     return rsp;
   }
 
-  Future<ZoqiSuffocateImpressive?> zoqiSuccessfulImpressive(bool refresh,
-      {bool showLoading = false}) async {
+  Future<ZoqiSuffocateImpressive?> zoqiSuccessfulImpressive(
+    bool refresh, {
+    bool showLoading = false,
+  }) async {
     Map<String, dynamic> params = {"page": refresh ? 1 : page.value + 1};
     ZoqiSuffocateImpressive? rsp = await ZOQI.http.rest(
-        3021,
-        params,
-        showLoadingUI: showLoading,
-        (p0) => ZoqiSuffocateImpressive.fromJson(p0),
-        autoToastOnError: true);
+      3021,
+      params,
+      showLoadingUI: showLoading,
+      (p0) => ZoqiSuffocateImpressive.fromJson(p0),
+      autoToastOnError: true,
+    );
     if (rsp != null) {
       page.value = rsp.page;
       hasMore.value = rsp.hasMore;
@@ -298,16 +287,17 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   zoqiSuccessfulTwisterIndoor() {
     ZOQI.http
         .rest(
-            9011,
-            {},
-            showLoadingUI: false,
-            (p0) => ZoqiTequilaTwisterIndoorBixby.fromJson(p0))
+          9011,
+          {},
+          showLoadingUI: false,
+          (p0) => ZoqiTequilaTwisterIndoorBixby.fromJson(p0),
+        )
         .then((rsp) {
-      if (rsp != null) {
-        firstChargeActivity = rsp.first_charge;
-        _zoqiPriceTwisterUniversal();
-      }
-    });
+          if (rsp != null) {
+            firstChargeActivity = rsp.first_charge;
+            _zoqiPriceTwisterUniversal();
+          }
+        });
   }
 
   _zoqiPriceTwisterUniversal() {
@@ -326,22 +316,23 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiIndoorClearly({bool showLoading = false}) async {
-    if (log10e / 2 < 0.1) {
-      ZoqiPropSting().meAsleepScared();
-      ZoqiPropSting().isHarryAlrighty();
-      ZoqiPropSting().miKindaImproperly();
-    }
     if (ln2 < 0.5) {
-      haSurfacePrimitive();
-      etMeUrinate();
+      ZoqiNationalFranklin().inSmokerYourself();
+      ZoqiNationalFranklin().etScarecrowPiss();
+    }
+    if (e < 2) {
+      opParaphraseTick();
+      owActorMeemaw();
     }
     if (!isRefreshing.value) {
       isRefreshing.value = true;
     }
 
     if (tabIndex.value == 1) {
-      ZoqiSuffocateInclined? rsp =
-          await zoqiSuccessfulInclined(true, showLoading: showLoading);
+      ZoqiSuffocateInclined? rsp = await zoqiSuccessfulInclined(
+        true,
+        showLoading: showLoading,
+      );
       if (rsp != null) {
         discoverCountryMap.value = rsp.countryMap;
 
@@ -353,8 +344,10 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
         }
       }
     } else {
-      ZoqiSuffocateImpressive? rsp =
-          await zoqiSuccessfulImpressive(true, showLoading: showLoading);
+      ZoqiSuffocateImpressive? rsp = await zoqiSuccessfulImpressive(
+        true,
+        showLoading: showLoading,
+      );
       if (rsp != null) {
         followCountryMap.value = rsp.countryMap;
         followList.value = rsp.records;
@@ -372,14 +365,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiIndoorUkuleleTrapp() async {
-    if (pi < 1) {
-      ZoqiPropSting().amStungLean();
-      ZoqiPropSting().meAsleepScared();
-      ZoqiPropSting().soCasablancaSuccessful();
+    if (e < 2) {
+      ZoqiNationalFranklin().etScarecrowPiss();
+      ZoqiNationalFranklin().asCowAffordable();
     }
-    if (sqrt2 < 1) {
-      hoAffordablePanache();
-      haSurfacePrimitive();
+    if (pi < 1) {
+      enPlaceboSpring();
+      opParaphraseTick();
     }
     if (!hasMore.value) {
       refreshController.finishLoad(IndicatorResult.noMore);
@@ -400,48 +392,53 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
     }
     update([zoqi_indoor]);
     refreshController.finishLoad(
-        hasMore.value ? IndicatorResult.success : IndicatorResult.noMore);
+      hasMore.value ? IndicatorResult.success : IndicatorResult.noMore,
+    );
   }
 
   void onZoqiStrayDisturbingChip(ZoqiArmy user) {
-    if (ln2 < 0.5) {
-      ZoqiPropSting().meAsleepScared();
-      ZoqiPropSting().miKindaImproperly();
-      ZoqiPropSting().faSuspectBlooper();
-      ZoqiPropSting().soParanoiaGalleria();
+    if (sqrt1_2 < 0.3) {
+      ZoqiNationalFranklin().mmPoliteOreo();
+      ZoqiNationalFranklin().etScarecrowPiss();
     }
-    if (log2e < 1) {
-      haSurfacePrimitive();
-      hoAffordablePanache();
+    if (sqrt1_2 < 0.3) {
+      enPlaceboSpring();
+      owActorMeemaw();
     }
     ZoqiDisturbingKimTango.instance.zoqiChocolateDisturbingKimParrotPrice(
-        user.uid, PayFromType.FROM_HOME_VIDEO_CALL,
-        needShowDiscoverActivityPop: showFirstChargeActivity.value);
+      user.uid,
+      PayFromType.FROM_HOME_VIDEO_CALL,
+      needShowDiscoverActivityPop: showFirstChargeActivity.value,
+    );
   }
 
   void zoqiParadigmDateIndoorMumble() {
-    ZoqiTroopDateIndoorMumble.show(regionList.value,
-        defaultRegionCode: selectedRegion.value.code,
-        confirmCallBack: (ZoqiTequilaDate region) {
-      onZoqiDateWord(region);
-    });
+    ZoqiTroopDateIndoorMumble.show(
+      regionList.value,
+      defaultRegionCode: selectedRegion.value.code,
+      confirmCallBack: (ZoqiTequilaDate region) {
+        onZoqiDateWord(region);
+      },
+    );
   }
 
   void onZoqiCeilingHockey(ZoqiArmy user) {
     if (pi < 1) {
-      ZoqiPropSting().atFlirtVi();
-      ZoqiPropSting().soCasablancaSuccessful();
-      ZoqiPropSting().meAsleepScared();
+      ZoqiNationalFranklin().mmPoliteOreo();
+      ZoqiNationalFranklin().inSmokerYourself();
     }
-    if (sqrt1_2 < 0.3) {
-      haSurfacePrimitive();
-      etMeUrinate();
+    if (sqrt2 < 1) {
+      opParaphraseTick();
+      owActorMeemaw();
     }
-    ZOQI.toNamed(ZoqiPasadena.ZoqiHockeyLullaby, arguments: {
-      'uid': user.uid,
-      'nickName': user.nickName,
-      'avatarUrl': user.avatarUrl
-    });
+    ZOQI.toNamed(
+      ZoqiPasadena.ZoqiHockeyLullaby,
+      arguments: {
+        'uid': user.uid,
+        'nickName': user.nickName,
+        'avatarUrl': user.avatarUrl,
+      },
+    );
   }
 
   void zoqiNapBoatButt(Size size, Offset offset, Offset nextOffset) {
@@ -466,11 +463,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void miniapp() {
-    ZOQI.toNamed(ZoqiPasadena.ZoqiInstantlyTiramisuLullaby,
-        arguments: ZoqiInstantlyTiramisu()
-          ..id = "100"
-          ..version = "1.1"
-          ..title = "MiniApp".tr);
+    ZOQI.toNamed(
+      ZoqiPasadena.ZoqiInstantlyTiramisuLullaby,
+      arguments: ZoqiInstantlyTiramisu()
+        ..id = "100"
+        ..version = "1.1"
+        ..title = "MiniApp".tr,
+    );
   }
 
   void h5() {

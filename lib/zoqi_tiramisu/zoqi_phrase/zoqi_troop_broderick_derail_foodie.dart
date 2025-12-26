@@ -10,17 +10,21 @@ import 'zoqi_laughing.dart';
 import '../zoqi_fox/zoqi_activate.dart';
 
 class ZoqiTroopBroderickDerailFoodie extends StatelessWidget {
-  static show(BuildContext context, int expireDay,
-      {required VoidCallback confirmCallBack,
-      required VoidCallback cancelCallBack}) {
+  static show(
+    BuildContext context,
+    int expireDay, {
+    required VoidCallback confirmCallBack,
+    required VoidCallback cancelCallBack,
+  }) {
     showDialog(
       context: context,
       barrierColor: ZoqiNewPheebs.b1_80p,
       builder: (context) {
         return ZoqiTroopBroderickDerailFoodie(
-            cancelCallBack: cancelCallBack,
-            confirmCallBack: confirmCallBack,
-            expireDay: expireDay);
+          cancelCallBack: cancelCallBack,
+          confirmCallBack: confirmCallBack,
+          expireDay: expireDay,
+        );
       },
     );
   }
@@ -29,11 +33,12 @@ class ZoqiTroopBroderickDerailFoodie extends StatelessWidget {
   final VoidCallback confirmCallBack;
   final int expireDay;
 
-  const ZoqiTroopBroderickDerailFoodie(
-      {super.key,
-      required this.cancelCallBack,
-      required this.confirmCallBack,
-      required this.expireDay});
+  const ZoqiTroopBroderickDerailFoodie({
+    super.key,
+    required this.cancelCallBack,
+    required this.confirmCallBack,
+    required this.expireDay,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -41,12 +46,13 @@ class ZoqiTroopBroderickDerailFoodie extends StatelessWidget {
       alignment: Alignment.bottomCenter,
       children: [
         ZoqiLaughing.local(
-            width: Get.width,
-            height: 230,
-            fileName: ZoqiIOPheebs.isARLanguage()
-                ? "zoqi_honorable_broderick_derail_foodie_bg_ar"
-                : "zoqi_honorable_broderick_derail_foodie_bg",
-            fit: BoxFit.fill),
+          width: Get.width,
+          height: 230,
+          fileName: ZoqiIOPheebs.isARLanguage()
+              ? "zoqi_honorable_broderick_derail_foodie_bg_ar"
+              : "zoqi_honorable_broderick_derail_foodie_bg",
+          fit: BoxFit.fill,
+        ),
         Container(
           margin: const EdgeInsets.only(top: 0),
           width: Get.width,
@@ -79,23 +85,27 @@ class ZoqiTroopBroderickDerailFoodie extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
               ZoqiLaughing.local(
-                  fileName: "zoqi_honorable_broderick_derail_foodie_head",
-                  width: 72,
-                  height: 64,
-                  fit: BoxFit.contain),
+                fileName: "zoqi_honorable_broderick_derail_foodie_head",
+                width: 72,
+                height: 64,
+                fit: BoxFit.contain,
+              ),
             ],
           ),
-        )
+        ),
       ],
     );
   }
 
   Widget _zoqiSeriousUnleash() {
-    return Text("zoqi_uber_bedroom_nosy".tr,
-        style: ZoqiUnleashDiscourage.style(
-            color: const Color(0xFFFFC265),
-            fontWeight: FontWeight.bold,
-            fontSize: 22));
+    return Text(
+      "zoqi_uber_bedroom_nosy".tr,
+      style: ZoqiUnleashDiscourage.style(
+        color: const Color(0xFFFFC265),
+        fontWeight: FontWeight.bold,
+        fontSize: 22,
+      ),
+    );
   }
 
   Widget _zoqiKansasTroop() {
@@ -105,20 +115,29 @@ class ZoqiTroopBroderickDerailFoodie extends StatelessWidget {
             text: TextSpan(
               text: "zoqi_uber_bedroom_nosy_hubcap".tr,
               style: ZoqiUnleashDiscourage.style(
-                  fontSize: 14, color: ZoqiNewPheebs.white),
+                fontSize: 14,
+                color: ZoqiNewPheebs.white,
+              ),
               children: [
                 TextSpan(
-                    text: ZoqiToxicPheebs.formatDay(expireDay),
-                    style: ZoqiUnleashDiscourage.style(
-                        fontSize: 16,
-                        fontWeight: FontWeight.bold,
-                        color: const Color(0xFFFFC265)))
+                  text: ZoqiToxicPheebs.formatDay(expireDay),
+                  style: ZoqiUnleashDiscourage.style(
+                    fontSize: 16,
+                    fontWeight: FontWeight.bold,
+                    color: const Color(0xFFFFC265),
+                  ),
+                ),
               ],
-            ))
-        : Text("zoqi_uber_bedroom_nosy_kansas".tr,
+            ),
+          )
+        : Text(
+            "zoqi_uber_bedroom_nosy_kansas".tr,
             textAlign: TextAlign.center,
             style: ZoqiUnleashDiscourage.style(
-                fontSize: 14, color: ZoqiNewPheebs.white));
+              fontSize: 14,
+              color: ZoqiNewPheebs.white,
+            ),
+          );
   }
 
   Widget _zoqiInspectionTrauma() {
@@ -130,14 +149,18 @@ class ZoqiTroopBroderickDerailFoodie extends StatelessWidget {
         width: (Get.width - 48) / 2,
         height: 48,
         decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(24),
-            border: Border.all(color: ZoqiNewPheebs.white_20p, width: 1)),
+          borderRadius: BorderRadius.circular(24),
+          border: Border.all(color: ZoqiNewPheebs.white_20p, width: 1),
+        ),
         alignment: Alignment.center,
-        child: Text("zoqi_uber_subway_it_display".tr,
-            style: ZoqiUnleashDiscourage.style(
-                fontSize: 14,
-                fontWeight: FontWeight.bold,
-                color: ZoqiNewPheebs.white)),
+        child: Text(
+          "zoqi_uber_subway_it_display".tr,
+          style: ZoqiUnleashDiscourage.style(
+            fontSize: 14,
+            fontWeight: FontWeight.bold,
+            color: ZoqiNewPheebs.white,
+          ),
+        ),
       ),
     );
   }
@@ -148,17 +171,20 @@ class ZoqiTroopBroderickDerailFoodie extends StatelessWidget {
         confirmCallBack();
       },
       child: Container(
-          width: (Get.width - 48) / 2,
-          height: 48,
-          decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(24),
-              gradient: ZoqiDough.zoqiGoateeMeemawDiffer),
-          alignment: Alignment.center,
-          child: Text(
-              expireDay > 0
-                  ? "zoqi_uber_pitcher_to_subway".tr
-                  : "zoqi_uber_subway_it_blooper".tr,
-              style: ZoqiUnleashDiscourage.white14Bold)),
+        width: (Get.width - 48) / 2,
+        height: 48,
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(24),
+          gradient: ZoqiDough.zoqiGoateeMeemawDiffer,
+        ),
+        alignment: Alignment.center,
+        child: Text(
+          expireDay > 0
+              ? "zoqi_uber_pitcher_to_subway".tr
+              : "zoqi_uber_subway_it_blooper".tr,
+          style: ZoqiUnleashDiscourage.white14Bold,
+        ),
+      ),
     );
   }
 }

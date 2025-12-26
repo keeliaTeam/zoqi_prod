@@ -10,11 +10,7 @@ import 'package:path/path.dart' as Path;
 import '../zoqi_dough.dart';
 import '../zoqi_piss/zoqi_obese.dart';
 
-enum ZoqiInstantlyTiramisuStingSymbolic {
-  waiting,
-  complete,
-  failed,
-}
+enum ZoqiInstantlyTiramisuStingSymbolic { waiting, complete, failed }
 
 class ZoqiInstantlyTiramisuSting extends StatefulWidget {
   final ZoqiInstantlyTiramisu app;
@@ -46,7 +42,10 @@ class _ZoqiInstantlyTiramisuStingWhoever
         double width = Get.width * widget.app.widthPercent;
         double height = width * widget.app.aspectRatio!;
         return SizedBox(
-            width: width, height: height, child: _buildZoqiGalleriaSting());
+          width: width,
+          height: height,
+          child: _buildZoqiGalleriaSting(),
+        );
       } else {
         return _buildZoqiGalleriaSting();
       }
@@ -66,8 +65,12 @@ class _ZoqiInstantlyTiramisuStingWhoever
   }
 
   Future<void> _prepare() async {
-    File appIndex = File(Path.join(
-        ZOQI.filePath, "${widget.app.id}/${widget.app.version}/index.html"));
+    File appIndex = File(
+      Path.join(
+        ZOQI.filePath,
+        "${widget.app.id}/${widget.app.version}/index.html",
+      ),
+    );
     if (await appIndex.exists()) {
       setState(() {
         _status = ZoqiInstantlyTiramisuStingSymbolic.complete;
@@ -75,8 +78,10 @@ class _ZoqiInstantlyTiramisuStingWhoever
       return;
     }
 
-    String zipPath =
-        Path.join(ZOQI.filePath, "${widget.app.id}/${widget.app.version}.zip");
+    String zipPath = Path.join(
+      ZOQI.filePath,
+      "${widget.app.id}/${widget.app.version}.zip",
+    );
     File zipFile = File(zipPath);
     Directory appDir = Directory(Path.join(ZOQI.filePath, "${widget.app.id}"));
 
@@ -84,7 +89,8 @@ class _ZoqiInstantlyTiramisuStingWhoever
       await appDir.delete(recursive: true);
     }
     Directory versionDir = Directory(
-        Path.join(ZOQI.filePath, "${widget.app.id}/${widget.app.version}"));
+      Path.join(ZOQI.filePath, "${widget.app.id}/${widget.app.version}"),
+    );
     await versionDir.create(recursive: true);
 
     String appDownloadUrl =
@@ -99,11 +105,12 @@ class _ZoqiInstantlyTiramisuStingWhoever
     }
 
     await ZipFile.extractToDirectory(
-        zipFile: zipFile,
-        destinationDir: versionDir,
-        onExtracting: (zipEntry, progress) {
-          return ZipFileOperation.includeItem;
-        });
+      zipFile: zipFile,
+      destinationDir: versionDir,
+      onExtracting: (zipEntry, progress) {
+        return ZipFileOperation.includeItem;
+      },
+    );
 
     if (await appIndex.exists()) {
       setState(() {

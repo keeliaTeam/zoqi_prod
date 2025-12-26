@@ -11,8 +11,9 @@ enum ZoqiStadiumSalvage {
   LOGOUT;
 
   static ZoqiStadiumSalvage check(String name) {
-    return ZoqiStadiumSalvage.values
-        .firstWhere((element) => element.name == name);
+    return ZoqiStadiumSalvage.values.firstWhere(
+      (element) => element.name == name,
+    );
   }
 }
 

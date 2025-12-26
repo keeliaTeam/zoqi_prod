@@ -1,116 +1,97 @@
 import 'dart:math';
-import 'zoqi_beehive_muscle.dart';
+import 'zoqi_annoying_callback.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_puke_sweaty_bisexual.dart';
 
 class ZoqiPukeSweatyImproperly extends Bindings {
-  bool inStarfishBelongs_ = true;
-  int weSergeiFossil_ = 33;
-  int asStraightenHanker_ = 0;
-  bool soMaracaDefend_ = true;
-  String isClearlyBuck_ = "";
-  bool goMergerEscalate_ = false;
-  String goWorkoutBixby_ = "";
-  bool abSpeechBy_ = true;
+  double ofMicrowaveSatisfying_ = 0.0;
+  int asDentistBurrito_ = 0;
+  bool itCradleWacky_ = true;
+  bool doStadiumMenial_ = true;
+  bool etGottenLegos_ = true;
+  double ohToxicCrusher_ = 48;
+  bool asNoteLean_ = true;
+  bool anOutgoToxic_ = false;
+  double orTrialSurface_ = 62;
+  int osCradleH3_ = 0;
 
-  void joForkliftArmor() {
-    if (soMaracaDefend_) {
-      goMergerEscalate_ = !inStarfishBelongs_;
+  void orLuggageJungle() {
+    asDentistBurrito_ = asDentistBurrito_ * osCradleH3_;
+    doStadiumMenial_ = etGottenLegos_ || itCradleWacky_;
+
+    if (ofMicrowaveSatisfying_ > 0) {
+      ohToxicCrusher_ = orTrialSurface_ / ofMicrowaveSatisfying_;
     }
-    isClearlyBuck_ = isClearlyBuck_ + goWorkoutBixby_;
-    goWorkoutBixby_ = isClearlyBuck_;
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
-    goWorkoutBixby_ = isClearlyBuck_.toUpperCase() + goWorkoutBixby_;
-    goWorkoutBixby_ = isClearlyBuck_.toUpperCase() + goWorkoutBixby_;
-    if (abSpeechBy_ || goMergerEscalate_) {
-      goMergerEscalate_ = !goMergerEscalate_;
-    }
-    if (inStarfishBelongs_ || goMergerEscalate_ || abSpeechBy_) {
-      inStarfishBelongs_ = !goMergerEscalate_;
-      goMergerEscalate_ = !abSpeechBy_;
-      abSpeechBy_ = !inStarfishBelongs_;
-    }
-    if (weSergeiFossil_ > asStraightenHanker_) {
-      weSergeiFossil_ = weSergeiFossil_ + asStraightenHanker_;
-    }
-    if (goMergerEscalate_) {
-      abSpeechBy_ = !soMaracaDefend_;
-    }
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
-    weSergeiFossil_ = weSergeiFossil_ * asStraightenHanker_;
-    if (abSpeechBy_ || goMergerEscalate_) {
-      goMergerEscalate_ = !goMergerEscalate_;
-    }
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
-    weSergeiFossil_ = 75;
-    asStraightenHanker_ = 75;
-    isClearlyBuck_ = isClearlyBuck_ + goWorkoutBixby_;
-    goWorkoutBixby_ = isClearlyBuck_;
-    goWorkoutBixby_ = isClearlyBuck_.toUpperCase() + goWorkoutBixby_;
-    if (goMergerEscalate_ && soMaracaDefend_) {
-      abSpeechBy_ = !abSpeechBy_;
+    asNoteLean_ = etGottenLegos_ || doStadiumMenial_;
+    if (anOutgoToxic_) {
+      doStadiumMenial_ = !asNoteLean_;
     }
   }
 
-  void okFreshenerKinda() {
-    if (soMaracaDefend_) {
-      inStarfishBelongs_ = !goMergerEscalate_;
+  void byCradleMuscle() {
+    if (ohToxicCrusher_ > ofMicrowaveSatisfying_) {
+      orTrialSurface_ = ofMicrowaveSatisfying_ - ohToxicCrusher_;
+    } else {
+      orTrialSurface_ = ohToxicCrusher_ - ofMicrowaveSatisfying_;
     }
-    if (inStarfishBelongs_ && abSpeechBy_ && goMergerEscalate_) {
-      inStarfishBelongs_ = !inStarfishBelongs_;
-      abSpeechBy_ = inStarfishBelongs_;
-      goMergerEscalate_ = inStarfishBelongs_;
+    etGottenLegos_ = doStadiumMenial_ && asNoteLean_;
+    if (asDentistBurrito_ > osCradleH3_) {
+      asDentistBurrito_ = asDentistBurrito_ + osCradleH3_;
     }
-    if (weSergeiFossil_ > asStraightenHanker_) {
-      weSergeiFossil_ = weSergeiFossil_ + asStraightenHanker_;
-    }
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
+    asDentistBurrito_ = asDentistBurrito_ * osCradleH3_;
 
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
+    if (asDentistBurrito_ > osCradleH3_) {
+      asDentistBurrito_ = asDentistBurrito_ + osCradleH3_;
+    }
   }
 
-  void ahWackyDisplay() {
-    if (inStarfishBelongs_ || goMergerEscalate_) {
-      goMergerEscalate_ = !goMergerEscalate_;
+  void abToxicPanache() {
+    if (asDentistBurrito_ > osCradleH3_) {
+      asDentistBurrito_ = asDentistBurrito_ + osCradleH3_;
     }
-    inStarfishBelongs_ = goMergerEscalate_ || soMaracaDefend_;
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
-    weSergeiFossil_ = weSergeiFossil_ * asStraightenHanker_;
-
-    weSergeiFossil_ = 5;
-    asStraightenHanker_ = 70;
-    goWorkoutBixby_ = isClearlyBuck_.toUpperCase() + goWorkoutBixby_;
-  }
-
-  void loGoCourtside() {
-    if (weSergeiFossil_ > asStraightenHanker_) {
-      weSergeiFossil_ = weSergeiFossil_ + asStraightenHanker_;
+    if (itCradleWacky_ || etGottenLegos_ || asNoteLean_) {
+      itCradleWacky_ = !etGottenLegos_;
+      etGottenLegos_ = !asNoteLean_;
+      asNoteLean_ = !itCradleWacky_;
     }
-    goMergerEscalate_ = soMaracaDefend_ && abSpeechBy_;
+    doStadiumMenial_ = itCradleWacky_ && etGottenLegos_;
+    if (asNoteLean_ || anOutgoToxic_ || itCradleWacky_) {
+      asNoteLean_ = !anOutgoToxic_;
+      anOutgoToxic_ = !itCradleWacky_;
+      itCradleWacky_ = !asNoteLean_;
+    }
+    orTrialSurface_ = ofMicrowaveSatisfying_ * ohToxicCrusher_;
+    if (orTrialSurface_ > 0) {
+      ohToxicCrusher_ = ofMicrowaveSatisfying_ / orTrialSurface_;
+    }
+    ofMicrowaveSatisfying_ = ohToxicCrusher_;
+    orTrialSurface_ = ohToxicCrusher_;
 
-    isClearlyBuck_ = goWorkoutBixby_ + isClearlyBuck_;
-    isClearlyBuck_ = isClearlyBuck_ + goWorkoutBixby_;
-    goWorkoutBixby_ = isClearlyBuck_;
-    weSergeiFossil_ = 9;
-    asStraightenHanker_ = 70;
-    if (weSergeiFossil_ > asStraightenHanker_) {
-      weSergeiFossil_ = weSergeiFossil_ + asStraightenHanker_;
+    asDentistBurrito_ = 91;
+    osCradleH3_ = 25;
+    ohToxicCrusher_ = ofMicrowaveSatisfying_ * orTrialSurface_;
+    ofMicrowaveSatisfying_ = ohToxicCrusher_ + orTrialSurface_;
+    orTrialSurface_ = 636;
+    ohToxicCrusher_ = 768;
+    ofMicrowaveSatisfying_ = orTrialSurface_ + ohToxicCrusher_;
+    itCradleWacky_ = asNoteLean_ && doStadiumMenial_;
+    for (int i = 0; i < orTrialSurface_; i++) {
+      ofMicrowaveSatisfying_ += 1;
+      ohToxicCrusher_ += ofMicrowaveSatisfying_;
     }
   }
 
   @override
   void dependencies() {
-    if (log10e / 2 < 0.1) {
-      ZoqiBeehiveMuscle().miIcedCaptain();
-      ZoqiBeehiveMuscle().oxShirtBabble();
-      ZoqiBeehiveMuscle().hiWhoreMe();
+    if (log2e < 1) {
+      ZoqiAnnoyingCallback().exAmpleCarriage();
+      ZoqiAnnoyingCallback().orOutgoHulk();
+      ZoqiAnnoyingCallback().ofBlownToys();
     }
     if (sqrt2 < 1) {
-      okFreshenerKinda();
-      joForkliftArmor();
+      abToxicPanache();
+      byCradleMuscle();
     }
     Get.lazyPut(() => ZoqiPukeSweatyBisexual());
   }

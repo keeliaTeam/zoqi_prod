@@ -18,18 +18,25 @@ class ZoqiTroopDateIndoorMumble extends StatefulWidget {
   final List<ZoqiTequilaDate> regionList;
   String? defaultRegionCode;
 
-  ZoqiTroopDateIndoorMumble(
-      {super.key,
-      required this.regionList,
-      this.defaultRegionCode,
-      this.confirmCallBack});
+  ZoqiTroopDateIndoorMumble({
+    super.key,
+    required this.regionList,
+    this.defaultRegionCode,
+    this.confirmCallBack,
+  });
 
-  static show(final List<ZoqiTequilaDate> regionList,
-      {String? defaultRegionCode, RegionConfirmCallback? confirmCallBack}) {
-    Get.dialog(ZoqiTroopDateIndoorMumble(
+  static show(
+    final List<ZoqiTequilaDate> regionList, {
+    String? defaultRegionCode,
+    RegionConfirmCallback? confirmCallBack,
+  }) {
+    Get.dialog(
+      ZoqiTroopDateIndoorMumble(
         regionList: regionList,
         defaultRegionCode: defaultRegionCode,
-        confirmCallBack: confirmCallBack));
+        confirmCallBack: confirmCallBack,
+      ),
+    );
   }
 
   @override
@@ -62,8 +69,9 @@ class _ZoqiTroopDateIndoorMumbleWhoever
         width: Get.width - 32,
         height: min(490, Get.height),
         decoration: BoxDecoration(
-            color: ZoqiNewPheebs.white,
-            borderRadius: BorderRadius.circular(24)),
+          color: ZoqiNewPheebs.white,
+          borderRadius: BorderRadius.circular(24),
+        ),
         padding: const EdgeInsets.symmetric(horizontal: 16),
         child: Column(
           children: [
@@ -71,7 +79,7 @@ class _ZoqiTroopDateIndoorMumbleWhoever
             Expanded(child: _buildListView()),
             const SizedBox(height: 16),
             _buildZoqiIiiTrauma(),
-            const SizedBox(height: 16)
+            const SizedBox(height: 16),
           ],
         ),
       ),
@@ -82,22 +90,22 @@ class _ZoqiTroopDateIndoorMumbleWhoever
     return SizedBox(
       height: 84,
       child: Center(
-          child: Text(
-        "zoqi_uber_beyonce_granite".tr,
-        style: ZoqiUnleashDiscourage.style(
+        child: Text(
+          "zoqi_uber_beyonce_granite".tr,
+          style: ZoqiUnleashDiscourage.style(
             color: ZoqiNewPheebs.black,
             fontSize: 22,
-            fontWeight: FontWeight.bold),
-      )),
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
     );
   }
 
   ListView _buildListView() {
     return ListView.separated(
-      separatorBuilder: (context, index) => const Divider(
-        height: 8,
-        color: ZoqiNewPheebs.transparent,
-      ),
+      separatorBuilder: (context, index) =>
+          const Divider(height: 8, color: ZoqiNewPheebs.transparent),
       padding: const EdgeInsets.all(0),
       itemCount: widget.regionList.length,
       itemBuilder: (context, index) {
@@ -115,18 +123,19 @@ class _ZoqiTroopDateIndoorMumbleWhoever
 
   Widget _buildZoqiIiiTrauma() {
     return ZoqiTraumaChance(
-        title: "zoqi_uber_tantrum".tr,
-        width: 200,
-        height: 56,
-        onTap: () {
-          if (widget.confirmCallBack != null &&
-              currentIndex >= 0 &&
-              currentIndex <= widget.regionList.length - 1) {
-            ZoqiTequilaDate region = widget.regionList[currentIndex];
-            widget.confirmCallBack!(region);
-          }
-          Get.back();
-        });
+      title: "zoqi_uber_tantrum".tr,
+      width: 200,
+      height: 56,
+      onTap: () {
+        if (widget.confirmCallBack != null &&
+            currentIndex >= 0 &&
+            currentIndex <= widget.regionList.length - 1) {
+          ZoqiTequilaDate region = widget.regionList[currentIndex];
+          widget.confirmCallBack!(region);
+        }
+        Get.back();
+      },
+    );
   }
 
   Widget _buildItem(BuildContext context, ZoqiTequilaDate region, int index) {
@@ -134,13 +143,14 @@ class _ZoqiTroopDateIndoorMumbleWhoever
     return Container(
       height: 64,
       decoration: BoxDecoration(
-          color: currentIndex == index
-              ? ZoqiNewPheebs.transparent
-              : ZoqiNewPheebs.black_05p,
-          border: currentIndex == index
-              ? Border.all(color: selectColor, width: 2)
-              : null,
-          borderRadius: BorderRadius.circular(16)),
+        color: currentIndex == index
+            ? ZoqiNewPheebs.transparent
+            : ZoqiNewPheebs.black_05p,
+        border: currentIndex == index
+            ? Border.all(color: selectColor, width: 2)
+            : null,
+        borderRadius: BorderRadius.circular(16),
+      ),
       padding: const EdgeInsets.symmetric(horizontal: 16),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -148,25 +158,35 @@ class _ZoqiTroopDateIndoorMumbleWhoever
           Text(
             region.name ?? "",
             style: ZoqiUnleashDiscourage.style(
-                color: currentIndex == index ? selectColor : ZoqiNewPheebs.b1,
-                fontSize: 18,
-                fontWeight: FontWeight.bold),
+              color: currentIndex == index ? selectColor : ZoqiNewPheebs.b1,
+              fontSize: 18,
+              fontWeight: FontWeight.bold,
+            ),
           ),
           region.isVipOnly
               ? ZoqiLaughing.local(
                   fileName: "zoqi_honorable_broderick_champ",
                   width: 48,
                   height: 20,
-                  fit: BoxFit.contain)
+                  fit: BoxFit.contain,
+                )
               : Container(
                   height: 28,
                   padding: const EdgeInsets.only(
-                      left: 14, right: 14, top: 5, bottom: 7),
+                    left: 14,
+                    right: 14,
+                    top: 5,
+                    bottom: 7,
+                  ),
                   decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(14),
-                      gradient: ZoqiDough.zoqiSpenderBgDiffer),
-                  child: Text('zoqi_uber_spender'.tr,
-                      style: ZoqiDough.zoqiSpenderUnleashDiscourage))
+                    borderRadius: BorderRadius.circular(14),
+                    gradient: ZoqiDough.zoqiSpenderBgDiffer,
+                  ),
+                  child: Text(
+                    'zoqi_uber_spender'.tr,
+                    style: ZoqiDough.zoqiSpenderUnleashDiscourage,
+                  ),
+                ),
         ],
       ),
     );

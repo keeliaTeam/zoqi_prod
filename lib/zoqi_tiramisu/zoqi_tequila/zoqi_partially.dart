@@ -24,7 +24,15 @@ class ZoqiKimBurrito {
   int? clearCacheTime;
   int? displayTime;
   int? lastSnapSendStatus;
+  int? partnerId;
+
+  int? lastSnapType;
+  String? lastSnapTextContent;
+  String? lastSnapJsonContent;
+  int? lastSnapCreateTime;
+
   List<ZoqiKimArmy>? members;
+  ZoqiKimArmy? chatUser;
 
   List<InlineSpan>? lastContent;
 
@@ -48,31 +56,11 @@ class ZoqiKimBurrito {
   }
 
   String? get showName {
-    if (isSingle) {
-      return ZoqiScaredPheebs.isEmpty(chatUsers)
-          ? null
-          : chatUsers!.first.nickName;
-    } else {
-      if (!ZoqiScaredPheebs.isEmptyString(name)) {
-        return name;
-      } else {
-        List<String?>? names = chatUsers?.map((e) => e.nickName).toList();
-        return names?.join('、');
-      }
-    }
+    return chatUser?.nickName;
   }
 
   String? get showCoverURL {
-    if (!ZoqiScaredPheebs.isEmptyString(coverURL)) {
-      return coverURL;
-    } else {
-      if (isSingle) {
-        return ZoqiScaredPheebs.isEmpty(chatUsers)
-            ? null
-            : chatUsers!.first.avatarUrl;
-      }
-    }
-    return null;
+    return chatUser?.avatarUrl;
   }
 
   bool get isTop => (weight ?? 0) > 0;
@@ -82,11 +70,6 @@ class ZoqiKimBurrito {
   bool get isSingle => type == Chatbox_Type.SINGLE.value;
 
   bool get isGroup => type == Chatbox_Type.GROUP.value;
-
-  bool get hasSnap => lastReadSnapTime != null && lastReadSnapTime! > 0;
-
-  ZoqiKimArmy? get chatUser =>
-      (chatUsers?.isNotEmpty == true) ? chatUsers?.first : null;
 
   List<ZoqiKimArmy>? get chatUsers =>
       members?.where((user) => user.uid != ZOQI.uid()).toList();
@@ -113,24 +96,24 @@ class ZoqiKimBurrito {
     ..isTop = json['isTop'] as bool;
 
   Map<String, dynamic> toJson(ZoqiKimBurrito instance) => <String, dynamic>{
-        'id': instance.id,
-        'type': instance.type,
-        'name': instance.name,
-        'coverURL': instance.coverURL,
-        'owner': instance.owner,
-        'qrCodeURL': instance.qrCodeURL,
-        'weight': instance.weight,
-        'muted': instance.muted,
-        'unreadCount': instance.unreadCount,
-        'updateTime': instance.updateTime,
-        'additionalInfo': instance.additionalInfo,
-        'desc': instance.desc,
-        'serviceChat': instance.serviceChat,
-        'hasChat': instance.hasChat,
-        'lastReadSnapTime': instance.lastReadSnapTime,
-        'clearCacheTime': instance.clearCacheTime,
-        'displayTime': instance.displayTime,
-        'lastSnapSendStatus': instance.lastSnapSendStatus,
-        'isTop': instance.isTop,
-      };
+    'id': instance.id,
+    'type': instance.type,
+    'name': instance.name,
+    'coverURL': instance.coverURL,
+    'owner': instance.owner,
+    'qrCodeURL': instance.qrCodeURL,
+    'weight': instance.weight,
+    'muted': instance.muted,
+    'unreadCount': instance.unreadCount,
+    'updateTime': instance.updateTime,
+    'additionalInfo': instance.additionalInfo,
+    'desc': instance.desc,
+    'serviceChat': instance.serviceChat,
+    'hasChat': instance.hasChat,
+    'lastReadSnapTime': instance.lastReadSnapTime,
+    'clearCacheTime': instance.clearCacheTime,
+    'displayTime': instance.displayTime,
+    'lastSnapSendStatus': instance.lastSnapSendStatus,
+    'isTop': instance.isTop,
+  };
 }

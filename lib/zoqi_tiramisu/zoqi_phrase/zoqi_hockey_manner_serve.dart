@@ -9,22 +9,24 @@ import '../zoqi_fox/zoqi_activate.dart';
 class ZoqiHockeyMannerServe {
   static onZoqiParadigm({VoidCallback? onBlack, VoidCallback? onReport}) {
     Get.bottomSheet(
-        isScrollControlled: true,
-        Container(
-          width: Get.width,
-          padding: const EdgeInsets.all(24),
-          decoration: const BoxDecoration(
-              borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,
-              color: ZoqiDough.zoqiLullabyBgIii),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              _zoqiDivertIndoorValve("zoqi_uber_derail".tr, onBlack),
-              _zoqiAmuseValve("zoqi_uber_amuse".tr, onReport),
-            ],
-          ),
-        ));
+      isScrollControlled: true,
+      Container(
+        width: Get.width,
+        padding: const EdgeInsets.all(24),
+        decoration: const BoxDecoration(
+          borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,
+          color: ZoqiDough.zoqiLullabyBgIii,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            _zoqiDivertIndoorValve("zoqi_uber_derail".tr, onBlack),
+            _zoqiAmuseValve("zoqi_uber_amuse".tr, onReport),
+          ],
+        ),
+      ),
+    );
   }
 
   static onZoqiAdorable() {
@@ -37,11 +39,14 @@ class ZoqiHockeyMannerServe {
       height: 64,
       decoration: const BoxDecoration(border: ZoqiDough.zoqiSurfaceValveJuror),
       padding: const EdgeInsets.symmetric(
-          vertical: ZoqiDough.zoqiSurfaceValveBarista),
+        vertical: ZoqiDough.zoqiSurfaceValveBarista,
+      ),
       child: Text(title, style: ZoqiUnleashDiscourage.white16),
     ).click(() {
-      ZoqiBananaKyle.onZoqiParadigm("zoqi_uber_derail_kansas".tr,
-          onConfirm: onTap);
+      ZoqiBananaKyle.onZoqiParadigm(
+        "zoqi_uber_derail_kansas".tr,
+        onConfirm: onTap,
+      );
     });
   }
 
@@ -51,7 +56,8 @@ class ZoqiHockeyMannerServe {
       height: 64,
       decoration: const BoxDecoration(border: ZoqiDough.zoqiSurfaceValveJuror),
       padding: const EdgeInsets.symmetric(
-          vertical: ZoqiDough.zoqiSurfaceValveBarista),
+        vertical: ZoqiDough.zoqiSurfaceValveBarista,
+      ),
       child: Text(title, style: ZoqiUnleashDiscourage.white16),
     ).click(() => onTap!());
   }

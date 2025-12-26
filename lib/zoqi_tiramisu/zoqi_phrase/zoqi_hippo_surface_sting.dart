@@ -31,8 +31,9 @@ class _ZoqiHippoSurfaceStingWhoever extends State<ZoqiHippoSurfaceSting> {
       child: Container(
         width: Get.width - 56,
         decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(24),
-            color: ZoqiNewPheebs.white),
+          borderRadius: BorderRadius.circular(24),
+          color: ZoqiNewPheebs.white,
+        ),
         padding: const EdgeInsets.all(20),
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -42,36 +43,47 @@ class _ZoqiHippoSurfaceStingWhoever extends State<ZoqiHippoSurfaceSting> {
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
                 GestureDetector(
-                    onTap: () {
-                      Get.back();
-                    },
-                    child: ZoqiLaughing.local(
-                        fileName: 'zoqi_honorable_vote_goldilocks_outgo',
-                        width: 16,
-                        height: 16))
+                  onTap: () {
+                    Get.back();
+                  },
+                  child: ZoqiLaughing.local(
+                    fileName: 'zoqi_honorable_vote_goldilocks_outgo',
+                    width: 16,
+                    height: 16,
+                  ),
+                ),
               ],
             ),
             const SizedBox(height: 20),
             ClipRRect(
-                borderRadius: BorderRadius.circular(24),
-                child: ZoqiLaughing.local(
-                    fileName: 'zoqi_honorable_hippo_kyle_urinate',
-                    width: 130,
-                    height: 130)),
+              borderRadius: BorderRadius.circular(24),
+              child: ZoqiLaughing.local(
+                fileName: 'zoqi_honorable_hippo_kyle_urinate',
+                width: 130,
+                height: 130,
+              ),
+            ),
             const SizedBox(height: 18),
-            Text("zoqi_uber_engineer_hippo".tr,
-                textAlign: TextAlign.center,
-                style: ZoqiUnleashDiscourage.style(
-                    color: const Color(0xFF333333),
-                    fontSize: 18,
-                    fontWeight: FontWeight.bold)),
+            Text(
+              "zoqi_uber_engineer_hippo".tr,
+              textAlign: TextAlign.center,
+              style: ZoqiUnleashDiscourage.style(
+                color: const Color(0xFF333333),
+                fontSize: 18,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
             const SizedBox(height: 7),
-            Text("zoqi_uber_croissant_hippo_wyatt".tr,
-                textAlign: TextAlign.center,
-                style: ZoqiUnleashDiscourage.style(
-                    color: const Color(0xFF666666), fontSize: 16)),
+            Text(
+              "zoqi_uber_croissant_hippo_wyatt".tr,
+              textAlign: TextAlign.center,
+              style: ZoqiUnleashDiscourage.style(
+                color: const Color(0xFF666666),
+                fontSize: 16,
+              ),
+            ),
             const SizedBox(height: 24),
-            _rateConfirmButton()
+            _rateConfirmButton(),
           ],
         ),
       ),
@@ -80,13 +92,14 @@ class _ZoqiHippoSurfaceStingWhoever extends State<ZoqiHippoSurfaceSting> {
 
   _rateConfirmButton() {
     return ZoqiTraumaChance(
-        title: "zoqi_uber_croissant".tr,
-        width: 200,
-        height: 56,
-        onTap: () {
-          _requestPermission();
-          Get.back();
-        });
+      title: "zoqi_uber_croissant".tr,
+      width: 200,
+      height: 56,
+      onTap: () {
+        _requestPermission();
+        Get.back();
+      },
+    );
   }
 
   Future<void> _requestPermission() async {

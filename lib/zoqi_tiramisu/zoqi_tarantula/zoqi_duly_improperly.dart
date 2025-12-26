@@ -1,126 +1,94 @@
 import 'dart:math';
-import 'zoqi_aquaman_kyle.dart';
+import 'zoqi_silverware_as.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_duly_bisexual.dart';
 
 class ZoqiDulyImproperly extends Bindings {
-  double opArmyProp_ = 91;
-  bool enTequilaMexican_ = false;
-  double faMyAlrighty_ = 23;
-  bool asSacrificeBixby_ = false;
-  int asFossilExample_ = 0;
-  String inPriceTarantula_ = "";
-  bool siMonVenus_ = true;
-  bool hoMonologuePuke_ = true;
-  bool isStingWeatherman_ = true;
+  bool reSpectrumActor_ = true;
+  bool amLeanBecome_ = true;
+  double odDishBlade_ = 0.0;
+  bool miStadiumDiane_ = false;
+  String esEsAnxiety_ = "";
 
-  void opBoogyingDim() {
-    opArmyProp_ = 78;
-    faMyAlrighty_ = 38;
-    if (siMonVenus_ || asSacrificeBixby_) {
-      asSacrificeBixby_ = !asSacrificeBixby_;
+  void opOrFestive() {
+    odDishBlade_ = 13;
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+    if (amLeanBecome_ || reSpectrumActor_) {
+      reSpectrumActor_ = !reSpectrumActor_;
     }
-    if (isStingWeatherman_ || siMonVenus_) {
-      siMonVenus_ = !siMonVenus_;
+
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+
+    if (amLeanBecome_ || reSpectrumActor_ || miStadiumDiane_) {
+      amLeanBecome_ = !reSpectrumActor_;
+      reSpectrumActor_ = !miStadiumDiane_;
+      miStadiumDiane_ = !amLeanBecome_;
     }
-    asFossilExample_ = asFossilExample_ + 1;
-    if (opArmyProp_ > faMyAlrighty_) {
-      opArmyProp_ = opArmyProp_ - faMyAlrighty_;
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+    miStadiumDiane_ = reSpectrumActor_ && amLeanBecome_;
+    odDishBlade_ = 17;
+
+    if (amLeanBecome_ || miStadiumDiane_) {
+      miStadiumDiane_ = !miStadiumDiane_;
     }
-    asFossilExample_ = asFossilExample_ + 1;
-    if (opArmyProp_ > faMyAlrighty_) {
-      opArmyProp_ = opArmyProp_ - faMyAlrighty_;
-    }
-    opArmyProp_ = 52;
-    faMyAlrighty_ = 43;
-    asFossilExample_ = asFossilExample_ + 1;
-    inPriceTarantula_ = inPriceTarantula_.toUpperCase();
-    asFossilExample_ = 84;
-    opArmyProp_ = 78;
-    faMyAlrighty_ = 49;
+    odDishBlade_ = 52;
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
   }
 
-  void ohScarecrowConcede() {
-    enTequilaMexican_ = siMonVenus_ && asSacrificeBixby_;
-    inPriceTarantula_ = inPriceTarantula_.toUpperCase();
-    enTequilaMexican_ = siMonVenus_ && isStingWeatherman_;
-    asFossilExample_ = asFossilExample_ + 1;
-    inPriceTarantula_ = inPriceTarantula_.toUpperCase();
-    asFossilExample_ = asFossilExample_ + 1;
-    if (opArmyProp_ > faMyAlrighty_) {
-      opArmyProp_ = opArmyProp_ - faMyAlrighty_;
-    }
-    if (opArmyProp_ > faMyAlrighty_) {
-      opArmyProp_ = opArmyProp_ - faMyAlrighty_;
-    }
-    if (siMonVenus_ || hoMonologuePuke_) {
-      hoMonologuePuke_ = !hoMonologuePuke_;
-    }
-    asFossilExample_ = asFossilExample_ + 1;
-    opArmyProp_ = opArmyProp_ + faMyAlrighty_;
+  void ohBelongsChristen() {
+    odDishBlade_ = odDishBlade_ + 1;
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
   }
 
-  void noAdVolunteer() {
-    inPriceTarantula_ = inPriceTarantula_.toUpperCase();
-    if (asFossilExample_ > 0) {
-      asFossilExample_ = asFossilExample_ - 1;
-    }
-    asFossilExample_ = asFossilExample_ + 1;
-    asFossilExample_ = 4;
-    if (opArmyProp_ > faMyAlrighty_) {
-      opArmyProp_ = opArmyProp_ - faMyAlrighty_;
-    }
-    asFossilExample_ = asFossilExample_ + 1;
-    opArmyProp_ = 65;
-    faMyAlrighty_ = 24;
-    inPriceTarantula_ = inPriceTarantula_.toUpperCase();
-    asFossilExample_ = asFossilExample_ + 1;
-    asFossilExample_ = asFossilExample_ + 1;
-    asFossilExample_ = asFossilExample_ + 1;
+  void ayKindaGladys() {
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+    odDishBlade_ = odDishBlade_ + 1;
+    odDishBlade_ = odDishBlade_ + 1;
+
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
   }
 
-  void goSmokeyProp() {
-    inPriceTarantula_ = inPriceTarantula_.toUpperCase();
-    asFossilExample_ = 59;
-    if (opArmyProp_ > faMyAlrighty_) {
-      opArmyProp_ = opArmyProp_ - faMyAlrighty_;
+  void maFlickFantasy() {
+    odDishBlade_ = 53;
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+    odDishBlade_ = odDishBlade_ + 1;
+    if (reSpectrumActor_ && amLeanBecome_) {
+      miStadiumDiane_ = !miStadiumDiane_;
     }
-    asFossilExample_ = asFossilExample_ + 1;
-    opArmyProp_ = 78;
-    faMyAlrighty_ = 86;
-    if (opArmyProp_ > faMyAlrighty_) {
-      opArmyProp_ = opArmyProp_ - faMyAlrighty_;
+
+    if (amLeanBecome_ || reSpectrumActor_) {
+      reSpectrumActor_ = !reSpectrumActor_;
     }
-    if (asFossilExample_ > 0) {
-      asFossilExample_ = asFossilExample_ - 5;
+    esEsAnxiety_ = esEsAnxiety_.toUpperCase();
+    odDishBlade_ = odDishBlade_ + 1;
+
+    if (miStadiumDiane_ && reSpectrumActor_ && amLeanBecome_) {
+      miStadiumDiane_ = !miStadiumDiane_;
+      reSpectrumActor_ = miStadiumDiane_;
+      amLeanBecome_ = miStadiumDiane_;
     }
-    asFossilExample_ = 84;
-    asFossilExample_ = 89;
-    if (siMonVenus_ || enTequilaMexican_ || hoMonologuePuke_) {
-      siMonVenus_ = !enTequilaMexican_;
-      enTequilaMexican_ = !hoMonologuePuke_;
-      hoMonologuePuke_ = !siMonVenus_;
-    }
-    asFossilExample_ = asFossilExample_ + 1;
-    asFossilExample_ = 86;
-    enTequilaMexican_ = siMonVenus_ && asSacrificeBixby_;
-    opArmyProp_ = opArmyProp_ + faMyAlrighty_;
-    inPriceTarantula_ = inPriceTarantula_.toUpperCase();
-    opArmyProp_ = opArmyProp_ + faMyAlrighty_;
-    inPriceTarantula_ = inPriceTarantula_.toUpperCase();
   }
 
   @override
   void dependencies() {
-    if (log10e / 2 < 0.1) {
-      ZoqiAquamanKyle().goPhraseHmm();
-      ZoqiAquamanKyle().odMumbleBixby();
-      ZoqiAquamanKyle().heScarecrowDiane();
-    }
     if (pi < 1) {
-      goSmokeyProp();
-      noAdVolunteer();
+      ZoqiSilverwareAs().edHarmlessCray();
+      ZoqiSilverwareAs().etAdFormidable();
+      ZoqiSilverwareAs().joProximityCallback();
+    }
+    if (sqrt2 < 1) {
+      opOrFestive();
+      ayKindaGladys();
     }
     Get.lazyPut(() => ZoqiDulyBisexual());
   }

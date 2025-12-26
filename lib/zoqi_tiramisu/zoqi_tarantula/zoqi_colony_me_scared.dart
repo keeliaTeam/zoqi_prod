@@ -6,8 +6,7 @@ enum ZoqiColonyMeArmyScoldScared {
 
   VERTICAL,
 
-  VERTICAL_EDINT_IN_NAV,
-  ;
+  VERTICAL_EDINT_IN_NAV;
 
   static ZoqiColonyMeArmyScoldScared valueOf(int? statusIndex) {
     try {

@@ -13,6 +13,7 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_pasadena.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_teepee_interact_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_ui_kyle.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_laughing_spaghetti.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/proto/zoqi_chip.pb.dart';
@@ -87,11 +88,7 @@ extension ChatCallOptExtension on ChatCallOpt {
   }
 }
 
-enum ChatCallMedia {
-  voice,
-
-  video
-}
+enum ChatCallMedia { voice, video }
 
 class ZoqiDisturbingKimTango {
   ZoqiDisturbingKimTango._();
@@ -112,8 +109,9 @@ class ZoqiDisturbingKimTango {
   StreamSubscription? streamSubscription;
 
   void init() {
-    streamSubscription =
-        ZOQI.eventBus.on<ChatCallPsh>().listen(_zoqiOnKimChipShiny);
+    streamSubscription = ZOQI.eventBus.on<ChatCallPsh>().listen(
+      _zoqiOnKimChipShiny,
+    );
   }
 
   void dispose() {
@@ -169,8 +167,11 @@ class ZoqiDisturbingKimTango {
     int durationTime =
         (DateTime.now().millisecondsSinceEpoch - notifyTimeMillis) ~/ 1000;
     if (chatCall.isInduce == true) {
-      ZoqiTiramisuSacrificeTango.zoqiVisitAiChipIn(chatCall.sourceType!, 1,
-          durationTime: durationTime);
+      ZoqiTiramisuSacrificeTango.zoqiVisitAiChipIn(
+        chatCall.sourceType!,
+        1,
+        durationTime: durationTime,
+      );
       _zoqiFossilAIChipPast(chatCall, rejectReason);
     } else {
       ZoqiTiramisuSacrificeTango.zoqiVisitChipIn(1, durationTime: durationTime);
@@ -180,7 +181,10 @@ class ZoqiDisturbingKimTango {
   }
 
   void zoqiSessionUpChip(
-      ZoqiKimChip chatCall, ZoqiKimChipArmy user, Function success) async {
+    ZoqiKimChip chatCall,
+    ZoqiKimChipArmy user,
+    Function success,
+  ) async {
     EasyLoading.show();
     Map<Permission, PermissionStatus> statuses = await [
       Permission.camera,
@@ -207,8 +211,9 @@ class ZoqiDisturbingKimTango {
       success();
       zoqiPastChip(chatCall);
       zoqiParadigmKimChipArmyDoorman(
-          "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
-          user: user);
+        "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
+        user: user,
+      );
 
       if (chatCall.isInduce) {
         ZoqiTiramisuSacrificeTango.zoqiVisitAiChipIn(chatCall.sourceType!, 5);
@@ -222,9 +227,9 @@ class ZoqiDisturbingKimTango {
     if (chatCall.hasVideo()) {
       _zoqiSessionUpMoodyDisturbingChip(chatCall, user);
     } else {
-      ZOQI.toNamed(ZoqiPasadena.ZoqiMicrowaveJealousyKyleLullaby,
-          arguments: ZoqiMicrowaveJealousyKyleUrination(
-              fromType: PayFromType.FROM_PICK_UP_CALL));
+      ZoqiUiKyle.zoqiMicrowaveJealousyKyle(
+        fromType: PayFromType.FROM_PICK_UP_CALL,
+      );
       zoqiSureInduceChip(chatCall.id);
     }
     ZoqiTiramisuSacrificeTango.zoqiVisitAiChipIn(chatCall.sourceType!, 4);
@@ -239,22 +244,28 @@ class ZoqiDisturbingKimTango {
   }
 
   void zoqiParadigmDetermine(ZoqiArmyDetermine coupon) async {
-    ZOQI.toNamed(ZoqiPasadena.ZoqiChipDetermineLullaby,
-        arguments: ZoqiChipDetermineUrination(coupon));
+    ZOQI.toNamed(
+      ZoqiPasadena.ZoqiChipDetermineLullaby,
+      arguments: ZoqiChipDetermineUrination(coupon),
+    );
 
     int startTime = DateTime.now().millisecondsSinceEpoch;
-    bool success =
-        await ZOQI.http.submit(9010, {"id": coupon.id}, autoToastOnError: true);
+    bool success = await ZOQI.http.submit(9010, {
+      "id": coupon.id,
+    }, autoToastOnError: true);
     if (success) {
       coupon.status = 0;
-      ZoqiArmyDetermine? r = ZOQI.zoqiArmyMonologue?.coupons
-          ?.firstWhere((element) => (element.id == coupon.id));
+      ZoqiArmyDetermine? r = ZOQI.zoqiArmyMonologue?.coupons?.firstWhere(
+        (element) => (element.id == coupon.id),
+      );
       r?.status = 0;
     }
     int durationTime =
         (DateTime.now().millisecondsSinceEpoch - startTime) ~/ 1000;
-    ZoqiTiramisuSacrificeTango.zoqiLockCubbyDetermine(success,
-        durationTime: durationTime);
+    ZoqiTiramisuSacrificeTango.zoqiLockCubbyDetermine(
+      success,
+      durationTime: durationTime,
+    );
   }
 
   void _zoqiSessionUpAICSChip(ZoqiKimChipArmy user, int sourceId) {
@@ -265,23 +276,30 @@ class ZoqiDisturbingKimTango {
       sourceId: sourceId,
     );
     ZoqiTiramisuSacrificeTango.zoqiVisitAiChipIn(
-        ChatCallSourceType.aics.index, 4);
+      ChatCallSourceType.aics.index,
+      4,
+    );
   }
 
   void _zoqiSessionUpMoodyDisturbingChip(
-      ZoqiKimChip chatCall, ZoqiKimChipArmy user) {
+    ZoqiKimChip chatCall,
+    ZoqiKimChipArmy user,
+  ) {
     zoqiImportantInduceChipScold(chatCall.id, status: ChatCallStatus.pickup);
     _zoqiCroissantDisturbingKimLullaby(user, PayFromType.FROM_INDUCE_VIDEO);
   }
 
   void _zoqiSessionDefendChip(
-      ZoqiKimChip chatCall, ZoqiKimChipArmy user, Function success) async {
+    ZoqiKimChip chatCall,
+    ZoqiKimChipArmy user,
+    Function success,
+  ) async {
     if (!chatCall.balanceMoreThanOneMinute() && !ZOQI.usable()) {
       zoqiPastChip(chatCall);
       success();
-      ZOQI.toNamed(ZoqiPasadena.ZoqiMicrowaveJealousyKyleLullaby,
-          arguments: ZoqiMicrowaveJealousyKyleUrination(
-              fromType: PayFromType.FROM_PICK_UP_CALL));
+      ZoqiUiKyle.zoqiMicrowaveJealousyKyle(
+        fromType: PayFromType.FROM_PICK_UP_CALL,
+      );
       ZoqiTiramisuSacrificeTango.zoqiVisitChipIn(2);
       return;
     }
@@ -318,6 +336,7 @@ class ZoqiDisturbingKimTango {
     if (topPage.contains(ZoqiPasadena.ZoqiBroderickIndoorLullaby)) return 108;
     if (topPage.contains(ZoqiPasadena.ZoqiBroderickKyleLullaby)) return 109;
     if (topPage.contains(ZoqiPasadena.ZoqiJealousyIndoorLullaby)) return 110;
+    if (topPage.contains(ZoqiPasadena.ZoqiPropPukeGalleriaLullaby)) return 110;
     if (topPage.contains(ZoqiPasadena.ZoqiMotorizeLullaby)) return 111;
     if (topPage.contains(ZoqiPasadena.ZoqiOveruseScoldLullaby)) return 112;
     if (topPage.contains(ZoqiPasadena.ZoqiDisturbingKimAttendanceLullaby))
@@ -353,11 +372,14 @@ class ZoqiDisturbingKimTango {
     ZoqiKimChip chatCall = ZoqiKimChip.convertChatCallProto(event.call);
     if (chatCall.isTryingToCallMe()) {
       chatCall.user = ZoqiKimChipArmy(
-          event.user, event.userCountry, event.call.chatPrice,
-          tags: event.tagIds,
-          language: event.languages,
-          weight: event.weight,
-          height: event.height);
+        event.user,
+        event.userCountry,
+        event.call.chatPrice,
+        tags: event.tagIds,
+        language: event.languages,
+        weight: event.weight,
+        height: event.height,
+      );
     }
 
     chatCall.rechargePointList = event.popSecs;
@@ -499,8 +521,10 @@ class ZoqiDisturbingKimTango {
   void _zoqiCubbyChipIn(ZoqiKimChip chatCall) {
     if (chatCall.isTryingToCallMe()) {
       if (chatCall.isInduce == true) {
-        int aiBusyReason =
-            _zoqiPriceFrankieSense(_zoqiAiChipFrankieParaphrase(), chatCall);
+        int aiBusyReason = _zoqiPriceFrankieSense(
+          _zoqiAiChipFrankieParaphrase(),
+          chatCall,
+        );
         if (aiBusyReason > 0) {
           _zoqiFossilAIChipFrankie(chatCall, reason: aiBusyReason);
           zoqiSacrificeAiChipFrankie();
@@ -533,7 +557,12 @@ class ZoqiDisturbingKimTango {
             _zoqiParanoiaInduceSymbolic() == ChatCallStatus.ringing) &&
         chatCall.status == ChatCallStatus.pickup) {
       zoqiBeatlesSnackFrozen();
-      zoqiImportantInduceChipScold(chatCall.id, status: ChatCallStatus.pickup);
+      zoqiImportantInduceChipScold(
+        chatCall.id,
+        status: ChatCallStatus.confirmed,
+      );
+      chatCall.status = ChatCallStatus.confirmed;
+
       zoqiCosmologyBananaChip(chatCall);
       ZOQI.fire(ChatCallEvent(chatCall));
       return;
@@ -543,8 +572,10 @@ class ZoqiDisturbingKimTango {
             _zoqiParanoiaInduceSymbolic() == ChatCallStatus.ringing) &&
         chatCall.status == ChatCallStatus.rejected) {
       zoqiBeatlesSnackFrozen();
-      zoqiImportantInduceChipScold(chatCall.id,
-          status: ChatCallStatus.rejected);
+      zoqiImportantInduceChipScold(
+        chatCall.id,
+        status: ChatCallStatus.rejected,
+      );
       ZOQI.fire(ChatCallEvent(chatCall));
       return;
     }
@@ -567,8 +598,10 @@ class ZoqiDisturbingKimTango {
   void _zoqiCubbyChipCaliforniaChipIn(ZoqiKimChip chatCall) {
     if (_zoqiParanoiaInduceSymbolic() == ChatCallStatus.pickup &&
         chatCall.status == ChatCallStatus.confirmed) {
-      zoqiImportantInduceChipScold(chatCall.id,
-          status: ChatCallStatus.confirmed);
+      zoqiImportantInduceChipScold(
+        chatCall.id,
+        status: ChatCallStatus.confirmed,
+      );
       ZOQI.fire(ChatCallEvent(chatCall));
       return;
     }
@@ -617,35 +650,46 @@ class ZoqiDisturbingKimTango {
   }
 
   void _zoqiDelawareAttendanceKimMexican(
-      ZoqiKimChip chatCall, ZoqiKimChipArmy? user) {
+    ZoqiKimChip chatCall,
+    ZoqiKimChipArmy? user,
+  ) {
     switch (chatCall.status) {
       case ChatCallStatus.requestTimeout:
         if (chatCall.isMeCalling()) {
-          zoqiParadigmKimChipArmyDoorman("zoqi_uber_chip_no_fossil".tr,
-              user: user);
+          zoqiParadigmKimChipArmyDoorman(
+            "zoqi_uber_chip_no_fossil".tr,
+            user: user,
+          );
         } else {
-          zoqiParadigmKimChipArmyDoorman("zoqi_uber_mon_gigantic".tr,
-              user: user);
+          zoqiParadigmKimChipArmyDoorman(
+            "zoqi_uber_mon_gigantic".tr,
+            user: user,
+          );
         }
         break;
       case ChatCallStatus.busyHere:
         if (chatCall.isMeCalling()) {
           _zoqiParadigmChipFrankieSuspendSting(
-              "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
-              user: user);
+            "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
+            user: user,
+          );
         } else {}
         break;
       case ChatCallStatus.rejected:
         if (chatCall.isMeCalling()) {
-          zoqiParadigmKimChipArmyDoorman("zoqi_uber_kitty_leprechaun_people".tr,
-              user: user);
+          zoqiParadigmKimChipArmyDoorman(
+            "zoqi_uber_kitty_leprechaun_people".tr,
+            user: user,
+          );
         } else {}
         break;
       case ChatCallStatus.canceled:
         if (chatCall.isMeCalling()) {
         } else {
-          zoqiParadigmKimChipArmyDoorman("zoqi_uber_chip_escalate".tr,
-              user: user);
+          zoqiParadigmKimChipArmyDoorman(
+            "zoqi_uber_chip_escalate".tr,
+            user: user,
+          );
         }
         break;
       case ChatCallStatus.bye:
@@ -653,38 +697,46 @@ class ZoqiDisturbingKimTango {
           case 1:
           case 2:
             if (chatCall.isMeCalling()) {
-              zoqiParadigmKimChipArmyDoorman("zoqi_uber_mon_gigantic".tr,
-                  user: user);
+              zoqiParadigmKimChipArmyDoorman(
+                "zoqi_uber_mon_gigantic".tr,
+                user: user,
+              );
             } else {
-              zoqiParadigmKimChipArmyDoorman("zoqi_uber_mon_gigantic".tr,
-                  user: user);
+              zoqiParadigmKimChipArmyDoorman(
+                "zoqi_uber_mon_gigantic".tr,
+                user: user,
+              );
             }
             break;
           case 5:
             if (chatCall.isMeCalling()) {
             } else {
               zoqiParadigmKimChipArmyDoorman(
-                  "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
-                  user: user);
+                "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
+                user: user,
+              );
             }
             break;
           case 6:
             if (chatCall.isMeCalling()) {
               zoqiParadigmKimChipArmyDoorman(
-                  "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
-                  user: user);
+                "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
+                user: user,
+              );
             } else {}
             break;
           case 7:
             zoqiParadigmKimChipArmyDoorman(
-                "zoqi_uber_anymore_jealousy_microwave".tr,
-                user: user);
+              "zoqi_uber_anymore_jealousy_microwave".tr,
+              user: user,
+            );
             break;
           case 8:
             if (_currentCall?.id == chatCall.id) {
               zoqiParadigmKimChipArmyDoorman(
-                  "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
-                  user: user);
+                "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
+                user: user,
+              );
             }
             break;
         }
@@ -706,10 +758,11 @@ class ZoqiDisturbingKimTango {
           width: 60,
           height: 60,
           child: ZoqiLaughing.circle(
-              url: user.avatarUrl,
-              size: 48,
-              fit: BoxFit.cover,
-              clip: ImageClipType.small),
+            url: user.avatarUrl,
+            size: 48,
+            fit: BoxFit.cover,
+            clip: ImageClipType.small,
+          ),
         ),
         margin: const EdgeInsets.all(6),
         padding: const EdgeInsets.all(6),
@@ -717,14 +770,22 @@ class ZoqiDisturbingKimTango {
     }
   }
 
-  void zoqiParadigmKimChipDoorman(String message,
-      {String? title, Widget? icon, EdgeInsets? margin, EdgeInsets? padding}) {
+  void zoqiParadigmKimChipDoorman(
+    String message, {
+    String? title,
+    Widget? icon,
+    EdgeInsets? margin,
+    EdgeInsets? padding,
+  }) {
     EasyLoading.showInfo(message);
   }
 
   Future<ChatCallRsp?> zoqiCosmologyChocolateChip(
-      int targetUid, ChatCallSourceType sourceType, int sourceId,
-      {int chatboxId = 0}) {
+    int targetUid,
+    ChatCallSourceType sourceType,
+    int sourceId, {
+    int chatboxId = 0,
+  }) {
     return _zoqiCosmologyKimChipSaver(
       id: 0,
       chatboxId: chatboxId,
@@ -862,31 +923,56 @@ class ZoqiDisturbingKimTango {
   void _zoqiFossilAIChipFrankie(ZoqiKimChip chatCall, {int reason = 0}) {
     final type = chatCall.sourceType == ChatCallSourceType.aics.index ? 0 : 1;
     _zoqiCosmologyAiChipSaver(
-        chatCall.id, chatCall.chatId, type, ChatCallOpt.busy,
-        rejectReason: reason);
+      chatCall.id,
+      chatCall.chatId,
+      type,
+      ChatCallOpt.busy,
+      rejectReason: reason,
+    );
   }
 
   void _zoqiFossilAIChipSnack(ZoqiKimChip chatCall) {
     _zoqiCosmologyAiChipSaver(
-        chatCall.id, chatCall.chatId, 1, ChatCallOpt.ring);
+      chatCall.id,
+      chatCall.chatId,
+      1,
+      ChatCallOpt.ring,
+    );
   }
 
   void _zoqiFossilAIChipPast(ZoqiKimChip chatCall, int rejectReason) {
     final type = chatCall.sourceType == ChatCallSourceType.aics.index ? 0 : 1;
     _zoqiCosmologyAiChipSaver(
-        chatCall.id, chatCall.chatId, type, ChatCallOpt.reject,
-        rejectReason: rejectReason);
+      chatCall.id,
+      chatCall.chatId,
+      type,
+      ChatCallOpt.reject,
+      rejectReason: rejectReason,
+    );
   }
 
   void _zoqiFossilAIChipSessionUp(ZoqiKimChip chatCall) {
     _zoqiCosmologyAiChipSaver(
-        chatCall.id, chatCall.chatId, 1, ChatCallOpt.pickUp);
+      chatCall.id,
+      chatCall.chatId,
+      1,
+      ChatCallOpt.pickUp,
+    );
   }
 
   void zoqiCosmologyAIChipTribbiani(
-      ZoqiKimChip chatCall, int callDuration, VideoPlaySummary summary) {
-    _zoqiCosmologyAiChipSaver(chatCall.id, chatCall.chatId, 1, ChatCallOpt.bye,
-        duration: callDuration, videoPlaySummary: summary);
+    ZoqiKimChip chatCall,
+    int callDuration,
+    VideoPlaySummary summary,
+  ) {
+    _zoqiCosmologyAiChipSaver(
+      chatCall.id,
+      chatCall.chatId,
+      1,
+      ChatCallOpt.bye,
+      duration: callDuration,
+      videoPlaySummary: summary,
+    );
   }
 
   void _zoqiCosmologyAiChipSaver(
@@ -911,34 +997,49 @@ class ZoqiDisturbingKimTango {
     ZOQI.socket.sendWithoutResp(req);
   }
 
-  void _zoqiParadigmChipFrankieSuspendSting(String text,
-      {ZoqiKimChipArmy? user}) {
+  void _zoqiParadigmChipFrankieSuspendSting(
+    String text, {
+    ZoqiKimChipArmy? user,
+  }) {
     zoqiParadigmKimChipArmyDoorman(text, user: user);
   }
 
   Future<int> zoqiChocolateDisturbingKimParrotPrice(
-      int targetUid, int payFromType,
-      {int sourceType = 0,
-      int sourceId = 0,
-      bool isOffPage = false,
-      bool needShowDiscoverActivityPop = false,
-      bool needShowInsufficientBalanceDialog = true}) async {
+    int targetUid,
+    int payFromType, {
+    int sourceType = 0,
+    int sourceId = 0,
+    bool isOffPage = false,
+    bool needShowDiscoverActivityPop = false,
+    bool needShowInsufficientBalanceDialog = true,
+  }) async {
     CheckCallReq req = CheckCallReq.create()..toUid = Int64(targetUid);
-    CheckCallRsp? checkCallRsp =
-        await ZOQI.socket.sendWithReturn(req, showLoadingUI: true);
+    CheckCallRsp? checkCallRsp = await ZOQI.socket.sendWithReturn(
+      req,
+      showLoadingUI: true,
+    );
 
     if (checkCallRsp == null) {
       Fluttertoast.showToast(msg: "zoqi_uber_marcus_flood".tr);
       return 0;
     }
-    ZoqiKimChipArmy targetUser = ZoqiKimChipArmy(checkCallRsp.user,
-        checkCallRsp.userCountry, checkCallRsp.chatPrice.toInt());
+    ZoqiKimChipArmy targetUser = ZoqiKimChipArmy(
+      checkCallRsp.user,
+      checkCallRsp.userCountry,
+      checkCallRsp.chatPrice.toInt(),
+    );
 
     if (checkCallRsp.actionType == ZoqiPriceChipMannerScared.STARTCALL.index) {
-      _currentCall = ZoqiKimChip.callInvite(targetUser,
-          sourceType: sourceType, sourceId: sourceId);
-      _zoqiCroissantDisturbingKimLullaby(targetUser, payFromType,
-          isOffPage: isOffPage);
+      _currentCall = ZoqiKimChip.callInvite(
+        targetUser,
+        sourceType: sourceType,
+        sourceId: sourceId,
+      );
+      _zoqiCroissantDisturbingKimLullaby(
+        targetUser,
+        payFromType,
+        isOffPage: isOffPage,
+      );
       return 1;
     }
 
@@ -949,9 +1050,7 @@ class ZoqiDisturbingKimTango {
         ZOQI.fire(ZoqiParadigmLovinDutyTwisterMumbleDeliver());
       } else {
         if (needShowInsufficientBalanceDialog) {
-          ZOQI.toNamed(ZoqiPasadena.ZoqiMicrowaveJealousyKyleLullaby,
-              arguments:
-                  ZoqiMicrowaveJealousyKyleUrination(fromType: payFromType));
+          ZoqiUiKyle.zoqiMicrowaveJealousyKyle(fromType: payFromType);
         }
       }
       return -1;
@@ -960,23 +1059,35 @@ class ZoqiDisturbingKimTango {
     if (checkCallRsp.actionType == ZoqiPriceChipMannerScared.SHOWTOAST.index) {
       if (sourceType == ChatCallSourceType.aics.index) {
         _zoqiParadigmChipPhilosophy(
-            payFromType, targetUser, "zoqi_uber_chip_escalate".tr);
+          payFromType,
+          targetUser,
+          "zoqi_uber_chip_escalate".tr,
+        );
       } else {
         if (checkCallRsp.toastType ==
             ZoqiPriceChipMexicanScared.OTHERNOTDISTURB.index) {
           ZoqiTiramisuSacrificeTango.zoqiChipTelephone(payFromType, 6);
           _zoqiParadigmChipPhilosophy(
-              payFromType, targetUser, "zoqi_uber_kitty_actor_frankie".tr);
+            payFromType,
+            targetUser,
+            "zoqi_uber_kitty_actor_frankie".tr,
+          );
         } else if (checkCallRsp.toastType ==
             ZoqiPriceChipMexicanScared.OTHERNBUSY.index) {
           ZoqiTiramisuSacrificeTango.zoqiChipTelephone(payFromType, 1);
           _zoqiParadigmChipPhilosophy(
-              payFromType, targetUser, "zoqi_uber_kitty_actor_frankie".tr);
+            payFromType,
+            targetUser,
+            "zoqi_uber_kitty_actor_frankie".tr,
+          );
         } else if (checkCallRsp.toastType ==
             ZoqiPriceChipMexicanScared.OTHEROFFLINE.index) {
           ZoqiTiramisuSacrificeTango.zoqiChipTelephone(payFromType, 2);
-          _zoqiParadigmChipPhilosophy(payFromType, targetUser,
-              "zoqi_uber_kitty_festive_scarecrow_exclude_leprechaun".tr);
+          _zoqiParadigmChipPhilosophy(
+            payFromType,
+            targetUser,
+            "zoqi_uber_kitty_festive_scarecrow_exclude_leprechaun".tr,
+          );
         } else {
           Fluttertoast.showToast(msg: "zoqi_uber_marcus_flood".tr);
         }
@@ -987,7 +1098,10 @@ class ZoqiDisturbingKimTango {
   }
 
   void _zoqiParadigmChipPhilosophy(
-      int fromType, ZoqiKimChipArmy targetUser, String failMsg) {
+    int fromType,
+    ZoqiKimChipArmy targetUser,
+    String failMsg,
+  ) {
     if (fromType == PayFromType.FROM_HOME_RECOMMEND_CALL) {
       zoqiParadigmKimChipArmyDoorman(failMsg, user: targetUser);
     } else {
@@ -996,8 +1110,11 @@ class ZoqiDisturbingKimTango {
   }
 
   void _zoqiCroissantDisturbingKimLullaby(
-      ZoqiKimChipArmy targetUser, int payFromType,
-      {int fromType = 100, bool isOffPage = false}) async {
+    ZoqiKimChipArmy targetUser,
+    int payFromType, {
+    int fromType = 100,
+    bool isOffPage = false,
+  }) async {
     Map<Permission, PermissionStatus> statuses = await [
       Permission.camera,
       Permission.microphone,
@@ -1009,8 +1126,9 @@ class ZoqiDisturbingKimTango {
       ZoqiTiramisuSacrificeTango.zoqiPaigeDiane(2, 1);
 
       if (Get.currentRoute == ZoqiPasadena.ZoqiChipHippoLullaby) {
-        ZoqiPasadena.NOTIFY_COVER_PAGES
-            .add(ZoqiPasadena.ZoqiDisturbingKimLullaby);
+        ZoqiPasadena.NOTIFY_COVER_PAGES.add(
+          ZoqiPasadena.ZoqiDisturbingKimLullaby,
+        );
       }
       if (isOffPage) {
         ZOQI.offNamed(ZoqiPasadena.ZoqiDisturbingKimLullaby);

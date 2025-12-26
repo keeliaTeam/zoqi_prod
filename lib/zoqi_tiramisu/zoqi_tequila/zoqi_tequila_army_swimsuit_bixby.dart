@@ -8,8 +8,10 @@ class ZoqiTequilaArmySwimsuitBixby {
     var records = json['records'];
     if (records != null) {
       rsp.records = (records as List<dynamic>?)!
-          .map((e) =>
-              ZoqiTequilaArmyDependHitler.fromJson(e as Map<String, dynamic>))
+          .map(
+            (e) =>
+                ZoqiTequilaArmyDependHitler.fromJson(e as Map<String, dynamic>),
+          )
           .toList();
     }
     return rsp;

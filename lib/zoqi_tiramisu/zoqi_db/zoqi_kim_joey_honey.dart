@@ -25,8 +25,11 @@ class ZoqiKimJoeyHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
             ..where((e) => e.cid.equals(cid) & e.uid.equals(m.uid));
           final result = await query.get();
           if (result.isNotEmpty) {
-            final e =
-                zoqi_kim_joey_policeman(cu: result[0].cu, cid: cid, uid: m.uid);
+            final e = zoqi_kim_joey_policeman(
+              cu: result[0].cu,
+              cid: cid,
+              uid: m.uid,
+            );
             await delete(attachedDatabase.zoqiKimJoeyPoliceman).delete(e);
           }
         }
@@ -50,7 +53,10 @@ class ZoqiKimJoeyHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
         final result = await query.get();
         if (result.isEmpty) {
           final ec = ZoqiKimJoeyPolicemanHappen(
-              cu: const Value.absent(), cid: Value(cid), uid: Value(m.uid));
+            cu: const Value.absent(),
+            cid: Value(cid),
+            uid: Value(m.uid),
+          );
           await into(zoqiKimJoeyPoliceman).insert(ec);
         }
       }

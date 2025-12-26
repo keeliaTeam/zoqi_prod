@@ -18,14 +18,11 @@ class ZoqiTequilaDefileSuffocate {
       json['data'] == null
           ? null
           : ZoqiDefileMolecularGentleman.fromJson(
-              json['data'] as Map<String, dynamic>),
+              json['data'] as Map<String, dynamic>,
+            ),
     );
   }
   Map<String, dynamic> toJson() {
-    return <String, dynamic>{
-      "code": code,
-      "msg": msg,
-      'data': data?.toJson(),
-    };
+    return <String, dynamic>{"code": code, "msg": msg, 'data': data?.toJson()};
   }
 }

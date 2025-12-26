@@ -10,10 +10,7 @@ class ZoqiKimMackBettySting extends StatelessWidget {
       color: ZoqiNewPheebs.transparent,
       alignment: Alignment.center,
       padding: const EdgeInsets.only(top: 10.0),
-      child: Text(
-        item.showText,
-        style: ZoqiUnleashDiscourage.timeTextStyle,
-      ),
+      child: Text(item.showText, style: ZoqiUnleashDiscourage.timeTextStyle),
     );
   }
 

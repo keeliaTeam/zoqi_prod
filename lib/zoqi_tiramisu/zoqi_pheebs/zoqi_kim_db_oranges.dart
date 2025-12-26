@@ -10,7 +10,8 @@ class ZoqiLaughingEbola extends TypeConverter<ZoqiTequilaLaughing, String> {
   @override
   ZoqiTequilaLaughing fromSql(String fromDb) {
     return ZoqiTequilaLaughing.fromJson(
-        json.decode(fromDb) as Map<String, dynamic>);
+      json.decode(fromDb) as Map<String, dynamic>,
+    );
   }
 
   @override
@@ -42,7 +43,8 @@ class ZoqiDisturbingEbola extends TypeConverter<ZoqiTequilaDisturbing, String> {
   @override
   ZoqiTequilaDisturbing fromSql(String fromDb) {
     return ZoqiTequilaDisturbing.fromJson(
-        json.decode(fromDb) as Map<String, dynamic>);
+      json.decode(fromDb) as Map<String, dynamic>,
+    );
   }
 
   @override
@@ -57,7 +59,8 @@ class ZoqiOccasionEbola extends TypeConverter<ZoqiTequilaOccasion, String> {
   @override
   ZoqiTequilaOccasion fromSql(String fromDb) {
     return ZoqiTequilaOccasion.fromJson(
-        json.decode(fromDb) as Map<String, dynamic>);
+      json.decode(fromDb) as Map<String, dynamic>,
+    );
   }
 
   @override

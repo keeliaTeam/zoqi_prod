@@ -13,6 +13,7 @@ class ZoqiPropPukeGalleriaUrination {
     this.orderId,
     this.payMode, {
     this.showNavbar = true,
+
     this.showHtmlTitle = false,
   });
 }

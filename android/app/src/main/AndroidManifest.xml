@@ -1,4 +1,5 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
     <!-- 权限声明 -->
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-feature android:name="android.hardware.camera" />
@@ -9,6 +10,8 @@
     <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+        tools:node="remove"/>
     <!-- android:label 显示在桌面的应用名称，会在new_pkg.sh中替换 -->
     <application
         android:label="Zoqi"
@@ -17,6 +20,15 @@
         android:networkSecurityConfig="@xml/network_security_config"
         android:icon="@mipmap/ic_launcher"
         android:theme="@style/LaunchTheme">
+        <!-- Support for 16KB page size devices (Android 15+) -->
+        <!-- Page size support -->
+        <property
+            android:name="android.allow16kbPageSize"
+            android:value="true" />
+
+        <property
+            android:name="android.app.PROPERTY_SUPPORTED_PAGE_SIZES"
+            android:value="4k,16k" />
         <activity
             android:name=".MainActivity"
             android:exported="true"

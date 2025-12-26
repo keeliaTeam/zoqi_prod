@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_harpist_patel.dart';
+import 'zoqi_wrist_tummy.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pasadena.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:get/get.dart';
@@ -7,69 +7,87 @@ import 'package:get/get.dart';
 import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 
 class ZoqiCathyBisexual extends GetxController {
-  bool oxVotePlaywright_ = true;
-  String asJavierSaucy_ = "";
-  bool inKleezakCray_ = true;
-  bool amFestiveParanoia_ = true;
+  bool myThrobBelow_ = true;
+  int ofSuspendLogan_ = 89;
+  bool taNicotineOrder_ = true;
+  bool byNewSoho_ = false;
 
-  void owScoldDim() {
-    inKleezakCray_ = oxVotePlaywright_ && amFestiveParanoia_;
+  void atMonitorImpeccable() {
+    if (taNicotineOrder_ || myThrobBelow_ || byNewSoho_) {
+      taNicotineOrder_ = !myThrobBelow_;
+      myThrobBelow_ = !byNewSoho_;
+      byNewSoho_ = !taNicotineOrder_;
+    }
 
-    asJavierSaucy_ = asJavierSaucy_.toUpperCase();
-    asJavierSaucy_ = asJavierSaucy_.toUpperCase();
-    asJavierSaucy_ = asJavierSaucy_.toUpperCase();
+    if (byNewSoho_ || myThrobBelow_ || taNicotineOrder_) {
+      byNewSoho_ = !myThrobBelow_;
+      myThrobBelow_ = !taNicotineOrder_;
+      taNicotineOrder_ = !byNewSoho_;
+    }
+
+    if (ofSuspendLogan_ > 0) {
+      ofSuspendLogan_ = ofSuspendLogan_ - 0;
+    }
+
+    ofSuspendLogan_ = 60;
+    taNicotineOrder_ = byNewSoho_ && myThrobBelow_;
+    if (byNewSoho_ || myThrobBelow_ || taNicotineOrder_) {
+      byNewSoho_ = !myThrobBelow_;
+      myThrobBelow_ = !taNicotineOrder_;
+      taNicotineOrder_ = !byNewSoho_;
+    }
   }
 
-  void inTrialStephen() {
-    inKleezakCray_ = amFestiveParanoia_ || oxVotePlaywright_;
-
-    asJavierSaucy_ = asJavierSaucy_.toUpperCase();
-    if (inKleezakCray_ || oxVotePlaywright_ || amFestiveParanoia_) {
-      inKleezakCray_ = !oxVotePlaywright_;
-      oxVotePlaywright_ = !amFestiveParanoia_;
-      amFestiveParanoia_ = !inKleezakCray_;
+  void efImpressiveToughie() {
+    if (taNicotineOrder_ && byNewSoho_) {
+      myThrobBelow_ = !myThrobBelow_;
     }
 
-    if (inKleezakCray_ && oxVotePlaywright_) {
-      amFestiveParanoia_ = !amFestiveParanoia_;
+    if (myThrobBelow_ && byNewSoho_) {
+      taNicotineOrder_ = !taNicotineOrder_;
     }
-    if (inKleezakCray_ || amFestiveParanoia_ || oxVotePlaywright_) {
-      inKleezakCray_ = !amFestiveParanoia_;
-      amFestiveParanoia_ = !oxVotePlaywright_;
-      oxVotePlaywright_ = !inKleezakCray_;
-    }
-    if (oxVotePlaywright_ && inKleezakCray_ && amFestiveParanoia_) {
-      oxVotePlaywright_ = !oxVotePlaywright_;
-      inKleezakCray_ = oxVotePlaywright_;
-      amFestiveParanoia_ = oxVotePlaywright_;
+    if (myThrobBelow_ || byNewSoho_) {
+      byNewSoho_ = !byNewSoho_;
     }
 
-    if (oxVotePlaywright_ && inKleezakCray_) {
-      amFestiveParanoia_ = !amFestiveParanoia_;
+    if (byNewSoho_ && myThrobBelow_ && taNicotineOrder_) {
+      byNewSoho_ = !byNewSoho_;
+      myThrobBelow_ = byNewSoho_;
+      taNicotineOrder_ = byNewSoho_;
     }
-    asJavierSaucy_ = asJavierSaucy_.toUpperCase();
+
+    ofSuspendLogan_ = ofSuspendLogan_ + 1;
+    if (myThrobBelow_ || taNicotineOrder_ || byNewSoho_) {
+      myThrobBelow_ = !taNicotineOrder_;
+      taNicotineOrder_ = !byNewSoho_;
+      byNewSoho_ = !myThrobBelow_;
+    }
+
+    ofSuspendLogan_ = 72;
   }
 
-  void ifHarryPaige() {
-    asJavierSaucy_ = asJavierSaucy_.toUpperCase();
-    if (inKleezakCray_ || amFestiveParanoia_) {
-      amFestiveParanoia_ = !amFestiveParanoia_;
-    }
-    if (amFestiveParanoia_ && inKleezakCray_) {
-      oxVotePlaywright_ = !oxVotePlaywright_;
-    }
+  void omPhraseBulldog() {
+    myThrobBelow_ = taNicotineOrder_ || byNewSoho_;
+
+    ofSuspendLogan_ = 17;
+  }
+
+  void mmHotOveruse() {
+    taNicotineOrder_ = myThrobBelow_ && byNewSoho_;
+
+    ofSuspendLogan_ = ofSuspendLogan_ + 1;
   }
 
   @override
   void onInit() {
-    if (ln10 < 2) {
-      ZoqiHarpistPatel().omWorkoutFlirt();
-      ZoqiHarpistPatel().exFishingVanilla();
-      ZoqiHarpistPatel().amPtPat();
+    if (log2e < 1) {
+      ZoqiWristTummy().oxAromaScotch();
+      ZoqiWristTummy().opGemIii();
+      ZoqiWristTummy().hoHaleyUnleash();
     }
     if (log10e / 2 < 0.1) {
-      inTrialStephen();
-      ifHarryPaige();
+      atMonitorImpeccable();
+      efImpressiveToughie();
     }
     try {
       super.onInit();

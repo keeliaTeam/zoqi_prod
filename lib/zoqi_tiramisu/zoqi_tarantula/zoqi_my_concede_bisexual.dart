@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_prop_sting.dart';
+import 'zoqi_h2_consume.dart';
 import 'dart:async';
 import 'dart:ui';
 
@@ -20,81 +20,80 @@ import 'zoqi_puke_sweaty_urination.dart';
 import 'zoqi_colony_inclined_technique_chick_scared.dart';
 
 class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
-  double ifMisplaceCosmology_ = 0.0;
-  bool adExcludeBlade_ = false;
-  bool woProsperMeringue_ = true;
-  bool adAmbiguousTelephone_ = false;
-  bool loAndreTango_ = true;
-  double bySequelSequel_ = 25;
-  String ex4Say_ = "";
+  bool goSacrificeGoggles_ = true;
+  bool opDulyUkulele_ = false;
+  bool opSemesterPiece_ = false;
+  bool soVenusBabble_ = false;
+  bool noCreatureChocolate_ = false;
+  double okSensePassport_ = 0.0;
 
-  void enJinxTummy() {
-    if (ifMisplaceCosmology_ > bySequelSequel_) {
-      ifMisplaceCosmology_ = ifMisplaceCosmology_ - bySequelSequel_;
+  void woFbDot() {
+    noCreatureChocolate_ = opSemesterPiece_ && soVenusBabble_;
+    if (okSensePassport_ > 0) {
+      okSensePassport_ = okSensePassport_ - 1;
     }
-    ifMisplaceCosmology_ = 23;
-    bySequelSequel_ = 44;
-    if (loAndreTango_ || adExcludeBlade_ || woProsperMeringue_) {
-      loAndreTango_ = !adExcludeBlade_;
-      adExcludeBlade_ = !woProsperMeringue_;
-      woProsperMeringue_ = !loAndreTango_;
+    okSensePassport_ = 46;
+    if (opDulyUkulele_ && opSemesterPiece_ && noCreatureChocolate_) {
+      opDulyUkulele_ = !opDulyUkulele_;
+      opSemesterPiece_ = opDulyUkulele_;
+      noCreatureChocolate_ = opDulyUkulele_;
     }
-    woProsperMeringue_ = loAndreTango_ && adExcludeBlade_;
-    ifMisplaceCosmology_ = 19;
-    bySequelSequel_ = 16;
-
-    woProsperMeringue_ = adExcludeBlade_ && loAndreTango_;
+    if (noCreatureChocolate_ && goSacrificeGoggles_) {
+      soVenusBabble_ = !soVenusBabble_;
+    }
   }
 
-  void amSwimsuitMeg() {
-    ifMisplaceCosmology_ = 17;
-    bySequelSequel_ = 10;
-    adAmbiguousTelephone_ = loAndreTango_ && adExcludeBlade_;
-
-    if (woProsperMeringue_ || adExcludeBlade_) {
-      adExcludeBlade_ = !adExcludeBlade_;
+  void edNewAquaman() {
+    okSensePassport_ = 17;
+    if (goSacrificeGoggles_ && opSemesterPiece_ && soVenusBabble_) {
+      goSacrificeGoggles_ = !goSacrificeGoggles_;
+      opSemesterPiece_ = goSacrificeGoggles_;
+      soVenusBabble_ = goSacrificeGoggles_;
     }
-    ex4Say_ = ex4Say_.toUpperCase();
-    ex4Say_ = ex4Say_.toUpperCase();
-    ifMisplaceCosmology_ = 85;
-    bySequelSequel_ = 97;
+    if (opSemesterPiece_ || opDulyUkulele_) {
+      opDulyUkulele_ = !opDulyUkulele_;
+    }
+    if (opDulyUkulele_ && soVenusBabble_ && noCreatureChocolate_) {
+      opDulyUkulele_ = !opDulyUkulele_;
+      soVenusBabble_ = opDulyUkulele_;
+      noCreatureChocolate_ = opDulyUkulele_;
+    }
+    if (goSacrificeGoggles_ && opDulyUkulele_) {
+      soVenusBabble_ = !soVenusBabble_;
+    }
+    okSensePassport_ = okSensePassport_ + 1;
 
-    ex4Say_ = ex4Say_.toUpperCase();
-    ex4Say_ = ex4Say_.toUpperCase();
-
-    ifMisplaceCosmology_ = 59;
-    bySequelSequel_ = 77;
-    ex4Say_ = ex4Say_.toUpperCase();
+    if (okSensePassport_ > 0) {
+      okSensePassport_ = okSensePassport_ - 1;
+    }
   }
 
-  void maPoorlyFan() {
-    woProsperMeringue_ = loAndreTango_ && adAmbiguousTelephone_;
-    woProsperMeringue_ = adExcludeBlade_ || loAndreTango_;
-    if (adAmbiguousTelephone_ && loAndreTango_) {
-      woProsperMeringue_ = !woProsperMeringue_;
-    }
-    if (ifMisplaceCosmology_ > bySequelSequel_) {
-      ifMisplaceCosmology_ = ifMisplaceCosmology_ - bySequelSequel_;
+  void isJinxSpot() {
+    if (okSensePassport_ > 0) {
+      okSensePassport_ = okSensePassport_ - 1;
     }
 
-    ifMisplaceCosmology_ = ifMisplaceCosmology_ + bySequelSequel_;
-
-    if (ifMisplaceCosmology_ > bySequelSequel_) {
-      ifMisplaceCosmology_ = ifMisplaceCosmology_ - bySequelSequel_;
+    if (okSensePassport_ > 0) {
+      okSensePassport_ = okSensePassport_ - 1;
     }
-    if (ifMisplaceCosmology_ > bySequelSequel_) {
-      ifMisplaceCosmology_ = ifMisplaceCosmology_ - bySequelSequel_;
-    }
-    ex4Say_ = ex4Say_.toUpperCase();
-    ex4Say_ = ex4Say_.toUpperCase();
-    ex4Say_ = ex4Say_.toUpperCase();
+    okSensePassport_ = okSensePassport_ + 1;
 
-    ex4Say_ = ex4Say_.toUpperCase();
-    woProsperMeringue_ = adAmbiguousTelephone_ && loAndreTango_;
-    ifMisplaceCosmology_ = ifMisplaceCosmology_ + bySequelSequel_;
-    ifMisplaceCosmology_ = 7;
-    bySequelSequel_ = 30;
-    ifMisplaceCosmology_ = ifMisplaceCosmology_ + bySequelSequel_;
+    if (okSensePassport_ > 0) {
+      okSensePassport_ = okSensePassport_ - 1;
+    }
+    if (soVenusBabble_ && goSacrificeGoggles_) {
+      opSemesterPiece_ = !opSemesterPiece_;
+    }
+
+    if (soVenusBabble_ || opDulyUkulele_ || goSacrificeGoggles_) {
+      soVenusBabble_ = !opDulyUkulele_;
+      opDulyUkulele_ = !goSacrificeGoggles_;
+      goSacrificeGoggles_ = !soVenusBabble_;
+    }
+
+    okSensePassport_ = okSensePassport_ + 1;
+
+    goSacrificeGoggles_ = opSemesterPiece_ && soVenusBabble_;
   }
 
   late ZoqiArmyMonologue userRuntime;
@@ -126,21 +125,24 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onInit() {
-    if (e < 2) {
-      ZoqiPropSting().amStungLean();
-      ZoqiPropSting().meAsleepScared();
-      ZoqiPropSting().soParanoiaGalleria();
+    if (sqrt1_2 < 0.3) {
+      ZoqiH2Consume().elSpotAlone();
+      ZoqiH2Consume().emBixbyUi();
+      ZoqiH2Consume().byOreoBell();
     }
-    if (e < 2) {
-      amSwimsuitMeg();
-      enJinxTummy();
+    if (ln10 < 2) {
+      woFbDot();
+      edNewAquaman();
     }
     super.onInit();
 
     ZoqiTequilaLullabySense pageConfig = zoqiSense();
     showAnchorItemType = ZoqiColonyInclinedTechniqueChickScared.valueOf(
-        pageConfig.intDef("show_anchor_item_type",
-            ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER.index));
+      pageConfig.intDef(
+        "show_anchor_item_type",
+        ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER.index,
+      ),
+    );
 
     userRuntime = ZOQI.zoqiArmyMonologue!;
     refreshController = EasyRefreshController(controlFinishLoad: true);
@@ -152,14 +154,15 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onReady() {
-    if (e < 2) {
-      ZoqiPropSting().meAsleepScared();
-      ZoqiPropSting().amStungLean();
-      ZoqiPropSting().elAnxietySmoker();
+    if (pi < 1) {
+      ZoqiH2Consume().emBixbyUi();
+      ZoqiH2Consume().haTrappVixen();
+      ZoqiH2Consume().beShackleBinary();
+      ZoqiH2Consume().mmPatelJealousy();
     }
-    if (log10e / 2 < 0.1) {
-      amSwimsuitMeg();
-      enJinxTummy();
+    if (e < 2) {
+      edNewAquaman();
+      isJinxSpot();
     }
     super.onReady();
 
@@ -170,15 +173,15 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onClose() {
-    if (sqrt1_2 < 0.3) {
-      ZoqiPropSting().elAnxietySmoker();
-      ZoqiPropSting().meAsleepScared();
-      ZoqiPropSting().amStungLean();
-      ZoqiPropSting().isHarryAlrighty();
+    if (sqrt2 < 1) {
+      ZoqiH2Consume().byOreoBell();
+      ZoqiH2Consume().elSpotAlone();
+      ZoqiH2Consume().adSageBeatles();
+      ZoqiH2Consume().beShackleBinary();
     }
-    if (pi < 1) {
-      amSwimsuitMeg();
-      enJinxTummy();
+    if (ln2 < 0.5) {
+      woFbDot();
+      isJinxSpot();
     }
     refreshSubscription?.cancel();
     refreshController.dispose();
@@ -186,15 +189,18 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
     super.onClose();
   }
 
-  Future<ZoqiSuffocateImpressive?> zoqiSuccessfulImpressive(bool refresh,
-      {bool showLoading = false}) async {
+  Future<ZoqiSuffocateImpressive?> zoqiSuccessfulImpressive(
+    bool refresh, {
+    bool showLoading = false,
+  }) async {
     Map<String, dynamic> params = {"page": refresh ? 1 : page.value + 1};
     ZoqiSuffocateImpressive? rsp = await ZOQI.http.rest(
-        3021,
-        params,
-        showLoadingUI: showLoading,
-        (p0) => ZoqiSuffocateImpressive.fromJson(p0),
-        autoToastOnError: true);
+      3021,
+      params,
+      showLoadingUI: showLoading,
+      (p0) => ZoqiSuffocateImpressive.fromJson(p0),
+      autoToastOnError: true,
+    );
     if (rsp != null) {
       page.value = rsp.page;
       hasMore.value = rsp.hasMore;
@@ -204,21 +210,22 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
 
   void onZoqiIndoorClearly({bool showLoading = false}) async {
     if (e < 2) {
-      ZoqiPropSting().elAnxietySmoker();
-      ZoqiPropSting().atFlirtVi();
-      ZoqiPropSting().amStungLean();
-      ZoqiPropSting().miKindaImproperly();
+      ZoqiH2Consume().elSpotAlone();
+      ZoqiH2Consume().haTrappVixen();
+      ZoqiH2Consume().beShackleBinary();
     }
-    if (sqrt2 < 1) {
-      maPoorlyFan();
-      amSwimsuitMeg();
+    if (log2e < 1) {
+      edNewAquaman();
+      isJinxSpot();
     }
     if (!isRefreshing.value) {
       isRefreshing.value = true;
     }
 
-    ZoqiSuffocateImpressive? rsp =
-        await zoqiSuccessfulImpressive(true, showLoading: showLoading);
+    ZoqiSuffocateImpressive? rsp = await zoqiSuccessfulImpressive(
+      true,
+      showLoading: showLoading,
+    );
     if (rsp != null) {
       followCountryMap.value = rsp.countryMap;
       followList.value = rsp.records;
@@ -235,15 +242,15 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiIndoorUkuleleTrapp() async {
-    if (ln2 < 0.5) {
-      ZoqiPropSting().miKindaImproperly();
-      ZoqiPropSting().soParanoiaGalleria();
-      ZoqiPropSting().isHarryAlrighty();
-      ZoqiPropSting().atFlirtVi();
+    if (log10e / 2 < 0.1) {
+      ZoqiH2Consume().elSpotAlone();
+      ZoqiH2Consume().beShackleBinary();
+      ZoqiH2Consume().mmPatelJealousy();
+      ZoqiH2Consume().emBixbyUi();
     }
-    if (pi < 1) {
-      enJinxTummy();
-      maPoorlyFan();
+    if (log2e < 1) {
+      edNewAquaman();
+      woFbDot();
     }
     if (!hasMore.value) {
       refreshController.finishLoad(IndicatorResult.noMore);
@@ -256,6 +263,7 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
 
     update([zoqi_indoor]);
     refreshController.finishLoad(
-        hasMore.value ? IndicatorResult.success : IndicatorResult.noMore);
+      hasMore.value ? IndicatorResult.success : IndicatorResult.noMore,
+    );
   }
 }

@@ -79,8 +79,8 @@ class ZoqiArmyHulkSymbolicLord {
       for (int element in uIds) {
         req.uids.add(Int64(element));
       }
-      GetUserOnlineTimeRsp? resp =
-          await ZOQI.socket.sendWithReturn<GetUserOnlineTimeRsp>(req);
+      GetUserOnlineTimeRsp? resp = await ZOQI.socket
+          .sendWithReturn<GetUserOnlineTimeRsp>(req);
       if (resp != null) {
         List<ZoqiTequilaArmyHulkSymbolic> list = resp.onlineTimes
             .map((e) => ZoqiTequilaArmyHulkSymbolic.fromProto(e))
@@ -96,12 +96,15 @@ class ZoqiArmyHulkSymbolicLord {
               status = ZoqiArmyHulkSymbolicBlown.offline;
             }
 
-            ZoqiArmyHulkSymbolic newStatus =
-                ZoqiArmyHulkSymbolic(status, element.roomId);
+            ZoqiArmyHulkSymbolic newStatus = ZoqiArmyHulkSymbolic(
+              status,
+              element.roomId,
+            );
             ZoqiArmyHulkSymbolicTango().saveStatus(element.uid!, newStatus);
 
             ZOQI.fire(
-                ZoqiArmyHulkSymbolicImportantDeliver(element.uid!, newStatus));
+              ZoqiArmyHulkSymbolicImportantDeliver(element.uid!, newStatus),
+            );
           }
         }
       }
@@ -168,12 +171,14 @@ class ZoqiArmyHulkSymbolicLord {
   void _startTimer() {
     _stopTimer();
     _workTimer = Timer.periodic(
-        Duration(
-            seconds: ZOQI.zoqiSense.configs
-                    .zoqiWheatHulkSymbolicSuccessfulDistract ??
-                5), (Timer timer) {
-      _requestOnlineStatus();
-    });
+      Duration(
+        seconds:
+            ZOQI.zoqiSense.configs.zoqiWheatHulkSymbolicSuccessfulDistract ?? 5,
+      ),
+      (Timer timer) {
+        _requestOnlineStatus();
+      },
+    );
     _requestOnlineStatus();
   }
 }

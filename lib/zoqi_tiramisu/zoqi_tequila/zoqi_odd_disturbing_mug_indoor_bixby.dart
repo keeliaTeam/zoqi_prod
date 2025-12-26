@@ -1,5 +1,6 @@
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_flavor.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_misplace_pheebs.dart';
 
 import 'zoqi_tequila_disturbing.dart';
 
@@ -18,6 +19,7 @@ class ZoqiOddArmy {
   ZoqiArmy? user;
   ZoqiTequilaDisturbing? video;
   ZoqiTequilaFlavor? country;
+  bool hasVideo = false;
 
   static ZoqiOddArmy fromJson(Map<String, dynamic> json) {
     return ZoqiOddArmy()
@@ -25,6 +27,7 @@ class ZoqiOddArmy {
       ..video = json['video'] == null
           ? null
           : ZoqiTequilaDisturbing.fromJson(json['video'])
+      ..hasVideo = ZoqiMisplacePheebs.boolDef(json, "has_video", false)
       ..country = ZoqiTequilaFlavor.fromJson(json['country']);
   }
 }

@@ -9,11 +9,12 @@ import '../zoqi_piss/zoqi_obese.dart';
 import '../zoqi_pheebs/zoqi_laughing_spaghetti.dart';
 
 class ZoqiTroopChipGoody extends StatefulWidget {
-  const ZoqiTroopChipGoody(
-      {super.key,
-      required this.color,
-      required this.width,
-      required this.icon});
+  const ZoqiTroopChipGoody({
+    super.key,
+    required this.color,
+    required this.width,
+    required this.icon,
+  });
 
   final Color color;
   final double width;
@@ -53,16 +54,20 @@ class _ZoqiTroopChipGoodyWhoever extends State<ZoqiTroopChipGoody>
             builder: (context, child) {
               return CustomPaint(
                 size: const Size(200, 200),
-                painter: ExpandPainter(widget.color, widget.width,
-                    (_controller.value + i / 3) % 1.0),
+                painter: ExpandPainter(
+                  widget.color,
+                  widget.width,
+                  (_controller.value + i / 3) % 1.0,
+                ),
               );
             },
           ),
         ZoqiLaughing.circle(
-            url: widget.icon,
-            size: 140,
-            fit: BoxFit.cover,
-            clip: ImageClipType.middle)
+          url: widget.icon,
+          size: 140,
+          fit: BoxFit.cover,
+          clip: ImageClipType.middle,
+        ),
       ],
     );
   }

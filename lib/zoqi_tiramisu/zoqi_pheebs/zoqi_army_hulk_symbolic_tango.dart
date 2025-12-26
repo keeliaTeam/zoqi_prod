@@ -33,11 +33,13 @@ class ZoqiArmyHulkSymbolicTango {
     _zoqiArmySymbolicIdea = ZOQI.listen<UserStatusPSH>((event) {
       if (event.list.isNotEmpty) {
         for (UserStatus e in event.list) {
-          ZoqiArmyHulkSymbolicBlown status =
-              ZoqiArmyHulkSymbolicBlown.valueOf(e.status);
+          ZoqiArmyHulkSymbolicBlown status = ZoqiArmyHulkSymbolicBlown.valueOf(
+            e.status,
+          );
           ZoqiArmyHulkSymbolic newStatus = save2(e.uid.toInt(), status);
           ZOQI.fire(
-              ZoqiArmyHulkSymbolicImportantDeliver(e.uid.toInt(), newStatus));
+            ZoqiArmyHulkSymbolicImportantDeliver(e.uid.toInt(), newStatus),
+          );
         }
       }
     });

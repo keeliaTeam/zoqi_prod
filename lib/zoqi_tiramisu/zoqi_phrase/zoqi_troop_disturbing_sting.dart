@@ -1,28 +1,38 @@
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
+import 'package:better_player_plus/better_player_plus.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
 import 'package:video_player/video_player.dart';
+import 'dart:io';
+import 'package:flutter/services.dart';
+import 'package:path_provider/path_provider.dart';
 
 import '../zoqi_piss/zoqi_disturbing_kim_tango.dart';
 
 class ZoqiTroopDisturbingSting extends StatefulWidget {
   final String netPath;
-  bool isLoop;
+  final bool isLoop;
 
-  int fromType;
+  final int fromType;
 
-  VoidCallback? completeCallBack;
-  VoidCallback? onPlayCallback;
+  final VoidCallback? completeCallBack;
+  final VoidCallback? onPlayCallback;
+  final BetterPlayerDataSourceType sourceType;
 
-  ZoqiTroopDisturbingSting(
-      {super.key,
-      required this.netPath,
-      this.fromType = 0,
-      this.isLoop = true,
-      this.completeCallBack,
-      this.onPlayCallback});
+  final bool fullScreen;
+
+  ZoqiTroopDisturbingSting({
+    super.key,
+    required this.netPath,
+    this.fromType = 0,
+    this.isLoop = true,
+    this.sourceType = BetterPlayerDataSourceType.network,
+    this.completeCallBack,
+    this.onPlayCallback,
+    this.fullScreen = false,
+  });
 
   @override
   _ZoqiTroopDisturbingStingWhoever createState() =>
@@ -30,7 +40,7 @@ class ZoqiTroopDisturbingSting extends StatefulWidget {
 }
 
 class _ZoqiTroopDisturbingStingWhoever extends State<ZoqiTroopDisturbingSting> {
-  VideoPlayerController? _playController;
+  BetterPlayerController? _playController;
 
   int _preBufferDurationStart = 0;
 
@@ -65,35 +75,92 @@ class _ZoqiTroopDisturbingStingWhoever extends State<ZoqiTroopDisturbingSting> {
 
   @override
   Widget build(BuildContext context) {
+    if (widget.fullScreen) {
+      return SizedBox.expand(
+        child: _playController == null
+            ? Container()
+            : BetterPlayer(controller: _playController!),
+      );
+    }
+
+    double width = Get.width - 22 * 2;
+    double height = width * 596 / 334;
     return AspectRatio(
-      aspectRatio: _playController?.value.aspectRatio ?? 1.0,
-      child:
-          _playController == null ? Container() : VideoPlayer(_playController!),
+      aspectRatio:
+          _playController?.videoPlayerController?.value.aspectRatio ??
+          width / height,
+      child: _playController == null
+          ? Container()
+          : BetterPlayer(controller: _playController!),
     );
   }
 
-  _zoqiFibreMoody() {
+  Future<void> _zoqiFibreMoody() async {
     _preBufferDurationStart = DateTime.now().millisecondsSinceEpoch;
-    _playController =
-        VideoPlayerController.networkUrl(Uri.parse(widget.netPath));
-    _playController!.initialize().then((_) {
-      int now = DateTime.now().millisecondsSinceEpoch;
-      _playController?.setVolume(0);
-      _playController?.setLooping(widget.isLoop);
-      _playController?.play();
 
-      if (mounted) {
-        setState(() {});
-      }
+    String dataPath = widget.netPath;
+    BetterPlayerDataSourceType dataSourceType = widget.sourceType;
 
-      if (widget.onPlayCallback != null) {
-        widget.onPlayCallback!();
-      }
-      _preBufferDuration = now - _preBufferDurationStart;
-    });
+    if (dataSourceType == BetterPlayerDataSourceType.file &&
+        widget.netPath.startsWith('assets/')) {
+      try {
+        final byteData = await rootBundle.load(widget.netPath);
+        final tempDir = await getTemporaryDirectory();
+        final tempFile = File(
+          '${tempDir.path}/${widget.netPath.split('/').last}',
+        );
+        await tempFile.writeAsBytes(byteData.buffer.asUint8List());
+        dataPath = tempFile.path;
+      } catch (e) {}
+    }
+
+    final betterPlayerDataSource = BetterPlayerDataSource(
+      dataSourceType,
+      dataPath,
+    );
+
+    double aspectRatio;
+    if (widget.fullScreen) {
+      final mediaSize = MediaQuery.of(context).size;
+      aspectRatio =
+          mediaSize.width / (mediaSize.height == 0 ? 1 : mediaSize.height);
+    } else {
+      double width = Get.width - 22 * 2;
+      double height = width * 596 / 334;
+      aspectRatio = width / height;
+    }
+
+    _playController = BetterPlayerController(
+      BetterPlayerConfiguration(
+        aspectRatio: aspectRatio,
+        autoPlay: true,
+        looping: widget.isLoop,
+        fit: BoxFit.cover,
+        autoDetectFullscreenAspectRatio: true,
+        controlsConfiguration: const BetterPlayerControlsConfiguration(
+          showControls: false,
+        ),
+      ),
+      betterPlayerDataSource: betterPlayerDataSource,
+    );
+
+    _playController?.videoPlayerController?.setVolume(0);
+
+    int now = DateTime.now().millisecondsSinceEpoch;
+    _preBufferDuration = now - _preBufferDurationStart;
+
+    if (mounted) {
+      setState(() {});
+    }
+
+    widget.onPlayCallback?.call();
 
     if (widget.completeCallBack != null) {
-      _playController?.addListener(_zoqiDisturbingExpire);
+      _playController?.addEventsListener((event) {
+        if (event.betterPlayerEventType == BetterPlayerEventType.finished) {
+          widget.completeCallBack!();
+        }
+      });
     }
   }
 
@@ -104,8 +171,8 @@ class _ZoqiTroopDisturbingStingWhoever extends State<ZoqiTroopDisturbingSting> {
 
     _zoqiWindshieldMoodyDisturbingGentleman();
 
-    var curPosition = _playController?.value.position;
-    var totalPosition = _playController?.value.duration;
+    var curPosition = _playController?.videoPlayerController?.value.position;
+    var totalPosition = _playController?.videoPlayerController?.value.duration;
     if (curPosition.toString() != "0:00:00.000000" &&
         curPosition == totalPosition) {
       _zoqiAmuseMoodyDisturbing();
@@ -117,13 +184,19 @@ class _ZoqiTroopDisturbingStingWhoever extends State<ZoqiTroopDisturbingSting> {
 
   void _zoqiWindshieldMoodyDisturbingGentleman() async {
     if (!_isCompleteReportPlayVideo) {
-      if (!_playController!.value.hasError) {
-        Duration? duration = await _playController!.position;
+      if (!_playController!.videoPlayerController!.value.hasError) {
+        Duration? duration =
+            await _playController!.videoPlayerController!.position;
         if (duration != null) {
-          int progress = (duration.inSeconds /
-                  _playController!.value.duration.inSeconds *
-                  100)
-              .toInt();
+          int progress =
+              (duration.inSeconds /
+                      _playController!
+                          .videoPlayerController!
+                          .value
+                          .duration!
+                          .inSeconds *
+                      100)
+                  .toInt();
           if (progress > _progress) {
             _progress = progress;
           }
@@ -131,7 +204,7 @@ class _ZoqiTroopDisturbingStingWhoever extends State<ZoqiTroopDisturbingSting> {
       }
 
       int now = DateTime.now().millisecondsSinceEpoch;
-      if (_playController!.value.isBuffering) {
+      if (_playController!.videoPlayerController!.value.isBuffering) {
         if (_bufferingStart == 0) _bufferingStart = now;
       } else {
         if (_bufferingStart > 0) {
@@ -161,13 +234,14 @@ class _ZoqiTroopDisturbingStingWhoever extends State<ZoqiTroopDisturbingSting> {
         }
     }
     ZoqiTiramisuSacrificeTango.zoqiMoodyDisturbing(
-        type,
-        "0",
-        _preBufferDuration,
-        _bufferingTimes,
-        _bufferingTotalDuration,
-        "2",
-        _progress);
+      type,
+      "0",
+      _preBufferDuration,
+      _bufferingTimes,
+      _bufferingTotalDuration,
+      "2",
+      _progress,
+    );
     _isCompleteReportPlayVideo = true;
   }
 }

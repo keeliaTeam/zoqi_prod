@@ -10,11 +10,7 @@ import '../zoqi_piss/zoqi_obese.dart';
 import '../zoqi_pheebs/zoqi_kim_premise_molecular_babysit_pheebs.dart';
 import 'zoqi_kim_premise_molecular_babysit.dart';
 
-enum ChatSnapSendStatus {
-  success,
-  failed,
-  sending,
-}
+enum ChatSnapSendStatus { success, failed, sending }
 
 class ZoqiPremise {
   int? id;
@@ -45,6 +41,8 @@ class ZoqiPremise {
 
   List<ZoqiTequilaLaughing>? images;
 
+  int? toUid;
+
   @override
   int get hashCode => '$id$localId'.hashCode;
 
@@ -55,8 +53,9 @@ class ZoqiPremise {
       if (snapType == Snap_SnapType.WEAK_SNAP) {
         userRelated = false;
       } else if (snapType == Snap_SnapType.JSON_SNAP) {
-        userRelated =
-            ZoqiKimPremiseMolecularBabysitPheebs.isUserRelated(jsonContentObj);
+        userRelated = ZoqiKimPremiseMolecularBabysitPheebs.isUserRelated(
+          jsonContentObj,
+        );
       } else {}
     }
     return userRelated;

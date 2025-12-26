@@ -12,7 +12,9 @@ class ZoqiKimJanDisturbingGentlemanInnovative
     extends MediaVideoViewerDataSource {
   static showViewer(BuildContext context, ZoqiPremise snap) {
     ZoqiJanDisturbingToys.show(
-        context, ZoqiKimJanDisturbingGentlemanInnovative(snap));
+      context,
+      ZoqiKimJanDisturbingGentlemanInnovative(snap),
+    );
   }
 
   static const int ITEM_LOAD_SIZE = 20;
@@ -45,9 +47,17 @@ class ZoqiKimJanDisturbingGentlemanInnovative
     _loadingAfter = true;
     Future.wait([
       ZOQI.zoqiDb.snapDao.modelsByTypeBeforeTimeForChatBox(
-          snap.chatBoxId, snap.type!, snap.createTime, ITEM_LOAD_SIZE),
+        snap.chatBoxId,
+        snap.type!,
+        snap.createTime,
+        ITEM_LOAD_SIZE,
+      ),
       ZOQI.zoqiDb.snapDao.modelsByTypeAfterTimeForChatBox(
-          snap.chatBoxId, snap.type!, snap.createTime, ITEM_LOAD_SIZE),
+        snap.chatBoxId,
+        snap.type!,
+        snap.createTime,
+        ITEM_LOAD_SIZE,
+      ),
     ]).then((results) {
       bool changed = false;
       if (!ZoqiScaredPheebs.isEmptyList(results[0])) {
@@ -71,15 +81,18 @@ class ZoqiKimJanDisturbingGentlemanInnovative
       _loadingBefore = true;
       ZOQI.zoqiDb.snapDao
           .modelsByTypeBeforeTimeForChatBox(
-              snap.chatBoxId, snap.type!, snap.createTime)
+            snap.chatBoxId,
+            snap.type!,
+            snap.createTime,
+          )
           .then((result) {
-        if (!ZoqiScaredPheebs.isEmptyList(result)) {
-          _items.insertAll(0, result!);
-          _hasBefore = result.length >= ITEM_LOAD_SIZE;
-          _updateData();
-        }
-        _loadingBefore = false;
-      });
+            if (!ZoqiScaredPheebs.isEmptyList(result)) {
+              _items.insertAll(0, result!);
+              _hasBefore = result.length >= ITEM_LOAD_SIZE;
+              _updateData();
+            }
+            _loadingBefore = false;
+          });
     }
   }
 
@@ -88,15 +101,18 @@ class ZoqiKimJanDisturbingGentlemanInnovative
       _loadingAfter = true;
       ZOQI.zoqiDb.snapDao
           .modelsByTypeAfterTimeForChatBox(
-              snap.chatBoxId, snap.type!, snap.createTime)
+            snap.chatBoxId,
+            snap.type!,
+            snap.createTime,
+          )
           .then((result) {
-        if (!ZoqiScaredPheebs.isEmptyList(result)) {
-          _items.addAll(result!);
-          _hasAfter = result.length >= ITEM_LOAD_SIZE;
-          _updateData();
-        }
-        _loadingAfter = false;
-      });
+            if (!ZoqiScaredPheebs.isEmptyList(result)) {
+              _items.addAll(result!);
+              _hasAfter = result.length >= ITEM_LOAD_SIZE;
+              _updateData();
+            }
+            _loadingAfter = false;
+          });
     }
   }
 

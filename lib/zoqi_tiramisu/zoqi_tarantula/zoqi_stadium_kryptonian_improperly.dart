@@ -1,83 +1,129 @@
 import 'dart:math';
-import 'zoqi_nosy_explosive.dart';
+import 'zoqi_hi_en.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_stadium_kryptonian_bisexual.dart';
 
 class ZoqiStadiumKryptonianImproperly extends Bindings {
-  bool odWashingtonHarry_ = false;
-  int asSalvageHank_ = 0;
-  bool asStubbornEquity_ = false;
-  bool ohCognitiveIra_ = true;
-  double joConsumeAstrology_ = 0.0;
+  double myVoyage1_ = 0.0;
+  bool siDishGotten_ = true;
+  bool omPatDot_ = true;
+  bool anMeringueGoody_ = false;
+  double rePremiseArrest_ = 80;
+  int asSandwichHum_ = 53;
+  double etPatelSpaghetti_ = 15;
+  bool osLordShirt_ = false;
+  bool inAsleepJungle_ = true;
+  String inC2Whirl_ = "";
 
-  void ifLadderDivert() {
-    asStubbornEquity_ = ohCognitiveIra_ || odWashingtonHarry_;
-    asStubbornEquity_ = odWashingtonHarry_ || ohCognitiveIra_;
-    joConsumeAstrology_ = 65;
-
-    joConsumeAstrology_ = 2;
-
-    ohCognitiveIra_ = odWashingtonHarry_ || asStubbornEquity_;
-    joConsumeAstrology_ = 46;
-    if (joConsumeAstrology_ > 0) {
-      joConsumeAstrology_ = joConsumeAstrology_ - 1;
+  void joStagFranklin() {
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    asSandwichHum_ = 80;
+    asSandwichHum_ = 55;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    asSandwichHum_ = asSandwichHum_ + 1;
+    if (myVoyage1_ > etPatelSpaghetti_) {
+      rePremiseArrest_ = etPatelSpaghetti_ - myVoyage1_;
+    } else {
+      rePremiseArrest_ = myVoyage1_ - etPatelSpaghetti_;
     }
-    joConsumeAstrology_ = 96;
-
-    asSalvageHank_ = 41;
+    if (asSandwichHum_ > 0) {
+      asSandwichHum_ = asSandwichHum_ - 9;
+    }
+    asSandwichHum_ = 70;
+    for (int i = 0; i < rePremiseArrest_; i++) {
+      myVoyage1_ += 1;
+      etPatelSpaghetti_ += myVoyage1_;
+    }
+    asSandwichHum_ = asSandwichHum_ + 1;
+    etPatelSpaghetti_ = myVoyage1_ + rePremiseArrest_;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    for (int i = 0; i < myVoyage1_; i++) {
+      rePremiseArrest_ += 1;
+      etPatelSpaghetti_ += rePremiseArrest_;
+    }
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
   }
 
-  void exPoliteJudgy() {
-    asSalvageHank_ = asSalvageHank_ + 1;
-    asSalvageHank_ = asSalvageHank_ + 1;
-    if (ohCognitiveIra_) {
-      odWashingtonHarry_ = !asStubbornEquity_;
+  void inPrimitiveUn() {
+    if (anMeringueGoody_ && omPatDot_ && inAsleepJungle_) {
+      anMeringueGoody_ = !anMeringueGoody_;
+      omPatDot_ = anMeringueGoody_;
+      inAsleepJungle_ = anMeringueGoody_;
     }
-    ohCognitiveIra_ = odWashingtonHarry_ && asStubbornEquity_;
-    if (odWashingtonHarry_ || ohCognitiveIra_) {
-      ohCognitiveIra_ = !ohCognitiveIra_;
+    asSandwichHum_ = 50;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    if (anMeringueGoody_ || inAsleepJungle_ || omPatDot_) {
+      anMeringueGoody_ = !inAsleepJungle_;
+      inAsleepJungle_ = !omPatDot_;
+      omPatDot_ = !anMeringueGoody_;
     }
-    joConsumeAstrology_ = joConsumeAstrology_ + 1;
-    joConsumeAstrology_ = 56;
-    if (joConsumeAstrology_ > 0) {
-      joConsumeAstrology_ = joConsumeAstrology_ - 1;
+    asSandwichHum_ = asSandwichHum_ + 1;
+    if (myVoyage1_ > 0) {
+      etPatelSpaghetti_ = rePremiseArrest_ / myVoyage1_;
     }
-    if (ohCognitiveIra_ && asStubbornEquity_ && odWashingtonHarry_) {
-      ohCognitiveIra_ = !ohCognitiveIra_;
-      asStubbornEquity_ = ohCognitiveIra_;
-      odWashingtonHarry_ = ohCognitiveIra_;
+    if (inAsleepJungle_ && osLordShirt_ && anMeringueGoody_) {
+      inAsleepJungle_ = !inAsleepJungle_;
+      osLordShirt_ = inAsleepJungle_;
+      anMeringueGoody_ = inAsleepJungle_;
     }
-    if (asStubbornEquity_ || ohCognitiveIra_ || odWashingtonHarry_) {
-      asStubbornEquity_ = !ohCognitiveIra_;
-      ohCognitiveIra_ = !odWashingtonHarry_;
-      odWashingtonHarry_ = !asStubbornEquity_;
+    etPatelSpaghetti_ = myVoyage1_ - rePremiseArrest_;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    siDishGotten_ = inAsleepJungle_ && osLordShirt_;
+    omPatDot_ = anMeringueGoody_ && osLordShirt_;
+    rePremiseArrest_ = 309;
+    etPatelSpaghetti_ = 335;
+    myVoyage1_ = rePremiseArrest_ + etPatelSpaghetti_;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    if (asSandwichHum_ > 0) {
+      asSandwichHum_ = asSandwichHum_ - 8;
     }
-    asSalvageHank_ = 40;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    if (rePremiseArrest_ > myVoyage1_) {
+      etPatelSpaghetti_ = myVoyage1_ - rePremiseArrest_;
+    } else {
+      etPatelSpaghetti_ = rePremiseArrest_ - myVoyage1_;
+    }
+    for (int i = 0; i < etPatelSpaghetti_; i++) {
+      myVoyage1_ += 1;
+      rePremiseArrest_ += myVoyage1_;
+    }
   }
 
-  void ohDefendWhore() {
-    asSalvageHank_ = 86;
-    asSalvageHank_ = asSalvageHank_ + 1;
-    joConsumeAstrology_ = joConsumeAstrology_ + 1;
-    joConsumeAstrology_ = 53;
-    odWashingtonHarry_ = asStubbornEquity_ || ohCognitiveIra_;
-    if (ohCognitiveIra_ && odWashingtonHarry_) {
-      asStubbornEquity_ = !asStubbornEquity_;
+  void exDwellFreshener() {
+    rePremiseArrest_ = myVoyage1_ - etPatelSpaghetti_;
+    anMeringueGoody_ = omPatDot_ && osLordShirt_;
+    if (inAsleepJungle_ && omPatDot_ && osLordShirt_) {
+      inAsleepJungle_ = !inAsleepJungle_;
+      omPatDot_ = inAsleepJungle_;
+      osLordShirt_ = inAsleepJungle_;
     }
-    joConsumeAstrology_ = 30;
-    odWashingtonHarry_ = asStubbornEquity_ && ohCognitiveIra_;
+    anMeringueGoody_ = siDishGotten_ && inAsleepJungle_;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    siDishGotten_ = omPatDot_ && inAsleepJungle_;
+    asSandwichHum_ = asSandwichHum_ + 1;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    omPatDot_ = anMeringueGoody_ || osLordShirt_;
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    inC2Whirl_ = inC2Whirl_.toUpperCase();
+    if (asSandwichHum_ > 0) {
+      asSandwichHum_ = asSandwichHum_ - 1;
+    }
+    asSandwichHum_ = asSandwichHum_ + 1;
   }
 
   @override
   void dependencies() {
-    if (ln2 < 0.5) {
-      ZoqiNosyExplosive().maDutchPlaywright();
-      ZoqiNosyExplosive().efContraryAttic();
+    if (sqrt2 < 1) {
+      ZoqiHiEn().oxEscalateTeeth();
+      ZoqiHiEn().hoKansasCray();
+      ZoqiHiEn().elHandbookBust();
+      ZoqiHiEn().enPissBurrito();
     }
     if (sqrt1_2 < 0.3) {
-      exPoliteJudgy();
-      ohDefendWhore();
+      exDwellFreshener();
+      joStagFranklin();
     }
     Get.lazyPut(() => ZoqiStadiumKryptonianBisexual());
   }

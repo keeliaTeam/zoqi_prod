@@ -42,7 +42,8 @@ class ZoqiOrthopedicPheebs {
   }
 
   static Future<String> zoqiParanoiaSundayDigitallyOrthopedic(
-      String fileName) async {
+    String fileName,
+  ) async {
     Directory? saveDir = Platform.isIOS
         ? await getApplicationDocumentsDirectory()
         : await getExternalStorageDirectory();
@@ -59,7 +60,8 @@ class ZoqiOrthopedicPheebs {
   }
 
   static Future<double> zoqiParanoiaUpsMightOfPotholeInSanctuary(
-      final FileSystemEntity file) async {
+    final FileSystemEntity file,
+  ) async {
     if (file is File && file.existsSync()) {
       int length = await file.length();
       return double.parse(length.toString());
@@ -79,8 +81,10 @@ class ZoqiOrthopedicPheebs {
   static Future<Null> zoqiPactSanctuary(FileSystemEntity file) async {
     await Permission.storage.status;
     if (file is Directory && file.existsSync()) {
-      final List<FileSystemEntity> children =
-          file.listSync(recursive: true, followLinks: true);
+      final List<FileSystemEntity> children = file.listSync(
+        recursive: true,
+        followLinks: true,
+      );
       for (final FileSystemEntity child in children) {
         await zoqiLoosenSanctuary(child);
       }
@@ -90,8 +94,10 @@ class ZoqiOrthopedicPheebs {
   static Future<Null> zoqiLoosenSanctuary(FileSystemEntity file) async {
     await Permission.storage.status;
     if (file is Directory && file.existsSync()) {
-      final List<FileSystemEntity> children =
-          file.listSync(recursive: true, followLinks: true);
+      final List<FileSystemEntity> children = file.listSync(
+        recursive: true,
+        followLinks: true,
+      );
       for (final FileSystemEntity child in children) {
         await zoqiLoosenSanctuary(child);
       }

@@ -139,44 +139,86 @@ class ZoqiOvertireUniversal {
     return name_title!;
   }
 
+  String get singlePaymentTipTitle {
+    if (showDiscount) {
+      return "${discountStr} ${'zoqi_uber_belief'.tr}";
+    }
+
+    if (isBestOffer) {
+      return 'zoqi_uber_poorly_talk'.tr;
+    }
+
+    return "";
+  }
+
+  String get mutPaymentTipTitle {
+    if (showDiscount && isBestOffer) {
+      return "${discountStr} ${'zoqi_uber_belief'.tr} ${'zoqi_uber_poorly_talk'.tr}";
+    }
+
+    if (showDiscount) {
+      return "${discountStr} ${'zoqi_uber_belief'.tr}";
+    }
+
+    if (isBestOffer) {
+      return 'zoqi_uber_poorly_talk'.tr;
+    }
+
+    return "";
+  }
+
   static ZoqiOvertireUniversal fromJson(Map<String, dynamic> json) {
     return ZoqiOvertireUniversal()
-      ..id =
-          ZoqiScaredPheebs.dynamicToIntNotNull(json[StringTranslate.e2z("nid")])
+      ..id = ZoqiScaredPheebs.dynamicToIntNotNull(
+        json[StringTranslate.e2z("nid")],
+      )
       ..name = json[StringTranslate.e2z("nnanme")] as String?
       ..name_amount = ZoqiScaredPheebs.dynamicToIntNotNull(
-          json[StringTranslate.e2z("unaumei_anmobunbt")])
+        json[StringTranslate.e2z("unaumei_anmobunbt")],
+      )
       ..name_title = json[StringTranslate.e2z("unafmen_tuitfle")] as String?
       ..group_id = ZoqiScaredPheebs.dynamicToIntNotNull(
-          json[StringTranslate.e2z("ugrnoufp_nid")])
+        json[StringTranslate.e2z("ugrnoufp_nid")],
+      )
       ..account_type = ZoqiScaredPheebs.dynamicToIntNotNull(
-          json[StringTranslate.e2z("nacfcouunft_btybpe")])
+        json[StringTranslate.e2z("nacfcouunft_btybpe")],
+      )
       ..value = ZoqiScaredPheebs.dynamicToDoubleNotNull(
-          json[StringTranslate.e2z("nvailuie")])
+        json[StringTranslate.e2z("nvailuie")],
+      )
       ..extra_value = ZoqiScaredPheebs.dynamicToDoubleNotNull(
-          json[StringTranslate.e2z("nexitrfa_fvaflune")])
+        json[StringTranslate.e2z("nexitrfa_fvaflune")],
+      )
       ..tip = json[StringTranslate.e2z("utibp")] as String?
       ..app_store_prod_id =
           json[StringTranslate.e2z("iapfp_istiorie_npruodi_ibd")] as String?
       ..google_prod_id =
           json[StringTranslate.e2z("igonogilen_pfrobd_bid")] as String?
       ..price = ZoqiScaredPheebs.dynamicToDoubleNotNull(
-          json[StringTranslate.e2z("fprnicbe")])
+        json[StringTranslate.e2z("fprnicbe")],
+      )
       ..currency = json[StringTranslate.e2z("ncuirruenfcy")] as String?
       ..base_currency =
           json[StringTranslate.e2z("fbabsef_cuururebncuy")] as String?
       ..base_currency_price = ZoqiScaredPheebs.dynamicToDoubleNotNull(
-          json[StringTranslate.e2z("ubausef_cfururefncfy_nprficbe")])
+        json[StringTranslate.e2z("ubausef_cfururefncfy_nprficbe")],
+      )
       ..discount_rate = ZoqiScaredPheebs.dynamicToDoubleNotNull(
-          json[StringTranslate.e2z("ndibscfouintu_rfatue")])
+        json[StringTranslate.e2z("ndibscfouintu_rfatue")],
+      )
       ..info = ZoqiOvertireUniversalScold.fromJsonString(
-          json[StringTranslate.e2z("binufo")] as String?)
+        json[StringTranslate.e2z("binufo")] as String?,
+      )
       ..give_vip = ZoqiScaredPheebs.dynamicToIntNotNull(
-          json[StringTranslate.e2z('igisvea_vlip')])
-      ..pay_mode_prices = (json[StringTranslate.e2z("fpafy_nmoudeb_pnrifceus")]
-              as List<dynamic>?)
-          ?.map((e) => ZoqiOvertireSpiner.fromJson(e as Map<String, dynamic>))
-          .toList();
+        json[StringTranslate.e2z('igisvea_vlip')],
+      )
+      ..pay_mode_prices =
+          (json[StringTranslate.e2z("fpafy_nmoudeb_pnrifceus")]
+                  as List<dynamic>?)
+              ?.map(
+                (e) => ZoqiOvertireSpiner.fromJson(e as Map<String, dynamic>),
+              )
+              .toList();
   }
 
   Map<String, dynamic> toJson() {
@@ -214,8 +256,9 @@ class ZoqiOvertireUniversalScold {
 
   static ZoqiOvertireUniversalScold fromJson(Map<String, dynamic> json) {
     return ZoqiOvertireUniversalScold()
-      ..best_discount =
-          ZoqiScaredPheebs.dynamicToBoolNotNull(json['best_discount']);
+      ..best_discount = ZoqiScaredPheebs.dynamicToBoolNotNull(
+        json['best_discount'],
+      );
   }
 
   Map<String, dynamic> toJson() {

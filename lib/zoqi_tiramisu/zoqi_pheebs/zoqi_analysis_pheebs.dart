@@ -38,22 +38,31 @@ import 'zoqi_scared_pheebs.dart';
 import 'zoqi_army_hulk_symbolic_tango.dart';
 
 class ZoqiAnalysisPheebs {
-  static Widget zoqiNoGentlemanPresence() {
+  static Widget zoqiNoGentlemanPresence({String? text}) {
     return Padding(
       padding: const EdgeInsets.only(top: 100),
-      child: Column(mainAxisSize: MainAxisSize.min, children: [
-        ZoqiLaughing.local(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ZoqiLaughing.local(
             fileName: "zoqi_honorable_indoor_proximity_presence",
-            width: 48,
-            height: 48),
-        Text("zoqi_uber_no_gentleman".tr,
-            style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white_40p))
-      ]),
+            width: 112,
+            height: 112,
+          ),
+          Text(
+            text ?? "zoqi_uber_no_gentleman".tr,
+            style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white_40p),
+          ),
+        ],
+      ),
     );
   }
 
-  static Widget zoqiFrodoBroderickBaptize(ZoqiArmy user, CountryVO? country,
-      ZoqiColonyInclinedTechniqueChickScared type) {
+  static Widget zoqiFrodoBroderickBaptize(
+    ZoqiArmy user,
+    CountryVO? country,
+    ZoqiColonyInclinedTechniqueChickScared type,
+  ) {
     return Stack(
       children: [
         type == ZoqiColonyInclinedTechniqueChickScared.AVATAR_HALF
@@ -66,21 +75,26 @@ class ZoqiAnalysisPheebs {
             height: 48,
             margin: const EdgeInsets.only(left: 8, right: 8, bottom: 12),
             decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(24),
-                color: const Color(0xFF0D0129),
-                border: Border.all(color: const Color(0x66110037), width: 8)),
+              borderRadius: BorderRadius.circular(24),
+              color: const Color(0xFF0D0129),
+              border: Border.all(color: const Color(0x66110037), width: 8),
+            ),
             alignment: AlignmentDirectional.center,
             child: ZoqiLaughing.local(
-                fileName: "zoqi_honorable_inclined_broderick_meemaw",
-                width: 28,
-                height: 28),
+              fileName: "zoqi_honorable_inclined_broderick_meemaw",
+              width: 28,
+              height: 28,
+            ),
           ),
         ),
       ],
     ).click(() {
-      ZOQI.toNamed(ZoqiPasadena.ZoqiBroderickKyleLullaby,
-          arguments:
-              ZoqiBroderickKyleUrination(fromType: PayFromType.FROM_REGION));
+      ZOQI.toNamed(
+        ZoqiPasadena.ZoqiBroderickKyleLullaby,
+        arguments: ZoqiBroderickKyleUrination(
+          fromType: PayFromType.FROM_REGION,
+        ),
+      );
     });
   }
 
@@ -97,8 +111,9 @@ class ZoqiAnalysisPheebs {
       width: width,
       height: height,
       decoration: const BoxDecoration(
-          borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
-          gradient: ZoqiDough.zoqiGoateeMeemawDiffer),
+        borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
+        gradient: ZoqiDough.zoqiGoateeMeemawDiffer,
+      ),
       child: Stack(
         children: [
           Positioned(
@@ -107,13 +122,14 @@ class ZoqiAnalysisPheebs {
             top: 4,
             bottom: 65,
             child: ZoqiLaughing.round(
-                url: host.avatarUrl,
-                width: width,
-                height: height,
-                fit: BoxFit.cover,
-                borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
-                clip: ImageClipType.middle,
-                ignorePlaceHolder: true),
+              url: host.avatarUrl,
+              width: width,
+              height: height,
+              fit: BoxFit.cover,
+              borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
+              clip: ImageClipType.middle,
+              ignorePlaceHolder: true,
+            ),
           ),
           Align(
             alignment: AlignmentDirectional.bottomEnd,
@@ -124,30 +140,41 @@ class ZoqiAnalysisPheebs {
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(host.nickName,
-                      style: ZoqiUnleashDiscourage.white16Bold,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis),
+                  Text(
+                    host.nickName,
+                    style: ZoqiUnleashDiscourage.white16Bold,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                  ),
                   const SizedBox(height: 6),
                   ZOQI.zoqiSense.isZoqiPryFlorida()
                       ? const SizedBox.shrink()
                       : Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            Text(host.price.toString(),
-                                style: ZoqiUnleashDiscourage.white14Bold),
+                            Text(
+                              host.price.toString(),
+                              style: ZoqiUnleashDiscourage.white14Bold,
+                            ),
                             Padding(
-                                padding:
-                                    const EdgeInsets.symmetric(horizontal: 2),
-                                child: ZoqiLaughing.local(
-                                    fileName:
-                                        'zoqi_honorable_playwright_stag_presence',
-                                    width: 18,
-                                    height: 18)),
-                            const Text("/",
-                                style: ZoqiUnleashDiscourage.white14Bold),
-                            Text("zoqi_uber_poet".tr,
-                                style: ZoqiUnleashDiscourage.white14Bold),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 2,
+                              ),
+                              child: ZoqiLaughing.local(
+                                fileName:
+                                    'zoqi_honorable_playwright_stag_presence',
+                                width: 18,
+                                height: 18,
+                              ),
+                            ),
+                            const Text(
+                              "/",
+                              style: ZoqiUnleashDiscourage.white14Bold,
+                            ),
+                            Text(
+                              "zoqi_uber_poet".tr,
+                              style: ZoqiUnleashDiscourage.white14Bold,
+                            ),
                           ],
                         ),
                 ],
@@ -158,8 +185,11 @@ class ZoqiAnalysisPheebs {
             alignment: AlignmentDirectional.topCenter,
             child: Container(
               height: 20,
-              margin:
-                  const EdgeInsetsDirectional.only(start: 8, top: 8, end: 12),
+              margin: const EdgeInsetsDirectional.only(
+                start: 8,
+                top: 8,
+                end: 12,
+              ),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
@@ -170,16 +200,20 @@ class ZoqiAnalysisPheebs {
                     showLive: true,
                   ),
                   Container(
-                      width: 16,
-                      height: 16,
-                      decoration: const BoxDecoration(
-                          shape: BoxShape.circle, color: Color(0xFFFFFFFF)),
-                      alignment: Alignment.center,
-                      child: ZoqiLaughing.circle(
-                          url: country?.flag ?? '',
-                          size: 14,
-                          clip: ImageClipType.origin,
-                          fit: BoxFit.cover))
+                    width: 16,
+                    height: 16,
+                    decoration: const BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: Color(0xFFFFFFFF),
+                    ),
+                    alignment: Alignment.center,
+                    child: ZoqiLaughing.circle(
+                      url: country?.flag ?? '',
+                      size: 14,
+                      clip: ImageClipType.origin,
+                      fit: BoxFit.cover,
+                    ),
+                  ),
                 ],
               ),
             ),
@@ -198,17 +232,19 @@ class ZoqiAnalysisPheebs {
       width: width,
       height: height,
       decoration: const BoxDecoration(
-          borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie),
+        borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
+      ),
       child: Stack(
         children: [
           ZoqiLaughing.round(
-              url: host.avatarUrl,
-              width: width,
-              height: height,
-              fit: BoxFit.cover,
-              borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
-              clip: ImageClipType.middle,
-              ignorePlaceHolder: true),
+            url: host.avatarUrl,
+            width: width,
+            height: height,
+            fit: BoxFit.cover,
+            borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
+            clip: ImageClipType.middle,
+            ignorePlaceHolder: true,
+          ),
           Align(
             alignment: AlignmentDirectional.bottomEnd,
             child: Container(
@@ -218,13 +254,18 @@ class ZoqiAnalysisPheebs {
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(host.nickName,
-                      style: ZoqiUnleashDiscourage.white16Bold,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis),
+                  Text(
+                    host.nickName,
+                    style: ZoqiUnleashDiscourage.white16Bold,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
                   const SizedBox(height: 6),
-                  Text(host.signature,
-                      style: ZoqiUnleashDiscourage.white12_60p, maxLines: 2),
+                  Text(
+                    host.signature,
+                    style: ZoqiUnleashDiscourage.white12_60p,
+                    maxLines: 2,
+                  ),
                 ],
               ),
             ),
@@ -247,17 +288,19 @@ class ZoqiAnalysisPheebs {
       width: width,
       height: height,
       decoration: const BoxDecoration(
-          borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie),
+        borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
+      ),
       child: Stack(
         children: [
           ZoqiLaughing.round(
-              url: host.avatarUrl,
-              width: width,
-              height: height,
-              fit: BoxFit.cover,
-              borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
-              clip: ImageClipType.middle,
-              ignorePlaceHolder: true),
+            url: host.avatarUrl,
+            width: width,
+            height: height,
+            fit: BoxFit.cover,
+            borderRadius: ZoqiDough.zoqiInclinedBaptizeGoodie,
+            clip: ImageClipType.middle,
+            ignorePlaceHolder: true,
+          ),
           Align(
             alignment: AlignmentDirectional.bottomEnd,
             child: Container(
@@ -267,30 +310,41 @@ class ZoqiAnalysisPheebs {
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(host.nickName,
-                      style: ZoqiUnleashDiscourage.white16Bold,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis),
+                  Text(
+                    host.nickName,
+                    style: ZoqiUnleashDiscourage.white16Bold,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                  ),
                   const SizedBox(height: 6),
                   ZOQI.zoqiSense.isZoqiPryFlorida()
                       ? const SizedBox.shrink()
                       : Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            Text(host.price.toString(),
-                                style: ZoqiUnleashDiscourage.white14Bold),
+                            Text(
+                              host.price.toString(),
+                              style: ZoqiUnleashDiscourage.white14Bold,
+                            ),
                             Padding(
-                                padding:
-                                    const EdgeInsets.symmetric(horizontal: 2),
-                                child: ZoqiLaughing.local(
-                                    fileName:
-                                        'zoqi_honorable_playwright_stag_presence',
-                                    width: 18,
-                                    height: 18)),
-                            const Text("/",
-                                style: ZoqiUnleashDiscourage.white14Bold),
-                            Text("zoqi_uber_poet".tr,
-                                style: ZoqiUnleashDiscourage.white14Bold),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 2,
+                              ),
+                              child: ZoqiLaughing.local(
+                                fileName:
+                                    'zoqi_honorable_playwright_stag_presence',
+                                width: 18,
+                                height: 18,
+                              ),
+                            ),
+                            const Text(
+                              "/",
+                              style: ZoqiUnleashDiscourage.white14Bold,
+                            ),
+                            Text(
+                              "zoqi_uber_poet".tr,
+                              style: ZoqiUnleashDiscourage.white14Bold,
+                            ),
                           ],
                         ),
                 ],
@@ -301,24 +355,31 @@ class ZoqiAnalysisPheebs {
             alignment: AlignmentDirectional.topStart,
             child: Container(
               height: 20,
-              margin:
-                  const EdgeInsetsDirectional.only(start: 8, top: 8, end: 8),
+              margin: const EdgeInsetsDirectional.only(
+                start: 8,
+                top: 8,
+                end: 8,
+              ),
               child: ZoqiTroopArmyHulkSymbolic(
                 key: Key(host.uid.toString()),
                 uid: host.uid,
                 color: const Color(0x66000000),
                 showLive: true,
                 preWidget: Container(
-                    width: 16,
-                    height: 16,
-                    decoration: const BoxDecoration(
-                        shape: BoxShape.circle, color: Color(0xFFFFFFFF)),
-                    alignment: Alignment.center,
-                    child: ZoqiLaughing.circle(
-                        url: country?.flag ?? '',
-                        size: 14,
-                        clip: ImageClipType.origin,
-                        fit: BoxFit.cover)),
+                  width: 16,
+                  height: 16,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color(0xFFFFFFFF),
+                  ),
+                  alignment: Alignment.center,
+                  child: ZoqiLaughing.circle(
+                    url: country?.flag ?? '',
+                    size: 14,
+                    clip: ImageClipType.origin,
+                    fit: BoxFit.cover,
+                  ),
+                ),
               ),
             ),
           ),
@@ -327,22 +388,25 @@ class ZoqiAnalysisPheebs {
     );
   }
 
-  static Widget zoqiFrodoDefendBaptize(ZoqiArmy user, CountryVO? country,
-      ZoqiColonyInclinedTechniqueChickScared type) {
+  static Widget zoqiFrodoDefendBaptize(
+    ZoqiArmy user,
+    CountryVO? country,
+    ZoqiColonyInclinedTechniqueChickScared type,
+  ) {
     return Stack(
       children: [
         (type == ZoqiColonyInclinedTechniqueChickScared.AVATAR_HALF
                 ? zoqiFrodoCornfieldChick(user, country)
                 : zoqiFrodoChick(user, country))
             .click(() {
-          onZoqiCeilingHockey(user);
-        }),
+              onZoqiCeilingHockey(user);
+            }),
         Align(
           alignment: AlignmentDirectional.bottomStart,
           child: InkWell(
             onTap: () {
               if (ZOQI.zoqiSense.isZoqiAiBlendFringe()) {
-                ZoqiKimLullabyStrayUp.open(uid: user.uid);
+                ZoqiKimLullabyStrayUp.openChatWithUser(user);
               } else {
                 onZoqiStrayDisturbingChip(user);
               }
@@ -353,21 +417,24 @@ class ZoqiAnalysisPheebs {
                 height: 48,
                 margin: const EdgeInsets.only(left: 8, right: 8, bottom: 12),
                 decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(24),
-                    color: type ==
-                            ZoqiColonyInclinedTechniqueChickScared.AVATAR_HALF
-                        ? null
-                        : const Color(0xFF651FFF)),
+                  borderRadius: BorderRadius.circular(24),
+                  color:
+                      type == ZoqiColonyInclinedTechniqueChickScared.AVATAR_HALF
+                      ? null
+                      : const Color(0xFF651FFF),
+                ),
                 alignment: AlignmentDirectional.center,
                 child: ZOQI.zoqiSense.isZoqiAiBlendFringe()
                     ? ZoqiLaughing.local(
                         fileName: 'zoqi_honorable_hockey_kim_meemaw',
                         width: 28,
-                        height: 28)
+                        height: 28,
+                      )
                     : const ZoqiConcernedLaughing(
                         url: ZoqiDot.zoqi_order_zoqi_honorable_chip_meemaw_seed,
                         width: 28,
-                        height: 28),
+                        height: 28,
+                      ),
               ),
             ),
           ),
@@ -381,30 +448,36 @@ class ZoqiAnalysisPheebs {
     if (_status.isOnLiveStatus()) {
       goLivePage(user.uid, _status);
     } else {
-      ZOQI.toNamed(ZoqiPasadena.ZoqiHockeyLullaby, arguments: {
-        'uid': user.uid,
-        'nickName': user.nickName,
-        'avatarUrl': user.avatarUrl
-      });
+      ZOQI.toNamed(
+        ZoqiPasadena.ZoqiHockeyLullaby,
+        arguments: {
+          'uid': user.uid,
+          'nickName': user.nickName,
+          'avatarUrl': user.avatarUrl,
+        },
+      );
     }
   }
 
   static void onZoqiStrayDisturbingChip(ZoqiArmy user) {
     ZoqiDisturbingKimTango.instance.zoqiChocolateDisturbingKimParrotPrice(
-        user.uid, PayFromType.FROM_HOME_VIDEO_CALL);
+      user.uid,
+      PayFromType.FROM_HOME_VIDEO_CALL,
+    );
   }
 
   static void goLivePage(int uid, ZoqiArmyHulkSymbolic status) {
-    ZoqiDulyTango.instance
-        .zoqiCeilingDulyJapanese(uid, status.liveId!)
-        .then((resp) {
+    ZoqiDulyTango.instance.zoqiCeilingDulyJapanese(uid, status.liveId!).then((
+      resp,
+    ) {
       if (resp == null) return;
       int ucode = ZoqiScaredPheebs.parseInt(resp.anchorInfo.ucode) ?? 0;
       int uid = resp.anchorInfo.uid.toInt();
       if (status.liveId != null && status.liveId! > 0) {
-        ZOQI.toNamed(ZoqiPasadena.ZoqiDulyLullaby,
-            arguments:
-                ZoqiDulyLullabyUrination(uid, ucode, status.liveId!, resp));
+        ZOQI.toNamed(
+          ZoqiPasadena.ZoqiDulyLullaby,
+          arguments: ZoqiDulyLullabyUrination(uid, ucode, status.liveId!, resp),
+        );
         ZoqiTiramisuSacrificeTango.clickLiveJoin(status.liveId!);
       }
     });
@@ -414,18 +487,24 @@ class ZoqiAnalysisPheebs {
     return Container(
       height: 24,
       decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(12),
-          gradient: ZoqiDough.zoqiGoateeMeemawDiffer),
+        borderRadius: BorderRadius.circular(12),
+        gradient: ZoqiDough.zoqiGoateeMeemawDiffer,
+      ),
       padding: const EdgeInsetsDirectional.symmetric(horizontal: 10),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         textDirection: TextDirection.ltr,
         children: [
           const ZoqiConcernedLaughing(
-              url: ZoqiDot.zoqi_order_zoqi_duly_seed, width: 12, height: 12),
+            url: ZoqiDot.zoqi_order_zoqi_duly_seed,
+            width: 12,
+            height: 12,
+          ),
           const SizedBox(width: 4),
-          Text("zoqi_uber_duly".tr,
-              style: ZoqiUnleashDiscourage.TextWhite_12_Semibold)
+          Text(
+            "zoqi_uber_duly".tr,
+            style: ZoqiUnleashDiscourage.TextWhite_12_Semibold,
+          ),
         ],
       ),
     );

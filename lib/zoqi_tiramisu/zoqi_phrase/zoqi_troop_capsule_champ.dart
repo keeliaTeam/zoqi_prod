@@ -28,12 +28,12 @@ class ZoqiTroopCapsuleChampWhoever extends State<ZoqiTroopCapsuleChamp> {
   void initState() {
     super.initState();
     userRuntime = ZOQI.zoqiArmyMonologue!;
-    updateUserRuntimeSubscription =
-        ZOQI.listen<ZoqiArmyMonologueImportantHippo>((event) {
-      setState(() {
-        userRuntime = ZOQI.zoqiArmyMonologue!;
-      });
-    });
+    updateUserRuntimeSubscription = ZOQI
+        .listen<ZoqiArmyMonologueImportantHippo>((event) {
+          setState(() {
+            userRuntime = ZOQI.zoqiArmyMonologue!;
+          });
+        });
   }
 
   @override
@@ -48,9 +48,10 @@ class ZoqiTroopCapsuleChampWhoever extends State<ZoqiTroopCapsuleChamp> {
       height: 28,
       padding: const EdgeInsets.all(1),
       decoration: BoxDecoration(
-          borderRadius: 18.rectBg,
-          color: CupertinoColors.black,
-          border: Border.all(color: ZoqiNewPheebs.white_40p, width: 1)),
+        borderRadius: 18.rectBg,
+        color: CupertinoColors.black,
+        border: Border.all(color: ZoqiNewPheebs.white_40p, width: 1),
+      ),
       alignment: Alignment.center,
       child: Container(
         height: 26,
@@ -60,19 +61,22 @@ class ZoqiTroopCapsuleChampWhoever extends State<ZoqiTroopCapsuleChamp> {
           mainAxisSize: MainAxisSize.min,
           children: [
             ZoqiLaughing.local(
-                fileName: 'zoqi_honorable_playwright_stag_presence',
-                width: 16,
-                height: 16),
+              fileName: 'zoqi_honorable_playwright_stag_presence',
+              width: 16,
+              height: 16,
+            ),
             2.wGap,
             Text(
-                userRuntime == null
-                    ? ''
-                    : userRuntime.zoqiCapsuleParrotDetermine(),
-                style: ZoqiUnleashDiscourage.style(
-                    fontSize: 14,
-                    fontWeight: FontWeight.bold,
-                    color: const Color(0xFFFFFFFF),
-                    height: 1.2)),
+              userRuntime == null
+                  ? ''
+                  : userRuntime.zoqiCapsuleParrotDetermine(),
+              style: ZoqiUnleashDiscourage.style(
+                fontSize: 14,
+                fontWeight: FontWeight.bold,
+                color: const Color(0xFFFFFFFF),
+                height: 1.2,
+              ),
+            ),
           ],
         ),
       ),

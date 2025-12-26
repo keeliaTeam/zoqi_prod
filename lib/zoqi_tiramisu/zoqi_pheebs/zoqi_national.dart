@@ -12,7 +12,8 @@ class ZoqiNational {
   factory ZoqiNational.create(String aesSecretKey) {
     Key key = Key.fromUtf8(md5.convert(utf8.encode(aesSecretKey)).toString());
     return ZoqiNational(
-        Encrypter(AES(key, mode: AESMode.ecb, padding: "PKCS7")));
+      Encrypter(AES(key, mode: AESMode.ecb, padding: "PKCS7")),
+    );
   }
 
   String encrypt(String content) {

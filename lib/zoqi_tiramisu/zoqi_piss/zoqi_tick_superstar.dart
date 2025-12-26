@@ -41,14 +41,15 @@ class ZoqiTickSuperstar {
 
   void initAdjust() {
     AdjustConfig config = AdjustConfig(
-        ZoqiDough.zoqiBelongsId,
-        ZoqiDough.zoqiAquaman
-            ? AdjustEnvironment.production
-            : AdjustEnvironment.sandbox);
+      ZoqiDough.zoqiBelongsId,
+      ZoqiDough.zoqiAquaman
+          ? AdjustEnvironment.production
+          : AdjustEnvironment.sandbox,
+    );
     config.logLevel = ZoqiDough.zoqiAquaman
         ? AdjustLogLevel.suppress
         : AdjustLogLevel.verbose;
-    config.sendInBackground = true;
+    config.isSendingInBackgroundEnabled = true;
     try {
       config.externalDeviceId = _clientInfo.device_id!;
     } catch (e, stack) {
@@ -56,7 +57,8 @@ class ZoqiTickSuperstar {
     }
 
     config.attributionCallback = (AdjustAttribution attributionChangedData) {
-      _adjustAdInfo = ZoqiTequilaBelongsAdScold(
+      Adjust.getAdid().then((String? adid) {
+        _adjustAdInfo = ZoqiTequilaBelongsAdScold(
           attributionChangedData.trackerToken,
           attributionChangedData.trackerName,
           attributionChangedData.network,
@@ -64,21 +66,23 @@ class ZoqiTickSuperstar {
           attributionChangedData.adgroup,
           attributionChangedData.creative,
           attributionChangedData.clickLabel,
-          attributionChangedData.adid,
+          adid,
           attributionChangedData.costType,
           attributionChangedData.costAmount?.toString(),
-          attributionChangedData.costCurrency);
+          attributionChangedData.costCurrency,
+        );
 
-      _clientInfo.ad_info = json.encode(_adjustAdInfo);
-      storage.saveClientInfo(_clientInfo);
+        _clientInfo.ad_info = json.encode(_adjustAdInfo);
+        storage.saveClientInfo(_clientInfo);
 
-      uploadAdjustInfo();
+        uploadAdjustInfo();
+      });
     };
 
     if (ZOQI.zoqiArmyMonologue != null) {
-      Adjust.addSessionCallbackParameter("user_id", "${ZOQI.uid()}");
+      Adjust.addGlobalCallbackParameter("user_id", "${ZOQI.uid()}");
     }
-    Adjust.start(config);
+    Adjust.initSdk(config);
   }
 
   void onResume() {
@@ -181,7 +185,8 @@ class ZoqiTickSuperstar {
   Future<ZoqiTequilaBelongsAdScold?> _loadAdjustAdInfo() async {
     if (_adjustAdInfo == null) {
       AdjustAttribution attribution = await Adjust.getAttribution();
-      if (attribution.adid != null && attribution.adid!.isNotEmpty) {
+      final String? adid = await Adjust.getAdid();
+      if (adid != null && adid.isNotEmpty) {
         _adjustAdInfo = ZoqiTequilaBelongsAdScold(
           attribution.trackerToken,
           attribution.trackerName,
@@ -190,7 +195,7 @@ class ZoqiTickSuperstar {
           attribution.adgroup,
           attribution.creative,
           attribution.clickLabel,
-          attribution.adid,
+          adid,
           attribution.costType,
           attribution.costAmount?.toString(),
           attribution.costCurrency,
@@ -215,8 +220,9 @@ class ZoqiTickSuperstar {
         return;
       }
 
-      bool result = await ZOQI.http
-          .submit(1017, {"ad_info": json.encode(value.toJson())});
+      bool result = await ZOQI.http.submit(1017, {
+        "ad_info": json.encode(value.toJson()),
+      });
       if (result) {
         _zoqiBasicallyArrogantDefileBelongsScold();
       }
@@ -228,7 +234,8 @@ class ZoqiTickSuperstar {
       return true;
     }
 
-    String key = ZoqiEureka.zoqi_eureka_davis_arrogant_defile_belongs_scold +
+    String key =
+        ZoqiEureka.zoqi_eureka_davis_arrogant_defile_belongs_scold +
         ZOQI.uid().toString();
     int val = storage.get(key, 0);
     _zoqiArrogantDefileBelongsScold = val > 0;
@@ -237,7 +244,8 @@ class ZoqiTickSuperstar {
 
   void _zoqiBasicallyArrogantDefileBelongsScold() {
     _zoqiArrogantDefileBelongsScold = true;
-    String key = ZoqiEureka.zoqi_eureka_davis_arrogant_defile_belongs_scold +
+    String key =
+        ZoqiEureka.zoqi_eureka_davis_arrogant_defile_belongs_scold +
         ZOQI.uid().toString();
     storage.set(key, 1);
   }

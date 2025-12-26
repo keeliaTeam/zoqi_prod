@@ -7,9 +7,7 @@ part 'zoqi_suspect.g.dart';
 
 @jsonWidget
 abstract class _ZoqiSuspectFilter extends JsonWidgetBuilder {
-  const _ZoqiSuspectFilter({
-    required super.args,
-  });
+  const _ZoqiSuspectFilter({required super.args});
 
   @override
   ZoqiSuspect buildCustom({

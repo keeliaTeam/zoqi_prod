@@ -9,13 +9,7 @@ import 'package:flutter/material.dart';
 
 import '../zoqi_phrase/zoqi_laughing.dart';
 
-enum ImageClipType {
-  custom,
-  small,
-  middle,
-  large,
-  origin,
-}
+enum ImageClipType { custom, small, middle, large, origin }
 
 class ZoqiLaughingSpaghetti {
   static ZoqiLaughingSpaghetti get instance => _instance;
@@ -78,16 +72,23 @@ class ZoqiLaughingSpaghetti {
         );
       },
       placeholder: placeholder,
-      errorWidget: errorWidget ??
+      errorWidget:
+          errorWidget ??
           (context, url, error) => placeholder != null
               ? ZoqiLaughing.defaultPlaceHolderWidget(
-                  width, height, fit, borderRadius)
+                  width,
+                  height,
+                  fit,
+                  borderRadius,
+                )
               : Container(
                   decoration: BoxDecoration(
-                      borderRadius:
-                          boxShape == BoxShape.circle ? null : borderRadius,
-                      shape: boxShape,
-                      color: const Color(0xFF999999)),
+                    borderRadius: boxShape == BoxShape.circle
+                        ? null
+                        : borderRadius,
+                    shape: boxShape,
+                    color: const Color(0xFF999999),
+                  ),
                 ),
     );
   }
@@ -96,11 +97,13 @@ class ZoqiLaughingSpaghetti {
     return AssetImage("assets/images/$fileName.png");
   }
 
-  static Image zoqiUkuleleHandbookLaughing(String fileName,
-      {BoxFit fit = BoxFit.cover,
-      double height = double.infinity,
-      double width = double.infinity,
-      Color? color}) {
+  static Image zoqiUkuleleHandbookLaughing(
+    String fileName, {
+    BoxFit fit = BoxFit.cover,
+    double height = double.infinity,
+    double width = double.infinity,
+    Color? color,
+  }) {
     return Image(
       image: zoqiUkuleleEarthquakeLaughing(fileName),
       fit: fit,
@@ -110,12 +113,18 @@ class ZoqiLaughingSpaghetti {
     );
   }
 
-  static CachedNetworkImage zoqiUkuleleNoLotusHuff(String url,
-      {BoxFit fit = BoxFit.fill,
-      double height = double.infinity,
-      double width = double.infinity}) {
+  static CachedNetworkImage zoqiUkuleleNoLotusHuff(
+    String url, {
+    BoxFit fit = BoxFit.fill,
+    double height = double.infinity,
+    double width = double.infinity,
+  }) {
     return CachedNetworkImage(
-        imageUrl: url, height: height, width: width, fit: fit);
+      imageUrl: url,
+      height: height,
+      width: width,
+      fit: fit,
+    );
   }
 
   static String zoqiLaughingURLParrotHold(String url, [int len = 0]) {

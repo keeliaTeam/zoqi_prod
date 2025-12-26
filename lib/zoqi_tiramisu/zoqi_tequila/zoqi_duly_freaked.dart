@@ -14,8 +14,9 @@ enum ZoqiDulyLoganScared {
   const ZoqiDulyLoganScared(this.value);
 
   static ZoqiDulyLoganScared? getByValue(int value) {
-    return ZoqiDulyLoganScared.values
-        .firstWhere((status) => status.value == value);
+    return ZoqiDulyLoganScared.values.firstWhere(
+      (status) => status.value == value,
+    );
   }
 }
 
@@ -32,28 +33,29 @@ class ZoqiDulyFreaked {
   final String? animationUrl;
 
   ZoqiDulyFreaked(
-      this.sender,
-      this.id,
-      this.name,
-      this.icon,
-      this.price,
-      this.value,
-      this.minDuration,
-      this.maxDuration,
-      this.animationType,
-      this.animationUrl);
+    this.sender,
+    this.id,
+    this.name,
+    this.icon,
+    this.price,
+    this.value,
+    this.minDuration,
+    this.maxDuration,
+    this.animationType,
+    this.animationUrl,
+  );
 
   ZoqiDulyFreaked.fromFeed(LiveFeed feed)
-      : sender = ZoqiDulyArmy.fromUserInfo(feed.user),
-        id = feed.gift.id.toInt(),
-        name = feed.gift.name,
-        icon = feed.gift.icon,
-        price = feed.gift.price,
-        value = feed.gift.value,
-        minDuration = feed.gift.minDuration,
-        maxDuration = feed.gift.maxDuration,
-        animationType = feed.gift.animationType,
-        animationUrl = feed.gift.animationUrl;
+    : sender = ZoqiDulyArmy.fromUserInfo(feed.user),
+      id = feed.gift.id.toInt(),
+      name = feed.gift.name,
+      icon = feed.gift.icon,
+      price = feed.gift.price,
+      value = feed.gift.value,
+      minDuration = feed.gift.minDuration,
+      maxDuration = feed.gift.maxDuration,
+      animationType = feed.gift.animationType,
+      animationUrl = feed.gift.animationUrl;
 }
 
 class ZoqiDulyArmy {
@@ -70,14 +72,20 @@ class ZoqiDulyArmy {
 
   ZoqiDulyArmy.name(this.uid, this.nickName, this.avatarUrl);
 
-  ZoqiDulyArmy(this.uid, this.nickName, this.avatarUrl, this.coin,
-      this.coinFake, this.type);
+  ZoqiDulyArmy(
+    this.uid,
+    this.nickName,
+    this.avatarUrl,
+    this.coin,
+    this.coinFake,
+    this.type,
+  );
 
   ZoqiDulyArmy.fromUserInfo(UserInfo feedUser)
-      : uid = feedUser.uid.toInt(),
-        nickName = feedUser.nickName,
-        avatarUrl = feedUser.avatarUrl,
-        coin = feedUser.coin,
-        coinFake = feedUser.coinFake,
-        type = feedUser.type;
+    : uid = feedUser.uid.toInt(),
+      nickName = feedUser.nickName,
+      avatarUrl = feedUser.avatarUrl,
+      coin = feedUser.coin,
+      coinFake = feedUser.coinFake,
+      type = feedUser.type;
 }

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_colony_exotic.dart';
+import 'zoqi_mango_temper.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula_ui/zoqi_autograph_lullaby.dart';
@@ -41,15 +41,18 @@ class ZoqiColonyAnalysisLullaby
                   children: [
                     Expanded(
                       child: GetBuilder<ZoqiColonyAnalysisBisexual>(
-                          id: ZoqiColonyAnalysisBisexual.zoqi_colony,
-                          builder: (_) {
-                            return _zoqiAnalysisColonySting();
-                          }),
+                        id: ZoqiColonyAnalysisBisexual.zoqi_colony,
+                        builder: (_) {
+                          return _zoqiAnalysisColonySting();
+                        },
+                      ),
                     ),
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 16),
-                      child: (ZoqiColonyInclinedDateIndoorScared
-                                      .DROPDOWN_NAV.index !=
+                      child:
+                          (ZoqiColonyInclinedDateIndoorScared
+                                      .DROPDOWN_NAV
+                                      .index !=
                                   logic
                                       .zoqiColonyAcoustic("Discover")
                                       ?.args
@@ -61,16 +64,19 @@ class ZoqiColonyAnalysisLullaby
                   ],
                 ),
               ),
+
               Expanded(
                 child: GetBuilder<ZoqiColonyAnalysisBisexual>(
-                    id: ZoqiColonyAnalysisBisexual.zoqi_colony_babysit,
-                    builder: (_) {
-                      return _zoqiAnalysisBabysitSting();
-                    }),
+                  id: ZoqiColonyAnalysisBisexual.zoqi_colony_babysit,
+                  builder: (_) {
+                    return _zoqiAnalysisBabysitSting();
+                  },
+                ),
               ),
             ],
           ),
         ),
+
         _zoqiInclinedLovinEucalyptusSting(context),
       ];
     } catch (e, stack) {
@@ -84,23 +90,29 @@ class ZoqiColonyAnalysisLullaby
       id: ZoqiColonyAnalysisBisexual.zoqi_paradigm_lovin_duty_twister,
       builder: (logic) {
         return Visibility(
-          visible: !ZOQI.zoqiSense.isZoqiBlendFringe() &&
+          visible:
+              !ZOQI.zoqiSense.isZoqiBlendFringe() &&
               logic.showFirstChargeActivity.value,
           child: GetBuilder<ZoqiColonyAnalysisBisexual>(
             id: ZoqiColonyAnalysisBisexual.zoqi_boat_butt_important,
             builder: (logic) {
               return Positioned(
-                bottom: MediaQuery.of(context).size.height -
+                bottom:
+                    MediaQuery.of(context).size.height -
                     logic.rtcOffset.value.dy,
                 right: logic.rtcOffset.value.dx,
                 child: GestureDetector(
                   onPanUpdate: (detail) {
-                    logic.zoqiNapBoatButt(MediaQuery.of(context).size,
-                        logic.rtcOffset.value, detail.delta);
+                    logic.zoqiNapBoatButt(
+                      MediaQuery.of(context).size,
+                      logic.rtcOffset.value,
+                      detail.delta,
+                    );
                   },
                   child: logic.firstChargeActivity != null
                       ? ZoqiTroopLovinDutyTwister(
-                          activity: logic.firstChargeActivity!)
+                          activity: logic.firstChargeActivity!,
+                        )
                       : const SizedBox(),
                 ),
               );
@@ -113,21 +125,24 @@ class ZoqiColonyAnalysisLullaby
 
   Widget _zoqiAnalysisColonySting() {
     Widget tabBar = TabBar(
-        controller: logic.tabController,
-        isScrollable: true,
-        tabs: logic.topTabList.map((e) => Tab(text: e.name.tr)).toList(),
-        labelStyle: ZoqiDough.zoqiAnalysisColonyAffordableAheadDiscourage,
-        unselectedLabelStyle:
-            ZoqiDough.zoqiAnalysisColonyAffordableUnAheadDiscourage,
-        onTap: (index) => logic.onTabPageChanged(index),
-        labelPadding: const EdgeInsets.symmetric(horizontal: 12),
-        indicator: const BoxDecoration(),
-        splashFactory: NoSplash.splashFactory,
-        overlayColor: MaterialStateProperty.all(Colors.transparent),
-        tabAlignment: TabAlignment.start);
+      controller: logic.tabController,
+      isScrollable: true,
+      tabs: logic.topTabList.map((e) => Tab(text: e.name.tr)).toList(),
+      labelStyle: ZoqiDough.zoqiAnalysisColonyAffordableAheadDiscourage,
+      unselectedLabelStyle:
+          ZoqiDough.zoqiAnalysisColonyAffordableUnAheadDiscourage,
+      onTap: (index) => logic.onTabPageChanged(index),
+      labelPadding: const EdgeInsets.symmetric(horizontal: 12),
+      indicator: const BoxDecoration(),
+      splashFactory: NoSplash.splashFactory,
+      overlayColor: MaterialStateProperty.all(Colors.transparent),
+      tabAlignment: TabAlignment.start,
+    );
 
     return Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 16), child: tabBar);
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: tabBar,
+    );
   }
 
   Widget _zoqiAnalysisBabysitSting() {
@@ -157,29 +172,35 @@ class ZoqiColonyAnalysisLullaby
       id: ZoqiColonyAnalysisBisexual.zoqi_date,
       builder: (logic) {
         return Visibility(
-          visible: !ZoqiScaredPheebs.isEmpty(logic.selectedRegion.value.code) &&
+          visible:
+              !ZoqiScaredPheebs.isEmpty(logic.selectedRegion.value.code) &&
               logic.tabOnId.value == "Discover",
           child: GestureDetector(
             onTap: _homeDiscoverKey.currentState?.zoqiParadigmDateIndoorMumble,
             child: Container(
               height: 28,
               decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(14),
-                  border: Border.all(color: ZoqiNewPheebs.white, width: 1)),
+                borderRadius: BorderRadius.circular(14),
+                border: Border.all(color: ZoqiNewPheebs.white, width: 1),
+              ),
               padding: const EdgeInsets.only(left: 6, right: 2),
               child: Row(
                 children: [
                   ZoqiLaughing.local(
-                      fileName: "zoqi_honorable_date_champ_stole_presence",
-                      width: 16,
-                      height: 16),
+                    fileName: "zoqi_honorable_date_champ_stole_presence",
+                    width: 16,
+                    height: 16,
+                  ),
                   const SizedBox(width: 4),
-                  Text(logic.selectedRegion.value.name ?? "",
-                      style: ZoqiUnleashDiscourage.white10),
+                  Text(
+                    logic.selectedRegion.value.name ?? "",
+                    style: ZoqiUnleashDiscourage.white10,
+                  ),
                   ZoqiLaughing.local(
-                      fileName: "zoqi_honorable_date_champ_facility",
-                      width: 12,
-                      height: 12)
+                    fileName: "zoqi_honorable_date_champ_facility",
+                    width: 12,
+                    height: 12,
+                  ),
                 ],
               ),
             ),

@@ -17,9 +17,11 @@ import '../zoqi_tequila/zoqi_kim_premise_molecular_babysit.dart';
 import '../zoqi_pheebs/zoqi_io_pheebs.dart';
 
 class ZoqiKimMackChipSting extends StatelessWidget {
-  const ZoqiKimMackChipSting(
-      {Key? key, required this.content, required this.chatSnap})
-      : super(key: key);
+  const ZoqiKimMackChipSting({
+    Key? key,
+    required this.content,
+    required this.chatSnap,
+  }) : super(key: key);
 
   final ZoqiPremise chatSnap;
 
@@ -28,8 +30,9 @@ class ZoqiKimMackChipSting extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     String? text;
-    Color color =
-        content.isUserIdMine ? ZoqiNewPheebs.white : ZoqiNewPheebs.white;
+    Color color = content.isUserIdMine
+        ? ZoqiNewPheebs.white
+        : ZoqiNewPheebs.white;
     var mineStyle = BoxDecoration(
       borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByEscape(),
       gradient: ZoqiKimPheebs.zoqiKimMackToughieDifferByEscape(),
@@ -72,8 +75,9 @@ class ZoqiKimMackChipSting extends StatelessWidget {
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
       onTap: () {
-        ZOQI.eventBus
-            .fire(ZoqiKimDeliver(ChatEventType.snapRecall, object: chatSnap));
+        ZOQI.eventBus.fire(
+          ZoqiKimDeliver(ChatEventType.snapRecall, object: chatSnap),
+        );
       },
       child: _zoqiChipTroop(mineStyle, otherStyle, text, color),
     );
@@ -87,17 +91,20 @@ class ZoqiKimMackChipSting extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: <Widget>[
           Transform.rotate(
-              angle: ZoqiIOPheebs.isARLanguage() ? pi : 0,
-              child: Image(
-                  image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
-                      "zoqi_honorable_kim_chip"),
-                  width: 24,
-                  height: 24,
-                  color: color)),
+            angle: ZoqiIOPheebs.isARLanguage() ? pi : 0,
+            child: Image(
+              image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
+                "zoqi_honorable_kim_chip",
+              ),
+              width: 24,
+              height: 24,
+              color: color,
+            ),
+          ),
           const SizedBox(width: 8.0),
           Flexible(
-              child:
-                  Text(text, style: ZoqiUnleashDiscourage.style(color: color))),
+            child: Text(text, style: ZoqiUnleashDiscourage.style(color: color)),
+          ),
         ],
       ),
     );

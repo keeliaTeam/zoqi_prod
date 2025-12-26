@@ -141,12 +141,13 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
     final visibilityHeight = !_isInputToolPanelShown
         ? 0.0
         : _method == ChatInputMethod.text
-            ? max(panelHeight, deviceData.viewInsets.bottom)
-            : panelHeight;
+        ? max(panelHeight, deviceData.viewInsets.bottom)
+        : panelHeight;
     return Container(
       padding: EdgeInsets.only(
-          top: 10,
-          bottom: _isInputToolPanelShown ? 0 : deviceData.viewPadding.bottom),
+        top: 10,
+        bottom: _isInputToolPanelShown ? 0 : deviceData.viewPadding.bottom,
+      ),
       child: Column(
         children: <Widget>[
           _zoqiSolsticeTraumaActor(),
@@ -176,25 +177,57 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
   Widget _zoqiSolsticeTraumaActor() {
     List<Widget> btns = [
       if (ZOQI.zoqiSense.isZoqiIOSBlendFringe())
-        _zoqiTrauma(null, _method == ChatInputMethod.voice, () {
-          _zoqiFurnitureLawsuitSpiner(ChatInputMethod.voice);
-        }, iconPath: 'zoqi_honorable_occasion_presence', width: 30, height: 30),
-      _zoqiTrauma(null, _method == ChatInputMethod.photo, () {
-        _zoqiFurnitureLawsuitSpiner(ChatInputMethod.photo);
-      }, iconPath: 'zoqi_honorable_tapioca_presence', width: 30, height: 30),
-      _zoqiTrauma(null, _method == ChatInputMethod.emoji, () {
-        _zoqiFurnitureLawsuitSpiner(ChatInputMethod.emoji);
-      }, iconPath: 'zoqi_honorable_cilantro_presence', width: 30, height: 30),
-      _zoqiTrauma(null, _method == ChatInputMethod.gift, () {
-        _zoqiFurnitureLawsuitSpiner(ChatInputMethod.gift);
-      }, iconPath: 'zoqi_honorable_freaked_presence', width: 30, height: 30),
+        _zoqiTrauma(
+          null,
+          _method == ChatInputMethod.voice,
+          () {
+            _zoqiFurnitureLawsuitSpiner(ChatInputMethod.voice);
+          },
+          iconPath: 'zoqi_honorable_occasion_presence',
+          width: 30,
+          height: 30,
+        ),
+
+      _zoqiTrauma(
+        null,
+        _method == ChatInputMethod.photo,
+        () {
+          _zoqiFurnitureLawsuitSpiner(ChatInputMethod.photo);
+        },
+        iconPath: 'zoqi_honorable_tapioca_presence',
+        width: 30,
+        height: 30,
+      ),
+
+      _zoqiTrauma(
+        null,
+        _method == ChatInputMethod.emoji,
+        () {
+          _zoqiFurnitureLawsuitSpiner(ChatInputMethod.emoji);
+        },
+        iconPath: 'zoqi_honorable_cilantro_presence',
+        width: 30,
+        height: 30,
+      ),
+
+      _zoqiTrauma(
+        null,
+        _method == ChatInputMethod.gift,
+        () {
+          _zoqiFurnitureLawsuitSpiner(ChatInputMethod.gift);
+        },
+        iconPath: 'zoqi_honorable_freaked_presence',
+        width: 30,
+        height: 30,
+      ),
     ];
 
     if (!ZOQI.zoqiSense.isZoqiAiBlendFringe() &&
         widget.chatStyleType ==
             ZoqiKimDiscourageScared.VIDEO_BUTTON_INPUTTOOL) {}
 
-    double funPanel = ZoqiScaredPheebs.isEmptyList(widget.quickGroup) ||
+    double funPanel =
+        ZoqiScaredPheebs.isEmptyList(widget.quickGroup) ||
             ZOQI.zoqiSense.isZoqiBlendFringe()
         ? 72
         : 72 + 30;
@@ -209,33 +242,49 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
             Row(
               children: [
                 16.wGap,
-                _zoqiTrauma(null, _method == ChatInputMethod.gift, () {
-                  _zoqiFurnitureLawsuitSpiner(ChatInputMethod.gift);
-                },
-                    iconPath: 'zoqi_honorable_freaked_presence',
-                    width: 24,
-                    height: 24),
+                _zoqiTrauma(
+                  null,
+                  _method == ChatInputMethod.gift,
+                  () {
+                    _zoqiFurnitureLawsuitSpiner(ChatInputMethod.gift);
+                  },
+                  iconPath: 'zoqi_honorable_freaked_presence',
+                  width: 24,
+                  height: 24,
+                ),
+
                 if (ZOQI.zoqiSense.isZoqiIOSBlendFringe())
                   Padding(
-                      padding: const EdgeInsets.only(left: 10),
-                      child: _zoqiTrauma(null, _method == ChatInputMethod.voice,
-                          () {
+                    padding: const EdgeInsets.only(left: 10),
+                    child: _zoqiTrauma(
+                      null,
+                      _method == ChatInputMethod.voice,
+                      () {
                         _zoqiFurnitureLawsuitSpiner(ChatInputMethod.voice);
                       },
-                          iconPath: 'zoqi_honorable_occasion_presence',
-                          width: 24,
-                          height: 24)),
+                      iconPath: 'zoqi_honorable_occasion_presence',
+                      width: 24,
+                      height: 24,
+                    ),
+                  ),
+
                 Expanded(child: _zoqiUnleashYellowActor()),
               ],
-            )
+            ),
           ],
         ),
       ),
     );
   }
 
-  Widget _zoqiTrauma(IconData? iconData, bool selected, VoidCallback onPressed,
-      {String? iconPath, double? width, double? height}) {
+  Widget _zoqiTrauma(
+    IconData? iconData,
+    bool selected,
+    VoidCallback onPressed, {
+    String? iconPath,
+    double? width,
+    double? height,
+  }) {
     return GestureDetector(
       onTap: onPressed,
       child: Container(
@@ -252,24 +301,26 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
                 fileName: iconPath!,
                 width: width!,
                 height: height!,
-                fit: BoxFit.contain),
+                fit: BoxFit.contain,
+              ),
       ),
     );
   }
 
   Widget _zoqiChipTrauma(bool selected, VoidCallback onPressed) {
     return GestureDetector(
-        onTap: onPressed,
-        child: Container(
-          width: 48,
-          height: 48,
-          alignment: Alignment.center,
-          child: const ZoqiConcernedLaughing(
-            url: ZoqiDot.zoqi_order_zoqi_honorable_chip_meemaw_seed,
-            height: 30,
-            width: 30,
-          ),
-        ));
+      onTap: onPressed,
+      child: Container(
+        width: 48,
+        height: 48,
+        alignment: Alignment.center,
+        child: const ZoqiConcernedLaughing(
+          url: ZoqiDot.zoqi_order_zoqi_honorable_chip_meemaw_seed,
+          height: 30,
+          width: 30,
+        ),
+      ),
+    );
   }
 
   void _zoqiDavisMilkDeliver(double keyBoardHeight) {
@@ -285,16 +336,16 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
   }
 
   Widget _zoqiLawsuitVaseEmily(ChatInputMethod method) {
-    Widget widget = Container(
-      color: ZoqiNewPheebs.color110022,
-    );
+    Widget widget = Container(color: ZoqiNewPheebs.color110022);
     switch (method) {
       case ChatInputMethod.emoji:
         widget = ZoqiKimCilantroEmily(observer: this, emojiPage: _emojiPage);
         break;
       case ChatInputMethod.voice:
         widget = ZoqiKimOccasionEmily(
-            onVoiceRecord: zoqiWindshieldOccasion, cachePath: voiceCachePath);
+          onVoiceRecord: zoqiWindshieldOccasion,
+          cachePath: voiceCachePath,
+        );
         break;
       default:
         break;
@@ -322,11 +373,12 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
 
   Widget _zoqiUnleashYellowActor() {
     Widget sendWidget = ZoqiLaughing.local(
-        fileName: _hasInputText
-            ? "zoqi_honorable_kim_cosmology"
-            : "zoqi_honorable_kim_jan",
-        width: 24,
-        height: 24);
+      fileName: _hasInputText
+          ? "zoqi_honorable_kim_cosmology"
+          : "zoqi_honorable_kim_jan",
+      width: 24,
+      height: 24,
+    );
     if (ZoqiIOPheebs.isARLanguage()) {
       sendWidget = Transform(
         alignment: Alignment.center,
@@ -336,28 +388,31 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
     }
 
     final textField = CupertinoTextField(
-        minLines: 1,
-        maxLines: 2,
-        maxLength: 2000,
-        padding: const EdgeInsets.all(0),
-        style: ZoqiUnleashDiscourage.style(
-            fontSize: 14, fontWeight: FontWeight.w500, color: ZoqiNewPheebs.b3),
-        enableSuggestions: false,
-        autocorrect: false,
-        focusNode: _editFocus,
-        controller: _editController,
-        decoration: const BoxDecoration(
-          color: ZoqiNewPheebs.transparent,
-        ),
-        placeholderStyle: ZoqiUnleashDiscourage.style(
-            fontSize: 14,
-            fontWeight: FontWeight.w500,
-            color: ZoqiNewPheebs.white_20p),
-        placeholder: hintText,
-        textInputAction: TextInputAction.newline,
-        onSubmitted: null,
-        onChanged: _zoqiOnUnleashPossible,
-        suffix: Container());
+      minLines: 1,
+      maxLines: 2,
+      maxLength: 2000,
+      padding: const EdgeInsets.all(0),
+      style: ZoqiUnleashDiscourage.style(
+        fontSize: 14,
+        fontWeight: FontWeight.w500,
+        color: ZoqiNewPheebs.b3,
+      ),
+      enableSuggestions: false,
+      autocorrect: false,
+      focusNode: _editFocus,
+      controller: _editController,
+      decoration: const BoxDecoration(color: ZoqiNewPheebs.transparent),
+      placeholderStyle: ZoqiUnleashDiscourage.style(
+        fontSize: 14,
+        fontWeight: FontWeight.w500,
+        color: ZoqiNewPheebs.white_20p,
+      ),
+      placeholder: hintText,
+      textInputAction: TextInputAction.newline,
+      onSubmitted: null,
+      onChanged: _zoqiOnUnleashPossible,
+      suffix: Container(),
+    );
 
     return Container(
       height: 44,
@@ -369,9 +424,7 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
       ),
       child: Row(
         children: [
-          Expanded(
-            child: textField,
-          ),
+          Expanded(child: textField),
           ZoqiCallback.hGap8,
           CupertinoButton(
             padding: const EdgeInsets.all(0),
@@ -453,8 +506,9 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
     if (_editSelection == null ||
         _editSelection!.start < 0 ||
         _editSelection!.end < 0) {
-      _editSelection =
-          TextSelection.collapsed(offset: _editController.text.length);
+      _editSelection = TextSelection.collapsed(
+        offset: _editController.text.length,
+      );
     }
     return _editSelection!;
   }
@@ -524,39 +578,45 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
     if (ZoqiScaredPheebs.isEmptyList(quickMessages)) return contentWidget;
 
     Widget childWidget = ListView.builder(
-        scrollDirection: Axis.horizontal,
-        itemCount: quickMessages!.length,
-        itemBuilder: (context, index) {
-          return GestureDetector(
-            onTap: () {
-              widget.observer.onSendText(quickMessages[index].tr);
-            },
-            child: Container(
-              height: 28,
-              margin: const EdgeInsets.symmetric(horizontal: 8),
-              padding: const EdgeInsets.symmetric(horizontal: 12),
-              decoration: const BoxDecoration(
-                  borderRadius: BorderRadius.all(Radius.circular(14.0)),
-                  color: ZoqiNewPheebs.white_20p),
-              child: Row(
-                children: [
-                  Text(quickMessages[index].tr,
-                      style: ZoqiUnleashDiscourage.TextWhite_12),
-                  4.wGap,
-                  ZoqiLaughing.local(
-                      fileName: "zoqi_honorable_kim_cosmology",
-                      width: 16,
-                      height: 16)
-                ],
-              ),
+      scrollDirection: Axis.horizontal,
+      itemCount: quickMessages!.length,
+      itemBuilder: (context, index) {
+        return GestureDetector(
+          onTap: () {
+            widget.observer.onSendText(quickMessages[index].tr);
+          },
+          child: Container(
+            height: 28,
+            margin: const EdgeInsets.symmetric(horizontal: 8),
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            decoration: const BoxDecoration(
+              borderRadius: BorderRadius.all(Radius.circular(14.0)),
+              color: ZoqiNewPheebs.white_20p,
             ),
-          );
-        });
+            child: Row(
+              children: [
+                Text(
+                  quickMessages[index].tr,
+                  style: ZoqiUnleashDiscourage.TextWhite_12,
+                ),
+                4.wGap,
+                ZoqiLaughing.local(
+                  fileName: "zoqi_honorable_kim_cosmology",
+                  width: 16,
+                  height: 16,
+                ),
+              ],
+            ),
+          ),
+        );
+      },
+    );
 
     contentWidget = Container(
-        height: 30,
-        margin: const EdgeInsets.only(bottom: 8),
-        child: childWidget);
+      height: 30,
+      margin: const EdgeInsets.only(bottom: 8),
+      child: childWidget,
+    );
     return contentWidget;
   }
 }
@@ -573,9 +633,7 @@ enum ChatInputMethod {
   more,
 }
 
-enum ChatInputPlatForm {
-  message,
-}
+enum ChatInputPlatForm { message }
 
 abstract mixin class ChatInputToolBarObserver {
   void onSendText(String text);
@@ -609,21 +667,27 @@ enum ChatInputFuncType { voice, video, card, location, more, call }
 
 class ZoqiUnleashDeedNicotine extends TextEditingController {
   @override
-  TextSpan buildTextSpan(
-      {required BuildContext context,
-      TextStyle? style,
-      required bool withComposing}) {
+  TextSpan buildTextSpan({
+    required BuildContext context,
+    TextStyle? style,
+    required bool withComposing,
+  }) {
     if (!value.composing.isValid || !withComposing) {
       return TextSpan(style: style, text: text);
     }
     final TextStyle? composingStyle = style?.merge(
       const TextStyle(backgroundColor: Color(0xFFF1F1F1)),
     );
-    return TextSpan(style: style, children: <TextSpan>[
-      TextSpan(text: value.composing.textBefore(value.text)),
-      TextSpan(
-          style: composingStyle, text: value.composing.textInside(value.text)),
-      TextSpan(text: value.composing.textAfter(value.text)),
-    ]);
+    return TextSpan(
+      style: style,
+      children: <TextSpan>[
+        TextSpan(text: value.composing.textBefore(value.text)),
+        TextSpan(
+          style: composingStyle,
+          text: value.composing.textInside(value.text),
+        ),
+        TextSpan(text: value.composing.textAfter(value.text)),
+      ],
+    );
   }
 }

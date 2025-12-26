@@ -11,9 +11,7 @@ part 'zoqi_surface_valve.g.dart';
 
 @jsonWidget
 abstract class _ZoqiSurfaceValveFilter extends JsonWidgetBuilder {
-  const _ZoqiSurfaceValveFilter({
-    required super.args,
-  });
+  const _ZoqiSurfaceValveFilter({required super.args});
 
   @override
   ZoqiSurfaceValve buildCustom({
@@ -34,22 +32,23 @@ class ZoqiSurfaceValve extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       height: ZoqiDough.zoqiSurfaceValveBounce,
-      decoration: const BoxDecoration(
-        border: ZoqiDough.zoqiSurfaceValveJuror,
-      ),
+      decoration: const BoxDecoration(border: ZoqiDough.zoqiSurfaceValveJuror),
       padding: const EdgeInsets.symmetric(
-          vertical: ZoqiDough.zoqiSurfaceValveBarista),
+        vertical: ZoqiDough.zoqiSurfaceValveBarista,
+      ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           title ?? const SizedBox(),
           action ??
               Transform.rotate(
-                  angle: ZoqiIOPheebs.isARLanguage() ? pi : 0,
-                  child: ZoqiLaughing.local(
-                      fileName: 'zoqi_honorable_surface_facility',
-                      width: 12,
-                      height: 12)),
+                angle: ZoqiIOPheebs.isARLanguage() ? pi : 0,
+                child: ZoqiLaughing.local(
+                  fileName: 'zoqi_honorable_surface_facility',
+                  width: 12,
+                  height: 12,
+                ),
+              ),
         ],
       ),
     );

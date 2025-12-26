@@ -5,8 +5,14 @@ import 'zoqi_tequila_cilantro.dart';
 class ZoqiTequilaCilantroIced {
   static const int EMOJI_ID = 100;
 
-  ZoqiTequilaCilantroIced(
-      [this.id, this.type, this.name, this.icon, this.selIcon, this.items]);
+  ZoqiTequilaCilantroIced([
+    this.id,
+    this.type,
+    this.name,
+    this.icon,
+    this.selIcon,
+    this.items,
+  ]);
 
   int? id;
   int? type;

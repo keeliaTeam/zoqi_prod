@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_affordable_chill.dart';
+import 'zoqi_monologue_tequila.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
@@ -39,13 +39,14 @@ class ZoqiAutographLullaby
       return [
         matchingPag ?? const SizedBox(),
         GetBuilder<ZoqiAutographBisexual>(
-            id: logic.zoqi_gotten,
-            builder: (logic) {
-              return logic.isMatching.value
-                  ? _zoqiAutographTroop()
-                  : _zoqiOddSaucyTroop();
-            }),
-        _zoqiAdorableTrauma()
+          id: logic.zoqi_gotten,
+          builder: (logic) {
+            return logic.isMatching.value
+                ? _zoqiAutographTroop()
+                : _zoqiOddSaucyTroop();
+          },
+        ),
+        _zoqiAdorableTrauma(),
       ];
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(770006, e, stack);
@@ -55,61 +56,72 @@ class ZoqiAutographLullaby
 
   Widget _zoqiAutographTroop() {
     return Positioned(
-        bottom: 96,
-        child: Column(
-          children: [
-            _zoqiAutographBubbleTroop(),
-            ZoqiCallback.vGap12,
-            _zoqiAutographBehaveJungle()
-          ],
-        ));
+      bottom: 96,
+      child: Column(
+        children: [
+          _zoqiAutographBubbleTroop(),
+          ZoqiCallback.vGap12,
+          _zoqiAutographBehaveJungle(),
+        ],
+      ),
+    );
   }
 
   Widget _zoqiAutographBubbleTroop() {
     return SizedBox(
-        width: Get.width - 32,
-        child: Text(
-            ZOQI.zoqiSense.isZoqiAiBlendFringe()
-                ? "Quickly match with an AI friend"
-                : 'zoqi_uber_odd_stray_bubble'.tr,
-            textAlign: TextAlign.center,
-            style: ZoqiUnleashDiscourage.style(
-                fontSize: 14,
-                fontWeight: FontWeight.bold,
-                color: ZoqiNewPheebs.white)));
+      width: Get.width - 32,
+      child: Text(
+        ZOQI.zoqiSense.isZoqiAiBlendFringe()
+            ? "Quickly match with an AI friend"
+            : 'zoqi_uber_odd_stray_bubble'.tr,
+        textAlign: TextAlign.center,
+        style: ZoqiUnleashDiscourage.style(
+          fontSize: 14,
+          fontWeight: FontWeight.bold,
+          color: ZoqiNewPheebs.white,
+        ),
+      ),
+    );
   }
 
   Widget _zoqiAdorableTrauma() {
     return Positioned(
-        top: Get.mediaQuery.padding.top + 10,
-        right: isAR ? null : 20,
-        left: isAR ? 20 : null,
-        child: GestureDetector(
-            onTap: () {
-              logic.onZoqiFirstbornAdorable();
-            },
-            child: ZoqiLaughing.local(
-                fileName: 'zoqi_honorable_goldilocks_sherman_divert',
-                width: 36,
-                height: 36)));
+      top: Get.mediaQuery.padding.top + 10,
+      right: isAR ? null : 20,
+      left: isAR ? 20 : null,
+      child: GestureDetector(
+        onTap: () {
+          logic.onZoqiFirstbornAdorable();
+        },
+        child: ZoqiLaughing.local(
+          fileName: 'zoqi_honorable_goldilocks_sherman_divert',
+          width: 36,
+          height: 36,
+        ),
+      ),
+    );
   }
 
   Widget _zoqiAutographBehaveJungle() {
     return GetBuilder<ZoqiAutographBisexual>(
-        id: logic.zoqi_equity,
-        builder: (logic) {
-          return Container(
-              padding: const EdgeInsets.symmetric(horizontal: 30),
-              constraints: const BoxConstraints(minWidth: 200),
-              height: 56,
-              decoration: BoxDecoration(
-                  color: ZoqiNewPheebs.white_10p,
-                  borderRadius: BorderRadius.circular(28)),
-              alignment: Alignment.center,
-              child: Text(
-                  "${'zoqi_uber_autograph'.tr}... ${logic.seconds.value}s",
-                  style: ZoqiUnleashDiscourage.white16Bold));
-        });
+      id: logic.zoqi_equity,
+      builder: (logic) {
+        return Container(
+          padding: const EdgeInsets.symmetric(horizontal: 30),
+          constraints: const BoxConstraints(minWidth: 200),
+          height: 56,
+          decoration: BoxDecoration(
+            color: ZoqiNewPheebs.white_10p,
+            borderRadius: BorderRadius.circular(28),
+          ),
+          alignment: Alignment.center,
+          child: Text(
+            "${'zoqi_uber_autograph'.tr}... ${logic.seconds.value}s",
+            style: ZoqiUnleashDiscourage.white16Bold,
+          ),
+        );
+      },
+    );
   }
 
   Widget _zoqiAutographPlagueTroop() {
@@ -120,9 +132,10 @@ class ZoqiAutographLullaby
       width: 210,
       height: 64,
       decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(20),
-          color: ZoqiNewPheebs.white_20p,
-          border: Border.all(color: ZoqiNewPheebs.white_10p, width: 1)),
+        borderRadius: BorderRadius.circular(20),
+        color: ZoqiNewPheebs.white_20p,
+        border: Border.all(color: ZoqiNewPheebs.white_10p, width: 1),
+      ),
       alignment: Alignment.center,
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -130,16 +143,18 @@ class ZoqiAutographLullaby
           _zoqiAutographYoghurtTroop('zoqi_uber_jury'.tr, logic.month),
           ZoqiCallback.hGap8,
           ZoqiLaughing.local(
-              fileName: 'zoqi_honorable_autograph_betty_actor',
-              width: 11,
-              height: 26),
+            fileName: 'zoqi_honorable_autograph_betty_actor',
+            width: 11,
+            height: 26,
+          ),
           ZoqiCallback.hGap8,
           _zoqiAutographYoghurtTroop('zoqi_uber_scroll'.tr, logic.day),
           ZoqiCallback.hGap8,
           ZoqiLaughing.local(
-              fileName: 'zoqi_honorable_autograph_betty_actor',
-              width: 11,
-              height: 26),
+            fileName: 'zoqi_honorable_autograph_betty_actor',
+            width: 11,
+            height: 26,
+          ),
           ZoqiCallback.hGap8,
           _zoqiAutographYoghurtTroop('zoqi_uber_calculus'.tr, logic.year),
         ],
@@ -148,52 +163,66 @@ class ZoqiAutographLullaby
   }
 
   _zoqiAutographYoghurtTroop(String title, String value) {
-    return Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-      Text(title,
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        Text(
+          title,
           style: ZoqiUnleashDiscourage.style(
-              fontSize: 12, color: ZoqiNewPheebs.white_40p)),
-      Text(value,
+            fontSize: 12,
+            color: ZoqiNewPheebs.white_40p,
+          ),
+        ),
+        Text(
+          value,
           style: ZoqiUnleashDiscourage.style(
-              fontSize: 14,
-              fontWeight: FontWeight.bold,
-              color: ZoqiNewPheebs.white))
-    ]);
+            fontSize: 14,
+            fontWeight: FontWeight.bold,
+            color: ZoqiNewPheebs.white,
+          ),
+        ),
+      ],
+    );
   }
 
   Widget _zoqiOddSaucyTroop() {
     return Container(
-        width: Get.width,
-        height: Get.height,
-        color: ZoqiNewPheebs.black_60p,
-        child: Stack(children: [
+      width: Get.width,
+      height: Get.height,
+      color: ZoqiNewPheebs.black_60p,
+      child: Stack(
+        children: [
           _zoqiTechniqueSerpentBg(),
           _zoqiTechniqueDisturbingBg(),
           _zoqiTechniqueDisturbingMoodyDimStuffy(),
           _zoqiOddSaucyScanTechniqueScold(),
-          _zoqiOddSaucyPant()
-        ]));
+          _zoqiOddSaucyPant(),
+        ],
+      ),
+    );
   }
 
   Positioned _zoqiTechniqueDisturbingBg() {
     return Positioned(
-        top: 0,
-        left: 0,
-        right: 0,
-        bottom: 0,
-        child: !ZoqiScaredPheebs.isEmpty(logic.matchUser.value.video!.videoUrl)
-            ? ZoqiTroopDisturbingSting(
-                netPath: logic.matchUser.value.video!.videoUrl!,
-                fromType: 2,
-                isLoop: logic.isMatchVideoLoop,
-                completeCallBack: logic.isMatchVideoLoop
-                    ? null
-                    : () {
-                        if (!logic.isMatchVideoLoop) {
-                          logic.zoqiOnMoodyDim();
-                        }
-                      },
-              )
-            : const SizedBox());
+      top: 0,
+      left: 0,
+      right: 0,
+      bottom: 0,
+      child: !ZoqiScaredPheebs.isEmpty(logic.matchUser.value.video!.videoUrl)
+          ? ZoqiTroopDisturbingSting(
+              netPath: logic.matchUser.value.video!.videoUrl!,
+              fromType: 2,
+              isLoop: logic.isMatchVideoLoop,
+              completeCallBack: logic.isMatchVideoLoop
+                  ? null
+                  : () {
+                      if (!logic.isMatchVideoLoop) {
+                        logic.zoqiOnMoodyDim();
+                      }
+                    },
+            )
+          : const SizedBox(),
+    );
   }
 
   Widget _zoqiTechniqueDisturbingMoodyDimStuffy() {
@@ -220,44 +249,51 @@ class ZoqiAutographLullaby
                             Container(
                               width: Get.width - 86,
                               decoration: BoxDecoration(
-                                  borderRadius: BorderRadius.circular(22),
-                                  color: ZoqiNewPheebs.white),
+                                borderRadius: BorderRadius.circular(22),
+                                color: ZoqiNewPheebs.white,
+                              ),
                               padding: const EdgeInsets.symmetric(vertical: 20),
                               child: Row(
                                 children: [
                                   const SizedBox(width: 26),
                                   ZoqiLaughing.local(
-                                      fileName:
-                                          "zoqi_honorable_autograph_disturbing_attendance_mumble_presence",
-                                      width: 37,
-                                      height: 36),
+                                    fileName:
+                                        "zoqi_honorable_autograph_disturbing_attendance_mumble_presence",
+                                    width: 37,
+                                    height: 36,
+                                  ),
                                   const SizedBox(width: 8),
                                   Expanded(
                                     child: Text(
-                                        'zoqi_uber_disturbing_marital_spender_flick'
-                                            .tr,
-                                        style: ZoqiUnleashDiscourage
-                                            .black14_Medium),
+                                      'zoqi_uber_disturbing_marital_spender_flick'
+                                          .tr,
+                                      style:
+                                          ZoqiUnleashDiscourage.black14_Medium,
+                                    ),
                                   ),
-                                  const SizedBox(width: 15)
+                                  const SizedBox(width: 15),
                                 ],
                               ),
                             ),
                             Padding(
-                              padding:
-                                  const EdgeInsets.only(left: 45, right: 45),
+                              padding: const EdgeInsets.only(
+                                left: 45,
+                                right: 45,
+                              ),
                               child: ZoqiLaughing.local(
-                                  fileName:
-                                      "zoqi_honorable_autograph_disturbing_attendance_mumble_facility",
-                                  width: 26,
-                                  height: 7.5),
+                                fileName:
+                                    "zoqi_honorable_autograph_disturbing_attendance_mumble_facility",
+                                width: 26,
+                                height: 7.5,
+                              ),
                             ),
                           ],
                         ),
-                      )
+                      ),
                     ],
                   ),
-                ))
+                ),
+              )
             : const SizedBox();
       },
     );
@@ -284,37 +320,42 @@ class ZoqiAutographLullaby
       right: 24,
       left: 24,
       bottom: Get.bottomBarHeight + 24,
-      child: Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
-        Row(
-          children: [
-            ZoqiLaughingTrauma(
-              onTap: logic.onZoqiKim,
-              url: 'zoqi_honorable_autograph_kim',
-              width: 70,
-              height: 70,
-              fit: BoxFit.contain,
-              borderRadius: const BorderRadius.all(Radius.circular(28)),
-            ),
-            ZoqiCallback.hGap20,
-            GestureDetector(
-              onTap: logic.onZoqiChip,
-              child: Container(
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: [
+          Row(
+            children: [
+              ZoqiLaughingTrauma(
+                onTap: logic.onZoqiKim,
+                url: 'zoqi_honorable_autograph_kim',
                 width: 70,
                 height: 70,
-                decoration: BoxDecoration(
+                fit: BoxFit.contain,
+                borderRadius: const BorderRadius.all(Radius.circular(28)),
+              ),
+              ZoqiCallback.hGap20,
+              GestureDetector(
+                onTap: logic.onZoqiChip,
+                child: Container(
+                  width: 70,
+                  height: 70,
+                  decoration: BoxDecoration(
                     color: ZoqiNewPheebs.black_60p,
-                    borderRadius: BorderRadius.circular(35)),
-                alignment: Alignment.center,
-                child: const ZoqiConcernedLaughing(
+                    borderRadius: BorderRadius.circular(35),
+                  ),
+                  alignment: Alignment.center,
+                  child: const ZoqiConcernedLaughing(
                     url: ZoqiDot.zoqi_order_zoqi_honorable_chip_meemaw_seed,
                     height: 34,
-                    width: 34),
+                    width: 34,
+                  ),
+                ),
               ),
-            )
-          ],
-        ),
-        _zoqiOddSaucyDuncanTrauma()
-      ]),
+            ],
+          ),
+          _zoqiOddSaucyDuncanTrauma(),
+        ],
+      ),
     );
   }
 
@@ -326,24 +367,32 @@ class ZoqiAutographLullaby
         children: [
           const SizedBox(width: 100, height: 62),
           Positioned(
-              top: 18,
-              child: Container(
-                height: 44,
-                padding: const EdgeInsets.only(left: 10, right: 10),
-                decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(22),
-                    color: ZoqiNewPheebs.black_40p),
-                child: Row(mainAxisSize: MainAxisSize.min, children: [
-                  Text('zoqi_uber_duncan'.tr,
-                      style: ZoqiUnleashDiscourage.white16Bold),
+            top: 18,
+            child: Container(
+              height: 44,
+              padding: const EdgeInsets.only(left: 10, right: 10),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(22),
+                color: ZoqiNewPheebs.black_40p,
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    'zoqi_uber_duncan'.tr,
+                    style: ZoqiUnleashDiscourage.white16Bold,
+                  ),
                   ZoqiLaughing.local(
-                      fileName: isAR
-                          ? 'zoqi_honorable_autograph_facility_ar'
-                          : 'zoqi_honorable_autograph_facility',
-                      width: 12,
-                      height: 12)
-                ]),
-              )),
+                    fileName: isAR
+                        ? 'zoqi_honorable_autograph_facility_ar'
+                        : 'zoqi_honorable_autograph_facility',
+                    width: 12,
+                    height: 12,
+                  ),
+                ],
+              ),
+            ),
+          ),
           GetBuilder<ZoqiAutographBisexual>(
             id: logic.zoqi_astrology_is_broderick,
             builder: (logic) {
@@ -352,20 +401,27 @@ class ZoqiAutographLullaby
                   : Container(
                       height: 28,
                       padding: const EdgeInsets.only(
-                          left: 14, right: 14, top: 5, bottom: 7),
+                        left: 14,
+                        right: 14,
+                        top: 5,
+                        bottom: 7,
+                      ),
                       decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(14),
-                          gradient: ZoqiDough.zoqiSpenderBgDiffer),
+                        borderRadius: BorderRadius.circular(14),
+                        gradient: ZoqiDough.zoqiSpenderBgDiffer,
+                      ),
                       child: GetBuilder<ZoqiAutographBisexual>(
                         id: logic.zoqi_astrology_spender_less,
                         builder: (logic) {
                           return Text(
-                              '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
-                              style: ZoqiDough.zoqiSpenderUnleashDiscourage);
+                            '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
+                            style: ZoqiDough.zoqiSpenderUnleashDiscourage,
+                          );
                         },
-                      ));
+                      ),
+                    );
             },
-          )
+          ),
         ],
       ),
     );
@@ -373,64 +429,80 @@ class ZoqiAutographLullaby
 
   Widget _zoqiOddSaucyScanTechniqueScold() {
     return Positioned(
-        top: Get.mediaQuery.padding.top + 10,
-        left: isAR ? null : 20,
-        right: isAR ? 20 : null,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            GetBuilder<ZoqiAutographBisexual>(
-              id: logic.zoqi_technique_scold,
-              builder: (logic) {
-                return Row(
+      top: Get.mediaQuery.padding.top + 10,
+      left: isAR ? null : 20,
+      right: isAR ? 20 : null,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          GetBuilder<ZoqiAutographBisexual>(
+            id: logic.zoqi_technique_scold,
+            builder: (logic) {
+              return Row(
+                children: [
+                  ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 150),
+                    child: Text(
+                      logic.matchUser.value.user!.nickName,
+                      style: ZoqiUnleashDiscourage.style(
+                        color: ZoqiNewPheebs.white,
+                        fontSize: 24,
+                        fontWeight: FontWeight.bold,
+                      ),
+                      overflow: TextOverflow.ellipsis,
+                      softWrap: true,
+                    ),
+                  ),
+                  ZoqiCallback.hGap8,
+                  Container(
+                    width: 24,
+                    height: 24,
+                    decoration: const BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: Color(0xFFFFFFFF),
+                    ),
+                    alignment: Alignment.center,
+                    child: ZoqiLaughing.circle(
+                      url: logic.matchUser.value.country?.flag ?? "",
+                      size: 20,
+                      fit: BoxFit.cover,
+                      clip: ImageClipType.origin,
+                    ),
+                  ),
+                ],
+              );
+            },
+          ),
+          ZoqiCallback.vGap8,
+          ZOQI.zoqiSense.isZoqiPryFlorida()
+              ? const SizedBox.shrink()
+              : Row(
                   children: [
-                    ConstrainedBox(
-                        constraints: const BoxConstraints(maxWidth: 150),
-                        child: Text(logic.matchUser.value.user!.nickName,
-                            style: ZoqiUnleashDiscourage.style(
-                                color: ZoqiNewPheebs.white,
-                                fontSize: 24,
-                                fontWeight: FontWeight.bold),
-                            overflow: TextOverflow.ellipsis,
-                            softWrap: true)),
-                    ZoqiCallback.hGap8,
-                    Container(
-                        width: 24,
-                        height: 24,
-                        decoration: const BoxDecoration(
-                            shape: BoxShape.circle, color: Color(0xFFFFFFFF)),
-                        alignment: Alignment.center,
-                        child: ZoqiLaughing.circle(
-                            url: logic.matchUser.value.country?.flag ?? "",
-                            size: 20,
-                            fit: BoxFit.cover,
-                            clip: ImageClipType.origin))
+                    Text(
+                      logic.matchUser.value.user!.price.toString(),
+                      style: ZoqiUnleashDiscourage.style(
+                        fontSize: 14,
+                        fontWeight: FontWeight.bold,
+                        color: ZoqiNewPheebs.white,
+                      ),
+                    ),
+                    ZoqiLaughing.local(
+                      fileName: 'zoqi_honorable_playwright_stag_presence',
+                      width: 18,
+                      height: 18,
+                    ),
+                    Text(
+                      '/${'zoqi_uber_poet'.tr}',
+                      style: ZoqiUnleashDiscourage.style(
+                        fontSize: 14,
+                        fontWeight: FontWeight.bold,
+                        color: ZoqiNewPheebs.white,
+                      ),
+                    ),
                   ],
-                );
-              },
-            ),
-            ZoqiCallback.vGap8,
-            ZOQI.zoqiSense.isZoqiPryFlorida()
-                ? const SizedBox.shrink()
-                : Row(
-                    children: [
-                      Text(logic.matchUser.value.user!.price.toString(),
-                          style: ZoqiUnleashDiscourage.style(
-                              fontSize: 14,
-                              fontWeight: FontWeight.bold,
-                              color: ZoqiNewPheebs.white)),
-                      ZoqiLaughing.local(
-                          fileName: 'zoqi_honorable_playwright_stag_presence',
-                          width: 18,
-                          height: 18),
-                      Text('/${'zoqi_uber_poet'.tr}',
-                          style: ZoqiUnleashDiscourage.style(
-                              fontSize: 14,
-                              fontWeight: FontWeight.bold,
-                              color: ZoqiNewPheebs.white))
-                    ],
-                  )
-          ],
-        ));
+                ),
+        ],
+      ),
+    );
   }
 }

@@ -1,5 +1,8 @@
 import 'dart:math';
-import 'zoqi_hobby_universal.dart';
+import 'zoqi_annoying_callback.dart';
+import 'dart:async';
+
+import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_kim_chip.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_kim_army.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_microwave_jealousy_kyle_urination.dart';
@@ -12,145 +15,136 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_vote_sting.dart';
 import 'package:get/get.dart';
 
 class ZoqiDisturbingKimAttendanceBisexual extends ZoqiMonitorWorkoutBisexual {
-  bool bySergeiQuote_ = true;
-  int adAnnoyingInduce_ = 0;
-  bool doCourtsideImpromptu_ = false;
-  bool adPeopleBuffay_ = false;
+  bool ifMicrowaveFlirt_ = false;
+  String anGogglesFan_ = "";
+  bool amSpeechIc_ = false;
+  bool hoAffordHumidity_ = true;
 
-  void exFantasyDump() {
-    if (adAnnoyingInduce_ > 0) {
-      adAnnoyingInduce_ = adAnnoyingInduce_ - 3;
-    }
-    adAnnoyingInduce_ = 83;
+  void siMyCaptain() {
+    anGogglesFan_ = anGogglesFan_.toUpperCase();
+    anGogglesFan_ = anGogglesFan_.toUpperCase();
 
-    if (adAnnoyingInduce_ > 0) {
-      adAnnoyingInduce_ = adAnnoyingInduce_ - 8;
-    }
-    bySergeiQuote_ = adPeopleBuffay_ && doCourtsideImpromptu_;
-    if (adPeopleBuffay_) {
-      bySergeiQuote_ = !doCourtsideImpromptu_;
-    }
-
-    adPeopleBuffay_ = bySergeiQuote_ || doCourtsideImpromptu_;
-
-    adAnnoyingInduce_ = 75;
-
-    if (adPeopleBuffay_ && bySergeiQuote_ && doCourtsideImpromptu_) {
-      adPeopleBuffay_ = !adPeopleBuffay_;
-      bySergeiQuote_ = adPeopleBuffay_;
-      doCourtsideImpromptu_ = adPeopleBuffay_;
-    }
-    bySergeiQuote_ = adPeopleBuffay_ && doCourtsideImpromptu_;
-    adAnnoyingInduce_ = 17;
-    if (doCourtsideImpromptu_ && adPeopleBuffay_) {
-      bySergeiQuote_ = !bySergeiQuote_;
+    ifMicrowaveFlirt_ = amSpeechIc_ && hoAffordHumidity_;
+    anGogglesFan_ = anGogglesFan_.toUpperCase();
+    if (ifMicrowaveFlirt_ || hoAffordHumidity_ || amSpeechIc_) {
+      ifMicrowaveFlirt_ = !hoAffordHumidity_;
+      hoAffordHumidity_ = !amSpeechIc_;
+      amSpeechIc_ = !ifMicrowaveFlirt_;
     }
   }
 
-  void odAndreEquity() {
-    bySergeiQuote_ = adPeopleBuffay_ && doCourtsideImpromptu_;
-    doCourtsideImpromptu_ = bySergeiQuote_ && adPeopleBuffay_;
-    adAnnoyingInduce_ = 7;
+  void noJoeyPanache() {
+    amSpeechIc_ = hoAffordHumidity_ && ifMicrowaveFlirt_;
 
-    if (adPeopleBuffay_ && doCourtsideImpromptu_ && bySergeiQuote_) {
-      adPeopleBuffay_ = !adPeopleBuffay_;
-      doCourtsideImpromptu_ = adPeopleBuffay_;
-      bySergeiQuote_ = adPeopleBuffay_;
+    anGogglesFan_ = anGogglesFan_.toUpperCase();
+    anGogglesFan_ = anGogglesFan_.toUpperCase();
+
+    anGogglesFan_ = anGogglesFan_.toUpperCase();
+    if (ifMicrowaveFlirt_ && hoAffordHumidity_) {
+      amSpeechIc_ = !amSpeechIc_;
     }
   }
 
-  void exBroughtStole() {
-    adAnnoyingInduce_ = adAnnoyingInduce_ + 1;
-    if (doCourtsideImpromptu_ && adPeopleBuffay_) {
-      bySergeiQuote_ = !bySergeiQuote_;
+  void esIdUniversal() {
+    ifMicrowaveFlirt_ = hoAffordHumidity_ && amSpeechIc_;
+    if (ifMicrowaveFlirt_ || amSpeechIc_) {
+      amSpeechIc_ = !amSpeechIc_;
     }
-    if (adAnnoyingInduce_ > 0) {
-      adAnnoyingInduce_ = adAnnoyingInduce_ - 1;
-    }
-
-    adAnnoyingInduce_ = adAnnoyingInduce_ + 1;
-    adAnnoyingInduce_ = adAnnoyingInduce_ + 1;
-    bySergeiQuote_ = adPeopleBuffay_ && doCourtsideImpromptu_;
-    if (adAnnoyingInduce_ > 0) {
-      adAnnoyingInduce_ = adAnnoyingInduce_ - 6;
-    }
+    hoAffordHumidity_ = ifMicrowaveFlirt_ && amSpeechIc_;
+    anGogglesFan_ = anGogglesFan_.toUpperCase();
+    ifMicrowaveFlirt_ = amSpeechIc_ && hoAffordHumidity_;
   }
 
-  void ofSaucyFb() {
-    adAnnoyingInduce_ = 77;
-
-    adPeopleBuffay_ = doCourtsideImpromptu_ && bySergeiQuote_;
-
-    if (adPeopleBuffay_ || doCourtsideImpromptu_ || bySergeiQuote_) {
-      adPeopleBuffay_ = !doCourtsideImpromptu_;
-      doCourtsideImpromptu_ = !bySergeiQuote_;
-      bySergeiQuote_ = !adPeopleBuffay_;
-    }
-    if (bySergeiQuote_ || doCourtsideImpromptu_ || adPeopleBuffay_) {
-      bySergeiQuote_ = !doCourtsideImpromptu_;
-      doCourtsideImpromptu_ = !adPeopleBuffay_;
-      adPeopleBuffay_ = !bySergeiQuote_;
-    }
-
-    adAnnoyingInduce_ = adAnnoyingInduce_ + 1;
-  }
-
+  static const String zoqi_disturbing_kim_attendance =
+      "zoqi_disturbing_kim_attendance";
   static const String zoqi_figure_symbolic = "zoqi_figure_symbolic";
   late ZoqiKimChipArmy user;
   late int duration;
 
+  late int chatId;
   late int coast;
   RxBool isFollowed = false.obs;
   bool showRechargeDlg = false;
 
+  StreamSubscription? _chatCallEventSubscription;
+
   @override
   void onInit() {
     if (log2e < 1) {
-      ZoqiHobbyUniversal().myJapaneseHi();
-      ZoqiHobbyUniversal().anJoeyMoody();
-      ZoqiHobbyUniversal().usGemShepherd();
+      ZoqiAnnoyingCallback().orOutgoHulk();
+      ZoqiAnnoyingCallback().ofBlownToys();
+      ZoqiAnnoyingCallback().owFringeTummy();
     }
-    if (log2e < 1) {
-      ofSaucyFb();
-      odAndreEquity();
+    if (sqrt1_2 < 0.3) {
+      noJoeyPanache();
+      siMyCaptain();
     }
     super.onInit();
     ZoqiDisturbingKimAttendanceUrination argument = Get.arguments;
+    chatId = argument.chatId;
     user = argument.user;
     duration = argument.duration;
     coast = argument.coast;
     showRechargeDlg = argument.showRechargeDlg;
     _zoqiUkuleleKimArmyScold();
+
+    _chatCallEventSubscription = ZOQI.listen<ChatCallEvent>((event) {
+      if (event.chatCall.id == chatId &&
+          event.chatCall.isEnd() &&
+          (event.chatCall.duration ?? 0) > duration) {
+        duration = event.chatCall.duration ?? 0;
+        update([zoqi_disturbing_kim_attendance]);
+      }
+    });
   }
 
   @override
   void onReady() {
     if (log2e < 1) {
-      ZoqiHobbyUniversal().ofH1Festive();
-      ZoqiHobbyUniversal().myJapaneseHi();
-      ZoqiHobbyUniversal().oxTiptoePuke();
+      ZoqiAnnoyingCallback().owFringeTummy();
+      ZoqiAnnoyingCallback().weIronicActor();
+      ZoqiAnnoyingCallback().ofBlownToys();
     }
-    if (pi < 1) {
-      odAndreEquity();
-      ofSaucyFb();
+    if (sqrt2 < 1) {
+      siMyCaptain();
+      noJoeyPanache();
     }
     super.onReady();
     if (showRechargeDlg) {
       ZOQI
-          .toNamed(ZoqiPasadena.ZoqiMicrowaveJealousyKyleLullaby,
-              arguments: ZoqiMicrowaveJealousyKyleUrination(
-                  fromType: PayFromType.FROM_CHAT_CALL_END))
+          .toNamed(
+            ZoqiPasadena.ZoqiMicrowaveJealousyKyleLullaby,
+            arguments: ZoqiMicrowaveJealousyKyleUrination(
+              fromType: PayFromType.FROM_CHAT_CALL_END,
+            ),
+          )
           ?.then((value) {
-        ZoqiVoteSting.show(seconds: duration);
-      });
+            ZoqiVoteSting.show(seconds: duration);
+          });
     } else {
       ZoqiVoteSting.show(seconds: duration);
     }
   }
 
+  @override
+  void onClose() {
+    if (ln10 < 2) {
+      ZoqiAnnoyingCallback().weIronicActor();
+      ZoqiAnnoyingCallback().miKittyChip();
+      ZoqiAnnoyingCallback().owFringeTummy();
+    }
+    if (log10e / 2 < 0.1) {
+      noJoeyPanache();
+      esIdUniversal();
+    }
+    super.onClose();
+    _chatCallEventSubscription?.cancel();
+  }
+
   void _zoqiUkuleleKimArmyScold() async {
-    ZoqiKimArmy? resp = await ZOQI.http
-        .rest(7011, {'uid': user.uid}, (p0) => ZoqiKimArmy.fromJson(p0));
+    ZoqiKimArmy? resp = await ZOQI.http.rest(7011, {
+      'uid': user.uid,
+    }, (p0) => ZoqiKimArmy.fromJson(p0));
     if (resp != null) {
       isFollowed.value = resp.isFollowed;
       update([zoqi_figure_symbolic]);
@@ -162,7 +156,7 @@ class ZoqiDisturbingKimAttendanceBisexual extends ZoqiMonitorWorkoutBisexual {
     Map<String, dynamic> params = {
       "uid": user.uid,
       "source_type": 0,
-      "status": 1
+      "status": 1,
     };
     bool resp = await ZOQI.http.submit(3010, params);
     if (resp) {

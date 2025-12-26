@@ -24,10 +24,18 @@ import 'zoqi_kim_mack_occasion_sting.dart';
 class ZoqiKimMack extends StatefulWidget {
   final ZoqiPremise snap;
   final String? cachePath;
-  final ZoqiKimArmy? user;
+  final int uid;
+  final String nickName;
+  final String avatarUrl;
 
-  const ZoqiKimMack({Key? key, required this.snap, this.cachePath, this.user})
-      : super(key: key);
+  const ZoqiKimMack({
+    Key? key,
+    required this.snap,
+    this.cachePath,
+    required this.uid,
+    required this.nickName,
+    required this.avatarUrl,
+  }) : super(key: key);
 
   @override
   _ZoqiKimMackWhoever createState() => _ZoqiKimMackWhoever();
@@ -37,8 +45,11 @@ class _ZoqiKimMackWhoever extends State<ZoqiKimMack> {
   final _snapViewKey = GlobalKey();
 
   void _copy() {
-    Clipboard.setData(ClipboardData(
-        text: ZoqiShabbyUnleashPheebs.getCopyText(widget.snap.textContent)));
+    Clipboard.setData(
+      ClipboardData(
+        text: ZoqiShabbyUnleashPheebs.getCopyText(widget.snap.textContent),
+      ),
+    );
   }
 
   @override
@@ -65,9 +76,7 @@ class _ZoqiKimMackWhoever extends State<ZoqiKimMack> {
       if (sendStatus == ChatSnapSendStatus.success.index) {
         child = Row(
           mainAxisAlignment: MainAxisAlignment.end,
-          children: [
-            snapView,
-          ],
+          children: [snapView],
         );
       } else {
         child = Row(
@@ -77,15 +86,17 @@ class _ZoqiKimMackWhoever extends State<ZoqiKimMack> {
             widget.snap.sendStatus == ChatSnapSendStatus.sending.index
                 ? const Padding(
                     padding: EdgeInsets.symmetric(horizontal: 8.0),
-                    child: CupertinoActivityIndicator(radius: 12.0))
+                    child: CupertinoActivityIndicator(radius: 12.0),
+                  )
                 : CupertinoButton(
                     minSize: 40.0,
                     padding: const EdgeInsets.all(0.0),
                     onPressed: _zoqiXenon,
                     child: ZoqiLaughing.local(
-                        fileName: 'zoqi_honorable_cosmology_whoever_mad',
-                        width: 24.0,
-                        height: 24.0),
+                      fileName: 'zoqi_honorable_cosmology_whoever_mad',
+                      width: 24.0,
+                      height: 24.0,
+                    ),
                   ),
             snapView,
           ],
@@ -107,18 +118,21 @@ class _ZoqiKimMackWhoever extends State<ZoqiKimMack> {
         children: <Widget>[
           GestureDetector(
             child: ZoqiLaughing.circle(
-                url: widget.snap.ownerHead ?? "",
-                size: 48.0,
-                clip: ImageClipType.small,
-                fit: BoxFit.cover),
+              url: widget.snap.ownerHead ?? "",
+              size: 48.0,
+              clip: ImageClipType.small,
+              fit: BoxFit.cover,
+            ),
             onTap: () {
-              if (widget.user != null &&
-                  widget.user!.uid != ZoqiDough.zoqiAiShellSuperstarKisser) {
-                ZOQI.toNamed(ZoqiPasadena.ZoqiHockeyLullaby, arguments: {
-                  'uid': widget.user?.uid,
-                  'nickName': widget.user?.nickName,
-                  'avatarUrl': widget.user?.avatarUrl
-                });
+              if (widget.uid != ZoqiDough.zoqiAiShellSuperstarKisser) {
+                ZOQI.toNamed(
+                  ZoqiPasadena.ZoqiHockeyLullaby,
+                  arguments: {
+                    'uid': widget.uid,
+                    'nickName': widget.nickName,
+                    'avatarUrl': widget.avatarUrl,
+                  },
+                );
               }
             },
           ),
@@ -137,13 +151,15 @@ class _ZoqiKimMackWhoever extends State<ZoqiKimMack> {
   }
 
   void _zoqiXenon() {
-    ZOQI.eventBus
-        .fire(ZoqiKimDeliver(ChatEventType.snapResend, object: widget.snap));
+    ZOQI.eventBus.fire(
+      ZoqiKimDeliver(ChatEventType.snapResend, object: widget.snap),
+    );
   }
 
   void _zoqiGlow() {
-    ZOQI.eventBus
-        .fire(ZoqiKimDeliver(ChatEventType.snapRecall, object: widget.snap));
+    ZOQI.eventBus.fire(
+      ZoqiKimDeliver(ChatEventType.snapRecall, object: widget.snap),
+    );
   }
 
   Widget _zoqiArmyBabysitSting() {
@@ -154,23 +170,31 @@ class _ZoqiKimMackWhoever extends State<ZoqiKimMack> {
       var snapType = Snap_SnapType.valueOf(widget.snap.type ?? -1);
 
       if (Snap_SnapType.TXT_SNAP == snapType) {
-        snapView =
-            ZoqiKimMackUnleashSting(key: _snapViewKey, snap: widget.snap);
+        snapView = ZoqiKimMackUnleashSting(
+          key: _snapViewKey,
+          snap: widget.snap,
+        );
       } else if (Snap_SnapType.IMG_SNAP == snapType) {
-        snapView =
-            ZoqiKimMackLaughingSting(key: _snapViewKey, snap: widget.snap);
+        snapView = ZoqiKimMackLaughingSting(
+          key: _snapViewKey,
+          snap: widget.snap,
+        );
       } else if (Snap_SnapType.VIDEO_SNAP == snapType) {
-        snapView =
-            ZoqiKimMackDisturbingSting(key: _snapViewKey, snap: widget.snap);
+        snapView = ZoqiKimMackDisturbingSting(
+          key: _snapViewKey,
+          snap: widget.snap,
+        );
       } else if (Snap_SnapType.VOICE_SNAP == snapType) {
         snapView = ZoqiKimMackOccasionSting(
-            key: _snapViewKey,
-            snap: widget.snap,
-            cachePath: widget.cachePath ?? "");
+          key: _snapViewKey,
+          snap: widget.snap,
+          cachePath: widget.cachePath ?? "",
+        );
       } else if (Snap_SnapType.JSON_SNAP == snapType) {
         snapView = ZoqiKimPremiseMolecularBabysitPheebs.jsonContentView(
-            widget.snap,
-            key: _snapViewKey);
+          widget.snap,
+          key: _snapViewKey,
+        );
       }
     }
     return snapView ?? ChatCellUnSupportedView(snap: widget.snap);
@@ -185,8 +209,9 @@ class _ZoqiKimMackWhoever extends State<ZoqiKimMack> {
       if (Snap_SnapType.WEAK_SNAP == snapType) {
         view = ChatCellWeakView(snap: widget.snap);
       } else if (Snap_SnapType.JSON_SNAP == snapType) {
-        view =
-            ZoqiKimPremiseMolecularBabysitPheebs.jsonContentView(widget.snap);
+        view = ZoqiKimPremiseMolecularBabysitPheebs.jsonContentView(
+          widget.snap,
+        );
       }
     }
     return Center(child: view);
@@ -197,17 +222,19 @@ class ChatCellUnSupportedView extends StatelessWidget {
   final ZoqiPremise snap;
 
   const ChatCellUnSupportedView({Key? key, required this.snap})
-      : super(key: key);
+    : super(key: key);
 
   @override
   Widget build(BuildContext context) {
     var decoration = snap.isMine
         ? BoxDecoration(
             borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByEscape(),
-            color: ZoqiNewPheebs.white_20p)
+            color: ZoqiNewPheebs.white_20p,
+          )
         : BoxDecoration(
             borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByGive(),
-            color: ZoqiNewPheebs.white_20p);
+            color: ZoqiNewPheebs.white_20p,
+          );
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 14.0),
       decoration: decoration,
@@ -235,12 +262,15 @@ class ChatCellUnSupportedWeakView extends StatelessWidget {
   }
 
   Widget _zoqiUnleashTroop(context) {
-    return Text('zoqi_uber_kim_glenn_scared'.tr,
-        style: const TextStyle(
-            fontSize: AppDimen.font_sp14,
-            color: ZoqiNewPheebs.b3,
-            fontFamily: AppText.fontFamily,
-            decoration: TextDecoration.none));
+    return Text(
+      'zoqi_uber_kim_glenn_scared'.tr,
+      style: const TextStyle(
+        fontSize: AppDimen.font_sp14,
+        color: ZoqiNewPheebs.b3,
+        fontFamily: AppText.fontFamily,
+        decoration: TextDecoration.none,
+      ),
+    );
   }
 }
 
@@ -254,15 +284,20 @@ class ChatCellWeakView extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 24.0, vertical: 10.0),
       decoration: BoxDecoration(
-          color: ZoqiNewPheebs.white,
-          borderRadius: BorderRadius.circular(18.0)),
+        color: ZoqiNewPheebs.white,
+        borderRadius: BorderRadius.circular(18.0),
+      ),
       child: Text.rich(TextSpan(children: snap.richTexts)),
     );
   }
 
   static void zoqiSymptomVisitShabbyUnleash(ZoqiPremise snap) {
-    snap.richTexts ??= ZoqiShabbyUnleashPheebs.getRichText(snap.textContent,
-        style: ZoqiUnleashDiscourage.style(
-            color: ZoqiNewPheebs.b1, fontSize: 14.0));
+    snap.richTexts ??= ZoqiShabbyUnleashPheebs.getRichText(
+      snap.textContent,
+      style: ZoqiUnleashDiscourage.style(
+        color: ZoqiNewPheebs.b1,
+        fontSize: 14.0,
+      ),
+    );
   }
 }

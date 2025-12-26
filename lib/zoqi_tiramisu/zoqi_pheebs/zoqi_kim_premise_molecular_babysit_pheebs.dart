@@ -126,17 +126,18 @@ class ZoqiKimPremiseMolecularBabysitPheebs {
     return ret;
   }
 
-  static Widget jsonContentView(
-    ZoqiPremise snap, {
-    Key? key,
-  }) {
+  static Widget jsonContentView(ZoqiPremise snap, {Key? key}) {
     Widget w = Container();
     if (snap.jsonContentObj?.category != null) {
-      switch (
-          ChatSnapJsonContentCategory.valueOf(snap.jsonContentObj!.category!)) {
+      switch (ChatSnapJsonContentCategory.valueOf(
+        snap.jsonContentObj!.category!,
+      )) {
         case ChatSnapJsonContentCategory.callCate:
           w = ZoqiKimMackChipSting(
-              key: key, content: snap.jsonContentObj!, chatSnap: snap);
+            key: key,
+            content: snap.jsonContentObj!,
+            chatSnap: snap,
+          );
           break;
         case ChatSnapJsonContentCategory.imGiftCate:
           w = ZoqiKimMackFreakedSting(key: key, content: snap.jsonContentObj!);
@@ -149,7 +150,8 @@ class ZoqiKimPremiseMolecularBabysitPheebs {
   }
 
   static String jsonContentListMessage(
-      ZoqiKimPremiseMolecularBabysit? content) {
+    ZoqiKimPremiseMolecularBabysit? content,
+  ) {
     String ret = '';
     if (content?.category != null) {
       switch (ChatSnapJsonContentCategory.valueOf(content!.category)) {

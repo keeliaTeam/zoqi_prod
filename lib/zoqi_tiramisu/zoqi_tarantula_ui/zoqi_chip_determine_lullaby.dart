@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_autograph_poorly.dart';
+import 'zoqi_gentlemen_anticipate.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_kyle_discourage_scared.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
@@ -42,19 +42,21 @@ class ZoqiChipDetermineLullaby
                 width: sWidth,
                 height: sWidth / bgAspectRatio,
                 decoration: BoxDecoration(
-                    borderRadius: isCenter
-                        ? const BorderRadius.all(Radius.circular(32))
-                        : const BorderRadius.only(
-                            topLeft: Radius.circular(32),
-                            topRight: Radius.circular(32)),
-                    image: DecorationImage(
-                      fit: BoxFit.fill,
-                      image:
-                          ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
-                              ZoqiIOPheebs.isARLanguage()
-                                  ? "zoqi_honorable_determine_kyle_bg_ar"
-                                  : "zoqi_honorable_determine_kyle_bg"),
-                    )),
+                  borderRadius: isCenter
+                      ? const BorderRadius.all(Radius.circular(32))
+                      : const BorderRadius.only(
+                          topLeft: Radius.circular(32),
+                          topRight: Radius.circular(32),
+                        ),
+                  image: DecorationImage(
+                    fit: BoxFit.fill,
+                    image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
+                      ZoqiIOPheebs.isARLanguage()
+                          ? "zoqi_honorable_determine_kyle_bg_ar"
+                          : "zoqi_honorable_determine_kyle_bg",
+                    ),
+                  ),
+                ),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   mainAxisSize: MainAxisSize.min,
@@ -73,11 +75,14 @@ class ZoqiChipDetermineLullaby
                         width: 220,
                         height: 48,
                         decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(24),
-                            gradient: ZoqiDough.zoqiGoateeMeemawDiffer),
+                          borderRadius: BorderRadius.circular(24),
+                          gradient: ZoqiDough.zoqiGoateeMeemawDiffer,
+                        ),
                         child: Center(
-                          child: Text("zoqi_uber_determine_aroma".tr,
-                              style: ZoqiUnleashDiscourage.white16Bold),
+                          child: Text(
+                            "zoqi_uber_determine_aroma".tr,
+                            style: ZoqiUnleashDiscourage.white16Bold,
+                          ),
                         ),
                       ),
                     ),
@@ -96,21 +101,23 @@ class ZoqiChipDetermineLullaby
                     child: Text(
                       "+${logic.coupon.diamondAmount} ${"zoqi_uber_capsule".tr}",
                       style: ZoqiUnleashDiscourage.style(
-                          fontSize: 32,
-                          fontWeight: FontWeight.bold,
-                          color: const Color(0xFF5A2CF2)),
+                        fontSize: 32,
+                        fontWeight: FontWeight.bold,
+                        color: const Color(0xFF5A2CF2),
+                      ),
                     ),
                   ),
                   ZoqiLaughingSpaghetti.zoqiUkuleleHandbookLaughing(
-                      "zoqi_honorable_determine_kyle_head",
-                      width: 110,
-                      height: 110,
-                      fit: BoxFit.contain),
+                    "zoqi_honorable_determine_kyle_head",
+                    width: 110,
+                    height: 110,
+                    fit: BoxFit.contain,
+                  ),
                 ],
               ),
-            )
+            ),
           ],
-        )
+        ),
       ],
     );
   }
@@ -125,25 +132,30 @@ class ZoqiChipDetermineLullaby
         text: TextSpan(
           children: <TextSpan>[
             TextSpan(
-                text: front,
-                style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.black)),
+              text: front,
+              style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.black),
+            ),
             TextSpan(
               text: "${logic.coupon.diamondAmount}",
               style: ZoqiUnleashDiscourage.style(
-                  fontSize: 24,
-                  fontWeight: FontWeight.bold,
-                  color: ZoqiNewPheebs.black),
+                fontSize: 24,
+                fontWeight: FontWeight.bold,
+                color: ZoqiNewPheebs.black,
+              ),
             ),
             TextSpan(
-                text: back,
-                style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.black)),
+              text: back,
+              style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.black),
+            ),
           ],
         ),
       );
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(40009, e, stack);
-      return Text(desc,
-          style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.black));
+      return Text(
+        desc,
+        style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.black),
+      );
     }
   }
 }

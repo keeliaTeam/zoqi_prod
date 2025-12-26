@@ -21,10 +21,10 @@ class ZoqiSuffocateAbrahamWhereasScold {
   }
 
   Map<String, dynamic> toJson() => <String, dynamic>{
-        'title': title,
-        'unreadCount': unreadCount,
-        'updateTime': updateTime,
-        'snapType': snapType,
-        'category': category,
-      };
+    'title': title,
+    'unreadCount': unreadCount,
+    'updateTime': updateTime,
+    'snapType': snapType,
+    'category': category,
+  };
 }

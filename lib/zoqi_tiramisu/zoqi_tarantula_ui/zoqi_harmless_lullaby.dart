@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_autograph_festive.dart';
+import 'zoqi_c1_yoghurt.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_colony.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_sequel.dart';
@@ -26,43 +26,78 @@ class ZoqiHarmlessLullaby extends StatelessWidget {
       return Scaffold(
         backgroundColor: ZoqiDough.zoqiLullabyBgIii,
         extendBodyBehindAppBar: true,
-        body: GetX<ZoqiHarmlessBisexual>(
-          builder: (_) {
-            return IndexedStack(
-                index: logic.tabIndex.value, children: logic.tabPages);
-          },
-        ),
-        bottomNavigationBar: Container(
-          height: 72,
-          decoration: const BoxDecoration(color: Colors.black),
-          child: Obx(() {
-            return TabBar(
-              controller: logic.tabController,
-              indicator: logic.showTabName
-                  ? const BoxDecoration()
-                  : BoxDecoration(
-                      image: DecorationImage(
-                          image: ZoqiLaughingSpaghetti
-                              .zoqiUkuleleEarthquakeLaughing(
-                                  'zoqi_honorable_colony_music')),
+        body: SafeArea(
+          top: false,
+          child: Stack(
+            children: [
+              GetX<ZoqiHarmlessBisexual>(
+                builder: (_) {
+                  return Container(
+                    margin: const EdgeInsets.only(bottom: 72),
+                    child: IndexedStack(
+                      index: logic.tabIndex.value,
+                      children: logic.tabPages,
                     ),
-              indicatorPadding: const EdgeInsets.only(top: 50, bottom: 4),
-              labelStyle: ZoqiUnleashDiscourage.style(
-                  color: ZoqiDough.zoqiColonyAffordableUnleashAheadIii,
-                  fontSize: ZoqiIOPheebs.isIDLanguage()
-                      ? (ZoqiDough.zoqiColonyAffordableUnleashAheadCarpet - 2)
-                      : ZoqiDough.zoqiColonyAffordableUnleashAheadCarpet,
-                  fontWeight: FontWeight.bold),
-              unselectedLabelStyle: ZoqiUnleashDiscourage.style(
-                  color: ZoqiDough.zoqiColonyAffordableUnleashUnAheadIii,
-                  fontSize: ZoqiDough.zoqiColonyAffordableUnleashUnAheadCarpet,
-                  fontWeight: FontWeight.bold),
-              onTap: (index) {
-                logic.zoqiImportantColonyPlaybook(index);
-              },
-              tabs: logic.tabsConfig.map((e) => onZoqiColonySting(e)).toList(),
-            );
-          }),
+                  );
+                },
+              ),
+              Align(
+                alignment: Alignment.bottomCenter,
+                child: Container(
+                  height: 72,
+                  decoration: BoxDecoration(
+                    borderRadius: 24.rectTopBg,
+                    color: const Color(0xFF1D2024),
+                  ),
+                  child: Obx(() {
+                    return SizedBox(
+                      height: 72,
+                      child: TabBar(
+                        controller: logic.tabController,
+                        indicator: logic.showTabName
+                            ? const BoxDecoration()
+                            : BoxDecoration(
+                                image: DecorationImage(
+                                  image:
+                                      ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
+                                        'zoqi_honorable_colony_music',
+                                      ),
+                                ),
+                              ),
+                        indicatorPadding: const EdgeInsets.only(
+                          top: 50,
+                          bottom: 4,
+                        ),
+                        labelStyle: ZoqiUnleashDiscourage.style(
+                          color: ZoqiDough.zoqiColonyAffordableUnleashAheadIii,
+                          fontSize: ZoqiIOPheebs.isIDLanguage()
+                              ? (ZoqiDough
+                                        .zoqiColonyAffordableUnleashAheadCarpet -
+                                    2)
+                              : ZoqiDough
+                                    .zoqiColonyAffordableUnleashAheadCarpet,
+                          fontWeight: FontWeight.bold,
+                        ),
+                        unselectedLabelStyle: ZoqiUnleashDiscourage.style(
+                          color:
+                              ZoqiDough.zoqiColonyAffordableUnleashUnAheadIii,
+                          fontSize: ZoqiDough
+                              .zoqiColonyAffordableUnleashUnAheadCarpet,
+                          fontWeight: FontWeight.bold,
+                        ),
+                        onTap: (index) {
+                          logic.zoqiImportantColonyPlaybook(index);
+                        },
+                        tabs: logic.tabsConfig
+                            .map((e) => onZoqiColonySting(e))
+                            .toList(),
+                      ),
+                    );
+                  }),
+                ),
+              ),
+            ],
+          ),
         ),
       );
     } catch (e, stack) {
@@ -88,8 +123,10 @@ class ZoqiHarmlessLullaby extends StatelessWidget {
   Widget zoqiSherlockColonyDoormanPresence(Widget iconWidget) {
     if (logic.msgCountBadge.value > 0) {
       return badges.Badge(
-        badgeContent: Text(logic.zoqiParanoiaBeehiveSale(),
-            style: const TextStyle(color: Colors.white, fontSize: 8)),
+        badgeContent: Text(
+          logic.zoqiParanoiaBeehiveSale(),
+          style: const TextStyle(color: Colors.white, fontSize: 8),
+        ),
         child: iconWidget,
       );
     } else {

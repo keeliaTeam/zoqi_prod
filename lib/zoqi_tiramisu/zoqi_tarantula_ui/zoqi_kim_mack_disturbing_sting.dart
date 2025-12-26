@@ -15,7 +15,7 @@ class ZoqiKimMackDisturbingSting extends StatelessWidget {
   final ZoqiPremise snap;
 
   const ZoqiKimMackDisturbingSting({Key? key, required this.snap})
-      : super(key: key);
+    : super(key: key);
 
   Widget _zoqiMoodyPresence() {
     return ZoqiLaughing.local(
@@ -28,10 +28,11 @@ class ZoqiKimMackDisturbingSting extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Size size = ZoqiKimPheebs.imageVideoContainerSize(
-        true,
-        snap.video?.width?.toDouble() ?? 0,
-        snap.video?.height?.toDouble() ?? 0,
-        MediaQuery.of(context).size.width - 62.0);
+      true,
+      snap.video?.width?.toDouble() ?? 0,
+      snap.video?.height?.toDouble() ?? 0,
+      MediaQuery.of(context).size.width - 62.0,
+    );
 
     var borderRadius = snap.isMine
         ? ZoqiKimPheebs.zoqiKimMackGoodieByEscape()
@@ -52,29 +53,33 @@ class ZoqiKimMackDisturbingSting extends StatelessWidget {
         child: Stack(
           children: <Widget>[
             Hero(
-                tag: snap.hashCode.toString(),
-                child: !ZoqiScaredPheebs.isEmptyString(snap.video?.relativePath)
-                    ? FutureBuilder(
-                        future: ZoqiLaughingHarryPheebs.zoqiParanoiaNathan(
-                            videoPath: snap.video?.absolutePath),
-                        builder: (context, snapshot) {
-                          if (snapshot.hasData) {
-                            return ClipRRect(
-                                borderRadius: borderRadius,
-                                child: snapshot.data!);
-                          } else {
-                            return Container();
-                          }
-                        },
-                      )
-                    : ZoqiLaughing.round(
-                        url: snap.video!.coverUrl ?? "",
-                        width: snap.video!.width?.toDouble() ?? 0,
-                        height: snap.video!.height?.toDouble() ?? 0,
-                        fit: BoxFit.fill,
-                        clip: ImageClipType.middle,
-                        ignorePlaceHolder: true)),
-            Center(child: _zoqiMoodyPresence())
+              tag: snap.hashCode.toString(),
+              child: !ZoqiScaredPheebs.isEmptyString(snap.video?.relativePath)
+                  ? FutureBuilder(
+                      future: ZoqiLaughingHarryPheebs.zoqiParanoiaNathan(
+                        videoPath: snap.video?.absolutePath,
+                      ),
+                      builder: (context, snapshot) {
+                        if (snapshot.hasData) {
+                          return ClipRRect(
+                            borderRadius: borderRadius,
+                            child: snapshot.data!,
+                          );
+                        } else {
+                          return Container();
+                        }
+                      },
+                    )
+                  : ZoqiLaughing.round(
+                      url: snap.video!.coverUrl ?? "",
+                      width: snap.video!.width?.toDouble() ?? 0,
+                      height: snap.video!.height?.toDouble() ?? 0,
+                      fit: BoxFit.fill,
+                      clip: ImageClipType.middle,
+                      ignorePlaceHolder: true,
+                    ),
+            ),
+            Center(child: _zoqiMoodyPresence()),
           ],
         ),
       ),

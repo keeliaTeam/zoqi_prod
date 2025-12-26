@@ -165,7 +165,8 @@ class ZoqiKimPremiseMolecularBabysit {
   }
 
   static String jsonContentListMessage(
-      ZoqiKimPremiseMolecularBabysit? content) {
+    ZoqiKimPremiseMolecularBabysit? content,
+  ) {
     String ret = '';
     if (content?.category != null) {
       switch (ChatSnapJsonContentCategory.valueOf(content!.category)) {
@@ -195,32 +196,36 @@ class ZoqiKimPremiseMolecularBabysit {
 
 class ChatSnapJsonContentCategory extends ZoqiMonitorBlown {
   static const orderCate = ChatSnapJsonContentCategory._(1, 'orderCate');
-  static const liveVideoCate =
-      ChatSnapJsonContentCategory._(2, 'liveVideoCate');
+  static const liveVideoCate = ChatSnapJsonContentCategory._(
+    2,
+    'liveVideoCate',
+  );
   static const feedCate = ChatSnapJsonContentCategory._(3, 'feedCate');
   static const cardCate = ChatSnapJsonContentCategory._(4, 'cardCate');
   static const skillCate = ChatSnapJsonContentCategory._(5, 'skillCate');
   static const callCate = ChatSnapJsonContentCategory._(6, 'callCate');
-  static const liveVoiceCate =
-      ChatSnapJsonContentCategory._(7, 'liveVoiceCate');
+  static const liveVoiceCate = ChatSnapJsonContentCategory._(
+    7,
+    'liveVoiceCate',
+  );
   static const imGiftCate = ChatSnapJsonContentCategory._(8, 'imGiftCate');
 
   static final Map<int, ChatSnapJsonContentCategory> _byValue =
       ZoqiMonitorBlown.initByValue(<ChatSnapJsonContentCategory>[
-    orderCate,
-    liveVideoCate,
-    feedCate,
-    cardCate,
-    skillCate,
-    callCate,
-    liveVoiceCate,
-    imGiftCate,
-  ]);
+        orderCate,
+        liveVideoCate,
+        feedCate,
+        cardCate,
+        skillCate,
+        callCate,
+        liveVoiceCate,
+        imGiftCate,
+      ]);
 
   static ChatSnapJsonContentCategory? valueOf(int? value) => _byValue[value];
 
   const ChatSnapJsonContentCategory._(int value, String name)
-      : super(value, name);
+    : super(value, name);
 }
 
 class ChatSnapJsonContentType {

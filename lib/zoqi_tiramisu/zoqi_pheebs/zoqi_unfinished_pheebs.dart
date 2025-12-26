@@ -13,8 +13,8 @@ import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'zoqi_unfinished_harry_unleash_cent.dart';
 import 'zoqi_jan_pheebs.dart';
 
-typedef CameraPickerCallBack = void Function(
-    MediaPickerType mediaType, dynamic data);
+typedef CameraPickerCallBack =
+    void Function(MediaPickerType mediaType, dynamic data);
 
 class ThumbnailResult {
   final Image? image;
@@ -34,17 +34,17 @@ class ZoqiUnfinishedPheebs {
   }) async {
     bool isRecording = type != MediaPickerType.image;
     try {
-      final AssetEntity? entity = await CameraPicker.pickFromCamera(context,
-          pickerConfig: CameraPickerConfig(
-              enableRecording: isRecording,
-              preferredLensDirection: preferredLensDirection,
-              textDelegate: ZoqiUnfinishedHarryUnleashCent()));
+      final AssetEntity? entity = await CameraPicker.pickFromCamera(
+        context,
+        pickerConfig: CameraPickerConfig(
+          enableRecording: isRecording,
+          preferredLensDirection: preferredLensDirection,
+          textDelegate: ZoqiUnfinishedHarryUnleashCent(),
+        ),
+      );
       if (entity != null) {
         var data = await convertAssetEntity(entity);
-        callback.call(
-          type,
-          data,
-        );
+        callback.call(type, data);
       }
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(10081, e, stack);
@@ -76,17 +76,17 @@ class ZoqiUnfinishedPheebs {
     return null;
   }
 
-  static Future<Uint8List> getThumbnailData(
-      {String? imagePath, String? videoPath}) async {
+  static Future<Uint8List> getThumbnailData({
+    String? imagePath,
+    String? videoPath,
+  }) async {
     Uint8List? bytes;
     final Completer<Uint8List> completer = Completer();
     if (imagePath != null) {
       final file = File(imagePath);
       bytes = file.readAsBytesSync();
     } else {
-      bytes = await VideoThumbnail.thumbnailData(
-        video: videoPath!,
-      );
+      bytes = await VideoThumbnail.thumbnailData(video: videoPath!);
     }
     completer.complete(bytes);
     return completer.future;

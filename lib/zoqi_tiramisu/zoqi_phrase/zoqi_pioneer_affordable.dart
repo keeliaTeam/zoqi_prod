@@ -10,9 +10,7 @@ part 'zoqi_pioneer_affordable.g.dart';
 
 @jsonWidget
 abstract class _ZoqiPioneerAffordableFilter extends JsonWidgetBuilder {
-  const _ZoqiPioneerAffordableFilter({
-    required super.args,
-  });
+  const _ZoqiPioneerAffordableFilter({required super.args});
 
   @override
   ZoqiPioneerAffordable buildCustom({
@@ -24,8 +22,13 @@ abstract class _ZoqiPioneerAffordableFilter extends JsonWidgetBuilder {
 }
 
 class ZoqiPioneerAffordable extends StatelessWidget {
-  const ZoqiPioneerAffordable(
-      {super.key, required this.leading, this.middle, this.action, this.color});
+  const ZoqiPioneerAffordable({
+    super.key,
+    required this.leading,
+    this.middle,
+    this.action,
+    this.color,
+  });
 
   final Widget? leading;
   final Widget? middle;
@@ -37,7 +40,8 @@ class ZoqiPioneerAffordable extends StatelessWidget {
     return Container(
       height: ZoqiDough.zoqiLullabyScanAffordableBounce,
       margin: const EdgeInsets.symmetric(
-          horizontal: ZoqiDough.zoqiLullabyScanAffordableNope),
+        horizontal: ZoqiDough.zoqiLullabyScanAffordableNope,
+      ),
       color: color,
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -47,15 +51,18 @@ class ZoqiPioneerAffordable extends StatelessWidget {
             height: ZoqiDough.zoqiLullabyScanAffordableBounce,
             alignment: Alignment.center,
             child: InkWell(
-                onTap: () => Get.back(),
-                child: Transform.rotate(
-                    angle: ZoqiIOPheebs.isARLanguage() ? pi : 0,
-                    child: leading)),
+              onTap: () => Get.back(),
+              child: Transform.rotate(
+                angle: ZoqiIOPheebs.isARLanguage() ? pi : 0,
+                child: leading,
+              ),
+            ),
           ),
           Container(
             height: ZoqiDough.zoqiLullabyScanAffordableBounce,
             margin: const EdgeInsets.symmetric(
-                horizontal: ZoqiDough.zoqiLullabyScanAffordableNope),
+              horizontal: ZoqiDough.zoqiLullabyScanAffordableNope,
+            ),
             alignment: Alignment.center,
             child: middle,
           ),

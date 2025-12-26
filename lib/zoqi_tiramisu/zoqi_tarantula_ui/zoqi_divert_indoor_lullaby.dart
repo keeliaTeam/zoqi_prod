@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_stray_surface.dart';
+import 'zoqi_defend_jealousy.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_laughing.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_activate.dart';
 import 'package:easy_refresh/easy_refresh.dart';
@@ -23,10 +23,16 @@ class ZoqiDivertIndoorLullaby
     return [
       SafeArea(
         child: Container(
-          decoration:
-              const BoxDecoration(border: ZoqiDough.zoqiSurfaceValveJuror),
-          margin: const EdgeInsets.fromLTRB(ZoqiDough.zoqiSurfaceIndoorNope, 56,
-              ZoqiDough.zoqiSurfaceIndoorNope, ZoqiDough.zoqiSurfaceIndoorNope),
+          decoration: const BoxDecoration(
+            border: ZoqiDough.zoqiSurfaceValveJuror,
+          ),
+          margin: const EdgeInsets.fromLTRB(
+            ZoqiDough.zoqiSurfaceIndoorNope,
+            56,
+            ZoqiDough.zoqiSurfaceIndoorNope,
+            ZoqiDough.zoqiSurfaceIndoorNope,
+          ),
+
           child: EasyRefresh.builder(
             onRefresh: logic.onZoqiIndoorClearly,
             onLoad: logic.onZoqiIndoorPlaying,
@@ -37,25 +43,27 @@ class ZoqiDivertIndoorLullaby
             footer: ZoqiTroopCall.zoqiClearlyProbe(),
             childBuilder: (BuildContext context, ScrollPhysics physics) {
               return GetBuilder<ZoqiDivertIndoorBisexual>(
-                  id: ZoqiDivertIndoorBisexual.zoqi_indoor,
-                  builder: (_) {
-                    return _.blackList.value.isEmpty
-                        ? SingleChildScrollView(
-                            physics: physics,
-                            child: _.isRefreshing.value
-                                ? const SizedBox()
-                                : _zoqiNoGentlemanPresence())
-                        : ListView.separated(
-                            physics: physics,
-                            padding: const EdgeInsets.symmetric(vertical: 8),
-                            separatorBuilder: (context, index) =>
-                                const SizedBox(height: 8),
-                            itemBuilder: (context, index) {
-                              return _zoqiArmyValve(index);
-                            },
-                            itemCount: _.blackList.value.length,
-                          );
-                  });
+                id: ZoqiDivertIndoorBisexual.zoqi_indoor,
+                builder: (_) {
+                  return _.blackList.value.isEmpty
+                      ? SingleChildScrollView(
+                          physics: physics,
+                          child: _.isRefreshing.value
+                              ? const SizedBox()
+                              : _zoqiNoGentlemanPresence(),
+                        )
+                      : ListView.separated(
+                          physics: physics,
+                          padding: const EdgeInsets.symmetric(vertical: 8),
+                          separatorBuilder: (context, index) =>
+                              const SizedBox(height: 8),
+                          itemBuilder: (context, index) {
+                            return _zoqiArmyValve(index);
+                          },
+                          itemCount: _.blackList.value.length,
+                        );
+                },
+              );
             },
           ),
         ),
@@ -71,21 +79,26 @@ class ZoqiDivertIndoorLullaby
         motion: const ScrollMotion(),
         children: [
           SlidableAction(
-              flex: 1,
-              onPressed: (context) => logic.onZoqiTraitDivert(user, index),
-              backgroundColor: const Color(0xFFFF0000),
-              foregroundColor: Colors.white,
-              spacing: 0,
-              label: 'zoqi_uber_trait'.tr),
+            flex: 1,
+            onPressed: (context) => logic.onZoqiTraitDivert(user, index),
+            backgroundColor: const Color(0xFFFF0000),
+            foregroundColor: Colors.white,
+            spacing: 0,
+            label: 'zoqi_uber_trait'.tr,
+          ),
         ],
       ),
+
       child: SizedBox(
         width: Get.width,
         height: 64,
         child: Row(
           children: [
             ZoqiLaughing.circle(
-                url: user.avatarUrl, size: 48, fit: BoxFit.cover),
+              url: user.avatarUrl,
+              size: 48,
+              fit: BoxFit.cover,
+            ),
             const SizedBox(width: 8),
             Text(user.nickName, style: ZoqiUnleashDiscourage.white16Bold),
           ],
@@ -100,14 +113,20 @@ class ZoqiDivertIndoorLullaby
       height: Get.height,
       alignment: Alignment.topCenter,
       padding: const EdgeInsets.only(top: 100),
-      child: Column(mainAxisSize: MainAxisSize.min, children: [
-        ZoqiLaughing.local(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ZoqiLaughing.local(
             fileName: "zoqi_honorable_indoor_proximity_presence",
             width: 48,
-            height: 48),
-        Text("zoqi_uber_no_gentleman".tr,
-            style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white_40p))
-      ]),
+            height: 48,
+          ),
+          Text(
+            "zoqi_uber_no_gentleman".tr,
+            style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white_40p),
+          ),
+        ],
+      ),
     );
   }
 }

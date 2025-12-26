@@ -29,10 +29,11 @@ class ZoqiTroopBroderickSolstice extends StatefulWidget {
   final bool showUserInfo;
   ZoqiBroderickSolsticeScared type;
 
-  ZoqiTroopBroderickSolstice(
-      {super.key,
-      this.type = ZoqiBroderickSolsticeScared.NORMAL,
-      required this.showUserInfo});
+  ZoqiTroopBroderickSolstice({
+    super.key,
+    this.type = ZoqiBroderickSolsticeScared.NORMAL,
+    required this.showUserInfo,
+  });
 
   @override
   State<ZoqiTroopBroderickSolstice> createState() =>
@@ -54,12 +55,12 @@ class _ZoqiTroopBroderickSolsticeWhoever
 
     userRuntime = ZOQI.zoqiArmyMonologue!;
 
-    _updateUserRuntimeSubscription =
-        ZOQI.listen<ZoqiArmyMonologueImportantHippo>((event) {
-      setState(() {
-        userRuntime = ZOQI.zoqiArmyMonologue!;
-      });
-    });
+    _updateUserRuntimeSubscription = ZOQI
+        .listen<ZoqiArmyMonologueImportantHippo>((event) {
+          setState(() {
+            userRuntime = ZOQI.zoqiArmyMonologue!;
+          });
+        });
   }
 
   @override
@@ -77,7 +78,8 @@ class _ZoqiTroopBroderickSolsticeWhoever
       return const SizedBox.shrink();
     }
 
-    height = (widget.type == ZoqiBroderickSolsticeScared.NORMAL ||
+    height =
+        (widget.type == ZoqiBroderickSolsticeScared.NORMAL ||
             widget.type == ZoqiBroderickSolsticeScared.CARD_BIG)
         ? 240
         : 140;
@@ -119,18 +121,21 @@ class _ZoqiTroopBroderickSolsticeWhoever
     return ZoqiTroopBroderickIndoorArmyBaptize(userRuntime: userRuntime);
   }
 
-  Widget _zoqiDefendTroop(List<ZoqiTequilaBroderickAppetizerChick> items,
-      bool showVipFunctionImage) {
+  Widget _zoqiDefendTroop(
+    List<ZoqiTequilaBroderickAppetizerChick> items,
+    bool showVipFunctionImage,
+  ) {
     return Stack(
       alignment: Alignment.center,
       children: [
         Positioned(
           bottom: 0,
           child: ZoqiLaughing.local(
-              fileName: "zoqi_honorable_broderick_clever",
-              width: Get.width,
-              height: 140,
-              fit: BoxFit.fill),
+            fileName: "zoqi_honorable_broderick_clever",
+            width: Get.width,
+            height: 140,
+            fit: BoxFit.fill,
+          ),
         ),
         SizedBox(
           width: Get.width,
@@ -142,60 +147,70 @@ class _ZoqiTroopBroderickSolsticeWhoever
                 width: Get.width,
                 height: height,
                 child: Swiper(
-                    itemBuilder: (BuildContext context, int index) {
-                      return Container(
-                        width: Get.width,
-                        height: height,
-                        padding: const EdgeInsets.only(left: 20, right: 20),
-                        child: Column(
-                          children: [
-                            showVipFunctionImage
-                                ? ZoqiConcernedLaughing(
-                                    url: items[index].img,
-                                    width: 120,
-                                    height: 120,
-                                    fit: BoxFit.contain)
-                                : const SizedBox(),
-                            const SizedBox(height: 24),
-                            Text(items[index].title.tr,
-                                style: const TextStyle(
-                                    color: ZoqiNewPheebs.white,
-                                    fontSize: 18,
-                                    fontWeight: FontWeight.bold)),
-                            const SizedBox(height: 16),
-                            Text(
-                              ZOQI.zoqiSense.isZoqiAiBlendFringe()
-                                  ? ""
-                                  : items[index].desc.tr,
-                              style: const TextStyle(
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.bold,
-                                  color: ZoqiNewPheebs.white_60p),
-                            )
-                          ],
-                        ),
-                      );
-                    },
-                    scale: 1,
-                    autoplay: true,
-                    itemCount: items.length,
-                    duration: 300,
-                    scrollDirection: Axis.horizontal,
-                    pagination: const SwiperPagination(
-                      alignment: Alignment.bottomCenter,
-                      builder: DotSwiperPaginationBuilder(
-                          activeColor: Colors.white, color: Colors.white38),
-                    )),
-              )
+                  itemBuilder: (BuildContext context, int index) {
+                    return Container(
+                      width: Get.width,
+                      height: height,
+                      padding: const EdgeInsets.only(left: 20, right: 20),
+                      child: Column(
+                        children: [
+                          showVipFunctionImage
+                              ? ZoqiConcernedLaughing(
+                                  url: items[index].img,
+                                  width: 120,
+                                  height: 120,
+                                  fit: BoxFit.contain,
+                                )
+                              : const SizedBox(),
+                          const SizedBox(height: 24),
+                          Text(
+                            items[index].title.tr,
+                            style: const TextStyle(
+                              color: ZoqiNewPheebs.white,
+                              fontSize: 18,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          const SizedBox(height: 16),
+                          Text(
+                            ZOQI.zoqiSense.isZoqiAiBlendFringe()
+                                ? ""
+                                : items[index].desc.tr,
+                            style: const TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.bold,
+                              color: ZoqiNewPheebs.white_60p,
+                            ),
+                          ),
+                        ],
+                      ),
+                    );
+                  },
+                  scale: 1,
+                  autoplay: true,
+                  itemCount: items.length,
+                  duration: 300,
+                  scrollDirection: Axis.horizontal,
+                  pagination: const SwiperPagination(
+                    alignment: Alignment.bottomCenter,
+                    builder: DotSwiperPaginationBuilder(
+                      activeColor: Colors.white,
+                      color: Colors.white38,
+                    ),
+                  ),
+                ),
+              ),
             ],
           ),
-        )
+        ),
       ],
     );
   }
 
-  Widget _zoqiBaptizeTroop(List<ZoqiTequilaBroderickAppetizerChick> items,
-      bool showVipSmallFunction) {
+  Widget _zoqiBaptizeTroop(
+    List<ZoqiTequilaBroderickAppetizerChick> items,
+    bool showVipSmallFunction,
+  ) {
     return Column(
       children: [
         _zoqiArmyBaptize(),
@@ -203,51 +218,63 @@ class _ZoqiTroopBroderickSolsticeWhoever
           width: Get.width,
           height: height,
           child: Swiper(
-              itemBuilder: (BuildContext context, int index) {
-                ZoqiTequilaBroderickAppetizerChick item = items[index];
-                bool showCardBg = showVipSmallFunction
-                    ? item.smallCardImg.isNotEmpty
-                    : item.smallCardImg.isNotEmpty;
-                return Stack(children: [
+            itemBuilder: (BuildContext context, int index) {
+              ZoqiTequilaBroderickAppetizerChick item = items[index];
+              bool showCardBg = showVipSmallFunction
+                  ? item.smallCardImg.isNotEmpty
+                  : item.smallCardImg.isNotEmpty;
+              return Stack(
+                children: [
                   Positioned(
-                      top: 0,
-                      left: 10,
-                      right: 10,
-                      bottom: 40,
-                      child: showCardBg
-                          ? ClipRRect(
+                    top: 0,
+                    left: 10,
+                    right: 10,
+                    bottom: 40,
+                    child: showCardBg
+                        ? ClipRRect(
+                            borderRadius: BorderRadius.circular(
+                              showVipSmallFunction ? 16 : 28,
+                            ),
+                            child: ZoqiConcernedLaughing(
+                              url: showVipSmallFunction
+                                  ? item.smallCardImg
+                                  : item.smallCardImg,
+                              fit: BoxFit.fill,
+                            ),
+                          )
+                        : Container(
+                            decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(
-                                  showVipSmallFunction ? 16 : 28),
-                              child: ZoqiConcernedLaughing(
-                                  url: showVipSmallFunction
-                                      ? item.smallCardImg
-                                      : item.smallCardImg,
-                                  fit: BoxFit.fill))
-                          : Container(
-                              decoration: BoxDecoration(
-                                  borderRadius: BorderRadius.circular(
-                                      showVipSmallFunction ? 16 : 28),
-                                  border: Border.all(
-                                      color: ZoqiNewPheebs.white_20p,
-                                      width: 1)),
-                            )),
+                                showVipSmallFunction ? 16 : 28,
+                              ),
+                              border: Border.all(
+                                color: ZoqiNewPheebs.white_20p,
+                                width: 1,
+                              ),
+                            ),
+                          ),
+                  ),
                   showVipSmallFunction
                       ? _zoqiStagBaptizeSolstice(items[index])
                       : _zoqiExpressBaptizeSolstice(items[index]),
-                ]);
-              },
-              viewportFraction: 0.7,
-              scale: 1,
-              autoplay: true,
-              itemCount: items.length,
-              duration: 300,
-              scrollDirection: Axis.horizontal,
-              pagination: const SwiperPagination(
-                alignment: Alignment.bottomCenter,
-                builder: DotSwiperPaginationBuilder(
-                    activeColor: Colors.white, color: Colors.white38),
-              )),
-        )
+                ],
+              );
+            },
+            viewportFraction: 0.7,
+            scale: 1,
+            autoplay: true,
+            itemCount: items.length,
+            duration: 300,
+            scrollDirection: Axis.horizontal,
+            pagination: const SwiperPagination(
+              alignment: Alignment.bottomCenter,
+              builder: DotSwiperPaginationBuilder(
+                activeColor: Colors.white,
+                color: Colors.white38,
+              ),
+            ),
+          ),
+        ),
       ],
     );
   }
@@ -269,13 +296,13 @@ class _ZoqiTroopBroderickSolsticeWhoever
           ? null
           : BoxDecoration(
               image: DecorationImage(
-                  image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
-                      'zoqi_honorable_broderick_solstice_indoor_bg'),
-                  fit: BoxFit.fill),
+                image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
+                  'zoqi_honorable_broderick_solstice_indoor_bg',
+                ),
+                fit: BoxFit.fill,
+              ),
             ),
-      child: Column(
-        children: children,
-      ),
+      child: Column(children: children),
     );
   }
 
@@ -286,27 +313,35 @@ class _ZoqiTroopBroderickSolsticeWhoever
       child: Row(
         children: [
           ZoqiConcernedLaughing(
-              url: item.img, width: 48, height: 48, fit: BoxFit.contain),
+            url: item.img,
+            width: 48,
+            height: 48,
+            fit: BoxFit.contain,
+          ),
           const SizedBox(width: 8),
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text(item.title.tr,
-                  style: const TextStyle(
-                      color: ZoqiNewPheebs.white,
-                      fontSize: 14,
-                      fontStyle: FontStyle.italic)),
+              Text(
+                item.title.tr,
+                style: const TextStyle(
+                  color: ZoqiNewPheebs.white,
+                  fontSize: 14,
+                  fontStyle: FontStyle.italic,
+                ),
+              ),
               SizedBox(
                 width: Get.width - 120,
                 child: Text(
                   ZOQI.zoqiSense.isZoqiAiBlendFringe() ? "" : item.desc.tr,
                   style: const TextStyle(
-                      fontSize: 12,
-                      color: ZoqiNewPheebs.white_60p,
-                      fontStyle: FontStyle.italic),
+                    fontSize: 12,
+                    color: ZoqiNewPheebs.white_60p,
+                    fontStyle: FontStyle.italic,
+                  ),
                 ),
-              )
+              ),
             ],
           ),
         ],
@@ -327,27 +362,35 @@ class _ZoqiTroopBroderickSolsticeWhoever
         child: Row(
           children: [
             ZoqiConcernedLaughing(
-                url: item.img, width: 48, height: 48, fit: BoxFit.contain),
+              url: item.img,
+              width: 48,
+              height: 48,
+              fit: BoxFit.contain,
+            ),
             const SizedBox(width: 4),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(item.title.tr,
-                      style: const TextStyle(
-                          color: ZoqiNewPheebs.white,
-                          fontSize: 16,
-                          fontWeight: FontWeight.bold,
-                          fontStyle: FontStyle.italic)),
+                  Text(
+                    item.title.tr,
+                    style: const TextStyle(
+                      color: ZoqiNewPheebs.white,
+                      fontSize: 16,
+                      fontWeight: FontWeight.bold,
+                      fontStyle: FontStyle.italic,
+                    ),
+                  ),
                   const SizedBox(height: 2),
                   Text(
                     ZOQI.zoqiSense.isZoqiAiBlendFringe() ? "" : item.desc.tr,
                     style: const TextStyle(
-                        fontSize: 12,
-                        fontWeight: FontWeight.bold,
-                        color: ZoqiNewPheebs.white_60p),
-                  )
+                      fontSize: 12,
+                      fontWeight: FontWeight.bold,
+                      color: ZoqiNewPheebs.white_60p,
+                    ),
+                  ),
                 ],
               ),
             ),
@@ -371,21 +414,29 @@ class _ZoqiTroopBroderickSolsticeWhoever
           children: [
             const SizedBox(height: 10),
             ZoqiConcernedLaughing(
-                url: item.img, width: 120, height: 120, fit: BoxFit.contain),
-            Text(item.title.tr,
-                style: const TextStyle(
-                    color: ZoqiNewPheebs.white,
-                    fontSize: 16,
-                    fontWeight: FontWeight.bold,
-                    fontStyle: FontStyle.italic)),
+              url: item.img,
+              width: 120,
+              height: 120,
+              fit: BoxFit.contain,
+            ),
+            Text(
+              item.title.tr,
+              style: const TextStyle(
+                color: ZoqiNewPheebs.white,
+                fontSize: 16,
+                fontWeight: FontWeight.bold,
+                fontStyle: FontStyle.italic,
+              ),
+            ),
             const SizedBox(height: 4),
             Text(
               ZOQI.zoqiSense.isZoqiAiBlendFringe() ? "" : item.desc.tr,
               style: const TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.bold,
-                  color: ZoqiNewPheebs.white_60p),
-            )
+                fontSize: 12,
+                fontWeight: FontWeight.bold,
+                color: ZoqiNewPheebs.white_60p,
+              ),
+            ),
           ],
         ),
       ),

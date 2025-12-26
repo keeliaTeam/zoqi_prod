@@ -15,7 +15,8 @@ class ZoqiTequilaTwisterIndoorBixby {
       ..first_charge = json["first_charge"] == null
           ? null
           : ZoqiTequilaLovinDutyTwister.fromJson(
-              json["first_charge"] as Map<String, dynamic>);
+              json["first_charge"] as Map<String, dynamic>,
+            );
   }
 }
 
@@ -34,7 +35,8 @@ class ZoqiTequilaLovinDutyTwister {
       ..video = json['video'] == null
           ? null
           : ZoqiTequilaDisturbing.fromJson(
-              json['video'] as Map<String, dynamic>)
+              json['video'] as Map<String, dynamic>,
+            )
       ..option_id = json["option_id"] as String?;
   }
 

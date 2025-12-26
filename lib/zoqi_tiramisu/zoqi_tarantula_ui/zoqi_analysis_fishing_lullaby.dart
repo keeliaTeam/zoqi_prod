@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_croissant_d.dart';
+import 'zoqi_freshener_do.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_premise.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula_ui/zoqi_kim_mack_disturbing_sting.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
@@ -71,7 +71,8 @@ class _ZoqiAnalysisFishingLullabyWhoever
                         aspectRatio:
                             _videoPlayerController?.value.aspectRatio ?? 1.0,
                         child: VideoPlayer(_videoPlayerController!),
-                      ))
+                      ),
+                    )
                   : const Center(child: CircularProgressIndicator()),
             ],
           );
@@ -82,21 +83,25 @@ class _ZoqiAnalysisFishingLullabyWhoever
 
   void _zoqiSuccessfulOriginFishingPore() {
     ZOQI.http
-        .rest(5100, {"count": 10},
-            (p0) => ZoqiOddDisturbingIndoorBixby.fromJson(p0),
-            showLoadingUI: true, autoToastOnError: false)
+        .rest(
+          5100,
+          {"count": 10},
+          (p0) => ZoqiOddDisturbingIndoorBixby.fromJson(p0),
+          showLoadingUI: true,
+          autoToastOnError: false,
+        )
         .then((value) {
-      if (value == null || ZoqiScaredPheebs.isEmpty(value.list)) {
-        return;
-      }
+          if (value == null || ZoqiScaredPheebs.isEmpty(value.list)) {
+            return;
+          }
 
-      setState(() {
-        momentList = value.list ?? [];
-        if (!ZoqiScaredPheebs.isEmptyList(momentList)) {
-          _initVideoPlayer(momentList[0]);
-        }
-      });
-    });
+          setState(() {
+            momentList = value.list ?? [];
+            if (!ZoqiScaredPheebs.isEmptyList(momentList)) {
+              _initVideoPlayer(momentList[0]);
+            }
+          });
+        });
   }
 
   void _initVideoPlayer(ZoqiOddArmy matchUser) {
@@ -105,10 +110,12 @@ class _ZoqiAnalysisFishingLullabyWhoever
     }
 
     if (matchUser.video == null ||
-        ZoqiScaredPheebs.isEmpty(matchUser.video?.videoUrl)) return;
+        ZoqiScaredPheebs.isEmpty(matchUser.video?.videoUrl))
+      return;
 
-    _videoPlayerController =
-        VideoPlayerController.networkUrl(Uri.parse(matchUser.video!.videoUrl!));
+    _videoPlayerController = VideoPlayerController.networkUrl(
+      Uri.parse(matchUser.video!.videoUrl!),
+    );
     _videoPlayerController?.initialize().then((_) {
       setState(() {});
       _videoPlayerController?.setVolume(1);

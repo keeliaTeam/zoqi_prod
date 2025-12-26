@@ -4,8 +4,7 @@ import '../zoqi_piss/zoqi_obese.dart';
 enum ZoqiStadiumArmyCryDiscourageScared {
   Center,
 
-  Bottom,
-  ;
+  Bottom;
 
   static ZoqiStadiumArmyCryDiscourageScared valueOf(int? statusIndex) {
     try {

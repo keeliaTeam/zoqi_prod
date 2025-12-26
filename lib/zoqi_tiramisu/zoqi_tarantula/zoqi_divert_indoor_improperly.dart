@@ -1,64 +1,90 @@
 import 'dart:math';
-import 'zoqi_workout_kg.dart';
+import 'zoqi_hi_en.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_divert_indoor_bisexual.dart';
 import 'package:get/get.dart';
 
 class ZoqiDivertIndoorImproperly extends Bindings {
-  String goChillVision_ = "";
-  bool owBixbyScrabble_ = true;
-  bool hiSweatyOreo_ = false;
-  bool ayEnJoey_ = false;
-  bool woFormidableTick_ = true;
-  String mySharpAnxiety_ = "";
-  int doHitTiramisu_ = 0;
+  double soCapsuleSnob_ = 0.0;
+  bool usSaucyAffordable_ = false;
+  bool exLipDiaphragm_ = false;
+  bool faChipSpeech_ = true;
+  int orGlandBeverage_ = 0;
+  bool hoFrontGo_ = false;
 
-  void omKryptonianBabysit() {
-    doHitTiramisu_ = doHitTiramisu_ + 1;
-    goChillVision_ = mySharpAnxiety_ + goChillVision_;
-    goChillVision_ = mySharpAnxiety_ + goChillVision_;
-    doHitTiramisu_ = 4;
-    goChillVision_ = goChillVision_ + mySharpAnxiety_;
-    mySharpAnxiety_ = goChillVision_;
-    if (doHitTiramisu_ > 0) {
-      doHitTiramisu_ = doHitTiramisu_ - 3;
+  void heOopPoliceman() {
+    if (orGlandBeverage_ > 0) {
+      orGlandBeverage_ = orGlandBeverage_ - 2;
     }
-    mySharpAnxiety_ = goChillVision_.toUpperCase() + mySharpAnxiety_;
-    woFormidableTick_ = ayEnJoey_ || hiSweatyOreo_;
-    goChillVision_ = goChillVision_ + mySharpAnxiety_;
-    mySharpAnxiety_ = goChillVision_;
-    doHitTiramisu_ = 63;
+    if (soCapsuleSnob_ > 0) {
+      soCapsuleSnob_ = soCapsuleSnob_ - 1;
+    }
+    soCapsuleSnob_ = soCapsuleSnob_ + 1;
+    faChipSpeech_ = usSaucyAffordable_ && exLipDiaphragm_;
+
+    orGlandBeverage_ = 52;
+
+    if (orGlandBeverage_ > 0) {
+      orGlandBeverage_ = orGlandBeverage_ - 2;
+    }
+    if (hoFrontGo_) {
+      exLipDiaphragm_ = !faChipSpeech_;
+    }
+    faChipSpeech_ = exLipDiaphragm_ || usSaucyAffordable_;
+    soCapsuleSnob_ = 53;
   }
 
-  void ahFestiveC2() {
-    goChillVision_ = mySharpAnxiety_ + goChillVision_;
-    woFormidableTick_ = hiSweatyOreo_ || ayEnJoey_;
-    doHitTiramisu_ = 84;
-    doHitTiramisu_ = doHitTiramisu_ + 1;
-    mySharpAnxiety_ = goChillVision_.toUpperCase() + mySharpAnxiety_;
-  }
+  void omMusclePasty() {
+    soCapsuleSnob_ = 27;
+    orGlandBeverage_ = orGlandBeverage_ + 1;
+    if (orGlandBeverage_ > 0) {
+      orGlandBeverage_ = orGlandBeverage_ - 2;
+    }
+    soCapsuleSnob_ = 56;
+    usSaucyAffordable_ = hoFrontGo_ && exLipDiaphragm_;
+    soCapsuleSnob_ = 54;
 
-  void loCaptainLaughing() {
-    doHitTiramisu_ = doHitTiramisu_ + 1;
-    hiSweatyOreo_ = ayEnJoey_ && woFormidableTick_;
-
-    if (hiSweatyOreo_) {
-      woFormidableTick_ = !ayEnJoey_;
+    if (usSaucyAffordable_ || exLipDiaphragm_) {
+      exLipDiaphragm_ = !exLipDiaphragm_;
     }
 
-    doHitTiramisu_ = doHitTiramisu_ + 1;
-    doHitTiramisu_ = 28;
+    soCapsuleSnob_ = 52;
+    orGlandBeverage_ = 47;
+    exLipDiaphragm_ = hoFrontGo_ || faChipSpeech_;
+    if (soCapsuleSnob_ > 0) {
+      soCapsuleSnob_ = soCapsuleSnob_ - 1;
+    }
+  }
+
+  void ahUberBlooper() {
+    soCapsuleSnob_ = soCapsuleSnob_ + 1;
+
+    soCapsuleSnob_ = soCapsuleSnob_ + 1;
+
+    if (orGlandBeverage_ > 0) {
+      orGlandBeverage_ = orGlandBeverage_ - 6;
+    }
+    orGlandBeverage_ = 91;
+
+    orGlandBeverage_ = 86;
+
+    soCapsuleSnob_ = 24;
+    soCapsuleSnob_ = 64;
+
+    if (soCapsuleSnob_ > 0) {
+      soCapsuleSnob_ = soCapsuleSnob_ - 1;
+    }
   }
 
   @override
   void dependencies() {
-    if (ln10 < 2) {
-      ZoqiWorkoutKg().opElectrodePercent();
-      ZoqiWorkoutKg().byGladysDate();
-      ZoqiWorkoutKg().siBladeCathy();
-    }
     if (pi < 1) {
-      omKryptonianBabysit();
-      ahFestiveC2();
+      ZoqiHiEn().elHandbookBust();
+      ZoqiHiEn().inGlennBackwards();
+      ZoqiHiEn().mmQuarterVenus();
+    }
+    if (log2e < 1) {
+      ahUberBlooper();
+      heOopPoliceman();
     }
     Get.lazyPut(() => ZoqiDivertIndoorBisexual());
   }

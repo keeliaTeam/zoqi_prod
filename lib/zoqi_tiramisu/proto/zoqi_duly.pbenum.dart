@@ -1,16 +1,35 @@
 import 'dart:core' as $core;
 
+import 'package:zoqi/zoqi_tiramisu/proto/zoqi_oil_cactus.dart';
 import 'package:protobuf/protobuf.dart' as $pb;
 
 class LiveStatus extends $pb.ProtobufEnum {
-  static const LiveStatus UNKNOWN =
-      LiveStatus._(0, _omitEnumNames ? '' : 'UNKNOWN');
-  static const LiveStatus LIVE = LiveStatus._(1, _omitEnumNames ? '' : 'LIVE');
-  static const LiveStatus END = LiveStatus._(2, _omitEnumNames ? '' : 'END');
-  static const LiveStatus CALL_END =
-      LiveStatus._(3, _omitEnumNames ? '' : 'CALL_END');
-  static const LiveStatus ERROR_END =
-      LiveStatus._(4, _omitEnumNames ? '' : 'ERROR_END');
+  static const LiveStatus UNKNOWN = LiveStatus._(
+    0,
+    const $core.bool.fromEnvironment('protobuf.omit_enum_names')
+        ? ''
+        : 'UNKNOWN',
+  );
+  static const LiveStatus LIVE = LiveStatus._(
+    1,
+    const $core.bool.fromEnvironment('protobuf.omit_enum_names') ? '' : 'LIVE',
+  );
+  static const LiveStatus END = LiveStatus._(
+    2,
+    const $core.bool.fromEnvironment('protobuf.omit_enum_names') ? '' : 'END',
+  );
+  static const LiveStatus CALL_END = LiveStatus._(
+    3,
+    const $core.bool.fromEnvironment('protobuf.omit_enum_names')
+        ? ''
+        : 'CALL_END',
+  );
+  static const LiveStatus ERROR_END = LiveStatus._(
+    4,
+    const $core.bool.fromEnvironment('protobuf.omit_enum_names')
+        ? ''
+        : 'ERROR_END',
+  );
 
   static const $core.List<LiveStatus> values = <LiveStatus>[
     UNKNOWN,
@@ -22,9 +41,8 @@ class LiveStatus extends $pb.ProtobufEnum {
 
   static final $core.Map<$core.int, LiveStatus> _byValue =
       $pb.ProtobufEnum.initByValue(values);
+
   static LiveStatus? valueOf($core.int value) => _byValue[value];
 
   const LiveStatus._($core.int v, $core.String n) : super(v, n);
 }
-
-const _omitEnumNames = $core.bool.fromEnvironment('protobuf.omit_enum_names');

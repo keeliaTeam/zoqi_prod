@@ -11,8 +11,8 @@ class ZoqiCilantro {
     ..icon = json['icon'] as String?;
 
   Map<String, dynamic> toJson(ZoqiCilantro instance) => <String, dynamic>{
-        'id': instance.id,
-        'name': instance.name,
-        'icon': instance.icon,
-      };
+    'id': instance.id,
+    'name': instance.name,
+    'icon': instance.icon,
+  };
 }

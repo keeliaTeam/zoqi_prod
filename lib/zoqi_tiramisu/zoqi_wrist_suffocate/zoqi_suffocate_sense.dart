@@ -33,8 +33,11 @@ class VoServerRouter {
   static VoServerRouter fromJson(Map<String, dynamic> json) {
     return VoServerRouter()
       ..socket = (json['socket'] as List<dynamic>?)!
-          .map((e) =>
-              ZoqiTequilaTiramisuArmorTire.fromJson(e as Map<String, dynamic>))
+          .map(
+            (e) => ZoqiTequilaTiramisuArmorTire.fromJson(
+              e as Map<String, dynamic>,
+            ),
+          )
           .toList()
       ..http = (json['http'] as List<dynamic>?)!
           .map((e) => HttpServerVO.fromJson(e as Map<String, dynamic>))
@@ -44,7 +47,7 @@ class VoServerRouter {
   Map<String, dynamic> toJson() {
     return {
       "socket": socket.map((e) => e.toJson()).toList(),
-      "http": http.map((e) => e.toJson()).toList()
+      "http": http.map((e) => e.toJson()).toList(),
     };
   }
 }
@@ -128,7 +131,7 @@ class VoGift implements ZoqiTequila {
       "min_duration": minDuration,
       "max_duration": maxDuration,
       "animation_type": animationType,
-      "animation_url": animationUrl
+      "animation_url": animationUrl,
     };
   }
 }
@@ -158,19 +161,6 @@ class VoImageSize implements ZoqiTequila {
   }
 }
 
-class ZoqiBrainySense implements ZoqiTequila {
-  String? key;
-
-  static ZoqiBrainySense fromJson(Map<String, dynamic>? json) {
-    return ZoqiBrainySense()..key = ZoqiMisplacePheebs.strDef(json, 'key', "");
-  }
-
-  @override
-  Map<String, dynamic> toJson() {
-    return {"key": key};
-  }
-}
-
 class ZoqiSuffocateSense {
   late int iav;
 
@@ -192,14 +182,15 @@ class ZoqiSuffocateSense {
 
   late VoImageSize imageSize;
 
-  ZoqiBrainySense? pushConfig;
-
   List<String>? ngc;
 
   static ZoqiSuffocateSense fromJson(Map<String, dynamic> json) {
     ZoqiSuffocateSense cfg = ZoqiSuffocateSense()
-      ..iav =
-          ZoqiMisplacePheebs.intDef(json, "iav", ZoqiDot.zoqi_palate_bordeaux)
+      ..iav = ZoqiMisplacePheebs.intDef(
+        json,
+        "iav",
+        ZoqiDot.zoqi_palate_bordeaux,
+      )
       ..ai = ZoqiMisplacePheebs.intDef(json, "ai", 0)
       ..router = VoServerRouter.fromJson(json['router'])
       ..httpConfig = HttpConfig.fromJson(json['http_config'])
@@ -215,11 +206,6 @@ class ZoqiSuffocateSense {
     dynamic ngc = json['ngc'];
     if (ngc != null) {
       cfg.ngc = (ngc as List<dynamic>).map((e) => e as String).toList();
-    }
-
-    dynamic pushConfig = json['push_config'];
-    if (pushConfig != null) {
-      pushConfig = ZoqiBrainySense.fromJson(pushConfig);
     }
 
     return cfg;
@@ -240,10 +226,6 @@ class ZoqiSuffocateSense {
       'image_size': imageSize.toJson(),
     };
 
-    if (pushConfig != null) {
-      json['push_config'] = pushConfig!.toJson();
-    }
-
     return json;
   }
 
@@ -255,7 +237,6 @@ class ZoqiSuffocateSense {
     busyPageConfig = rsp.busyPageConfig;
     trackTypes = rsp.trackTypes;
     imageSize = rsp.imageSize;
-    pushConfig = rsp.pushConfig;
     ngc = rsp.ngc;
 
     if (rsp.configs.version > 0) {

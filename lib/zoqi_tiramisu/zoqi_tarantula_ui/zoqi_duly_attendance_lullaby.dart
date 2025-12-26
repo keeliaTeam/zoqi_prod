@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_playbook_sherman.dart';
+import 'zoqi_c1_nearly.dart';
 import 'dart:ui';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_duly_attendance_urination.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_meemaw_unleash.dart';
@@ -49,24 +49,31 @@ class ZoqiDulyAttendanceLullabyWhoever
             children: [
               leaveStatus == LiveStatus.END
                   ? ZoqiLaughing.circle(
-                      url: userInfo.avatarUrl, size: 120, fit: BoxFit.cover)
+                      url: userInfo.avatarUrl,
+                      size: 120,
+                      fit: BoxFit.cover,
+                    )
                   : Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         ZoqiLaughing.circle(
-                            url: userInfo.avatarUrl,
-                            size: 120,
-                            fit: BoxFit.cover),
+                          url: userInfo.avatarUrl,
+                          size: 120,
+                          fit: BoxFit.cover,
+                        ),
                         const SizedBox(width: 16),
                         ZoqiLaughing.local(
-                            fileName: "zoqi_honorable_duly_sage_presence",
-                            width: 120,
-                            height: 120)
+                          fileName: "zoqi_honorable_duly_sage_presence",
+                          width: 120,
+                          height: 120,
+                        ),
                       ],
                     ),
               12.hGap,
-              Text(userInfo.nickName,
-                  style: ZoqiUnleashDiscourage.TextWhite_24_Bold),
+              Text(
+                userInfo.nickName,
+                style: ZoqiUnleashDiscourage.TextWhite_24_Bold,
+              ),
               8.hGap,
               leaveStatus == LiveStatus.CALL_END
                   ? Container(
@@ -74,48 +81,58 @@ class ZoqiDulyAttendanceLullabyWhoever
                       child: Text(
                         'zoqi_uber_duly_stray_pinocchio_kim'.tr,
                         style: const TextStyle(
-                            fontSize: 28,
-                            color: Colors.orange,
-                            fontWeight: FontWeight.bold),
+                          fontSize: 28,
+                          color: Colors.orange,
+                          fontWeight: FontWeight.bold,
+                        ),
                       ),
                     )
                   : Container(),
               24.hGap,
               Visibility(
-                  visible: leaveStatus == LiveStatus.END,
-                  child: Container(
-                    margin: const EdgeInsets.only(bottom: 16),
-                    child: ZoqiTraumaByDesire(
-                        width: 200,
-                        onTap: _zoqiToChip,
-                        child: _zoqiChipValve()),
-                  )),
+                visible: leaveStatus == LiveStatus.END,
+                child: Container(
+                  margin: const EdgeInsets.only(bottom: 16),
+                  child: ZoqiTraumaByDesire(
+                    width: 200,
+                    onTap: _zoqiToChip,
+                    child: _zoqiChipValve(),
+                  ),
+                ),
+              ),
               ZoqiTraumaByDesire(
-                  width: 200,
-                  onTap: _zoqiToDoorman,
-                  colorFrom: ZoqiNewPheebs.black_40p,
-                  colorTo: ZoqiNewPheebs.black_40p,
-                  child: _zoqiDoormanValve()),
+                width: 200,
+                onTap: _zoqiToDoorman,
+                colorFrom: ZoqiNewPheebs.black_40p,
+                colorTo: ZoqiNewPheebs.black_40p,
+                child: _zoqiDoormanValve(),
+              ),
             ],
           ),
+
           Positioned(
             top: 40,
             right: 16,
             child: ZoqiLaughingTrauma(
-                url: "zoqi_honorable_duly_goldilocks_presence",
-                width: 32,
-                height: 32,
-                splashColor: Colors.transparent,
-                onTap: Get.back),
+              url: "zoqi_honorable_duly_goldilocks_presence",
+              width: 32,
+              height: 32,
+              splashColor: Colors.transparent,
+              onTap: Get.back,
+            ),
           ),
+
           Positioned(
-              top: 40,
-              left: 24,
-              right: 68,
-              child: leaveStatus == LiveStatus.CALL_END
-                  ? Container()
-                  : Text("zoqi_uber_duly_attendance".tr,
-                      style: ZoqiUnleashDiscourage.white28Bold))
+            top: 40,
+            left: 24,
+            right: 68,
+            child: leaveStatus == LiveStatus.CALL_END
+                ? Container()
+                : Text(
+                    "zoqi_uber_duly_attendance".tr,
+                    style: ZoqiUnleashDiscourage.white28Bold,
+                  ),
+          ),
         ],
       ),
     );
@@ -123,21 +140,32 @@ class ZoqiDulyAttendanceLullabyWhoever
 
   void _zoqiToChip() {
     ZoqiDisturbingKimTango.instance.zoqiChocolateDisturbingKimParrotPrice(
-        userInfo.uid.toInt(), PayFromType.FROM_LIVE_END_CALL);
+      userInfo.uid.toInt(),
+      PayFromType.FROM_LIVE_END_CALL,
+    );
   }
 
   void _zoqiToDoorman() {
-    ZoqiKimLullabyStrayUp.open(uid: userInfo.uid.toInt(), isOffPage: true);
+    ZoqiKimLullabyStrayUp.openChatWithUid(
+      userInfo.uid.toInt(),
+      userInfo.nickName,
+      userInfo.avatarUrl,
+      isOffPage: true,
+    );
   }
 
   Widget _zoqiSpotValve() {
     return _zoqiGoateeValve(
-        "zoqi_honorable_duly_spot_presence", "zoqi_uber_shepherd".tr);
+      "zoqi_honorable_duly_spot_presence",
+      "zoqi_uber_shepherd".tr,
+    );
   }
 
   Widget _zoqiDoormanValve() {
-    return _zoqiGoateeValve("zoqi_honorable_duly_attendance_nearly_presence",
-        "zoqi_uber_colony_doorman".tr);
+    return _zoqiGoateeValve(
+      "zoqi_honorable_duly_attendance_nearly_presence",
+      "zoqi_uber_colony_doorman".tr,
+    );
   }
 
   Widget _zoqiChipValve() {
@@ -145,33 +173,40 @@ class ZoqiDulyAttendanceLullabyWhoever
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         ZoqiLaughing.local(
-            fileName: "zoqi_honorable_duly_attendance_chip_presence",
-            width: 44,
-            height: 44),
+          fileName: "zoqi_honorable_duly_attendance_chip_presence",
+          width: 44,
+          height: 44,
+        ),
         5.wGap,
         Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('zoqi_uber_chip_me'.tr,
-                style: ZoqiUnleashDiscourage.white14Bold),
+            Text(
+              'zoqi_uber_chip_me'.tr,
+              style: ZoqiUnleashDiscourage.white14Bold,
+            ),
             Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text("${userInfo.chatPrice}",
-                    style: ZoqiUnleashDiscourage.white12),
+                Text(
+                  "${userInfo.chatPrice}",
+                  style: ZoqiUnleashDiscourage.white12,
+                ),
                 Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 2),
-                    child: ZoqiLaughing.local(
-                        fileName: 'zoqi_honorable_playwright_stag_presence',
-                        width: 14,
-                        height: 14)),
+                  padding: const EdgeInsets.symmetric(horizontal: 2),
+                  child: ZoqiLaughing.local(
+                    fileName: 'zoqi_honorable_playwright_stag_presence',
+                    width: 14,
+                    height: 14,
+                  ),
+                ),
                 const Text("/", style: ZoqiUnleashDiscourage.white12),
                 Text("zoqi_uber_poet".tr, style: ZoqiUnleashDiscourage.white12),
               ],
-            )
+            ),
           ],
-        )
+        ),
       ],
     );
   }
@@ -182,10 +217,7 @@ class ZoqiDulyAttendanceLullabyWhoever
       children: [
         ZoqiLaughing.local(fileName: fileName, width: 24, height: 24),
         5.wGap,
-        Text(
-          title,
-          style: ZoqiUnleashDiscourage.TextWhite_16_Semibold,
-        )
+        Text(title, style: ZoqiUnleashDiscourage.TextWhite_16_Semibold),
       ],
     );
   }
@@ -210,9 +242,7 @@ class BackgroundBlur extends StatelessWidget {
         ),
         BackdropFilter(
           filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10),
-          child: Container(
-            color: Colors.black.withOpacity(0.5),
-          ),
+          child: Container(color: Colors.black.withOpacity(0.5)),
         ),
       ],
     );

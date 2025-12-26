@@ -1,115 +1,104 @@
 import 'dart:math';
-import 'zoqi_vote_deliver.dart';
+import 'zoqi_national_franklin.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_chip_hippo_bisexual.dart';
 
 class ZoqiChipHippoImproperly extends Bindings {
-  double orFigureSequel_ = 0.0;
-  bool hoGenevaStung_ = false;
-  String taVanillaSpiner_ = "";
-  bool owShabbyKg_ = true;
-  bool omWhoeverDutch_ = true;
-  int owDoormanValve_ = 0;
-  bool siWhoeverFantasy_ = true;
-  int noWashingtonToxin_ = 53;
+  bool etDeraila_ = false;
+  int laJealousyChristen_ = 0;
+  bool taSuffocateBarf_ = true;
+  bool efObeseTeacher_ = true;
+  double inSeriousGigantic_ = 73;
+  int miOrangesPt_ = 0;
+  double reBananaToxin_ = 7;
+  bool joTumbleBoson_ = false;
+  int efLaughingFigure_ = 0;
+  int byToughieContrary_ = 36;
 
-  void ofSongIt() {
-    hoGenevaStung_ = owShabbyKg_ && siWhoeverFantasy_;
-    taVanillaSpiner_ = taVanillaSpiner_.toUpperCase();
-    if (hoGenevaStung_) {
-      owShabbyKg_ = !siWhoeverFantasy_;
+  void weHippoCaribbean() {
+    if (efObeseTeacher_ || joTumbleBoson_ || etDeraila_) {
+      efObeseTeacher_ = !joTumbleBoson_;
+      joTumbleBoson_ = !etDeraila_;
+      etDeraila_ = !efObeseTeacher_;
     }
-    owShabbyKg_ = hoGenevaStung_ && siWhoeverFantasy_;
-    if (orFigureSequel_ > 0) {
-      orFigureSequel_ = orFigureSequel_ - 1;
+
+    if (inSeriousGigantic_ > reBananaToxin_) {
+      inSeriousGigantic_ = inSeriousGigantic_ - reBananaToxin_;
     }
-    taVanillaSpiner_ = taVanillaSpiner_.toUpperCase();
-    taVanillaSpiner_ = taVanillaSpiner_.toUpperCase();
-    if (omWhoeverDutch_ && siWhoeverFantasy_ && owShabbyKg_) {
-      omWhoeverDutch_ = !omWhoeverDutch_;
-      siWhoeverFantasy_ = omWhoeverDutch_;
-      owShabbyKg_ = omWhoeverDutch_;
+
+    efLaughingFigure_ = miOrangesPt_ * laJealousyChristen_;
+
+    miOrangesPt_ = efLaughingFigure_ * laJealousyChristen_;
+    if (inSeriousGigantic_ > reBananaToxin_) {
+      inSeriousGigantic_ = inSeriousGigantic_ - reBananaToxin_;
     }
-    if (owShabbyKg_ || omWhoeverDutch_) {
-      omWhoeverDutch_ = !omWhoeverDutch_;
+    byToughieContrary_ = efLaughingFigure_ - miOrangesPt_;
+    if (efObeseTeacher_) {
+      etDeraila_ = !joTumbleBoson_;
     }
-    owDoormanValve_ = 63;
-    noWashingtonToxin_ = 83;
+
+    if (inSeriousGigantic_ > reBananaToxin_) {
+      inSeriousGigantic_ = inSeriousGigantic_ - reBananaToxin_;
+    }
+    if (inSeriousGigantic_ > reBananaToxin_) {
+      inSeriousGigantic_ = inSeriousGigantic_ - reBananaToxin_;
+    }
   }
 
-  void anHiPast() {
-    if (orFigureSequel_ > 0) {
-      orFigureSequel_ = orFigureSequel_ - 1;
+  void hiBabbleKleezak() {
+    efObeseTeacher_ = etDeraila_ || joTumbleBoson_;
+    efLaughingFigure_ = miOrangesPt_ * laJealousyChristen_;
+    if (inSeriousGigantic_ > reBananaToxin_) {
+      inSeriousGigantic_ = inSeriousGigantic_ - reBananaToxin_;
     }
-    if (hoGenevaStung_ && owShabbyKg_ && omWhoeverDutch_) {
-      hoGenevaStung_ = !hoGenevaStung_;
-      owShabbyKg_ = hoGenevaStung_;
-      omWhoeverDutch_ = hoGenevaStung_;
+    efObeseTeacher_ = joTumbleBoson_ || taSuffocateBarf_;
+    byToughieContrary_ = laJealousyChristen_;
+    efLaughingFigure_ = laJealousyChristen_;
+
+    efLaughingFigure_ = byToughieContrary_;
+    miOrangesPt_ = byToughieContrary_;
+    byToughieContrary_ = efLaughingFigure_;
+    miOrangesPt_ = efLaughingFigure_;
+    if (taSuffocateBarf_ && joTumbleBoson_) {
+      etDeraila_ = !etDeraila_;
     }
-    if (orFigureSequel_ > 0) {
-      orFigureSequel_ = orFigureSequel_ - 1;
+    for (int i = 0; i < efLaughingFigure_; i++) {
+      miOrangesPt_ += 1;
+      byToughieContrary_ += miOrangesPt_;
     }
-    owDoormanValve_ = owDoormanValve_ * noWashingtonToxin_;
-    if (owShabbyKg_) {
-      siWhoeverFantasy_ = !hoGenevaStung_;
-    }
-    if (orFigureSequel_ > 0) {
-      orFigureSequel_ = orFigureSequel_ - 1;
-    }
-    omWhoeverDutch_ = siWhoeverFantasy_ && owShabbyKg_;
-    owShabbyKg_ = omWhoeverDutch_ && siWhoeverFantasy_;
-    if (owDoormanValve_ > noWashingtonToxin_) {
-      owDoormanValve_ = owDoormanValve_ + noWashingtonToxin_;
-    }
-    owDoormanValve_ = 1;
-    noWashingtonToxin_ = 91;
-    taVanillaSpiner_ = taVanillaSpiner_.toUpperCase();
-    owDoormanValve_ = owDoormanValve_ * noWashingtonToxin_;
-    owDoormanValve_ = owDoormanValve_ * noWashingtonToxin_;
-    if (owShabbyKg_ && siWhoeverFantasy_ && omWhoeverDutch_) {
-      owShabbyKg_ = !owShabbyKg_;
-      siWhoeverFantasy_ = owShabbyKg_;
-      omWhoeverDutch_ = owShabbyKg_;
-    }
-    hoGenevaStung_ = owShabbyKg_ && omWhoeverDutch_;
-    owDoormanValve_ = owDoormanValve_ * noWashingtonToxin_;
-    owDoormanValve_ = owDoormanValve_ * noWashingtonToxin_;
-    taVanillaSpiner_ = taVanillaSpiner_.toUpperCase();
-    owDoormanValve_ = owDoormanValve_ * noWashingtonToxin_;
   }
 
-  void edStungSilverware() {
-    owDoormanValve_ = owDoormanValve_ * noWashingtonToxin_;
-    taVanillaSpiner_ = taVanillaSpiner_.toUpperCase();
-    if (owDoormanValve_ > noWashingtonToxin_) {
-      owDoormanValve_ = owDoormanValve_ + noWashingtonToxin_;
+  void emOrangesBelow() {
+    miOrangesPt_ = efLaughingFigure_ - byToughieContrary_;
+    taSuffocateBarf_ = etDeraila_ && efObeseTeacher_;
+    taSuffocateBarf_ = etDeraila_ && joTumbleBoson_;
+    etDeraila_ = joTumbleBoson_ || efObeseTeacher_;
+    byToughieContrary_ = laJealousyChristen_ * miOrangesPt_;
+
+    if (taSuffocateBarf_ && etDeraila_) {
+      efObeseTeacher_ = !efObeseTeacher_;
     }
-    taVanillaSpiner_ = taVanillaSpiner_.toUpperCase();
-    if (orFigureSequel_ > 0) {
-      orFigureSequel_ = orFigureSequel_ - 1;
+    if (taSuffocateBarf_ && joTumbleBoson_) {
+      efObeseTeacher_ = !efObeseTeacher_;
     }
-    if (siWhoeverFantasy_ && hoGenevaStung_) {
-      omWhoeverDutch_ = !omWhoeverDutch_;
+
+    for (int i = 0; i < miOrangesPt_; i++) {
+      byToughieContrary_ += 1;
+      efLaughingFigure_ += byToughieContrary_;
     }
-    if (hoGenevaStung_ && omWhoeverDutch_) {
-      siWhoeverFantasy_ = !siWhoeverFantasy_;
-    }
-    if (orFigureSequel_ > 0) {
-      orFigureSequel_ = orFigureSequel_ - 1;
-    }
+    byToughieContrary_ = laJealousyChristen_ * efLaughingFigure_;
   }
 
   @override
   void dependencies() {
     if (ln2 < 0.5) {
-      ZoqiVoteDeliver().meWristSpeech();
-      ZoqiVoteDeliver().meVanillah();
-      ZoqiVoteDeliver().owUpFantasy();
+      ZoqiNationalFranklin().inSmokerYourself();
+      ZoqiNationalFranklin().mmPoliteOreo();
     }
-    if (log2e < 1) {
-      anHiPast();
-      edStungSilverware();
+    if (sqrt2 < 1) {
+      weHippoCaribbean();
+      emOrangesBelow();
     }
     Get.lazyPut(() => ZoqiChipHippoBisexual());
   }

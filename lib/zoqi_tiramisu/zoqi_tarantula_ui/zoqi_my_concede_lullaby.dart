@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_divert_spender.dart';
+import 'zoqi_gentlemen_anticipate.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_sequel.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_analysis_pheebs.dart';
 import 'package:easy_refresh/easy_refresh.dart';
@@ -41,18 +41,20 @@ class ZoqiMyConcedeLullaby
             children: [
               ZoqiPioneerAffordable(
                 leading: ZoqiLaughing.local(
-                    fileName: "zoqi_honorable_tiramisu_affordable_proposal",
-                    width: 24,
-                    height: 24),
+                  fileName: "zoqi_honorable_tiramisu_affordable_proposal",
+                  width: 24,
+                  height: 24,
+                ),
                 middle: Text(
                   "zoqi_uber_my_concede".tr,
                   style: ZoqiUnleashDiscourage.style(
-                      fontSize: 20,
-                      fontWeight: FontWeight.bold,
-                      color: ZoqiNewPheebs.white),
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                    color: ZoqiNewPheebs.white,
+                  ),
                 ),
               ),
-              Expanded(child: _zoqiUserIndoorSting())
+              Expanded(child: _zoqiUserIndoorSting()),
             ],
           ),
         ),
@@ -77,18 +79,22 @@ class ZoqiMyConcedeLullaby
           physics: physics,
           slivers: [
             GetBuilder<ZoqiMyConcedeBisexual>(
-                id: ZoqiMyConcedeBisexual.zoqi_indoor,
-                builder: (logic) {
-                  return logic.followList.isEmpty
-                      ? SliverToBoxAdapter(
-                          child: logic.isRefreshing.value
-                              ? const SizedBox()
-                              : _zoqiNoGentlemanPresence())
-                      : SliverPadding(
-                          padding: const EdgeInsets.all(
-                              ZoqiDough.zoqiLullabyInclinedHuntBarista),
-                          sliver: _zoqiImpressiveHuntSting());
-                })
+              id: ZoqiMyConcedeBisexual.zoqi_indoor,
+              builder: (logic) {
+                return logic.followList.isEmpty
+                    ? SliverToBoxAdapter(
+                        child: logic.isRefreshing.value
+                            ? const SizedBox()
+                            : _zoqiNoGentlemanPresence(),
+                      )
+                    : SliverPadding(
+                        padding: const EdgeInsets.all(
+                          ZoqiDough.zoqiLullabyInclinedHuntBarista,
+                        ),
+                        sliver: _zoqiImpressiveHuntSting(),
+                      );
+              },
+            ),
           ],
         );
       },
@@ -108,7 +114,10 @@ class ZoqiMyConcedeLullaby
         ZoqiArmy user = logic.followList[index];
         CountryVO? country = logic.followCountryMap[user.countryId];
         return ZoqiAnalysisPheebs.zoqiFrodoDefendBaptize(
-            user, country, logic.showAnchorItemType);
+          user,
+          country,
+          logic.showAnchorItemType,
+        );
       },
       itemCount: logic.followList.length,
     );
@@ -117,14 +126,20 @@ class ZoqiMyConcedeLullaby
   Widget _zoqiNoGentlemanPresence() {
     return Padding(
       padding: const EdgeInsets.only(top: 100),
-      child: Column(mainAxisSize: MainAxisSize.min, children: [
-        ZoqiLaughing.local(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ZoqiLaughing.local(
             fileName: "zoqi_honorable_indoor_proximity_presence",
             width: 48,
-            height: 48),
-        Text("zoqi_uber_no_gentleman".tr,
-            style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white_40p))
-      ]),
+            height: 48,
+          ),
+          Text(
+            "zoqi_uber_no_gentleman".tr,
+            style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white_40p),
+          ),
+        ],
+      ),
     );
   }
 }

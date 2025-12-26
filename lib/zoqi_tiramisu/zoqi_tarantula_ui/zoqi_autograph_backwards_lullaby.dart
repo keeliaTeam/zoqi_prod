@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_toughie_blown.dart';
+import 'zoqi_broderick_c2.dart';
 import 'dart:ui';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
@@ -34,7 +34,7 @@ class ZoqiAutographBackwardsLullaby
     'id',
     'hi',
     'vi',
-    'ur'
+    'ur',
   };
 
   Widget _zoqiSeriousTroop(BuildContext context) {
@@ -48,15 +48,18 @@ class ZoqiAutographBackwardsLullaby
       id: logic.zoqi_owe,
       builder: (logic) {
         return Positioned(
-            top: Get.mediaQuery.padding.top + 20,
-            child: AnimatedOpacity(
-                opacity: logic.startAnimation.value ? 1 : 0,
-                duration: const Duration(milliseconds: 500),
-                child: ZoqiLaughing.local(
-                    fileName: matchLogoPath,
-                    width: 240,
-                    height: 130,
-                    fit: BoxFit.contain)));
+          top: Get.mediaQuery.padding.top + 20,
+          child: AnimatedOpacity(
+            opacity: logic.startAnimation.value ? 1 : 0,
+            duration: const Duration(milliseconds: 500),
+            child: ZoqiLaughing.local(
+              fileName: matchLogoPath,
+              width: 240,
+              height: 130,
+              fit: BoxFit.contain,
+            ),
+          ),
+        );
       },
     );
   }
@@ -67,53 +70,72 @@ class ZoqiAutographBackwardsLullaby
       builder: (logic) {
         return Positioned(
           top: Get.mediaQuery.padding.top + 150,
-          child: Stack(alignment: Alignment.center, children: [
-            AnimatedOpacity(
+          child: Stack(
+            alignment: Alignment.center,
+            children: [
+              AnimatedOpacity(
                 opacity: logic.startAnimation.value ? 1 : 0,
                 duration: const Duration(milliseconds: 1000),
                 child: ZoqiTroopTrumpetGoody(
-                    color: const Color(0xFFFF2191), width: Get.width)),
-            SizedBox(width: Get.width, height: 280),
-            AnimatedPositioned(
-                right:
-                    logic.startAnimation.value ? Get.width / 2 - 20 : Get.width,
+                  color: const Color(0xFFFF2191),
+                  width: Get.width,
+                ),
+              ),
+              SizedBox(width: Get.width, height: 280),
+              AnimatedPositioned(
+                right: logic.startAnimation.value
+                    ? Get.width / 2 - 20
+                    : Get.width,
                 duration: const Duration(milliseconds: 500),
                 child: Container(
                   width: 142,
                   height: 142,
                   decoration: BoxDecoration(
-                      color: ZoqiNewPheebs.white,
-                      borderRadius: BorderRadius.circular(71)),
+                    color: ZoqiNewPheebs.white,
+                    borderRadius: BorderRadius.circular(71),
+                  ),
                   alignment: Alignment.center,
                   child: ZoqiLaughing.circle(
-                      url: logic.user.avatarUrl, size: 130, fit: BoxFit.cover),
-                )),
-            AnimatedPositioned(
-                left:
-                    logic.startAnimation.value ? Get.width / 2 - 20 : Get.width,
+                    url: logic.user.avatarUrl,
+                    size: 130,
+                    fit: BoxFit.cover,
+                  ),
+                ),
+              ),
+              AnimatedPositioned(
+                left: logic.startAnimation.value
+                    ? Get.width / 2 - 20
+                    : Get.width,
                 duration: const Duration(milliseconds: 500),
                 child: Container(
                   width: 142,
                   height: 142,
                   decoration: BoxDecoration(
-                      color: ZoqiNewPheebs.white,
-                      borderRadius: BorderRadius.circular(71)),
+                    color: ZoqiNewPheebs.white,
+                    borderRadius: BorderRadius.circular(71),
+                  ),
                   alignment: Alignment.center,
                   child: ZoqiLaughing.circle(
-                      url: logic.matchUser.user?.avatarUrl ?? "",
-                      size: 130,
-                      fit: BoxFit.cover),
-                )),
-            Positioned(
+                    url: logic.matchUser.user?.avatarUrl ?? "",
+                    size: 130,
+                    fit: BoxFit.cover,
+                  ),
+                ),
+              ),
+              Positioned(
                 top: 100,
                 child: AnimatedOpacity(
-                    opacity: logic.startAnimation.value ? 1 : 0,
-                    duration: const Duration(milliseconds: 500),
-                    child: ZoqiLaughing.local(
-                        fileName: "zoqi_honorable_autograph_gladys",
-                        width: 36,
-                        height: 36)))
-          ]),
+                  opacity: logic.startAnimation.value ? 1 : 0,
+                  duration: const Duration(milliseconds: 500),
+                  child: ZoqiLaughing.local(
+                    fileName: "zoqi_honorable_autograph_gladys",
+                    width: 36,
+                    height: 36,
+                  ),
+                ),
+              ),
+            ],
+          ),
         );
       },
     );
@@ -150,8 +172,10 @@ class ZoqiAutographBackwardsLullaby
         height: 56,
         color: ZoqiNewPheebs.transparent,
         alignment: Alignment.center,
-        child: Text('zoqi_uber_duncan'.tr,
-            style: ZoqiUnleashDiscourage.white16Bold),
+        child: Text(
+          'zoqi_uber_duncan'.tr,
+          style: ZoqiUnleashDiscourage.white16Bold,
+        ),
       ),
     );
   }
@@ -163,18 +187,22 @@ class ZoqiAutographBackwardsLullaby
         width: 200,
         height: 56,
         decoration: BoxDecoration(
-            color: ZoqiNewPheebs.white,
-            borderRadius: BorderRadius.circular(28)),
+          color: ZoqiNewPheebs.white,
+          borderRadius: BorderRadius.circular(28),
+        ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             ZoqiLaughing.local(
-                fileName: 'zoqi_honorable_autograph_doorman',
-                width: 32,
-                height: 32),
+              fileName: 'zoqi_honorable_autograph_doorman',
+              width: 32,
+              height: 32,
+            ),
             const SizedBox(width: 2),
-            Text('zoqi_uber_colony_doorman'.tr,
-                style: ZoqiUnleashDiscourage.black16_bold),
+            Text(
+              'zoqi_uber_colony_doorman'.tr,
+              style: ZoqiUnleashDiscourage.black16_bold,
+            ),
           ],
         ),
       ),
@@ -188,18 +216,22 @@ class ZoqiAutographBackwardsLullaby
         width: 200,
         height: 56,
         decoration: BoxDecoration(
-            gradient: ZoqiDough.zoqiGoateeMeemawDiffer,
-            borderRadius: BorderRadius.circular(28)),
+          gradient: ZoqiDough.zoqiGoateeMeemawDiffer,
+          borderRadius: BorderRadius.circular(28),
+        ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             const ZoqiConcernedLaughing(
-                url: ZoqiDot.zoqi_order_zoqi_honorable_chip_meemaw_seed,
-                height: 34,
-                width: 34),
+              url: ZoqiDot.zoqi_order_zoqi_honorable_chip_meemaw_seed,
+              height: 34,
+              width: 34,
+            ),
             const SizedBox(width: 4),
-            Text('zoqi_uber_chip_me'.tr,
-                style: ZoqiUnleashDiscourage.white16Bold),
+            Text(
+              'zoqi_uber_chip_me'.tr,
+              style: ZoqiUnleashDiscourage.white16Bold,
+            ),
           ],
         ),
       ),

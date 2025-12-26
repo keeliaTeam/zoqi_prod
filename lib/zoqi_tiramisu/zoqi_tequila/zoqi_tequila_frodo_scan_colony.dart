@@ -16,5 +16,6 @@ class ZoqiTequilaFrodoScanColony {
         ..args = json["args"] == null
             ? null
             : ZoqiTequilaScanColonyAcoustic.fromJson(
-                json["args"] as Map<String, dynamic>);
+                json["args"] as Map<String, dynamic>,
+              );
 }

@@ -29,8 +29,12 @@ class ZoqiDb {
     _userDao = ZoqiArmyHoney(_chatDB);
     _snapDao = ZoqiPremiseHoney(_chatDB, ZOQI.uid());
     _chatBoxMemberDao = ZoqiKimJoeyHoney(_chatDB);
-    _chatBoxDao =
-        ZoqiKimBurritoHoney(_chatDB, _snapDao, _userDao, _chatBoxMemberDao);
+    _chatBoxDao = ZoqiKimBurritoHoney(
+      _chatDB,
+      _snapDao,
+      _userDao,
+      _chatBoxMemberDao,
+    );
   }
 
   Future<void> dispose() async {

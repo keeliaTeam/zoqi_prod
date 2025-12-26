@@ -13,7 +13,7 @@ class ZoqiKimMackUnleashSting extends StatelessWidget {
   final ZoqiPremise snap;
 
   const ZoqiKimMackUnleashSting({Key? key, required this.snap})
-      : super(key: key);
+    : super(key: key);
 
   static void zoqiSymptomVisitShabbyUnleash(ZoqiPremise snap) {
     snap.richTexts ??= ZoqiShabbyUnleashPheebs.getRichText(
@@ -29,10 +29,12 @@ class ZoqiKimMackUnleashSting extends StatelessWidget {
     var decoration = snap.isMine
         ? BoxDecoration(
             borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByEscape(),
-            gradient: ZoqiKimPheebs.zoqiKimMackToughieDifferByEscape())
+            gradient: ZoqiKimPheebs.zoqiKimMackToughieDifferByEscape(),
+          )
         : BoxDecoration(
             borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByGive(),
-            color: ZoqiKimPheebs.zoqiKimMackToughieIiiByGive());
+            color: ZoqiKimPheebs.zoqiKimMackToughieIiiByGive(),
+          );
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
       onTap: () {},
@@ -43,15 +45,12 @@ class ZoqiKimMackUnleashSting extends StatelessWidget {
   Widget _zoqiShabbyTroop(decoration, context) {
     return Container(
       constraints: BoxConstraints(
-          minHeight: 48.0, maxWidth: MediaQuery.of(context).size.width - 93),
-      padding: const EdgeInsets.symmetric(
-        horizontal: 16.0,
-        vertical: 14.0,
+        minHeight: 48.0,
+        maxWidth: MediaQuery.of(context).size.width - 93,
       ),
+      padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 14.0),
       decoration: decoration,
-      child: Text.rich(
-        TextSpan(children: snap.richTexts),
-      ),
+      child: Text.rich(TextSpan(children: snap.richTexts)),
     );
   }
 }

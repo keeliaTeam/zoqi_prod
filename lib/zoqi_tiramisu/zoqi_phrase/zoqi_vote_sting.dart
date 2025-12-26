@@ -41,9 +41,7 @@ class ZoqiVoteSting extends StatefulWidget {
         context: context,
         barrierColor: ZoqiNewPheebs.black_60p,
         builder: (context) {
-          return const ZoqiVoteSting(
-            isFake: true,
-          );
+          return const ZoqiVoteSting(isFake: true);
         },
       );
     } else if (seconds >= 50) {
@@ -68,9 +66,7 @@ class ZoqiVoteSting extends StatefulWidget {
         context: context,
         barrierColor: ZoqiNewPheebs.black_60p,
         builder: (context) {
-          return const ZoqiVoteSting(
-            isFake: false,
-          );
+          return const ZoqiVoteSting(isFake: false);
         },
       );
     }
@@ -93,8 +89,9 @@ class _ZoqiVoteStingWhoever extends State<ZoqiVoteSting> {
       child: Container(
         width: Get.width - 56,
         decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(24),
-            color: ZoqiNewPheebs.white),
+          borderRadius: BorderRadius.circular(24),
+          color: ZoqiNewPheebs.white,
+        ),
         padding: const EdgeInsets.all(20),
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -103,38 +100,52 @@ class _ZoqiVoteStingWhoever extends State<ZoqiVoteSting> {
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
                 GestureDetector(
-                    onTap: () {
-                      Get.back();
-                    },
-                    child: ZoqiLaughing.local(
-                        fileName: 'zoqi_honorable_vote_goldilocks_outgo',
-                        width: 16,
-                        height: 16))
+                  onTap: () {
+                    Get.back();
+                  },
+                  child: ZoqiLaughing.local(
+                    fileName: 'zoqi_honorable_vote_goldilocks_outgo',
+                    width: 16,
+                    height: 16,
+                  ),
+                ),
               ],
             ),
             const SizedBox(height: 20),
             ClipRRect(
-                borderRadius: BorderRadius.circular(24),
-                child: ZoqiLaughing.local(
-                    fileName: 'logo', width: 84, height: 84)),
+              borderRadius: BorderRadius.circular(24),
+              child: ZoqiLaughing.local(
+                fileName: 'logo',
+                width: 84,
+                height: 84,
+              ),
+            ),
             const SizedBox(height: 20),
             Text(
-                "zoqi_uber_vote_serious"
-                    .tr
-                    .replaceFirst("%s", ZoqiDough.zoqiTiramisuCry),
-                style: ZoqiUnleashDiscourage.style(
-                    color: const Color(0xFF884DFF),
-                    fontSize: 24,
-                    fontWeight: FontWeight.bold)),
+              "zoqi_uber_vote_serious".tr.replaceFirst(
+                "%s",
+                ZoqiDough.zoqiTiramisuCry,
+              ),
+              style: ZoqiUnleashDiscourage.style(
+                color: const Color(0xFF884DFF),
+                fontSize: 24,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
             const SizedBox(height: 8),
             Text(
-                "zoqi_uber_vote_kansas"
-                    .tr
-                    .replaceFirst("%s", ZoqiDough.zoqiTiramisuCry),
-                textAlign: TextAlign.center,
-                style: ZoqiUnleashDiscourage.style(
-                    color: const Color(0xFF333333), fontSize: 16)),
+              "zoqi_uber_vote_kansas".tr.replaceFirst(
+                "%s",
+                ZoqiDough.zoqiTiramisuCry,
+              ),
+              textAlign: TextAlign.center,
+              style: ZoqiUnleashDiscourage.style(
+                color: const Color(0xFF333333),
+                fontSize: 16,
+              ),
+            ),
             const SizedBox(height: 24),
+
             Row(
               mainAxisSize: MainAxisSize.min,
               mainAxisAlignment: MainAxisAlignment.spaceAround,
@@ -147,11 +158,11 @@ class _ZoqiVoteStingWhoever extends State<ZoqiVoteSting> {
                 const SizedBox(width: 8),
                 _starButton(3),
                 const SizedBox(width: 8),
-                _starButton(4)
+                _starButton(4),
               ],
             ),
             const SizedBox(height: 24),
-            _rateConfirmButton()
+            _rateConfirmButton(),
           ],
         ),
       ),
@@ -160,15 +171,16 @@ class _ZoqiVoteStingWhoever extends State<ZoqiVoteSting> {
 
   _rateConfirmButton() {
     return ZoqiTraumaChance(
-        title: "zoqi_uber_vote".tr,
-        width: 200,
-        height: 56,
-        onTap: () {
-          if (selectedIndex == 4 && !widget.isFake) {
-            _goToAppReview();
-          }
-          Get.back();
-        });
+      title: "zoqi_uber_vote".tr,
+      width: 200,
+      height: 56,
+      onTap: () {
+        if (selectedIndex == 4 && !widget.isFake) {
+          _goToAppReview();
+        }
+        Get.back();
+      },
+    );
   }
 
   _goToAppReview() async {
@@ -186,12 +198,13 @@ class _ZoqiVoteStingWhoever extends State<ZoqiVoteSting> {
         });
       },
       child: ZoqiLaughing.local(
-          fileName: selectedIndex >= index
-              ? 'zoqi_honorable_vote_front_soho'
-              : 'zoqi_honorable_vote_front_method',
-          width: 40,
-          height: 40,
-          fit: BoxFit.contain),
+        fileName: selectedIndex >= index
+            ? 'zoqi_honorable_vote_front_soho'
+            : 'zoqi_honorable_vote_front_method',
+        width: 40,
+        height: 40,
+        fit: BoxFit.contain,
+      ),
     );
   }
 }

@@ -9,6 +9,7 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_pasadena.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_laughing_spaghetti.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_overtire_lovin_eucalyptus_chick_sting.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_troop_disturbing_sting.dart';
 import 'package:date_format/date_format.dart';
 import 'package:flutter/cupertino.dart';
@@ -31,8 +32,13 @@ class ZoqiParadigmLovinDutyTwisterMumbleDeliver {
 }
 
 class ZoqiTroopLovinDutyTwister extends StatefulWidget {
-  const ZoqiTroopLovinDutyTwister({super.key, required this.activity});
+  ZoqiTroopLovinDutyTwister({
+    super.key,
+    required this.activity,
+    this.autoPop = false,
+  });
 
+  bool autoPop = false;
   static bool autoPoppedUp = false;
   final ZoqiTequilaLovinDutyTwister activity;
 
@@ -48,19 +54,20 @@ class _ZoqiTroopLovinDutyTwisterWhoever
   bool isAR = false;
 
   StreamSubscription<ZoqiParadigmLovinDutyTwisterMumbleDeliver>?
-      _showPopSubscription;
+  _showPopSubscription;
 
   @override
   void initState() {
     super.initState();
     ZoqiTiramisuSacrificeTango.zoqiCeilingPuke(
-        PayFromType.FROM_FIRST_CHARGE_FLOAT);
+      PayFromType.FROM_FIRST_CHARGE_FLOAT,
+    );
     ZoqiTiramisuSacrificeTango.zoqiParadigmHash(1, 1, "FIRST");
 
-    _showPopSubscription =
-        ZOQI.listen<ZoqiParadigmLovinDutyTwisterMumbleDeliver>((event) {
-      zoqiParadigmLovinDutyKyle(widget.activity);
-    });
+    _showPopSubscription = ZOQI
+        .listen<ZoqiParadigmLovinDutyTwisterMumbleDeliver>((event) {
+          zoqiParadigmLovinDutyKyle(widget.activity);
+        });
   }
 
   @override
@@ -75,10 +82,13 @@ class _ZoqiTroopLovinDutyTwisterWhoever
     isAR = ZoqiIOPheebs.isARLanguage();
     option = widget.activity.getOption();
 
-    if (!ZoqiTroopLovinDutyTwister.autoPoppedUp &&
+    if (widget.autoPop &&
+        !ZoqiTroopLovinDutyTwister.autoPoppedUp &&
         ZOQI.zoqiEureka.getEnterAppTimes() > 1) {
       Future.delayed(
-          Duration.zero, () => zoqiParadigmLovinDutyKyle(widget.activity));
+        Duration.zero,
+        () => zoqiParadigmLovinDutyKyle(widget.activity),
+      );
       ZoqiTroopLovinDutyTwister.autoPoppedUp = true;
     }
     return GestureDetector(
@@ -105,16 +115,16 @@ class _ZoqiTroopLovinDutyTwisterWhoever
                 width: 72,
                 height: 24,
                 decoration: BoxDecoration(
-                    gradient: const LinearGradient(
-                        begin: Alignment.centerRight,
-                        end: Alignment.bottomCenter,
-                        colors: [Color(0xFF7F29FA), Color(0xFF4C1FE1)]),
-                    borderRadius: BorderRadius.circular(12)),
-                child: Center(
-                  child: TimeCounter(),
+                  gradient: const LinearGradient(
+                    begin: Alignment.centerRight,
+                    end: Alignment.bottomCenter,
+                    colors: [Color(0xFF7F29FA), Color(0xFF4C1FE1)],
+                  ),
+                  borderRadius: BorderRadius.circular(12),
                 ),
+                child: Center(child: TimeCounter()),
               ),
-            )
+            ),
           ],
         ),
       ),
@@ -125,61 +135,73 @@ class _ZoqiTroopLovinDutyTwisterWhoever
     double width = Get.width - 22 * 2;
     double height = width * 596 / 334;
     showModalBottomSheet(
-        context: context,
-        backgroundColor: ZoqiNewPheebs.transparent,
-        isScrollControlled: true,
-        anchorPoint: const Offset(50, 200),
-        routeSettings: const RouteSettings(name: "FirstChargeDialog"),
-        builder: (context) {
-          Widget childWidget = Container(
-              width: width,
-              height: height,
-              decoration: BoxDecoration(
-                  color: ZoqiNewPheebs.white,
-                  borderRadius: const BorderRadius.all(Radius.circular(16)),
-                  border: Border.all(color: ZoqiNewPheebs.white, width: 6)),
-              child: Stack(
-                children: [
-                  ZoqiScaredPheebs.isEmptyString(data.video?.videoUrl)
-                      ? const SizedBox()
-                      : ClipRRect(
-                          borderRadius:
-                              const BorderRadius.all(Radius.circular(16)),
-                          child: ZoqiTroopDisturbingSting(
-                              netPath: data.video!.videoUrl!, fromType: 1)),
-                  Align(
-                      alignment: Alignment.bottomCenter,
-                      child: Container(
-                        width: width,
-                        height: height * 0.6,
-                        decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(16.0),
-                            gradient: const LinearGradient(
-                              begin: Alignment.bottomCenter,
-                              end: Alignment.topCenter,
-                              colors: [
-                                Color((0xFFB800FF)),
-                                ZoqiNewPheebs.transparent
-                              ],
-                            )),
-                      )),
-                  _zoqiTwisterSeriousLaughing(data),
-                  _zoqiUniversalScoldBaptize(width, context),
-                  _zoqiScanScreechJungle(),
-                  _zoqiAdorableTrauma(context)
-                ],
-              ));
-          return Padding(
-              padding: EdgeInsets.only(
-                  bottom: MediaQuery.of(context).viewInsets.bottom +
-                      (MediaQuery.of(context).size.height - 596) / 2,
-                  left: 22,
-                  right: 22),
-              child: ClipRRect(
-                borderRadius: const BorderRadius.all(Radius.circular(16)),
-                child: childWidget,
-              ));
-        });
+      context: context,
+      backgroundColor: ZoqiNewPheebs.transparent,
+      isScrollControlled: true,
+      anchorPoint: const Offset(50, 200),
+      routeSettings: const RouteSettings(name: "FirstChargeDialog"),
+      builder: (context) {
+        Widget childWidget = Container(
+          width: width,
+          height: height,
+          decoration: BoxDecoration(
+            color: ZoqiNewPheebs.white,
+            borderRadius: const BorderRadius.all(Radius.circular(16)),
+            border: Border.all(color: ZoqiNewPheebs.white, width: 6),
+          ),
+          child: Stack(
+            children: [
+              ZoqiScaredPheebs.isEmptyString(data.video?.videoUrl)
+                  ? const SizedBox()
+                  : SizedBox(
+                      width: width,
+                      height: height * 0.8,
+                      child: ClipRRect(
+                        borderRadius: const BorderRadius.all(
+                          Radius.circular(16),
+                        ),
+                        child: ZoqiTroopDisturbingSting(
+                          netPath: data.video!.videoUrl!,
+                          fromType: 1,
+                        ),
+                      ),
+                    ),
+              Align(
+                alignment: Alignment.bottomCenter,
+                child: Container(
+                  width: width,
+                  height: height * 0.6,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(16.0),
+                    gradient: const LinearGradient(
+                      begin: Alignment.bottomCenter,
+                      end: Alignment.topCenter,
+                      colors: [Color((0xFFB800FF)), ZoqiNewPheebs.transparent],
+                    ),
+                  ),
+                ),
+              ),
+              _zoqiTwisterSeriousLaughing(data),
+              _zoqiUniversalScoldBaptize(width, context),
+              _zoqiAdorableTrauma(context),
+            ],
+          ),
+        );
+        return Padding(
+          padding: EdgeInsets.only(
+            bottom:
+                MediaQuery.of(context).viewInsets.bottom +
+                (MediaQuery.of(context).size.height - 596) / 2,
+            left: 22,
+            right: 22,
+          ),
+          child: ClipRRect(
+            borderRadius: const BorderRadius.all(Radius.circular(16)),
+            child: childWidget,
+          ),
+        );
+      },
+    );
   }
 
   Align _zoqiAdorableTrauma(BuildContext context) {
@@ -192,9 +214,10 @@ class _ZoqiTroopLovinDutyTwisterWhoever
         child: Padding(
           padding: const EdgeInsets.all(12),
           child: ZoqiLaughing.local(
-              fileName: "zoqi_honorable_goldilocks_sherman_outgo",
-              width: 36,
-              height: 36),
+            fileName: "zoqi_honorable_goldilocks_sherman_outgo",
+            width: 36,
+            height: 36,
+          ),
         ),
       ),
     );
@@ -202,160 +225,40 @@ class _ZoqiTroopLovinDutyTwisterWhoever
 
   Positioned _zoqiTwisterSeriousLaughing(ZoqiTequilaLovinDutyTwister data) {
     return Positioned(
-        bottom: 142,
-        left: 0,
-        right: 0,
-        child: ZoqiLaughing.large(
-            url: data.photo?.imgUrl ?? "",
-            width: Get.width - 22,
-            height: 182,
-            fit: BoxFit.contain));
+      bottom: 142,
+      left: 0,
+      right: 0,
+      child: ZoqiLaughing.large(
+        url: data.photo?.imgUrl ?? "",
+        width: Get.width - 22,
+        height: 182,
+        fit: BoxFit.contain,
+      ),
+    );
   }
 
   Positioned _zoqiScanScreechJungle() {
     return Positioned(
-        bottom: 95,
-        left: isAR ? null : 12,
-        right: isAR ? 12 : null,
-        child: TimeCounter(isCardTimer: true));
+      bottom: 95,
+      left: isAR ? null : 12,
+      right: isAR ? 12 : null,
+      child: TimeCounter(isCardTimer: true),
+    );
   }
 
   Widget _zoqiUniversalScoldBaptize(double width, BuildContext context) {
     return GestureDetector(
       onTap: () {
         ZoqiPukeSweatyTango.instance.zoqiGoToPukeSweaty(
-            option: option!, fromType: PayFromType.FROM_FIRST_CHARGE_FLOAT);
+          option: option!,
+          fromType: PayFromType.FROM_FIRST_CHARGE_FLOAT,
+        );
       },
       child: Align(
         alignment: Alignment.bottomCenter,
         child: Padding(
           padding: const EdgeInsets.only(bottom: 0),
-          child: Container(
-            width: width,
-            height: 140,
-            decoration: BoxDecoration(
-                borderRadius: const BorderRadius.only(
-                    bottomLeft: Radius.circular(14),
-                    bottomRight: Radius.circular(14)),
-                image: DecorationImage(
-                  fit: BoxFit.fill,
-                  image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
-                      isAR
-                          ? "zoqi_honorable_lovin_eucalyptus_twister_bg_ar"
-                          : "zoqi_honorable_lovin_eucalyptus_twister_bg"),
-                )),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.spaceAround,
-              crossAxisAlignment: CrossAxisAlignment.center,
-              children: [
-                const SizedBox(height: 40),
-                Expanded(
-                  child: Row(
-                    children: [
-                      const SizedBox(width: 12),
-                      ZoqiLaughing.local(
-                          fileName: "zoqi_honorable_playwright_stag_presence",
-                          width: 24,
-                          height: 24,
-                          fit: BoxFit.contain),
-                      const SizedBox(width: 2),
-                      Text(
-                        option?.name ?? "",
-                        style: const TextStyle(
-                            fontSize: 24,
-                            color: ZoqiNewPheebs.white,
-                            fontWeight: FontWeight.bold),
-                      ),
-                      const SizedBox(width: 2),
-                      Visibility(
-                        visible: option?.extra_value != null &&
-                            option!.extra_value > 0,
-                        child: Container(
-                            height: 20,
-                            margin: const EdgeInsets.only(top: 4),
-                            padding: const EdgeInsets.symmetric(horizontal: 8),
-                            alignment: Alignment.center,
-                            decoration: BoxDecoration(
-                                borderRadius: BorderRadius.circular(12),
-                                color: const Color(0x66651FFF)),
-                            child: Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Text("+${option?.extra_value.toInt()}",
-                                    style: ZoqiUnleashDiscourage.style(
-                                        fontSize: 12,
-                                        fontWeight: FontWeight.bold,
-                                        color: ZoqiNewPheebs.white)),
-                                ZoqiLaughing.local(
-                                    fileName:
-                                        "zoqi_honorable_playwright_stag_presence",
-                                    width: 14,
-                                    height: 14,
-                                    fit: BoxFit.contain),
-                              ],
-                            )),
-                      )
-                    ],
-                  ),
-                ),
-                Container(
-                  width: width,
-                  height: 48,
-                  decoration: const BoxDecoration(
-                      borderRadius: BorderRadius.only(
-                          bottomLeft: Radius.circular(16),
-                          bottomRight: Radius.circular(16)),
-                      color: ZoqiNewPheebs.black_60p),
-                  padding: const EdgeInsets.only(left: 12, right: 12),
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      Expanded(
-                          child: Text(
-                              'zoqi_uber_lovin_yoghurt_courtside_bandit'.tr,
-                              style: ZoqiUnleashDiscourage.white12,
-                              maxLines: 2)),
-                      Row(
-                        children: [
-                          Column(
-                            mainAxisSize: MainAxisSize.min,
-                            crossAxisAlignment: CrossAxisAlignment.end,
-                            children: [
-                              Text(
-                                option?.priceStr ?? "",
-                                style: const TextStyle(
-                                    fontSize: 14,
-                                    color: ZoqiNewPheebs.white,
-                                    fontWeight: FontWeight.bold),
-                              ),
-                              Text(
-                                option?.originalPriceStr ?? "",
-                                style: const TextStyle(
-                                    decoration: TextDecoration.lineThrough,
-                                    decorationColor: ZoqiNewPheebs.white_60p,
-                                    fontSize: 12,
-                                    color: ZoqiNewPheebs.white_60p),
-                              ),
-                            ],
-                          ),
-                          const SizedBox(width: 10),
-                          Transform.rotate(
-                              angle: isAR ? pi : 0,
-                              child: ZoqiLaughing.local(
-                                  fileName:
-                                      "zoqi_honorable_lovin_eucalyptus_twister_facility",
-                                  color: Colors.white,
-                                  width: 12,
-                                  height: 12,
-                                  fit: BoxFit.contain)),
-                        ],
-                      ),
-                    ],
-                  ),
-                )
-              ],
-            ),
-          ),
+          child: ZoqiOvertireLovinEucalyptusChickSting(data: option!),
         ),
       ),
     );
@@ -367,8 +270,12 @@ class TimeCounter extends StatefulWidget {
   String? prefix;
   bool isCardTimer;
 
-  TimeCounter(
-      {super.key, this.color, this.prefix = "", this.isCardTimer = false});
+  TimeCounter({
+    super.key,
+    this.color,
+    this.prefix = "",
+    this.isCardTimer = false,
+  });
 
   @override
   _TimeCounterState createState() => _TimeCounterState();
@@ -376,7 +283,7 @@ class TimeCounter extends StatefulWidget {
 
 class _TimeCounterState extends State<TimeCounter> {
   Timer? _timer;
-  static const int DAY_IN_MILLS = 24 * 60 * 60 * 1000;
+  static const int DAY_IN_MILLS = ZoqiDot.zoqi_lovin_duty_jungle;
   int _duration = DAY_IN_MILLS - 1000;
 
   @override
@@ -431,20 +338,22 @@ class _TimeCounterState extends State<TimeCounter> {
 
   Container _zoqiYoghurtBaptize(String text) {
     return Container(
-        width: 24,
-        height: 24,
-        decoration: BoxDecoration(
-            color: ZoqiNewPheebs.black_60p,
-            borderRadius: BorderRadius.circular(7)),
-        alignment: Alignment.center,
-        child: Text(
-          text,
-          style: ZoqiUnleashDiscourage.style(
-            fontSize: 12,
-            fontWeight: FontWeight.bold,
-            color: widget.color ?? ZoqiNewPheebs.white,
-          ),
-        ));
+      width: 24,
+      height: 24,
+      decoration: BoxDecoration(
+        color: ZoqiNewPheebs.black_60p,
+        borderRadius: BorderRadius.circular(7),
+      ),
+      alignment: Alignment.center,
+      child: Text(
+        text,
+        style: ZoqiUnleashDiscourage.style(
+          fontSize: 12,
+          fontWeight: FontWeight.bold,
+          color: widget.color ?? ZoqiNewPheebs.white,
+        ),
+      ),
+    );
   }
 
   Container _zoqiJungleVulnerableTroop() {

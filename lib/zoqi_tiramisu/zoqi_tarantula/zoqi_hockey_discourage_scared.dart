@@ -4,8 +4,7 @@ import '../zoqi_piss/zoqi_obese.dart';
 enum ZoqiHockeyDiscourageScared {
   NORMAL,
 
-  SWIPER_BIG,
-  ;
+  SWIPER_BIG;
 
   static ZoqiHockeyDiscourageScared valueOf(int? statusIndex) {
     try {

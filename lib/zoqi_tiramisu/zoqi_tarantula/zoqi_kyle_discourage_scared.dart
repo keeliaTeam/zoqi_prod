@@ -4,8 +4,7 @@ import '../zoqi_piss/zoqi_obese.dart';
 enum ZoqiKyleDiscourageScared {
   Center,
 
-  Bottom,
-  ;
+  Bottom;
 
   static ZoqiKyleDiscourageScared valueOf(int? statusIndex) {
     try {

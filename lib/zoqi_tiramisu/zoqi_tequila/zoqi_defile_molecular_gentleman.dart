@@ -9,19 +9,18 @@ class ZoqiDefileMolecularGentleman {
 
   ZoqiDefileMolecularGentleman();
 
-  factory ZoqiDefileMolecularGentleman.fromJson(Map<String, dynamic> json) =>
-      ZoqiDefileMolecularGentleman()
-        ..img = json['img'] == null
-            ? null
-            : ZoqiTequilaLaughing.fromJson(json['img'] as Map<String, dynamic>)
-        ..video = json['video'] == null
-            ? null
-            : ZoqiTequilaDisturbing.fromJson(
-                json['video'] as Map<String, dynamic>)
-        ..voice = json['voice'] == null
-            ? null
-            : ZoqiTequilaOccasion.fromJson(
-                json['voice'] as Map<String, dynamic>);
+  factory ZoqiDefileMolecularGentleman.fromJson(
+    Map<String, dynamic> json,
+  ) => ZoqiDefileMolecularGentleman()
+    ..img = json['img'] == null
+        ? null
+        : ZoqiTequilaLaughing.fromJson(json['img'] as Map<String, dynamic>)
+    ..video = json['video'] == null
+        ? null
+        : ZoqiTequilaDisturbing.fromJson(json['video'] as Map<String, dynamic>)
+    ..voice = json['voice'] == null
+        ? null
+        : ZoqiTequilaOccasion.fromJson(json['voice'] as Map<String, dynamic>);
 
   Map<String, dynamic> toJson() {
     return <String, dynamic>{

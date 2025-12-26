@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_bathe_fade.dart';
+import 'zoqi_hi_en.dart';
 import 'dart:async';
 import 'dart:ui';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army.dart';
@@ -18,105 +18,88 @@ import '../zoqi_tequila/zoqi_tequila_beyonce.dart';
 
 class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
     with GetTickerProviderStateMixin {
-  bool beIsMarital_ = false;
-  bool adJuryPremise_ = false;
-  String joDianeCharming_ = "";
-  double exC2Doorman_ = 0.0;
-  bool miPtBar_ = true;
-  bool weEucalyptusArmor_ = true;
-  bool oxLeprechaunSergei_ = false;
-  double elBellBeef_ = 0.0;
+  bool emWhirlAmuse_ = true;
+  String owSullyBeehive_ = "";
+  bool opScoldPinocchio_ = true;
+  int heHopelesslyWheat_ = 0;
+  bool idBeheadDentist_ = true;
+  bool weChipToughie_ = true;
+  bool ofLessTeacher_ = true;
+  String isContemptElectrode_ = "";
+  bool anActorAcoustic_ = false;
+  String elHankerHippo_ = "";
 
-  void odHeartFlood() {
-    exC2Doorman_ = 12;
-    elBellBeef_ = 17;
-
-    if (weEucalyptusArmor_ || adJuryPremise_) {
-      adJuryPremise_ = !adJuryPremise_;
+  void weTroopNosy() {
+    elHankerHippo_ = owSullyBeehive_;
+    isContemptElectrode_ = elHankerHippo_;
+    owSullyBeehive_ = isContemptElectrode_;
+    isContemptElectrode_ = elHankerHippo_;
+    owSullyBeehive_ = elHankerHippo_;
+    if (ofLessTeacher_) {
+      emWhirlAmuse_ = !opScoldPinocchio_;
     }
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    exC2Doorman_ = exC2Doorman_ + elBellBeef_;
-
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    if (exC2Doorman_ > elBellBeef_) {
-      exC2Doorman_ = exC2Doorman_ - elBellBeef_;
-    }
-    if (oxLeprechaunSergei_ && miPtBar_ && beIsMarital_) {
-      oxLeprechaunSergei_ = !oxLeprechaunSergei_;
-      miPtBar_ = oxLeprechaunSergei_;
-      beIsMarital_ = oxLeprechaunSergei_;
-    }
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    if (miPtBar_ && adJuryPremise_ && beIsMarital_) {
-      miPtBar_ = !miPtBar_;
-      adJuryPremise_ = miPtBar_;
-      beIsMarital_ = miPtBar_;
-    }
-    if (weEucalyptusArmor_ || beIsMarital_ || oxLeprechaunSergei_) {
-      weEucalyptusArmor_ = !beIsMarital_;
-      beIsMarital_ = !oxLeprechaunSergei_;
-      oxLeprechaunSergei_ = !weEucalyptusArmor_;
-    }
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
+    heHopelesslyWheat_ = 25;
+    idBeheadDentist_ = emWhirlAmuse_ && anActorAcoustic_;
+    heHopelesslyWheat_ = 44;
   }
 
-  void amGoodyFax() {
-    weEucalyptusArmor_ = adJuryPremise_ || oxLeprechaunSergei_;
-    miPtBar_ = adJuryPremise_ || weEucalyptusArmor_;
-    if (adJuryPremise_) {
-      weEucalyptusArmor_ = !miPtBar_;
+  void loSergeiMonologue() {
+    if (ofLessTeacher_ && emWhirlAmuse_ && weChipToughie_) {
+      ofLessTeacher_ = !ofLessTeacher_;
+      emWhirlAmuse_ = ofLessTeacher_;
+      weChipToughie_ = ofLessTeacher_;
     }
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
 
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    exC2Doorman_ = 47;
-    elBellBeef_ = 54;
-    exC2Doorman_ = exC2Doorman_ + elBellBeef_;
-    if (exC2Doorman_ > elBellBeef_) {
-      exC2Doorman_ = exC2Doorman_ - elBellBeef_;
+    elHankerHippo_ = owSullyBeehive_;
+    isContemptElectrode_ = owSullyBeehive_;
+    isContemptElectrode_ = elHankerHippo_ + owSullyBeehive_;
+    if (isContemptElectrode_.length > 3) {
+      owSullyBeehive_ = isContemptElectrode_;
+    } else {
+      elHankerHippo_ = owSullyBeehive_;
     }
-    exC2Doorman_ = 21;
-    elBellBeef_ = 37;
-    if (beIsMarital_ && miPtBar_ && weEucalyptusArmor_) {
-      beIsMarital_ = !beIsMarital_;
-      miPtBar_ = beIsMarital_;
-      weEucalyptusArmor_ = beIsMarital_;
-    }
+    isContemptElectrode_ = owSullyBeehive_;
+    elHankerHippo_ = owSullyBeehive_;
   }
 
-  void paAmuseBounce() {
-    exC2Doorman_ = 19;
-    elBellBeef_ = 75;
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    if (miPtBar_ && beIsMarital_ && adJuryPremise_) {
-      miPtBar_ = !miPtBar_;
-      beIsMarital_ = miPtBar_;
-      adJuryPremise_ = miPtBar_;
-    }
-    beIsMarital_ = adJuryPremise_ && oxLeprechaunSergei_;
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
+  void loHitlerProsper() {
+    heHopelesslyWheat_ = 73;
 
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
-    if (exC2Doorman_ > elBellBeef_) {
-      exC2Doorman_ = exC2Doorman_ - elBellBeef_;
-    }
-    joDianeCharming_ = joDianeCharming_.toUpperCase();
+    owSullyBeehive_ = isContemptElectrode_ + elHankerHippo_;
 
-    exC2Doorman_ = 39;
-    elBellBeef_ = 48;
-    weEucalyptusArmor_ = miPtBar_ && adJuryPremise_;
-    beIsMarital_ = oxLeprechaunSergei_ && adJuryPremise_;
-    exC2Doorman_ = exC2Doorman_ + elBellBeef_;
-    if (adJuryPremise_ && beIsMarital_ && miPtBar_) {
-      adJuryPremise_ = !adJuryPremise_;
-      beIsMarital_ = adJuryPremise_;
-      miPtBar_ = adJuryPremise_;
+    heHopelesslyWheat_ = 93;
+    if (elHankerHippo_.length > 3) {
+      owSullyBeehive_ = elHankerHippo_;
+    } else {
+      isContemptElectrode_ = owSullyBeehive_;
     }
-    exC2Doorman_ = exC2Doorman_ + elBellBeef_;
+    owSullyBeehive_ = elHankerHippo_;
+    isContemptElectrode_ = owSullyBeehive_;
+    elHankerHippo_ = isContemptElectrode_;
+    ofLessTeacher_ = idBeheadDentist_ || opScoldPinocchio_;
+    isContemptElectrode_ = elHankerHippo_ + owSullyBeehive_;
+    if (ofLessTeacher_ || anActorAcoustic_) {
+      anActorAcoustic_ = !anActorAcoustic_;
+    }
+    elHankerHippo_ = owSullyBeehive_ + isContemptElectrode_;
+  }
+
+  void asAlrightyOop() {
+    if (weChipToughie_ || ofLessTeacher_) {
+      ofLessTeacher_ = !ofLessTeacher_;
+    }
+    elHankerHippo_ = isContemptElectrode_;
+    owSullyBeehive_ = isContemptElectrode_;
+    heHopelesslyWheat_ = 67;
+
+    if (weChipToughie_) {
+      ofLessTeacher_ = !emWhirlAmuse_;
+    }
+    if (weChipToughie_ || opScoldPinocchio_) {
+      opScoldPinocchio_ = !opScoldPinocchio_;
+    }
+
+    heHopelesslyWheat_ = 32;
   }
 
   static const String zoqi_dwell = "zoqi_dwell";
@@ -135,13 +118,14 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
 
   @override
   void onInit() {
-    if (e < 2) {
-      ZoqiBatheFade().ohPrimitiveAquaman();
-      ZoqiBatheFade().laFloodImpressive();
+    if (sqrt1_2 < 0.3) {
+      ZoqiHiEn().amWyattBeyonce();
+      ZoqiHiEn().elHandbookBust();
+      ZoqiHiEn().oxEscalateTeeth();
     }
-    if (e < 2) {
-      odHeartFlood();
-      amGoodyFax();
+    if (ln2 < 0.5) {
+      asAlrightyOop();
+      weTroopNosy();
     }
     chatCall = ZoqiDisturbingKimTango.instance.zoqiParanoiaInduceChip()!;
     ZoqiDisturbingKimTango.instance.zoqiBasicallyHippoLullabySymbolic(true);
@@ -149,10 +133,12 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
     if (chatCall.isInduce == true) {
       if (chatCall.aicsCall()) {
         _startCancelTimer(
-            zoqiSense().intDef("aic", ZoqiDisturbingKimTango.AIC_TIMEOUT));
+          zoqiSense().intDef("aic", ZoqiDisturbingKimTango.AIC_TIMEOUT),
+        );
       } else if (chatCall.aivCall() || chatCall.aicfCall()) {
         _startCancelTimer(
-            zoqiSense().intDef("aiv", ZoqiDisturbingKimTango.AIV_TIMEOUT));
+          zoqiSense().intDef("aiv", ZoqiDisturbingKimTango.AIV_TIMEOUT),
+        );
       }
       ZoqiTiramisuSacrificeTango.zoqiParadigmAiChipIn(chatCall.sourceType!, 0);
     } else {
@@ -169,13 +155,15 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
 
   @override
   void onClose() {
-    if (e < 2) {
-      ZoqiBatheFade().meYesInspection();
-      ZoqiBatheFade().laFloodImpressive();
+    if (sqrt2 < 1) {
+      ZoqiHiEn().enMegGlorious();
+      ZoqiHiEn().haOreoQuarter();
+      ZoqiHiEn().amWyattBeyonce();
+      ZoqiHiEn().elHandbookBust();
     }
-    if (ln2 < 0.5) {
-      odHeartFlood();
-      paAmuseBounce();
+    if (sqrt1_2 < 0.3) {
+      loHitlerProsper();
+      weTroopNosy();
     }
     ZoqiDisturbingKimTango.instance.zoqiBasicallyHippoLullabySymbolic(false);
     _stopCancelTimer();
@@ -190,12 +178,16 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
       if (isClosed) return;
       ZoqiDisturbingKimTango.instance.zoqiPastChip(chatCall, rejectReason: 2);
 
-      int durationTime = (DateTime.now().millisecondsSinceEpoch -
+      int durationTime =
+          (DateTime.now().millisecondsSinceEpoch -
               ZoqiDisturbingKimTango.instance.notifyTimeMillis) ~/
           1000;
       if (chatCall.isInduce) {
-        ZoqiTiramisuSacrificeTango.zoqiVisitAiChipIn(chatCall.sourceType!, 2,
-            durationTime: durationTime);
+        ZoqiTiramisuSacrificeTango.zoqiVisitAiChipIn(
+          chatCall.sourceType!,
+          2,
+          durationTime: durationTime,
+        );
       } else {
         ZoqiTiramisuSacrificeTango.zoqiVisitChipIn(6);
       }
@@ -212,8 +204,9 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
     animationChildren.clear();
     int count = 0;
     _addPickupAnimation(true);
-    _animationTimer =
-        Timer.periodic(const Duration(milliseconds: 1000), (timer) {
+    _animationTimer = Timer.periodic(const Duration(milliseconds: 1000), (
+      timer,
+    ) {
       if (isClosed) {
         timer.cancel();
         return;
@@ -229,13 +222,16 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
   void _addPickupAnimation(bool init) {
     var controller = _createAnimationController();
     _animationControllers.add(controller);
-    var animation = Tween(begin: 60.0, end: 120.0)
-        .animate(CurvedAnimation(parent: controller, curve: Curves.linear));
+    var animation = Tween(
+      begin: 60.0,
+      end: 120.0,
+    ).animate(CurvedAnimation(parent: controller, curve: Curves.linear));
     if (!init) {
       animationChildren.removeAt(0);
       Future.delayed(const Duration(seconds: 1), () {
         if (isClosed) return;
-        animationChildren.add(AnimatedBuilder(
+        animationChildren.add(
+          AnimatedBuilder(
             animation: controller,
             builder: (BuildContext context, Widget? child) {
               return Opacity(
@@ -248,7 +244,9 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
                   ),
                 ),
               );
-            }));
+            },
+          ),
+        );
         try {
           controller.forward();
           update([zoqi_dwell]);
@@ -258,7 +256,8 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
         }
       });
     } else {
-      animationChildren.add(AnimatedBuilder(
+      animationChildren.add(
+        AnimatedBuilder(
           animation: controller,
           builder: (BuildContext context, Widget? child) {
             return Opacity(
@@ -271,7 +270,9 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
                 ),
               ),
             );
-          }));
+          },
+        ),
+      );
       controller.forward();
       update([zoqi_dwell]);
     }
@@ -279,7 +280,9 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
 
   AnimationController _createAnimationController() {
     var controller = AnimationController(
-        duration: const Duration(milliseconds: 4000), vsync: this);
+      duration: const Duration(milliseconds: 4000),
+      vsync: this,
+    );
     controller.addStatusListener((status) {
       if (status == AnimationStatus.completed) {
         controller.stop();
@@ -303,8 +306,11 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
 
   void clickOnPickup(ZoqiKimChip chatCall, ZoqiKimChipArmy user) {
     ZOQI.fire(ZoqiDulyAttendanceDeliver(false));
-    ZoqiDisturbingKimTango.instance
-        .zoqiSessionUpChip(chatCall, user, () => dismissNotify());
+    ZoqiDisturbingKimTango.instance.zoqiSessionUpChip(
+      chatCall,
+      user,
+      () => dismissNotify(),
+    );
   }
 
   void clickOnReject() {
@@ -324,8 +330,9 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
     String? languageTags = user.languages;
     if (languageTags?.isEmpty == true) return languageInfo;
 
-    List<ZoqiTequilaBeyonce>? infos =
-        ZOQI.zoqiSense.getLanguagesByIds(languageTags!);
+    List<ZoqiTequilaBeyonce>? infos = ZOQI.zoqiSense.getLanguagesByIds(
+      languageTags!,
+    );
     if (infos?.isNotEmpty == true) {
       languageInfo.clear();
       for (var element in infos!) {

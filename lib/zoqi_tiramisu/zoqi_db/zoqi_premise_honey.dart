@@ -25,7 +25,7 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     final query = select(zoqiPremisePoliceman)
       ..where((e) => e.cid.equals(cid))
       ..orderBy([
-        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.desc)
+        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.desc),
       ])
       ..limit(1);
     final result = await query.get();
@@ -119,8 +119,10 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     });
   }
 
-  ZoqiPremisePolicemanHappen? _modelToEntityCompanion(ZoqiPremise? m,
-      [zoqi_premise_policeman? e]) {
+  ZoqiPremisePolicemanHappen? _modelToEntityCompanion(
+    ZoqiPremise? m, [
+    zoqi_premise_policeman? e,
+  ]) {
     if (m == null) return null;
     int? pk;
     if (e != null) {
@@ -150,24 +152,30 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
       id: m.id != null ? Value(m.id!) : const Value.absent(),
       cid: m.chatBoxId != null ? Value(m.chatBoxId!) : const Value.absent(),
       owner: m.owner != null ? Value(m.owner) : const Value.absent(),
-      ownerName:
-          m.ownerName != null ? Value(m.ownerName) : const Value.absent(),
-      ownerHead:
-          m.ownerHead != null ? Value(m.ownerHead) : const Value.absent(),
+      ownerName: m.ownerName != null
+          ? Value(m.ownerName)
+          : const Value.absent(),
+      ownerHead: m.ownerHead != null
+          ? Value(m.ownerHead)
+          : const Value.absent(),
       unread: m.unread != null ? Value(m.unread!) : const Value.absent(),
-      createTime:
-          m.createTime != null ? Value(m.createTime!) : const Value.absent(),
-      prevSnapId:
-          m.prevSnapId != null ? Value(m.prevSnapId!) : const Value.absent(),
+      createTime: m.createTime != null
+          ? Value(m.createTime!)
+          : const Value.absent(),
+      prevSnapId: m.prevSnapId != null
+          ? Value(m.prevSnapId!)
+          : const Value.absent(),
       type: m.type != null ? Value(m.type!) : const Value.absent(),
-      textContent:
-          m.textContent != null ? Value(m.textContent) : const Value.absent(),
+      textContent: m.textContent != null
+          ? Value(m.textContent)
+          : const Value.absent(),
       image: m.image != null ? Value(m.image) : const Value.absent(),
       video: m.video != null ? Value(m.video) : const Value.absent(),
       voice: m.voice != null ? Value(m.voice) : const Value.absent(),
       images: m.images != null ? Value(m.images) : const Value.absent(),
-      jsonContent:
-          m.jsonContent != null ? Value(m.jsonContent) : const Value.absent(),
+      jsonContent: m.jsonContent != null
+          ? Value(m.jsonContent)
+          : const Value.absent(),
       localId: m.localId != null ? Value(m.localId!) : const Value.absent(),
       extensions: m.extensions != null
           ? Value(jsonEncode(m.extensions))
@@ -176,8 +184,9 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
           ? Value(m.repliedSnapId!)
           : const Value.absent(),
       status: m.status != null ? Value(m.status!) : const Value.absent(),
-      sendStatus:
-          m.sendStatus != null ? Value(m.sendStatus!) : const Value.absent(),
+      sendStatus: m.sendStatus != null
+          ? Value(m.sendStatus!)
+          : const Value.absent(),
     );
   }
 
@@ -192,7 +201,8 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
           del.where((e) => e.id.equals(id));
         } else if (m.isLocalIdValid()) {
           del.where(
-              (e) => e.localId.equals(m.localId) & e.owner.equals(currUserId));
+            (e) => e.localId.equals(m.localId) & e.owner.equals(currUserId),
+          );
         }
         await del.go();
       }
@@ -209,34 +219,44 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     fromTime ??= 0;
 
     final query = select(zoqiPremisePoliceman)
-      ..where((e) =>
-          e.cid.equals(cid) &
-          e.owner.equals(currUserId).not() &
-          e.createTime.isBiggerThanValue(fromTime))
+      ..where(
+        (e) =>
+            e.cid.equals(cid) &
+            e.owner.equals(currUserId).not() &
+            e.createTime.isBiggerThanValue(fromTime),
+      )
       ..orderBy([
-        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.asc)
+        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.asc),
       ])
       ..limit(1);
     final result = await query.get();
     return result.isEmpty ? null : _modelByEntity(result.first);
   }
 
-  Future<List<ZoqiPremise>?> modelsByToTimeForChatBox(int? cid, int? toTime,
-      [int size = 20]) async {
+  Future<List<ZoqiPremise>?> modelsByToTimeForChatBox(
+    int? cid,
+    int? toTime, [
+    int size = 20,
+  ]) async {
     if (cid == null || toTime == null || toTime <= 0 || size <= 0) return null;
 
     final query = select(zoqiPremisePoliceman)
       ..where(
-          (e) => e.cid.equals(cid) & e.createTime.isSmallerOrEqualValue(toTime))
+        (e) => e.cid.equals(cid) & e.createTime.isSmallerOrEqualValue(toTime),
+      )
       ..orderBy([
-        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.desc)
+        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.desc),
       ])
       ..limit(size);
     return modelsByEntities((await query.get()).reversed.toList());
   }
 
-  Future<List<ZoqiPremise>?> modelsByTimeForChatBox(int? cid,
-      [int? fromTime, int? toTime, int size = 20]) async {
+  Future<List<ZoqiPremise>?> modelsByTimeForChatBox(
+    int? cid, [
+    int? fromTime,
+    int? toTime,
+    int size = 20,
+  ]) async {
     if (cid == null || size <= 0) return null;
     if (fromTime == null || fromTime < 0) fromTime = 0;
     final query = select(zoqiPremisePoliceman)
@@ -251,15 +271,18 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
         }
       })
       ..orderBy([
-        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.asc)
+        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.asc),
       ]);
     if (toTime == null) query.limit(size);
     return modelsByEntities(await query.get());
   }
 
   Future<List<ZoqiPremise>?> modelsByTypeBeforeTimeForChatBox(
-      int? cid, int type, int? time,
-      [int size = 20]) async {
+    int? cid,
+    int type,
+    int? time, [
+    int size = 20,
+  ]) async {
     if (cid == null || size <= 0) return null;
     final query = select(zoqiPremisePoliceman)
       ..where((e) {
@@ -268,15 +291,18 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
         return ret;
       })
       ..orderBy([
-        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.desc)
+        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.desc),
       ])
       ..limit(size);
     return modelsByEntities((await query.get()).reversed.toList());
   }
 
   Future<List<ZoqiPremise>?> modelsByTypeAfterTimeForChatBox(
-      int? cid, int type, int? time,
-      [int size = 20]) async {
+    int? cid,
+    int type,
+    int? time, [
+    int size = 20,
+  ]) async {
     if (cid == null || size <= 0) return null;
     final query = select(zoqiPremisePoliceman)
       ..where((e) {
@@ -285,14 +311,15 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
         return ret;
       })
       ..orderBy([
-        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.asc)
+        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.asc),
       ])
       ..limit(size);
     return modelsByEntities(await query.get());
   }
 
   Future<List<ZoqiPremise>?> modelsByEntities(
-      List<zoqi_premise_policeman>? es) async {
+    List<zoqi_premise_policeman>? es,
+  ) async {
     if (es == null || es.isEmpty) return null;
     List<ZoqiPremise> ms = [];
     for (final e in es) {
@@ -302,15 +329,18 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     return ms;
   }
 
-  Future<List<ZoqiPremise>?> modelsByTimeDescForChatBox(int? cid,
-      [int page = 1, int size = 20]) async {
+  Future<List<ZoqiPremise>?> modelsByTimeDescForChatBox(
+    int? cid, [
+    int page = 1,
+    int size = 20,
+  ]) async {
     assert(page > 0);
     if (cid == null || size <= 0) return null;
 
     final query = select(zoqiPremisePoliceman)
       ..where((e) => e.cid.equals(cid))
       ..orderBy([
-        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.desc)
+        (e) => OrderingTerm(expression: e.createTime, mode: OrderingMode.desc),
       ])
       ..limit(size, offset: (page - 1) * size);
     var result = await query.get();
@@ -324,16 +354,19 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
       final query = selectOnly(zoqiPremisePoliceman)
         ..join([
           innerJoin(
-              box,
-              box.id.equalsExp(zoqiPremisePoliceman.cid) &
-                  box.type.equals(Chatbox_Type.SINGLE.value))
+            box,
+            box.id.equalsExp(zoqiPremisePoliceman.cid) &
+                box.type.equals(Chatbox_Type.SINGLE.value),
+          ),
         ])
         ..where(
-            zoqiPremisePoliceman.createTime.isBiggerThan(box.lastReadSnapTime) &
-                zoqiPremisePoliceman.owner.isNotValue(ZOQI.uid()))
+          zoqiPremisePoliceman.createTime.isBiggerThan(box.lastReadSnapTime) &
+              zoqiPremisePoliceman.owner.isNotValue(ZOQI.uid()),
+        )
         ..addColumns([unreadCount]);
-      var result =
-          await query.map((row) => row.read(unreadCount) ?? 0).getSingle();
+      var result = await query
+          .map((row) => row.read(unreadCount) ?? 0)
+          .getSingle();
       return result;
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(10001, e, stack);
@@ -346,12 +379,15 @@ class ZoqiPremiseHoney extends DatabaseAccessor<ZoqiKimGentlemanMonitor>
     fromTime ??= 0;
     final unreadCount = zoqiPremisePoliceman.id.count();
     final query = selectOnly(zoqiPremisePoliceman)
-      ..where(zoqiPremisePoliceman.cid.equals(cid) &
-          zoqiPremisePoliceman.owner.equals(currUserId).not() &
-          zoqiPremisePoliceman.createTime.isBiggerThanValue(fromTime))
+      ..where(
+        zoqiPremisePoliceman.cid.equals(cid) &
+            zoqiPremisePoliceman.owner.equals(currUserId).not() &
+            zoqiPremisePoliceman.createTime.isBiggerThanValue(fromTime),
+      )
       ..addColumns([unreadCount]);
-    var result =
-        await query.map((row) => row.read(unreadCount) ?? 0).getSingle();
+    var result = await query
+        .map((row) => row.read(unreadCount) ?? 0)
+        .getSingle();
     return result;
   }
 }

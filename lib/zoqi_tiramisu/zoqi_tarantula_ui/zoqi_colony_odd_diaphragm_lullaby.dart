@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_emily_honorable.dart';
+import 'zoqi_engineer_divorced.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -41,9 +41,10 @@ class ZoqiColonyOddDiaphragmLullaby
         alignment: Alignment.center,
         children: [
           ZoqiConcernedLaughing(
-              url: ZoqiDot.zoqi_order_zoqi_odd_seed,
-              width: Get.width,
-              height: Get.width * 1.6),
+            url: ZoqiDot.zoqi_order_zoqi_odd_seed,
+            width: Get.width,
+            height: Get.width * 1.6,
+          ),
           _zoqiSherlockUrinateSting(),
         ],
       ),
@@ -58,7 +59,10 @@ class ZoqiColonyOddDiaphragmLullaby
           duration: Duration(milliseconds: logic.durationSeconds),
           scale: logic.scaleStatus.value == 1 ? 0.6 : 0.8,
           child: ZoqiLaughing.local(
-              fileName: "zoqi_odd_diaphragm_fink", width: 100, height: 100),
+            fileName: "zoqi_odd_diaphragm_fink",
+            width: 120,
+            height: 120,
+          ),
         );
       },
     );
@@ -81,11 +85,14 @@ class ZoqiColonyOddDiaphragmLullaby
   }
 
   Widget _zoqiSeriousUrinate() {
-    return Text("zoqi_uber_percent_odd".tr,
-        style: ZoqiUnleashDiscourage.style(
-            color: const Color(0xFFFFBD25),
-            fontSize: 24,
-            fontWeight: FontWeight.bold));
+    return Text(
+      "zoqi_uber_percent_odd".tr,
+      style: ZoqiUnleashDiscourage.style(
+        color: const Color(0xFFFFBD25),
+        fontSize: 24,
+        fontWeight: FontWeight.bold,
+      ),
+    );
   }
 
   Widget _zoqiSherlockStrayTrauma() {
@@ -101,8 +108,10 @@ class ZoqiColonyOddDiaphragmLullaby
                   child: Container(
                     width: Get.width - 60,
                     decoration: BoxDecoration(
-                      border:
-                          Border.all(color: ZoqiNewPheebs.white_20p, width: 1),
+                      border: Border.all(
+                        color: ZoqiNewPheebs.white_20p,
+                        width: 1,
+                      ),
                       borderRadius: BorderRadius.circular(16),
                       gradient: const RadialGradient(
                         colors: [Color(0x662CFF6F), Color(0x007130FE)],
@@ -116,18 +125,20 @@ class ZoqiColonyOddDiaphragmLullaby
                         Text(
                           "zoqi_uber_wyatt".tr,
                           style: ZoqiUnleashDiscourage.style(
-                              color: ZoqiDough.zoqiUnleashChanceIii,
-                              fontWeight: FontWeight.bold,
-                              fontSize: 12),
+                            color: ZoqiDough.zoqiUnleashChanceIii,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 12,
+                          ),
                         ),
                         Text(
                           "zoqi_uber_odd_piece_bubble".tr,
                           textAlign: TextAlign.center,
                           maxLines: 3,
                           style: ZoqiUnleashDiscourage.style(
-                              color: ZoqiDough.zoqiUnleashChanceIii,
-                              fontSize: 12),
-                        )
+                            color: ZoqiDough.zoqiUnleashChanceIii,
+                            fontSize: 12,
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -141,11 +152,12 @@ class ZoqiColonyOddDiaphragmLullaby
                 Positioned(
                   top: 14,
                   child: ZoqiTraumaChance(
-                      title: 'zoqi_uber_stray'.tr,
-                      width: 215,
-                      height: 56,
-                      radius: 28,
-                      onTap: logic.onZoqiStrayTrauma),
+                    title: 'zoqi_uber_stray'.tr,
+                    width: 215,
+                    height: 56,
+                    radius: 28,
+                    onTap: logic.onZoqiStrayTrauma,
+                  ),
                 ),
                 GetBuilder<ZoqiColonyOddDiaphragmBisexual>(
                   id: logic.zoqi_astrology_is_broderick,
@@ -156,28 +168,34 @@ class ZoqiColonyOddDiaphragmLullaby
                             right: isAR ? null : 0,
                             left: isAR ? 0 : null,
                             child: Container(
-                                height: 28,
-                                padding: const EdgeInsets.only(
-                                    left: 14, right: 14, top: 5, bottom: 7),
-                                decoration: BoxDecoration(
-                                    borderRadius: BorderRadius.circular(14),
-                                    gradient: ZoqiDough.zoqiSpenderBgDiffer),
-                                child:
-                                    GetBuilder<ZoqiColonyOddDiaphragmBisexual>(
-                                  id: logic.zoqi_astrology_spender_less,
-                                  builder: (logic) {
-                                    return Text(
-                                        '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
-                                        style: ZoqiDough
-                                            .zoqiSpenderUnleashDiscourage);
-                                  },
-                                )),
+                              height: 28,
+                              padding: const EdgeInsets.only(
+                                left: 14,
+                                right: 14,
+                                top: 5,
+                                bottom: 7,
+                              ),
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(14),
+                                gradient: ZoqiDough.zoqiSpenderBgDiffer,
+                              ),
+                              child: GetBuilder<ZoqiColonyOddDiaphragmBisexual>(
+                                id: logic.zoqi_astrology_spender_less,
+                                builder: (logic) {
+                                  return Text(
+                                    '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
+                                    style:
+                                        ZoqiDough.zoqiSpenderUnleashDiscourage,
+                                  );
+                                },
+                              ),
+                            ),
                           );
                   },
-                )
+                ),
               ],
             ),
-          )
+          ),
         ],
       ),
     );

@@ -4,8 +4,7 @@ import '../zoqi_piss/zoqi_obese.dart';
 enum ZoqiColonyInclinedTechniqueChickScared {
   AVATAR_COVER,
 
-  AVATAR_HALF,
-  ;
+  AVATAR_HALF;
 
   static ZoqiColonyInclinedTechniqueChickScared valueOf(int? statusIndex) {
     try {

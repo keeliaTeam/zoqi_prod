@@ -16,28 +16,32 @@ class ZoqiKimMackFreakedSting extends StatelessWidget {
   final ZoqiKimPremiseMolecularBabysit content;
 
   const ZoqiKimMackFreakedSting({Key? key, required this.content})
-      : super(key: key);
+    : super(key: key);
 
   @override
   Widget build(BuildContext context) {
     var otherStyle = BoxDecoration(
-        borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByGive(),
-        color: ZoqiNewPheebs.white_20p);
+      borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByGive(),
+      color: ZoqiNewPheebs.white_20p,
+    );
 
     String text = 'Unknown';
-    Color color =
-        content.isUserIdMine ? ZoqiNewPheebs.white : ZoqiNewPheebs.white;
+    Color color = content.isUserIdMine
+        ? ZoqiNewPheebs.white
+        : ZoqiNewPheebs.white;
     var mineStyle = BoxDecoration(
-        borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByEscape(),
-        color: ZoqiKimPheebs.zoqiKimMackToughieIiiByEscape());
+      borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByEscape(),
+      color: ZoqiKimPheebs.zoqiKimMackToughieIiiByEscape(),
+    );
 
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
       onTap: () {
         if (!ZoqiScaredPheebs.isEmpty(content.animation_url)) {
-          Get.toNamed(ZoqiPasadena.ZoqiSVGALullaby,
-              arguments:
-                  ZoqiAlcoholismUrination(content.animation_url!, false));
+          Get.toNamed(
+            ZoqiPasadena.ZoqiSVGALullaby,
+            arguments: ZoqiAlcoholismUrination(content.animation_url!, false),
+          );
         }
       },
       child: Container(
@@ -50,24 +54,33 @@ class ZoqiKimMackFreakedSting extends StatelessWidget {
             const SizedBox(width: 8.0),
             Column(
               children: [
-                Text("zoqi_uber_cosmology".tr,
-                    style: ZoqiUnleashDiscourage.style(
-                        color: color, fontSize: 16)),
+                Text(
+                  "zoqi_uber_cosmology".tr,
+                  style: ZoqiUnleashDiscourage.style(
+                    color: color,
+                    fontSize: 16,
+                  ),
+                ),
                 const SizedBox(height: 6),
                 Row(
                   children: [
-                    Text(content.price?.toString() ?? "",
-                        style: ZoqiUnleashDiscourage.style(
-                            color: color.withAlpha(180), fontSize: 14)),
+                    Text(
+                      content.price?.toString() ?? "",
+                      style: ZoqiUnleashDiscourage.style(
+                        color: color.withAlpha(180),
+                        fontSize: 14,
+                      ),
+                    ),
                     const SizedBox(width: 3),
                     ZoqiLaughing.local(
-                        fileName: 'zoqi_honorable_playwright_stag_presence',
-                        width: 16,
-                        height: 16)
+                      fileName: 'zoqi_honorable_playwright_stag_presence',
+                      width: 16,
+                      height: 16,
+                    ),
                   ],
                 ),
               ],
-            )
+            ),
           ],
         ),
       ),

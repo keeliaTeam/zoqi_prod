@@ -1,6 +1,9 @@
-import 'dart:core' as $core;
 import 'dart:convert' as $convert;
+
+import 'dart:core' as $core;
 import 'dart:typed_data' as $typed_data;
+
+import 'package:zoqi/zoqi_tiramisu/proto/zoqi_oil_cactus.dart';
 
 @$core.Deprecated('Use anyDescriptor instead')
 const Any$json = const {
@@ -12,4 +15,5 @@ const Any$json = const {
 };
 
 final $typed_data.Uint8List anyDescriptor = $convert.base64Decode(
-    'CgNBbnkSGQoIdHlwZV91cmwYASABKAlSB3R5cGVVcmwSFAoFdmFsdWUYAiABKAxSBXZhbHVl');
+  'CgNBbnkSGQoIdHlwZV91cmwYASABKAlSB3R5cGVVcmwSFAoFdmFsdWUYAiABKAxSBXZhbHVl',
+);

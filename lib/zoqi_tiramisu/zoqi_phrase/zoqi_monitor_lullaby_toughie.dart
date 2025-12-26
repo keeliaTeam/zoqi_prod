@@ -16,14 +16,16 @@ class ZoqiMonitorLullabyToughie extends StatelessWidget {
     return Stack(
       children: [
         Container(
-            color: ZoqiDough.zoqiLullabyBgIii,
-            width: Get.width,
-            height: Get.height),
+          color: ZoqiDough.zoqiLullabyBgIii,
+          width: Get.width,
+          height: Get.height,
+        ),
         ZoqiLaughing.local(
-            fileName: ZoqiDough.zoqiLullabyBgScanLaughing,
-            height: ZoqiDough.zoqiLullabyBgScanLaughingBounce,
-            fit: BoxFit.fill,
-            width: double.infinity),
+          fileName: ZoqiDough.zoqiLullabyBgScanLaughing,
+          height: ZoqiDough.zoqiLullabyBgScanLaughingBounce,
+          fit: BoxFit.fill,
+          width: double.infinity,
+        ),
       ],
     );
   }

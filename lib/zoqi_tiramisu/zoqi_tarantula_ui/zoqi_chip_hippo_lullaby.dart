@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_bings_educate.dart';
+import 'zoqi_decency_washington.dart';
 import 'dart:ui';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_dot.dart';
@@ -49,24 +49,27 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
       alignment: Alignment.center,
       children: <Widget>[
         Positioned(
-            left: 0,
-            right: 0,
-            top: 0,
-            bottom: 0,
-            child: Container(
-              width: Get.width,
-              height: Get.height,
-              color: "0F0022".toColor(),
-            )),
+          left: 0,
+          right: 0,
+          top: 0,
+          bottom: 0,
+          child: Container(
+            width: Get.width,
+            height: Get.height,
+            color: "0F0022".toColor(),
+          ),
+        ),
         Align(
-            alignment: Alignment.topCenter,
-            child: Container(
-                margin: const EdgeInsets.fromLTRB(24, 80, 24, 0),
-                child: ZoqiTroopChipGoody(
-                  color: Colors.blue,
-                  width: 70,
-                  icon: logic.chatCall.user.avatarUrl,
-                ))),
+          alignment: Alignment.topCenter,
+          child: Container(
+            margin: const EdgeInsets.fromLTRB(24, 80, 24, 0),
+            child: ZoqiTroopChipGoody(
+              color: Colors.blue,
+              width: 70,
+              icon: logic.chatCall.user.avatarUrl,
+            ),
+          ),
+        ),
         Align(
           alignment: Alignment.topCenter,
           child: Container(
@@ -74,37 +77,41 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
             child: Column(
               children: [
                 ZoqiTroopCall.zoqiAdvocateExpertiseUnleash(
-                    Text(
-                      logic.chatCall.user.nickName,
-                      style: const TextStyle(
-                        fontSize: 24,
-                        fontWeight: FontWeight.bold,
-                        color: ZoqiNewPheebs.white,
-                      ),
-                      textAlign: TextAlign.center,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
+                  Text(
+                    logic.chatCall.user.nickName,
+                    style: const TextStyle(
+                      fontSize: 24,
+                      fontWeight: FontWeight.bold,
+                      color: ZoqiNewPheebs.white,
                     ),
-                    Get.width - 48),
+                    textAlign: TextAlign.center,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                  Get.width - 48,
+                ),
                 ZoqiCallback.vGap6,
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     ZoqiTroopCall.zoqiKimFlorida(
-                        logic.chatCall.chatPrice.toString()),
+                      logic.chatCall.chatPrice.toString(),
+                    ),
                     8.wGap,
                     Container(
-                        height: 26,
-                        padding: const EdgeInsets.symmetric(horizontal: 6),
-                        decoration: BoxDecoration(
-                            borderRadius: 15.rectBg,
-                            color: ZoqiNewPheebs.white_20p),
-                        child: zoqiChipFlavor(logic.chatCall.user))
+                      height: 26,
+                      padding: const EdgeInsets.symmetric(horizontal: 6),
+                      decoration: BoxDecoration(
+                        borderRadius: 15.rectBg,
+                        color: ZoqiNewPheebs.white_20p,
+                      ),
+                      child: zoqiChipFlavor(logic.chatCall.user),
+                    ),
                   ],
                 ),
                 20.hGap,
                 _zoqiSenseTemperTroop(logic.chatCall.user),
-                _zoqiBosonScoldSting(logic.chatCall.user)
+                _zoqiBosonScoldSting(logic.chatCall.user),
               ],
             ),
           ),
@@ -112,7 +119,7 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
         Positioned(
           left: 40,
           right: 40,
-          bottom: 32,
+          bottom: 32 + Get.mediaQuery.padding.bottom,
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -122,19 +129,21 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
                 child: _button(
                   () => logic.clickOnReject(),
                   ZoqiLaughing.local(
-                      fileName: 'zoqi_honorable_ic_hippo_past',
-                      width: 76,
-                      height: 76),
+                    fileName: 'zoqi_honorable_ic_hippo_past',
+                    width: 76,
+                    height: 76,
+                  ),
                 ),
               ),
               SizedBox(
                 width: 120,
                 height: 120,
                 child: GetBuilder<ZoqiChipHippoBisexual>(
-                    id: ZoqiChipHippoBisexual.zoqi_dwell,
-                    builder: (logic) {
-                      return _buildAnimPickUp();
-                    }),
+                  id: ZoqiChipHippoBisexual.zoqi_dwell,
+                  builder: (logic) {
+                    return _buildAnimPickUp();
+                  },
+                ),
               ),
             ],
           ),
@@ -154,15 +163,17 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
             width: 76,
             height: 76,
             decoration: const BoxDecoration(
-                shape: BoxShape.circle,
-                gradient: LinearGradient(
-                    begin: Alignment.bottomLeft,
-                    end: Alignment.topRight,
-                    colors: [
-                      Color(0xFF18AB31),
-                      Color(0xFF22BD3D),
-                      Color(0xFF2BD04A)
-                    ])),
+              shape: BoxShape.circle,
+              gradient: LinearGradient(
+                begin: Alignment.bottomLeft,
+                end: Alignment.topRight,
+                colors: [
+                  Color(0xFF18AB31),
+                  Color(0xFF22BD3D),
+                  Color(0xFF2BD04A),
+                ],
+              ),
+            ),
             alignment: Alignment.center,
             child: const SizedBox(
               width: 32,
@@ -174,7 +185,8 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
           ),
         ),
         Visibility(
-          visible: (logic.chatCall.aivCall() && logic.chatCall.hasVideo()) ||
+          visible:
+              (logic.chatCall.aivCall() && logic.chatCall.hasVideo()) ||
               (ZOQI.usable() && !logic.chatCall.aivCall()),
           child: Positioned(
             bottom: 10,
@@ -182,12 +194,15 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
               height: 28,
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
               decoration: BoxDecoration(
-                  gradient: ZoqiDough.zoqiSpenderBgDiffer,
-                  borderRadius: BorderRadius.circular(24)),
+                gradient: ZoqiDough.zoqiSpenderBgDiffer,
+                borderRadius: BorderRadius.circular(24),
+              ),
               alignment: Alignment.center,
-              child: Text("zoqi_uber_spender".tr,
-                  style: ZoqiDough.zoqiSpenderUnleashDiscourage,
-                  textAlign: TextAlign.center),
+              child: Text(
+                "zoqi_uber_spender".tr,
+                style: ZoqiDough.zoqiSpenderUnleashDiscourage,
+                textAlign: TextAlign.center,
+              ),
             ),
           ),
         ),
@@ -197,9 +212,10 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
 
   Widget _button(VoidCallback onPressed, Widget icon) {
     return CupertinoButton(
-        padding: const EdgeInsets.symmetric(horizontal: 0.0, vertical: 8.0),
-        onPressed: onPressed,
-        child: icon);
+      padding: const EdgeInsets.symmetric(horizontal: 0.0, vertical: 8.0),
+      onPressed: onPressed,
+      child: icon,
+    );
   }
 
   Widget avatarBorder({Widget? child}) {
@@ -218,27 +234,36 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
       mainAxisSize: MainAxisSize.min,
       children: [
         Visibility(
-            visible: user.country != null,
-            child: Container(
-                width: 20,
-                height: 20,
-                decoration: const BoxDecoration(
-                    shape: BoxShape.circle, color: Color(0xFFFFFFFF)),
-                alignment: Alignment.center,
-                child: ZoqiLaughing.circle(
-                    url: user.country?.flag ?? '',
-                    size: 16,
-                    clip: ImageClipType.origin,
-                    fit: BoxFit.cover))),
+          visible: user.country != null,
+          child: Container(
+            width: 20,
+            height: 20,
+            decoration: const BoxDecoration(
+              shape: BoxShape.circle,
+              color: Color(0xFFFFFFFF),
+            ),
+            alignment: Alignment.center,
+            child: ZoqiLaughing.circle(
+              url: user.country?.flag ?? '',
+              size: 16,
+              clip: ImageClipType.origin,
+              fit: BoxFit.cover,
+            ),
+          ),
+        ),
         ZoqiCallback.hGap4,
         Visibility(
-            visible: user.country != null,
-            child: ZoqiTroopCall.zoqiAdvocateExpertiseUnleash(
-                Text(user.country?.name ?? "",
-                    style: ZoqiUnleashDiscourage.white14,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis),
-                160))
+          visible: user.country != null,
+          child: ZoqiTroopCall.zoqiAdvocateExpertiseUnleash(
+            Text(
+              user.country?.name ?? "",
+              style: ZoqiUnleashDiscourage.white14,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+            ),
+            160,
+          ),
+        ),
       ],
     );
   }
@@ -248,8 +273,9 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
 
     if (user.tagIds?.isEmpty == true) return childWidget;
 
-    List<ZoqiTequilaTemper>? showList =
-        ZOQI.zoqiSense.getInterestsByIds(user.tagIds ?? "");
+    List<ZoqiTequilaTemper>? showList = ZOQI.zoqiSense.getInterestsByIds(
+      user.tagIds ?? "",
+    );
     if (ZoqiScaredPheebs.isEmptyList(showList)) {
       return childWidget;
     }
@@ -259,14 +285,18 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
       runSpacing: 8,
       children: List.generate(showList!.length, (index) {
         return Container(
-            height: 32,
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
-            decoration: const BoxDecoration(
-                borderRadius: BorderRadius.all(Radius.circular(16)),
-                color: ZoqiNewPheebs.white_10p),
-            child: Text(showList[index].name.tr,
-                style: ZoqiUnleashDiscourage.TextWhite_14,
-                textAlign: TextAlign.center));
+          height: 32,
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+          decoration: const BoxDecoration(
+            borderRadius: BorderRadius.all(Radius.circular(16)),
+            color: ZoqiNewPheebs.white_10p,
+          ),
+          child: Text(
+            showList[index].name.tr,
+            style: ZoqiUnleashDiscourage.TextWhite_14,
+            textAlign: TextAlign.center,
+          ),
+        );
       }),
     );
 
@@ -286,23 +316,29 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Visibility(
-              visible: !ZoqiScaredPheebs.isEmpty(user.languages),
-              child: ZoqiTroopCall.zoqiBeyonceValve(
-                  "zoqi_uber_beyonce".tr,
-                  "zoqi_honorable_beyonce_presence",
-                  logic.zoqiBeyoncePostpone(user))),
+            visible: !ZoqiScaredPheebs.isEmpty(user.languages),
+            child: ZoqiTroopCall.zoqiBeyonceValve(
+              "zoqi_uber_beyonce".tr,
+              "zoqi_honorable_beyonce_presence",
+              logic.zoqiBeyoncePostpone(user),
+            ),
+          ),
           Visibility(
-              visible: user.height > 0,
-              child: ZoqiTroopCall.zoqiScoldValve(
-                  "zoqi_uber_bounce".tr,
-                  "zoqi_honorable_bounce_presence",
-                  ["${user.height} ${"zoqi_uber_cm".tr}"])),
+            visible: user.height > 0,
+            child: ZoqiTroopCall.zoqiScoldValve(
+              "zoqi_uber_bounce".tr,
+              "zoqi_honorable_bounce_presence",
+              ["${user.height} ${"zoqi_uber_cm".tr}"],
+            ),
+          ),
           Visibility(
-              visible: user.weight > 0,
-              child: ZoqiTroopCall.zoqiScoldValve(
-                  "zoqi_uber_lean".tr,
-                  "zoqi_honorable_lean_presence",
-                  ["${user.weight} ${"zoqi_uber_kg".tr}"]))
+            visible: user.weight > 0,
+            child: ZoqiTroopCall.zoqiScoldValve(
+              "zoqi_uber_lean".tr,
+              "zoqi_honorable_lean_presence",
+              ["${user.weight} ${"zoqi_uber_kg".tr}"],
+            ),
+          ),
         ],
       ),
     );

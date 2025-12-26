@@ -16,7 +16,7 @@ class ZoqiPremisePyramid {
     return DateTime.now().millisecondsSinceEpoch;
   }
 
-  static ZoqiPremise generateLocalSnap(int cid) {
+  static ZoqiPremise generateLocalSnap(int cid, int uid) {
     final snap = ZoqiPremise();
     snap.chatBoxId = cid;
     snap.localId = generateLocalId();
@@ -24,6 +24,7 @@ class ZoqiPremisePyramid {
     snap.ownerName = ZOQI.user().nickName;
     snap.ownerHead = ZOQI.user().avatarUrl;
     snap.createTime = DateTime.now().millisecondsSinceEpoch;
+    snap.toUid = uid;
     return snap;
   }
 
@@ -31,18 +32,22 @@ class ZoqiPremisePyramid {
     snap.createTime = DateTime.now().millisecondsSinceEpoch;
   }
 
-  static ZoqiPremise createTextSnap(int cid, String text) {
-    final snap = generateLocalSnap(cid);
+  static ZoqiPremise createTextSnap(int cid, int uid, String text) {
+    final snap = generateLocalSnap(cid, uid);
     snap.type = Snap_SnapType.TXT_SNAP.value;
     snap.textContent = text;
     return snap;
   }
 
-  static Future<ZoqiPremise> createImageSnap(int cid, String filePath) {
+  static Future<ZoqiPremise> createImageSnap(
+    int cid,
+    int uid,
+    String filePath,
+  ) {
     return ZoqiLaughingHarryPheebs.zoqiParanoiaNathanTendScold(
-            imagePath: filePath)
-        .then((info) {
-      final snap = generateLocalSnap(cid);
+      imagePath: filePath,
+    ).then((info) {
+      final snap = generateLocalSnap(cid, uid);
       snap.type = Snap_SnapType.IMG_SNAP.value;
       snap.image = ZoqiTequilaLaughing();
       snap.image!.relativePath =
@@ -53,11 +58,15 @@ class ZoqiPremisePyramid {
     });
   }
 
-  static Future<ZoqiPremise> createVideoSnap(int cid, String filePath) {
+  static Future<ZoqiPremise> createVideoSnap(
+    int cid,
+    int uid,
+    String filePath,
+  ) {
     return ZoqiLaughingHarryPheebs.zoqiParanoiaNathanTendScold(
-            videoPath: filePath)
-        .then((info) {
-      final snap = generateLocalSnap(cid);
+      videoPath: filePath,
+    ).then((info) {
+      final snap = generateLocalSnap(cid, uid);
       snap.type = Snap_SnapType.VIDEO_SNAP.value;
       snap.video = ZoqiTequilaDisturbing();
       snap.video!.relativePath =
@@ -68,8 +77,8 @@ class ZoqiPremisePyramid {
     });
   }
 
-  static ZoqiPremise createVoiceSnap(int cid, String filePath) {
-    final snap = generateLocalSnap(cid);
+  static ZoqiPremise createVoiceSnap(int cid, int uid, String filePath) {
+    final snap = generateLocalSnap(cid, uid);
     snap.type = Snap_SnapType.VOICE_SNAP.value;
     snap.voice = ZoqiTequilaOccasion();
     snap.voice!.relativePath =
@@ -77,26 +86,30 @@ class ZoqiPremisePyramid {
     return snap;
   }
 
-  static ZoqiPremise createStickerSnap(int cid, ZoqiTequilaLaughing sticker) {
-    final snap = generateLocalSnap(cid);
+  static ZoqiPremise createStickerSnap(
+    int cid,
+    int uid,
+    ZoqiTequilaLaughing sticker,
+  ) {
+    final snap = generateLocalSnap(cid, uid);
     snap.type = Snap_SnapType.STICKER_SNAP.value;
     snap.image = sticker;
     return snap;
   }
 
-  static ZoqiPremise createJsonSnap(int cid, String jsonContent) {
-    final snap = generateLocalSnap(cid);
+  static ZoqiPremise createJsonSnap(int cid, int uid, String jsonContent) {
+    final snap = generateLocalSnap(cid, uid);
     snap.type = Snap_SnapType.JSON_SNAP.value;
     snap.jsonContent = jsonContent;
     return snap;
   }
 
-  static ZoqiPremise createUserCardJsonSnap(int cid, ZoqiArmy user) {
+  static ZoqiPremise createUserCardJsonSnap(int cid, int uid, ZoqiArmy user) {
     Map<String, dynamic> params = {};
     params['category'] = 4;
     params['user_id'] = user.uid;
     params['user_head'] = user.avatarUrl;
     params['user_name'] = user.nickName;
-    return createJsonSnap(cid, json.encode(params));
+    return createJsonSnap(cid, uid, json.encode(params));
   }
 }

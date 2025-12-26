@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_boxer_hot.dart';
+import 'zoqi_flavor_champ.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_broderick_solstice_scared.dart';
@@ -31,8 +31,9 @@ class ZoqiBroderickKyleLullaby
     try {
       return [
         GestureDetector(
-            onTap: logic.onZoqiGoProposal,
-            child: Container(color: ZoqiNewPheebs.black_60p)),
+          onTap: logic.onZoqiGoProposal,
+          child: Container(color: ZoqiNewPheebs.black_60p),
+        ),
         GetBuilder<ZoqiBroderickKyleBisexual>(
           id: logic.zoqi_broderick_indoor,
           builder: (logic) {
@@ -49,9 +50,9 @@ class ZoqiBroderickKyleLullaby
   Widget _zoqiBabysitTroop(BuildContext context) {
     _vipFunctionHeight =
         (logic.showFunctionType == ZoqiBroderickSolsticeScared.NORMAL ||
-                logic.showFunctionType == ZoqiBroderickSolsticeScared.CARD_BIG)
-            ? 240
-            : 140;
+            logic.showFunctionType == ZoqiBroderickSolsticeScared.CARD_BIG)
+        ? 240
+        : 140;
     if (logic.showUserVipInfo) {
       _vipFunctionHeight += 100;
     }
@@ -61,14 +62,16 @@ class ZoqiBroderickKyleLullaby
     switch (logic.showGridView) {
       case 0:
         body = _zoqiBroderickIndoorBlock(context);
-        top = Get.height -
+        top =
+            Get.height -
             logic.vipItems.value.length * 86 -
             _vipFunctionHeight -
             100;
         break;
       case 1:
         body = _zoqiBroderickHuntBlock(context);
-        top = Get.height -
+        top =
+            Get.height -
             (logic.vipItems.value.length / 2.0).ceil() * (160.0 + 16) -
             _vipFunctionHeight -
             60;
@@ -85,18 +88,18 @@ class ZoqiBroderickKyleLullaby
       right: 0,
       bottom: 0,
       child: Container(
-          constraints: BoxConstraints(
-              maxHeight: Get.height - Get.mediaQuery.padding.top),
-          decoration: const BoxDecoration(
-              color: Color(0xFF21003A),
-              borderRadius: BorderRadius.only(
-                  topLeft: Radius.circular(22), topRight: Radius.circular(22))),
-          child: Stack(
-            children: [
-              body,
-              _zoqiNail(0),
-            ],
-          )),
+        constraints: BoxConstraints(
+          maxHeight: Get.height - Get.mediaQuery.padding.top,
+        ),
+        decoration: const BoxDecoration(
+          color: Color(0xFF21003A),
+          borderRadius: BorderRadius.only(
+            topLeft: Radius.circular(22),
+            topRight: Radius.circular(22),
+          ),
+        ),
+        child: Stack(children: [body, _zoqiNail(0)]),
+      ),
     );
   }
 
@@ -113,18 +116,22 @@ class ZoqiBroderickKyleLullaby
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text('zoqi_uber_broderick'.tr,
-                    style: ZoqiUnleashDiscourage.style(
-                        color: const Color(0xFFFFDF8B),
-                        fontSize: 24,
-                        fontWeight: FontWeight.bold)),
+                Text(
+                  'zoqi_uber_broderick'.tr,
+                  style: ZoqiUnleashDiscourage.style(
+                    color: const Color(0xFFFFDF8B),
+                    fontSize: 24,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
                 GestureDetector(
                   onTap: logic.onZoqiGoProposal,
                   child: ZoqiLaughing.local(
-                      fileName: 'zoqi_honorable_goldilocks_sherman_divert',
-                      width: 36,
-                      height: 36),
-                )
+                    fileName: 'zoqi_honorable_goldilocks_sherman_divert',
+                    width: 36,
+                    height: 36,
+                  ),
+                ),
               ],
             ),
           ),
@@ -143,10 +150,12 @@ class ZoqiBroderickKyleLullaby
           child: Padding(
             padding: const EdgeInsets.only(top: 50, bottom: 0),
             child: ZoqiTroopBroderickSolstice(
-                type: logic.showFunctionType,
-                showUserInfo: logic.showUserVipInfo),
+              type: logic.showFunctionType,
+              showUserInfo: logic.showUserVipInfo,
+            ),
           ),
         ),
+
         SliverGrid.builder(
           gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
             crossAxisCount: 2,
@@ -157,8 +166,9 @@ class ZoqiBroderickKyleLullaby
           itemBuilder: (BuildContext context, int index) {
             var data = logic.vipItems[index];
             return Padding(
-                padding: EdgeInsets.only(left: index % 2 == 0 ? 16 : 0),
-                child: _vipGridItemView(context, data, index));
+              padding: EdgeInsets.only(left: index % 2 == 0 ? 16 : 0),
+              child: _vipGridItemView(context, data, index),
+            );
           },
           itemCount: logic.vipItems.length,
         ),
@@ -167,7 +177,10 @@ class ZoqiBroderickKyleLullaby
   }
 
   _vipGridItemView(
-      BuildContext context, ZoqiOvertireUniversal data, int index) {
+    BuildContext context,
+    ZoqiOvertireUniversal data,
+    int index,
+  ) {
     payCallback() {
       logic.onZoqiPukeUniversal(data);
     }
@@ -176,15 +189,16 @@ class ZoqiBroderickKyleLullaby
     Widget body = Container(
       width: width,
       height: 160,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(16),
-      ),
+      decoration: BoxDecoration(borderRadius: BorderRadius.circular(16)),
       child: Stack(
         children: [
           Positioned(
             top: 8,
-            child: _zoqiBroderickConditionChick(context, data,
-                payEvent: payCallback),
+            child: _zoqiBroderickConditionChick(
+              context,
+              data,
+              payEvent: payCallback,
+            ),
           ),
           Positioned(
             left: ZoqiIOPheebs.isARLanguage() ? null : 0,
@@ -201,8 +215,11 @@ class ZoqiBroderickKyleLullaby
     return body;
   }
 
-  _zoqiBroderickConditionChick(BuildContext context, ZoqiOvertireUniversal data,
-      {VoidCallback? payEvent}) {
+  _zoqiBroderickConditionChick(
+    BuildContext context,
+    ZoqiOvertireUniversal data, {
+    VoidCallback? payEvent,
+  }) {
     double width = (MediaQuery.of(context).size.width - 48.0) / 2;
     bool isAr = ZoqiIOPheebs.isARLanguage();
     return GestureDetector(
@@ -212,13 +229,14 @@ class ZoqiBroderickKyleLullaby
         height: 160,
         padding: const EdgeInsets.symmetric(horizontal: 12),
         decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(20),
-            color: data.isLifetime
-                ? const Color(0xFF6900BE)
-                : ZoqiNewPheebs.white_20p,
-            border: data.isLifetime
-                ? Border.all(color: const Color(0xFFFFBF44), width: 2)
-                : null),
+          borderRadius: BorderRadius.circular(20),
+          color: data.isLifetime
+              ? const Color(0xFF6900BE)
+              : ZoqiNewPheebs.white_20p,
+          border: data.isLifetime
+              ? Border.all(color: const Color(0xFFFFBF44), width: 2)
+              : null,
+        ),
         child: Stack(
           children: [
             Column(
@@ -226,64 +244,75 @@ class ZoqiBroderickKyleLullaby
                 data.isLifetime
                     ? Expanded(
                         child: Padding(
-                        padding: const EdgeInsets.only(top: 10),
-                        child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.center,
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            Container(
-                              width: data.isLifetime ? 56 : 48,
-                              alignment: Alignment.center,
-                              child: data.isLifetime
-                                  ? ZoqiLaughing.local(
-                                      fileName:
-                                          "zoqi_honorable_broderick_presence",
-                                      width: 42,
-                                      height: 42,
-                                      fit: BoxFit.contain)
-                                  : Text(
-                                      "${data.name_amount}",
-                                      style: ZoqiUnleashDiscourage.style(
+                          padding: const EdgeInsets.only(top: 10),
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.center,
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Container(
+                                width: data.isLifetime ? 56 : 48,
+                                alignment: Alignment.center,
+                                child: data.isLifetime
+                                    ? ZoqiLaughing.local(
+                                        fileName:
+                                            "zoqi_honorable_broderick_presence",
+                                        width: 42,
+                                        height: 42,
+                                        fit: BoxFit.contain,
+                                      )
+                                    : Text(
+                                        "${data.name_amount}",
+                                        style: ZoqiUnleashDiscourage.style(
                                           color: const Color(0xFFFFC34F),
                                           fontSize: 36,
-                                          fontWeight: FontWeight.bold),
-                                    ),
-                            ),
-                            Expanded(
+                                          fontWeight: FontWeight.bold,
+                                        ),
+                                      ),
+                              ),
+                              Expanded(
                                 child: Text(
-                                    data.isLifetime
-                                        ? "zoqi_uber_afraid".tr
-                                        : data.unitTitle,
-                                    maxLines: 2,
-                                    style: ZoqiUnleashDiscourage.style(
-                                        color: ZoqiNewPheebs.white,
-                                        fontFamily: AppText.fontFamily,
-                                        fontWeight: FontWeight.bold,
-                                        fontSize: 16))),
-                          ],
+                                  data.isLifetime
+                                      ? "zoqi_uber_afraid".tr
+                                      : data.unitTitle,
+                                  maxLines: 2,
+                                  style: ZoqiUnleashDiscourage.style(
+                                    color: ZoqiNewPheebs.white,
+                                    fontFamily: AppText.fontFamily,
+                                    fontWeight: FontWeight.bold,
+                                    fontSize: 16,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
-                      ))
+                      )
                     : Expanded(
                         child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.center,
-                        mainAxisAlignment: MainAxisAlignment.start,
-                        children: [
-                          const SizedBox(height: 20),
-                          Text(
-                            "${data.name_amount}",
-                            style: ZoqiUnleashDiscourage.style(
+                          crossAxisAlignment: CrossAxisAlignment.center,
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          children: [
+                            const SizedBox(height: 20),
+                            Text(
+                              "${data.name_amount}",
+                              style: ZoqiUnleashDiscourage.style(
                                 color: const Color(0xFFFFC34F),
                                 fontSize: 32,
-                                fontWeight: FontWeight.bold),
-                          ),
-                          Text(data.unitTitle,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                            Text(
+                              data.unitTitle,
                               style: ZoqiUnleashDiscourage.style(
-                                  color: ZoqiNewPheebs.white,
-                                  fontFamily: AppText.fontFamily,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 16)),
-                        ],
-                      )),
+                                color: ZoqiNewPheebs.white,
+                                fontFamily: AppText.fontFamily,
+                                fontWeight: FontWeight.bold,
+                                fontSize: 16,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
                 Padding(
                   padding: const EdgeInsets.only(bottom: 12),
                   child: _zoqiFloridaTrauma(data),
@@ -291,34 +320,40 @@ class ZoqiBroderickKyleLullaby
               ],
             ),
             Positioned(
-                top: 6,
-                left: isAr ? 0 : null,
-                right: isAr ? null : 0,
-                child: Visibility(
-                  visible: data.extra_value > 0,
-                  child: Container(
-                    height: 20,
-                    padding: const EdgeInsets.only(left: 6, right: 6),
-                    decoration: BoxDecoration(
-                        color: const Color(0xFF8321FF),
-                        borderRadius: BorderRadius.circular(10)),
-                    child: Row(
-                      children: [
-                        Text("+${data.extra_value.toStringAsFixed(0)}",
-                            style: ZoqiUnleashDiscourage.style(
-                                color: ZoqiNewPheebs.white,
-                                fontWeight: FontWeight.bold,
-                                fontSize: 12)),
-                        const SizedBox(width: 2),
-                        ZoqiLaughing.local(
-                            fileName: "zoqi_honorable_playwright_stag_presence",
-                            width: 12,
-                            height: 12,
-                            fit: BoxFit.contain)
-                      ],
-                    ),
+              top: 6,
+              left: isAr ? 0 : null,
+              right: isAr ? null : 0,
+              child: Visibility(
+                visible: data.extra_value > 0,
+                child: Container(
+                  height: 20,
+                  padding: const EdgeInsets.only(left: 6, right: 6),
+                  decoration: BoxDecoration(
+                    color: const Color(0xFF8321FF),
+                    borderRadius: BorderRadius.circular(10),
                   ),
-                ))
+                  child: Row(
+                    children: [
+                      Text(
+                        "+${data.extra_value.toStringAsFixed(0)}",
+                        style: ZoqiUnleashDiscourage.style(
+                          color: ZoqiNewPheebs.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 12,
+                        ),
+                      ),
+                      const SizedBox(width: 2),
+                      ZoqiLaughing.local(
+                        fileName: "zoqi_honorable_playwright_stag_presence",
+                        width: 12,
+                        height: 12,
+                        fit: BoxFit.contain,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
           ],
         ),
       ),
@@ -331,7 +366,9 @@ class ZoqiBroderickKyleLullaby
       body = Padding(
         padding: const EdgeInsets.only(top: 40, bottom: 20),
         child: ZoqiTroopBroderickSolstice(
-            type: logic.showFunctionType, showUserInfo: logic.showUserVipInfo),
+          type: logic.showFunctionType,
+          showUserInfo: logic.showUserVipInfo,
+        ),
       );
     } else {
       body = ListView.separated(
@@ -341,30 +378,26 @@ class ZoqiBroderickKyleLullaby
             return Padding(
               padding: const EdgeInsets.only(top: 40, bottom: 20),
               child: ZoqiTroopBroderickSolstice(
-                  type: logic.showFunctionType,
-                  showUserInfo: logic.showUserVipInfo),
+                type: logic.showFunctionType,
+                showUserInfo: logic.showUserVipInfo,
+              ),
             );
           }
           var data = logic.vipItems[index - 1];
           return Padding(
-              padding: const EdgeInsets.only(left: 16, right: 16),
-              child: _zoqiBroderickChickSting(context, data));
+            padding: const EdgeInsets.only(left: 16, right: 16),
+            child: _zoqiBroderickChickSting(context, data),
+          );
         },
         itemCount: logic.vipItems.length + 1,
         padding: const EdgeInsets.symmetric(vertical: 12),
         separatorBuilder: (BuildContext context, int index) {
-          return const Divider(
-            height: 6,
-            color: Colors.transparent,
-          );
+          return const Divider(height: 6, color: Colors.transparent);
         },
       );
     }
 
-    return SizedBox(
-      width: MediaQuery.of(context).size.width,
-      child: body,
-    );
+    return SizedBox(width: MediaQuery.of(context).size.width, child: body);
   }
 
   _zoqiBroderickChickSting(BuildContext context, ZoqiOvertireUniversal data) {
@@ -375,9 +408,7 @@ class ZoqiBroderickKyleLullaby
     Widget body = Container(
       width: MediaQuery.of(context).size.width,
       height: 80,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(16),
-      ),
+      decoration: BoxDecoration(borderRadius: BorderRadius.circular(16)),
       child: Stack(
         children: [
           Positioned(
@@ -398,21 +429,25 @@ class ZoqiBroderickKyleLullaby
     return body;
   }
 
-  _zoqiBroderickChick(BuildContext context, ZoqiOvertireUniversal data,
-      {VoidCallback? payEvent}) {
+  _zoqiBroderickChick(
+    BuildContext context,
+    ZoqiOvertireUniversal data, {
+    VoidCallback? payEvent,
+  }) {
     return GestureDetector(
       onTap: payEvent,
       child: Container(
         height: 76,
         padding: const EdgeInsets.symmetric(horizontal: 12),
         decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(20),
-            color: data.isLifetime
-                ? const Color(0xFF6900BE)
-                : ZoqiNewPheebs.white_20p,
-            border: data.isLifetime
-                ? Border.all(color: const Color(0xFFFFBF44), width: 2)
-                : null),
+          borderRadius: BorderRadius.circular(20),
+          color: data.isLifetime
+              ? const Color(0xFF6900BE)
+              : ZoqiNewPheebs.white_20p,
+          border: data.isLifetime
+              ? Border.all(color: const Color(0xFFFFBF44), width: 2)
+              : null,
+        ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
@@ -428,13 +463,15 @@ class ZoqiBroderickKyleLullaby
                           fileName: "zoqi_honorable_broderick_presence",
                           width: 42,
                           height: 42,
-                          fit: BoxFit.contain)
+                          fit: BoxFit.contain,
+                        )
                       : Text(
                           "${data.name_amount}",
                           style: ZoqiUnleashDiscourage.style(
-                              color: const Color(0xFFFFC34F),
-                              fontSize: 36,
-                              fontWeight: FontWeight.bold),
+                            color: const Color(0xFFFFC34F),
+                            fontSize: 36,
+                            fontWeight: FontWeight.bold,
+                          ),
                         ),
                 ),
                 data.isLifetime
@@ -445,42 +482,47 @@ class ZoqiBroderickKyleLullaby
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                        data.isLifetime
-                            ? "zoqi_uber_afraid".tr
-                            : data.unitTitle,
-                        style: ZoqiUnleashDiscourage.style(
-                            color: ZoqiNewPheebs.white,
-                            fontFamily: AppText.fontFamily,
-                            fontWeight: FontWeight.bold,
-                            fontSize: 16)),
+                      data.isLifetime ? "zoqi_uber_afraid".tr : data.unitTitle,
+                      style: ZoqiUnleashDiscourage.style(
+                        color: ZoqiNewPheebs.white,
+                        fontFamily: AppText.fontFamily,
+                        fontWeight: FontWeight.bold,
+                        fontSize: 16,
+                      ),
+                    ),
                     Visibility(
                       visible: data.extra_value > 0,
                       child: Container(
                         height: 20,
                         padding: const EdgeInsets.only(left: 6, right: 6),
                         decoration: BoxDecoration(
-                            color: const Color(0xFF8321FF),
-                            borderRadius: BorderRadius.circular(10)),
+                          color: const Color(0xFF8321FF),
+                          borderRadius: BorderRadius.circular(10),
+                        ),
                         child: Row(
                           children: [
-                            Text("+${data.extra_value.toStringAsFixed(0)}",
-                                style: ZoqiUnleashDiscourage.style(
-                                    color: ZoqiNewPheebs.white,
-                                    fontWeight: FontWeight.bold,
-                                    fontSize: 12)),
+                            Text(
+                              "+${data.extra_value.toStringAsFixed(0)}",
+                              style: ZoqiUnleashDiscourage.style(
+                                color: ZoqiNewPheebs.white,
+                                fontWeight: FontWeight.bold,
+                                fontSize: 12,
+                              ),
+                            ),
                             const SizedBox(width: 2),
                             ZoqiLaughing.local(
-                                fileName:
-                                    "zoqi_honorable_playwright_stag_presence",
-                                width: 12,
-                                height: 12,
-                                fit: BoxFit.contain)
+                              fileName:
+                                  "zoqi_honorable_playwright_stag_presence",
+                              width: 12,
+                              height: 12,
+                              fit: BoxFit.contain,
+                            ),
                           ],
                         ),
                       ),
                     ),
                   ],
-                )
+                ),
               ],
             ),
             _zoqiFloridaTrauma(data),
@@ -495,24 +537,25 @@ class ZoqiBroderickKyleLullaby
       height: 40,
       padding: const EdgeInsets.symmetric(horizontal: 14),
       decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(20),
-          gradient: const LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [
-                Color(0xFFFFC34F),
-                Color(0xFFFFEECB),
-                Color((0xFFFFB259))
-              ])),
+        borderRadius: BorderRadius.circular(20),
+        gradient: const LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [Color(0xFFFFC34F), Color(0xFFFFEECB), Color((0xFFFFB259))],
+        ),
+      ),
       child: Center(
-        child: Text(data.priceStr,
-            style: ZoqiUnleashDiscourage.style(
-                color: data.isLifetime
-                    ? const Color(0xFFFF076E)
-                    : const Color(0xFF333333),
-                fontWeight: FontWeight.bold,
-                fontSize: 14),
-            textAlign: TextAlign.center),
+        child: Text(
+          data.priceStr,
+          style: ZoqiUnleashDiscourage.style(
+            color: data.isLifetime
+                ? const Color(0xFFFF076E)
+                : const Color(0xFF333333),
+            fontWeight: FontWeight.bold,
+            fontSize: 14,
+          ),
+          textAlign: TextAlign.center,
+        ),
       ),
     );
   }
@@ -528,10 +571,12 @@ class ZoqiBroderickKyleLullaby
               child: Padding(
                 padding: const EdgeInsets.only(top: 60, bottom: 0),
                 child: ZoqiTroopBroderickSolstice(
-                    type: logic.showFunctionType,
-                    showUserInfo: logic.showUserVipInfo),
+                  type: logic.showFunctionType,
+                  showUserInfo: logic.showUserVipInfo,
+                ),
               ),
             ),
+
             SliverToBoxAdapter(
               child: Container(
                 margin: const EdgeInsets.only(top: 10),
@@ -542,10 +587,16 @@ class ZoqiBroderickKyleLullaby
                   itemBuilder: (BuildContext context, int index) {
                     var data = logic.vipItems[index];
                     return Padding(
-                        padding: EdgeInsets.only(
-                            left: index == 0 ? 16 : 5, right: 5),
-                        child: _zoqiBroderickBedsideIndoorChickSting(
-                            context, data, index));
+                      padding: EdgeInsets.only(
+                        left: index == 0 ? 16 : 5,
+                        right: 5,
+                      ),
+                      child: _zoqiBroderickBedsideIndoorChickSting(
+                        context,
+                        data,
+                        index,
+                      ),
+                    );
                   },
                 ),
               ),
@@ -555,14 +606,14 @@ class ZoqiBroderickKyleLullaby
       },
     );
 
-    return SizedBox(
-      width: MediaQuery.of(context).size.width,
-      child: body,
-    );
+    return SizedBox(width: MediaQuery.of(context).size.width, child: body);
   }
 
   Widget _zoqiBroderickBedsideIndoorChickSting(
-      BuildContext context, ZoqiOvertireUniversal data, int index) {
+    BuildContext context,
+    ZoqiOvertireUniversal data,
+    int index,
+  ) {
     payCallback() {
       logic.onZoqiPukeUniversal(data);
     }
@@ -575,18 +626,23 @@ class ZoqiBroderickKyleLullaby
       child: Stack(
         children: [
           Positioned(
-              top: 0,
-              left: 0,
-              right: 0,
-              child: _zoqiBroderickBedsideIndoorChick(context, data,
-                  payEvent: payCallback)),
+            top: 0,
+            left: 0,
+            right: 0,
+            child: _zoqiBroderickBedsideIndoorChick(
+              context,
+              data,
+              payEvent: payCallback,
+            ),
+          ),
           Positioned(
             left: 0,
             right: 0,
             top: 4,
             child: Visibility(
-                visible: data.isBestOffer || data.showDiscount,
-                child: _zoqiBroderickBedsideIndoorCapsuleQuarter(data)),
+              visible: data.isBestOffer || data.showDiscount,
+              child: _zoqiBroderickBedsideIndoorCapsuleQuarter(data),
+            ),
           ),
         ],
       ),
@@ -595,8 +651,10 @@ class ZoqiBroderickKyleLullaby
   }
 
   Widget _zoqiBroderickBedsideIndoorChick(
-      BuildContext context, ZoqiOvertireUniversal data,
-      {VoidCallback? payEvent}) {
+    BuildContext context,
+    ZoqiOvertireUniversal data, {
+    VoidCallback? payEvent,
+  }) {
     double width = (MediaQuery.of(context).size.width - 48.0) / 2;
     bool isAr = ZoqiIOPheebs.isARLanguage();
     return GestureDetector(
@@ -605,11 +663,13 @@ class ZoqiBroderickKyleLullaby
         width: width,
         height: 160,
         decoration: BoxDecoration(
-            gradient: const RadialGradient(
-                colors: [Color(0x4dFF912C), ZoqiNewPheebs.transparent],
-                radius: 0.8),
-            borderRadius: BorderRadius.circular(20),
-            border: Border.all(color: ZoqiNewPheebs.white_20p, width: 1)),
+          gradient: const RadialGradient(
+            colors: [Color(0x4dFF912C), ZoqiNewPheebs.transparent],
+            radius: 0.8,
+          ),
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: ZoqiNewPheebs.white_20p, width: 1),
+        ),
         child: Stack(
           alignment: Alignment.topCenter,
           children: [
@@ -618,90 +678,107 @@ class ZoqiBroderickKyleLullaby
                 data.isLifetime
                     ? Expanded(
                         child: Padding(
-                        padding: const EdgeInsets.only(top: 20),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.center,
-                          mainAxisAlignment: MainAxisAlignment.start,
-                          children: [
-                            Container(
-                              width: data.isLifetime ? 56 : 48,
-                              alignment: Alignment.center,
-                              child: data.isLifetime
-                                  ? ZoqiLaughing.local(
-                                      fileName:
-                                          "zoqi_honorable_broderick_presence",
-                                      width: 42,
-                                      height: 42,
-                                      fit: BoxFit.contain)
-                                  : Text(
-                                      "${data.name_amount}",
-                                      style: ZoqiUnleashDiscourage.style(
+                          padding: const EdgeInsets.only(top: 20),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.center,
+                            mainAxisAlignment: MainAxisAlignment.start,
+                            children: [
+                              Container(
+                                width: data.isLifetime ? 56 : 48,
+                                alignment: Alignment.center,
+                                child: data.isLifetime
+                                    ? ZoqiLaughing.local(
+                                        fileName:
+                                            "zoqi_honorable_broderick_presence",
+                                        width: 42,
+                                        height: 42,
+                                        fit: BoxFit.contain,
+                                      )
+                                    : Text(
+                                        "${data.name_amount}",
+                                        style: ZoqiUnleashDiscourage.style(
                                           color: const Color(0xFFFFC34F),
                                           fontSize: 36,
-                                          fontWeight: FontWeight.bold),
-                                    ),
-                            ),
-                            Text(
+                                          fontWeight: FontWeight.bold,
+                                        ),
+                                      ),
+                              ),
+                              Text(
                                 data.isLifetime
                                     ? "zoqi_uber_afraid".tr
                                     : data.unitTitle,
                                 style: ZoqiUnleashDiscourage.style(
-                                    color: ZoqiNewPheebs.white,
-                                    fontFamily: AppText.fontFamily,
-                                    fontWeight: FontWeight.bold,
-                                    fontSize: 14))
-                          ],
+                                  color: ZoqiNewPheebs.white,
+                                  fontFamily: AppText.fontFamily,
+                                  fontWeight: FontWeight.bold,
+                                  fontSize: 14,
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
-                      ))
+                      )
                     : Expanded(
                         child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.center,
-                        mainAxisAlignment: MainAxisAlignment.start,
-                        children: [
-                          const SizedBox(height: 30),
-                          Text(
-                            "${data.name_amount}",
-                            style: ZoqiUnleashDiscourage.style(
+                          crossAxisAlignment: CrossAxisAlignment.center,
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          children: [
+                            const SizedBox(height: 30),
+                            Text(
+                              "${data.name_amount}",
+                              style: ZoqiUnleashDiscourage.style(
                                 color: const Color(0xFFFFC34F),
                                 fontSize: 32,
                                 fontWeight: FontWeight.bold,
-                                height: 1.0),
-                          ),
-                          Text(data.unitTitle,
+                                height: 1.0,
+                              ),
+                            ),
+                            Text(
+                              data.unitTitle,
                               style: ZoqiUnleashDiscourage.style(
-                                  color: ZoqiNewPheebs.white, fontSize: 16)),
-                        ],
-                      )),
-                _zoqiBroderickBedsideIndoorFloridaTrauma(data)
+                                color: ZoqiNewPheebs.white,
+                                fontSize: 16,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                _zoqiBroderickBedsideIndoorFloridaTrauma(data),
               ],
             ),
             Positioned(
-                bottom: 48,
-                child: Visibility(
-                  visible: data.extra_value > 0,
-                  child: Container(
-                    height: 20,
-                    padding: const EdgeInsets.only(left: 6, right: 6),
-                    decoration: BoxDecoration(
-                        color: const Color(0x66651FFF),
-                        borderRadius: BorderRadius.circular(10)),
-                    child: Row(
-                      children: [
-                        Text("+${data.extra_value.toStringAsFixed(0)}",
-                            style: ZoqiUnleashDiscourage.style(
-                                color: ZoqiNewPheebs.white,
-                                fontWeight: FontWeight.bold,
-                                fontSize: 12)),
-                        const SizedBox(width: 2),
-                        ZoqiLaughing.local(
-                            fileName: "zoqi_honorable_playwright_stag_presence",
-                            width: 12,
-                            height: 12,
-                            fit: BoxFit.contain)
-                      ],
-                    ),
+              bottom: 48,
+              child: Visibility(
+                visible: data.extra_value > 0,
+                child: Container(
+                  height: 20,
+                  padding: const EdgeInsets.only(left: 6, right: 6),
+                  decoration: BoxDecoration(
+                    color: const Color(0x66651FFF),
+                    borderRadius: BorderRadius.circular(10),
                   ),
-                ))
+                  child: Row(
+                    children: [
+                      Text(
+                        "+${data.extra_value.toStringAsFixed(0)}",
+                        style: ZoqiUnleashDiscourage.style(
+                          color: ZoqiNewPheebs.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 12,
+                        ),
+                      ),
+                      const SizedBox(width: 2),
+                      ZoqiLaughing.local(
+                        fileName: "zoqi_honorable_playwright_stag_presence",
+                        width: 12,
+                        height: 12,
+                        fit: BoxFit.contain,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
           ],
         ),
       ),
@@ -709,7 +786,8 @@ class ZoqiBroderickKyleLullaby
   }
 
   Widget _zoqiBroderickBedsideIndoorCapsuleQuarter(
-      ZoqiOvertireUniversal option) {
+    ZoqiOvertireUniversal option,
+  ) {
     String title = "";
     if (option.isBestOffer) {
       title = "zoqi_uber_poorly_talk".tr;
@@ -717,24 +795,27 @@ class ZoqiBroderickKyleLullaby
       title = "${option.discountStr} ${'zoqi_uber_belief'.tr}";
     }
     return Container(
-        height: 24,
-        alignment: Alignment.center,
-        child: ShaderMask(
-            shaderCallback: (Rect bounds) {
-              return const LinearGradient(
-                      colors: [Color(0xFFFFED4D), Color(0xFF3DFFA2)],
-                      begin: Alignment.bottomRight,
-                      end: Alignment.center)
-                  .createShader(bounds);
-            },
-            blendMode: BlendMode.srcATop,
-            child: Text(
-              title,
-              style: ZoqiUnleashDiscourage.style(
-                  fontSize: 11,
-                  color: ZoqiNewPheebs.black,
-                  fontWeight: FontWeight.bold),
-            )));
+      height: 24,
+      alignment: Alignment.center,
+      child: ShaderMask(
+        shaderCallback: (Rect bounds) {
+          return const LinearGradient(
+            colors: [Color(0xFFFFED4D), Color(0xFF3DFFA2)],
+            begin: Alignment.bottomRight,
+            end: Alignment.center,
+          ).createShader(bounds);
+        },
+        blendMode: BlendMode.srcATop,
+        child: Text(
+          title,
+          style: ZoqiUnleashDiscourage.style(
+            fontSize: 11,
+            color: ZoqiNewPheebs.black,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
+    );
   }
 
   Widget _zoqiBroderickBedsideIndoorFloridaTrauma(ZoqiOvertireUniversal data) {
@@ -742,19 +823,23 @@ class ZoqiBroderickKyleLullaby
       height: 32,
       margin: const EdgeInsets.all(4),
       decoration: BoxDecoration(
-          gradient: const LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomCenter,
-              colors: [Color(0xFFC47FFF), Color(0xFF8D6CFF)]),
-          borderRadius: BorderRadius.circular(12)),
+        gradient: const LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomCenter,
+          colors: [Color(0xFFC47FFF), Color(0xFF8D6CFF)],
+        ),
+        borderRadius: BorderRadius.circular(12),
+      ),
       child: Center(
-        child: Text(data.priceStr,
-            style: ZoqiUnleashDiscourage.style(
-                color:
-                    data.isLifetime ? ZoqiNewPheebs.white : ZoqiNewPheebs.white,
-                fontWeight: FontWeight.bold,
-                fontSize: 12),
-            textAlign: TextAlign.center),
+        child: Text(
+          data.priceStr,
+          style: ZoqiUnleashDiscourage.style(
+            color: data.isLifetime ? ZoqiNewPheebs.white : ZoqiNewPheebs.white,
+            fontWeight: FontWeight.bold,
+            fontSize: 12,
+          ),
+          textAlign: TextAlign.center,
+        ),
       ),
     );
   }

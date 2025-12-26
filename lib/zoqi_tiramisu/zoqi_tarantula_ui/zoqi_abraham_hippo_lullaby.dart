@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_baywatch_gem.dart';
+import 'zoqi_broderick_c2.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_abraham_hippo_indoor_mack.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_troop_pheebs.dart';
@@ -29,14 +29,18 @@ class ZoqiAbrahamHippoLullaby
         backgroundColor: ZoqiNewPheebs.color110022,
         padding: const EdgeInsetsDirectional.only(start: 0, end: 0),
         leading: CupertinoButton(
-            padding: const EdgeInsets.fromLTRB(20, 0, 20, 0),
-            onPressed: () => Get.back(),
-            child: ZoqiTroopCall.zoqiProposalPresence()),
-        middle: Text("zoqi_uber_abraham_hippo".tr,
-            style: ZoqiUnleashDiscourage.style(
-                color: ZoqiNewPheebs.white,
-                fontSize: 18,
-                fontWeight: FontWeight.bold)),
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 0),
+          onPressed: () => Get.back(),
+          child: ZoqiTroopCall.zoqiProposalPresence(),
+        ),
+        middle: Text(
+          "zoqi_uber_abraham_hippo".tr,
+          style: ZoqiUnleashDiscourage.style(
+            color: ZoqiNewPheebs.white,
+            fontSize: 18,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
       ),
       child: Container(
         color: ZoqiNewPheebs.transparent,
@@ -47,16 +51,18 @@ class ZoqiAbrahamHippoLullaby
 
   Widget notifyCell(BuildContext context) {
     return GetBuilder<ZoqiAbrahamHippoBisexual>(
-        id: logic.zoqi_abraham_hippo_indoor,
-        builder: (logic) {
-          return ListView.builder(
-            itemBuilder: (context, index) {
-              return ZoqiAbrahamHippoIndoorMack(item: logic.chatList[index]);
-            },
-            padding: EdgeInsets.only(
-                bottom: 15.0 + MediaQuery.of(context).viewPadding.bottom),
-            itemCount: logic.chatList.length,
-          );
-        });
+      id: logic.zoqi_abraham_hippo_indoor,
+      builder: (logic) {
+        return ListView.builder(
+          itemBuilder: (context, index) {
+            return ZoqiAbrahamHippoIndoorMack(item: logic.chatList[index]);
+          },
+          padding: EdgeInsets.only(
+            bottom: 15.0 + MediaQuery.of(context).viewPadding.bottom,
+          ),
+          itemCount: logic.chatList.length,
+        );
+      },
+    );
   }
 }

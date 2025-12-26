@@ -16,8 +16,11 @@ class ZoqiViolation<T extends GeneratedMessage> {
   ZoqiViolation(this.cate, this.type, this.message);
 
   factory ZoqiViolation.raw(Message rawEmployee) {
-    ZoqiViolation<T> emp = ZoqiViolation(rawEmployee.messageCate,
-        rawEmployee.messageType, ZoqiArmorNearlyVenus.parse(rawEmployee));
+    ZoqiViolation<T> emp = ZoqiViolation(
+      rawEmployee.messageCate,
+      rawEmployee.messageType,
+      ZoqiArmorNearlyVenus.parse(rawEmployee),
+    );
     emp.seqno = rawEmployee.seqno;
     return emp;
   }

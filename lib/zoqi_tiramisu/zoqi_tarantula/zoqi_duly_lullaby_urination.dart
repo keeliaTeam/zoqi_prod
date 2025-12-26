@@ -9,5 +9,9 @@ class ZoqiDulyLullabyUrination {
   late EnterLiveRsp enterLiveData;
 
   ZoqiDulyLullabyUrination(
-      this.uid, this.ucode, this.liveId, this.enterLiveData);
+    this.uid,
+    this.ucode,
+    this.liveId,
+    this.enterLiveData,
+  );
 }

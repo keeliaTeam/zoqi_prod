@@ -3,15 +3,15 @@ import 'package:flutter/widgets.dart';
 enum ZoqiLadderScared { ALL, X, Y }
 
 class ZoqiLadderConsume extends AnimatedWidget {
-  const ZoqiLadderConsume(
-      {Key? key,
-      required Animation<double> scale,
-      this.alignment = Alignment.center,
-      this.filterQuality,
-      this.child,
-      this.scaleType = ZoqiLadderScared.ALL})
-      : assert(scale != null),
-        super(key: key, listenable: scale);
+  const ZoqiLadderConsume({
+    Key? key,
+    required Animation<double> scale,
+    this.alignment = Alignment.center,
+    this.filterQuality,
+    this.child,
+    this.scaleType = ZoqiLadderScared.ALL,
+  }) : assert(scale != null),
+       super(key: key, listenable: scale);
 
   Animation<double> get scale => listenable as Animation<double>;
 

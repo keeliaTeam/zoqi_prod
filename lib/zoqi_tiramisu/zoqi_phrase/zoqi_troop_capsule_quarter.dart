@@ -25,21 +25,25 @@ class ZoqiTroopCapsuleQuarter extends StatelessWidget {
       height: 22,
       padding: const EdgeInsets.symmetric(horizontal: 8),
       decoration: BoxDecoration(
-          borderRadius: isAR
-              ? const BorderRadius.only(
-                  topRight: Radius.circular(20),
-                  bottomLeft: Radius.circular(20))
-              : const BorderRadius.only(
-                  topLeft: Radius.circular(20),
-                  bottomRight: Radius.circular(20)),
-          color: const Color(0xFFFF1F97)),
+        borderRadius: isAR
+            ? const BorderRadius.only(
+                topRight: Radius.circular(20),
+                bottomLeft: Radius.circular(20),
+              )
+            : const BorderRadius.only(
+                topLeft: Radius.circular(20),
+                bottomRight: Radius.circular(20),
+              ),
+        color: const Color(0xFFFF1F97),
+      ),
       child: Center(
         child: Text(
           title,
           style: ZoqiUnleashDiscourage.style(
-              fontSize: 12,
-              color: ZoqiNewPheebs.white,
-              fontWeight: FontWeight.bold),
+            fontSize: 12,
+            color: ZoqiNewPheebs.white,
+            fontWeight: FontWeight.bold,
+          ),
         ),
       ),
     );

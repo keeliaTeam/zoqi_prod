@@ -27,15 +27,7 @@ import 'package:protobuf/protobuf.dart';
 import '../zoqi_tequila/zoqi_tequila_tiramisu_armor.dart';
 import 'package:convert/convert.dart';
 
-enum ZoqiArmorSymbolic {
-  DISCONNECTED,
-
-  CONNECTED,
-
-  AUTHED,
-
-  CONNECTING,
-}
+enum ZoqiArmorSymbolic { DISCONNECTED, CONNECTED, AUTHED, CONNECTING }
 
 class ZoqiArmor {
   int _delayMessageTimeoutMills = 10000;
@@ -122,21 +114,29 @@ class ZoqiArmor {
         _sendBufferBatchSize = node.sendBufferBatchSize;
 
         _receiveBuffer = [];
-        _socket = await Socket.connect(node.host, node.port,
-            timeout: const Duration(seconds: 10));
+        _socket = await Socket.connect(
+          node.host,
+          node.port,
+          timeout: const Duration(seconds: 10),
+        );
         _status = ZoqiArmorSymbolic.CONNECTED;
         int now = DateTime.now().millisecondsSinceEpoch;
         _lastSendHeartbeatTime = now;
         _lastReceiveTime = now;
 
         _socket!.setOption(SocketOption.tcpNoDelay, true);
-        _socket!.listen((data) {
-          _readData(data);
-        }, onError: (e) {
-          reconnect("SocketError");
-        }, onDone: () {
-          _status = ZoqiArmorSymbolic.DISCONNECTED;
-        }, cancelOnError: true);
+        _socket!.listen(
+          (data) {
+            _readData(data);
+          },
+          onError: (e) {
+            reconnect("SocketError");
+          },
+          onDone: () {
+            _status = ZoqiArmorSymbolic.DISCONNECTED;
+          },
+          cancelOnError: true,
+        );
         break;
       } catch (e, stack) {
         ZoqiTiramisuSacrificeTango.zoqiPassportAye(30001, e, stack);
@@ -168,8 +168,9 @@ class ZoqiArmor {
     while (_receiveBuffer.length > length) {
       Message rawEmployee = Message.create();
       try {
-        CodedBufferReader(_receiveBuffer)
-            .readMessage(rawEmployee, ExtensionRegistry());
+        CodedBufferReader(
+          _receiveBuffer,
+        ).readMessage(rawEmployee, ExtensionRegistry());
       } catch (e, stack) {
         ZoqiTiramisuSacrificeTango.zoqiPassportAye(30002, e, stack);
         reconnect("read package err");
@@ -239,8 +240,9 @@ class ZoqiArmor {
     if (_socket == null ||
         _status == ZoqiArmorSymbolic.DISCONNECTED ||
         _status == ZoqiArmorSymbolic.CONNECTING) {
-      _sendBufferQueue
-          .add(ZoqiAsthmatic(rawEmployee, _delayMessageTimeoutMills));
+      _sendBufferQueue.add(
+        ZoqiAsthmatic(rawEmployee, _delayMessageTimeoutMills),
+      );
       return true;
     } else {
       return _send(rawEmployee);
@@ -265,8 +267,10 @@ class ZoqiArmor {
       EasyLoading.show();
     }
 
-    ZoqiArmorSuffocate<T> resp =
-        await sendWithResp<T>(msg, timeoutMillis: timeoutMillis).first;
+    ZoqiArmorSuffocate<T> resp = await sendWithResp<T>(
+      msg,
+      timeoutMillis: timeoutMillis,
+    ).first;
     if (showLoadingUI) {
       EasyLoading.dismiss();
     }
@@ -299,8 +303,10 @@ class ZoqiArmor {
       EasyLoading.show();
     }
 
-    ZoqiArmorSuffocate<T> resp =
-        await sendWithResp<T>(msg, timeoutMillis: timeoutMillis).first;
+    ZoqiArmorSuffocate<T> resp = await sendWithResp<T>(
+      msg,
+      timeoutMillis: timeoutMillis,
+    ).first;
     if (showLoadingUI) {
       EasyLoading.dismiss();
     }
@@ -308,8 +314,9 @@ class ZoqiArmor {
     if (resp.timeout || resp.employee == null) {
       if (autoToastOnError) {
         Fluttertoast.showToast(
-            msg:
-                "${autoErrorWhenError ?? ZoqiDough.zoqiGoateeHeatherMadMexican.tr} ${resp.employee?.cate}-${resp.employee?.type}-${ZoqiDough.zoqiTiramisuFringe}");
+          msg:
+              "${autoErrorWhenError ?? ZoqiDough.zoqiGoateeHeatherMadMexican.tr} ${resp.employee?.cate}-${resp.employee?.type}-${ZoqiDough.zoqiTiramisuFringe}",
+        );
       }
       return null;
     }
@@ -318,8 +325,9 @@ class ZoqiArmor {
     if (respBody == null) {
       if (autoToastOnError) {
         Fluttertoast.showToast(
-            msg:
-                "${autoErrorWhenError ?? ZoqiDough.zoqiGoateeHeatherMadMexican.tr} ${resp.employee!.cate}-${resp.employee!.type}-${ZoqiDough.zoqiTiramisuFringe}");
+          msg:
+              "${autoErrorWhenError ?? ZoqiDough.zoqiGoateeHeatherMadMexican.tr} ${resp.employee!.cate}-${resp.employee!.type}-${ZoqiDough.zoqiTiramisuFringe}",
+        );
       }
       return null;
     }
@@ -328,8 +336,9 @@ class ZoqiArmor {
     if (codeNum == null) {
       if (autoToastOnError) {
         Fluttertoast.showToast(
-            msg:
-                "${autoErrorWhenError ?? ZoqiDough.zoqiGoateeHeatherMadMexican.tr} ${resp.employee!.cate}-${resp.employee!.type}-${ZoqiDough.zoqiTiramisuFringe}");
+          msg:
+              "${autoErrorWhenError ?? ZoqiDough.zoqiGoateeHeatherMadMexican.tr} ${resp.employee!.cate}-${resp.employee!.type}-${ZoqiDough.zoqiTiramisuFringe}",
+        );
       }
       return null;
     }
@@ -342,8 +351,9 @@ class ZoqiArmor {
       String? rspMsg = ZoqiOilInvisible.getFiled(respBody, "msg");
       if (rspMsg != null) {
         Fluttertoast.showToast(
-            msg:
-                "$rspMsg ${resp.employee!.cate}-${resp.employee!.type}-${ZoqiDough.zoqiTiramisuFringe}");
+          msg:
+              "$rspMsg ${resp.employee!.cate}-${resp.employee!.type}-${ZoqiDough.zoqiTiramisuFringe}",
+        );
       }
     }
 

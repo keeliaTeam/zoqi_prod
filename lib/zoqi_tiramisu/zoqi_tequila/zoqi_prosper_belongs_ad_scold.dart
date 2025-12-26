@@ -1,18 +1,19 @@
 import '../proto/StringTranslate.dart';
 
 class ZoqiTequilaBelongsAdScold {
-  ZoqiTequilaBelongsAdScold(
-      [this.trackerToken,
-      this.trackerName,
-      this.network,
-      this.campaign,
-      this.adgroup,
-      this.creative,
-      this.clickLabel,
-      this.adid,
-      this.costType,
-      this.costAmount,
-      this.costCurrency]);
+  ZoqiTequilaBelongsAdScold([
+    this.trackerToken,
+    this.trackerName,
+    this.network,
+    this.campaign,
+    this.adgroup,
+    this.creative,
+    this.clickLabel,
+    this.adid,
+    this.costType,
+    this.costAmount,
+    this.costCurrency,
+  ]);
 
   String? trackerToken;
   String? trackerName;

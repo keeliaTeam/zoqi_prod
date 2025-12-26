@@ -11,10 +11,7 @@ class ZoqiConcernedLaughingFilter extends _ZoqiConcernedLaughingFilter {
   static ZoqiConcernedLaughingFilter fromDynamic(
     dynamic map, {
     JsonWidgetRegistry? registry,
-  }) =>
-      ZoqiConcernedLaughingFilter(
-        args: map,
-      );
+  }) => ZoqiConcernedLaughingFilter(args: map);
 
   @override
   ZoqiConcernedLaughingFilterTequila createModel({
@@ -36,10 +33,7 @@ class ZoqiConcernedLaughingFilter extends _ZoqiConcernedLaughingFilter {
     required JsonWidgetData data,
     Key? key,
   }) {
-    final model = createModel(
-      childBuilder: childBuilder,
-      data: data,
-    );
+    final model = createModel(childBuilder: childBuilder, data: data);
 
     return ZoqiConcernedLaughing(
       borderRadius: model.borderRadius,
@@ -68,40 +62,40 @@ class JsonZoqiConcernedLaughing extends JsonWidgetData {
     required this.url,
     this.width,
   }) : super(
-          jsonWidgetArgs: ZoqiConcernedLaughingFilterTequila.fromDynamic(
-            {
-              'borderRadius': borderRadius,
-              'color': color,
-              'fit': fit,
-              'height': height,
-              'shape': shape,
-              'type': type,
-              'url': url,
-              'width': width,
-              ...args,
-            },
-            args: args,
-            registry: registry,
-          ),
-          jsonWidgetBuilder: () => ZoqiConcernedLaughingFilter(
-            args: ZoqiConcernedLaughingFilterTequila.fromDynamic(
-              {
-                'borderRadius': borderRadius,
-                'color': color,
-                'fit': fit,
-                'height': height,
-                'shape': shape,
-                'type': type,
-                'url': url,
-                'width': width,
-                ...args,
-              },
-              args: args,
-              registry: registry,
-            ),
-          ),
-          jsonWidgetType: ZoqiConcernedLaughingFilter.kType,
-        );
+         jsonWidgetArgs: ZoqiConcernedLaughingFilterTequila.fromDynamic(
+           {
+             'borderRadius': borderRadius,
+             'color': color,
+             'fit': fit,
+             'height': height,
+             'shape': shape,
+             'type': type,
+             'url': url,
+             'width': width,
+             ...args,
+           },
+           args: args,
+           registry: registry,
+         ),
+         jsonWidgetBuilder: () => ZoqiConcernedLaughingFilter(
+           args: ZoqiConcernedLaughingFilterTequila.fromDynamic(
+             {
+               'borderRadius': borderRadius,
+               'color': color,
+               'fit': fit,
+               'height': height,
+               'shape': shape,
+               'type': type,
+               'url': url,
+               'width': width,
+               ...args,
+             },
+             args: args,
+             registry: registry,
+           ),
+         ),
+         jsonWidgetType: ZoqiConcernedLaughingFilter.kType,
+       );
 
   final BorderRadiusGeometry? borderRadius;
 
@@ -154,11 +148,7 @@ class ZoqiConcernedLaughingFilterTequila extends JsonWidgetBuilderModel {
     Map<String, dynamic> args = const {},
     JsonWidgetRegistry? registry,
   }) {
-    final result = maybeFromDynamic(
-      map,
-      args: args,
-      registry: registry,
-    );
+    final result = maybeFromDynamic(map, args: args, registry: registry);
 
     if (result == null) {
       throw Exception(
@@ -178,10 +168,7 @@ class ZoqiConcernedLaughingFilterTequila extends JsonWidgetBuilderModel {
 
     if (map != null) {
       if (map is String) {
-        map = yaon.parse(
-          map,
-          normalize: true,
-        );
+        map = yaon.parse(map, normalize: true);
       }
 
       if (map is ZoqiConcernedLaughingFilterTequila) {
@@ -246,16 +233,10 @@ class ZoqiConcernedLaughingFilterTequila extends JsonWidgetBuilderModel {
   Map<String, dynamic> toJson() {
     return JsonClass.removeNull({
       'borderRadius': borderRadius,
-      'color': ThemeEncoder.encodeColor(
-        color,
-      ),
-      'fit': ThemeEncoder.encodeBoxFit(
-        fit,
-      ),
+      'color': ThemeEncoder.encodeColor(color),
+      'fit': ThemeEncoder.encodeBoxFit(fit),
       'height': height,
-      'shape': ThemeEncoder.encodeBoxShape(
-        shape,
-      ),
+      'shape': ThemeEncoder.encodeBoxShape(shape),
       'type': type,
       'url': url,
       'width': width,
@@ -284,5 +265,6 @@ class ZoqiConcernedLaughingBlueberry {
       'url': SchemaHelper.stringSchema,
       'width': SchemaHelper.numberSchema,
     },
+    'required': ['url'],
   };
 }

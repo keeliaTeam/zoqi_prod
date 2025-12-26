@@ -22,7 +22,10 @@ class ZoqiTequilaScanColonyAcoustic {
         ..freeType = ZoqiMisplacePheebs.intDef(json, "free_type", 0)
         ..freeTypeCount = ZoqiMisplacePheebs.intDef(json, "free_type_count", 0)
         ..timeInterval = ZoqiMisplacePheebs.intDef(json, "time_interval", 0)
-        ..freeTimeoutCount =
-            ZoqiMisplacePheebs.intDef(json, "free_timeout_count", 0)
+        ..freeTimeoutCount = ZoqiMisplacePheebs.intDef(
+          json,
+          "free_timeout_count",
+          0,
+        )
         ..bgColor = ZoqiMisplacePheebs.strDef(json, "bg_color", "");
 }

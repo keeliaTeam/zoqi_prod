@@ -9,9 +9,7 @@ part 'zoqi_concerned_laughing.g.dart';
 
 @jsonWidget
 abstract class _ZoqiConcernedLaughingFilter extends JsonWidgetBuilder {
-  const _ZoqiConcernedLaughingFilter({
-    required super.args,
-  });
+  const _ZoqiConcernedLaughingFilter({required super.args});
 
   @override
   ZoqiConcernedLaughing buildCustom({
@@ -23,16 +21,17 @@ abstract class _ZoqiConcernedLaughingFilter extends JsonWidgetBuilder {
 }
 
 class ZoqiConcernedLaughing extends StatelessWidget {
-  const ZoqiConcernedLaughing(
-      {super.key,
-      required this.url,
-      this.color,
-      this.height,
-      this.width,
-      this.fit,
-      this.borderRadius,
-      this.shape,
-      this.type});
+  const ZoqiConcernedLaughing({
+    super.key,
+    required this.url,
+    this.color,
+    this.height,
+    this.width,
+    this.fit,
+    this.borderRadius,
+    this.shape,
+    this.type,
+  });
 
   final Color? color;
   final double? height;
@@ -46,11 +45,13 @@ class ZoqiConcernedLaughing extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (url.endsWith(".pag")) {
-      return ZoqiSeedSting(url,
-          width: width,
-          height: height,
-          autoPlay: true,
-          repeatCount: PAGView.REPEAT_COUNT_LOOP);
+      return ZoqiSeedSting(
+        url,
+        width: width,
+        height: height,
+        autoPlay: true,
+        repeatCount: PAGView.REPEAT_COUNT_LOOP,
+      );
     } else {
       if (url.startsWith("http")) {
         return ZoqiLaughing.network(
@@ -63,11 +64,19 @@ class ZoqiConcernedLaughing extends StatelessWidget {
 
       if (url.startsWith("/")) {
         return ZoqiLaughing.file(
-            fileName: url, width: width, height: height, fit: fit);
+          fileName: url,
+          width: width,
+          height: height,
+          fit: fit,
+        );
       }
 
       return ZoqiLaughing.local(
-          fileName: url, width: width, height: height, fit: fit);
+        fileName: url,
+        width: width,
+        height: height,
+        fit: fit,
+      );
     }
   }
 }

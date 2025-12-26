@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_arrest_iii.dart';
+import 'zoqi_teepee_cake.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_monitor_lullaby.dart';
@@ -31,11 +31,13 @@ class ZoqiExplosivePlaywrightLullaby
           width: sWidth,
           height: sWidth / bgAspectRatio,
           decoration: BoxDecoration(
-              image: DecorationImage(
-            fit: BoxFit.fill,
-            image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
-                "zoqi_honorable_determine_kyle_bg"),
-          )),
+            image: DecorationImage(
+              fit: BoxFit.fill,
+              image: ZoqiLaughingSpaghetti.zoqiUkuleleEarthquakeLaughing(
+                "zoqi_honorable_determine_kyle_bg",
+              ),
+            ),
+          ),
           child: Column(
             mainAxisAlignment: MainAxisAlignment.spaceEvenly,
             mainAxisSize: MainAxisSize.min,
@@ -49,18 +51,20 @@ class ZoqiExplosivePlaywrightLullaby
                   Text(
                     "+${logic.diamond}",
                     style: ZoqiUnleashDiscourage.style(
-                        fontSize: 44,
-                        fontWeight: FontWeight.bold,
-                        color: const Color(0xFFF3FF17),
-                        height: 1),
+                      fontSize: 44,
+                      fontWeight: FontWeight.bold,
+                      color: const Color(0xFFF3FF17),
+                      height: 1,
+                    ),
                   ),
                   ZoqiCallback.hGap6,
                   Text(
                     "zoqi_uber_capsule".tr,
                     style: ZoqiUnleashDiscourage.style(
-                        color: ZoqiNewPheebs.white_50p,
-                        fontSize: 18,
-                        height: 1),
+                      color: ZoqiNewPheebs.white_50p,
+                      fontSize: 18,
+                      height: 1,
+                    ),
                   ),
                 ],
               ),
@@ -76,8 +80,9 @@ class ZoqiExplosivePlaywrightLullaby
                   width: 240,
                   height: 60,
                   decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(18),
-                      color: ZoqiNewPheebs.white),
+                    borderRadius: BorderRadius.circular(18),
+                    color: ZoqiNewPheebs.white,
+                  ),
                   child: Center(
                     child: Text(
                       "zoqi_uber_banana".tr,
@@ -114,20 +119,21 @@ class ZoqiExplosivePlaywrightLullaby
           text: TextSpan(
             children: <TextSpan>[
               TextSpan(
-                  text: front,
-                  style:
-                      ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white)),
+                text: front,
+                style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white),
+              ),
               TextSpan(
                 text: logic.diamond,
                 style: ZoqiUnleashDiscourage.style(
-                    fontSize: 24,
-                    fontWeight: FontWeight.bold,
-                    color: ZoqiNewPheebs.white),
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: ZoqiNewPheebs.white,
+                ),
               ),
               TextSpan(
-                  text: back,
-                  style:
-                      ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white)),
+                text: back,
+                style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white),
+              ),
             ],
           ),
         );
@@ -136,7 +142,9 @@ class ZoqiExplosivePlaywrightLullaby
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(40008, e, stack);
     }
 
-    return Text(desc,
-        style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white));
+    return Text(
+      desc,
+      style: ZoqiUnleashDiscourage.style(color: ZoqiNewPheebs.white),
+    );
   }
 }

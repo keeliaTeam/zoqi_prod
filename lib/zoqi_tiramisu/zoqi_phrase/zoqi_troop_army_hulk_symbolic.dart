@@ -33,16 +33,17 @@ class ZoqiTroopArmyHulkSymbolic extends StatefulWidget {
   final Widget? preWidget;
   final bool showLive;
 
-  const ZoqiTroopArmyHulkSymbolic(
-      {super.key,
-      required this.uid,
-      this.height = 20,
-      this.color,
-      this.border,
-      this.isShowText = true,
-      this.showOffline = false,
-      this.preWidget,
-      this.showLive = false});
+  const ZoqiTroopArmyHulkSymbolic({
+    super.key,
+    required this.uid,
+    this.height = 20,
+    this.color,
+    this.border,
+    this.isShowText = true,
+    this.showOffline = false,
+    this.preWidget,
+    this.showLive = false,
+  });
 
   @override
   State<ZoqiTroopArmyHulkSymbolic> createState() =>
@@ -52,21 +53,22 @@ class ZoqiTroopArmyHulkSymbolic extends StatefulWidget {
 class _ZoqiTroopArmyHulkSymbolicWhoever
     extends State<ZoqiTroopArmyHulkSymbolic> {
   StreamSubscription<ZoqiArmyHulkSymbolicImportantDeliver>?
-      statuUpdateSubscription;
+  statuUpdateSubscription;
   late ZoqiArmyHulkSymbolic _status;
 
   @override
   void initState() {
     super.initState();
     _status = ZoqiArmyHulkSymbolicTango().getStatus(widget.uid);
-    statuUpdateSubscription =
-        ZOQI.listen<ZoqiArmyHulkSymbolicImportantDeliver>((event) {
-      if (event.uid == widget.uid) {
-        setState(() {
-          _status = event.status;
-        });
-      }
-    });
+    statuUpdateSubscription = ZOQI.listen<ZoqiArmyHulkSymbolicImportantDeliver>(
+      (event) {
+        if (event.uid == widget.uid) {
+          setState(() {
+            _status = event.status;
+          });
+        }
+      },
+    );
 
     ZoqiArmyHulkSymbolicLord.instance.register(widget.uid);
   }
@@ -94,52 +96,76 @@ class _ZoqiTroopArmyHulkSymbolicWhoever
     }
 
     Color color = widget.color ?? ZoqiNewPheebs.black_60p;
-    return _zoqiHulkSymbolicMonitorTroop(context,
-        color: color, border: widget.border);
+    return _zoqiHulkSymbolicMonitorTroop(
+      context,
+      color: color,
+      border: widget.border,
+    );
   }
 
-  _zoqiHulkSymbolicMonitorTroop(BuildContext context,
-      {Color color = ZoqiNewPheebs.black_60p, Border? border}) {
+  _zoqiHulkSymbolicMonitorTroop(
+    BuildContext context, {
+    Color color = ZoqiNewPheebs.black_60p,
+    Border? border,
+  }) {
     Widget? onlineWidget;
     Widget? onlineText;
     double size = widget.isShowText ? 10 : 12;
     if (_status.status.isBusy()) {
       onlineWidget = Container(
-          width: size,
-          height: size,
-          decoration: const BoxDecoration(
-              shape: BoxShape.circle, color: Color(0xFFFFA61A)));
-      onlineText = Text("zoqi_uber_frankie".tr,
-          style: ZoqiUnleashDiscourage.style(
-              fontSize: 12,
-              fontWeight: FontWeight.w500,
-              color: ZoqiNewPheebs.white,
-              height: 1.1));
+        width: size,
+        height: size,
+        decoration: const BoxDecoration(
+          shape: BoxShape.circle,
+          color: Color(0xFFFFA61A),
+        ),
+      );
+      onlineText = Text(
+        "zoqi_uber_frankie".tr,
+        style: ZoqiUnleashDiscourage.style(
+          fontSize: 12,
+          fontWeight: FontWeight.w500,
+          color: ZoqiNewPheebs.white,
+          height: 1.1,
+        ),
+      );
     } else if (_status.status == ZoqiArmyHulkSymbolicBlown.online) {
       onlineWidget = Container(
-          width: size,
-          height: size,
-          decoration: const BoxDecoration(
-              shape: BoxShape.circle, color: Color(0xFF35FFBB)));
-      onlineText = Text("zoqi_uber_hulk".tr,
-          style: ZoqiUnleashDiscourage.style(
-              fontSize: 12,
-              fontWeight: FontWeight.w500,
-              color: ZoqiNewPheebs.white,
-              height: 1.1));
+        width: size,
+        height: size,
+        decoration: const BoxDecoration(
+          shape: BoxShape.circle,
+          color: Color(0xFF35FFBB),
+        ),
+      );
+      onlineText = Text(
+        "zoqi_uber_hulk".tr,
+        style: ZoqiUnleashDiscourage.style(
+          fontSize: 12,
+          fontWeight: FontWeight.w500,
+          color: ZoqiNewPheebs.white,
+          height: 1.1,
+        ),
+      );
     } else {
       if (widget.showOffline) {
         onlineWidget = Container(
-            width: size,
-            height: size,
-            decoration: const BoxDecoration(
-                shape: BoxShape.circle, color: Color(0xFFC4C4C4)));
-        onlineText = Text("zoqi_uber_scarecrow".tr,
-            style: ZoqiUnleashDiscourage.style(
-                fontSize: 12,
-                fontWeight: FontWeight.w500,
-                color: ZoqiNewPheebs.white,
-                height: 1.1));
+          width: size,
+          height: size,
+          decoration: const BoxDecoration(
+            shape: BoxShape.circle,
+            color: Color(0xFFC4C4C4),
+          ),
+        );
+        onlineText = Text(
+          "zoqi_uber_scarecrow".tr,
+          style: ZoqiUnleashDiscourage.style(
+            fontSize: 12,
+            fontWeight: FontWeight.w500,
+            color: ZoqiNewPheebs.white,
+            height: 1.1,
+          ),
+        );
       } else {
         onlineWidget = const SizedBox();
         onlineText = const SizedBox();
@@ -151,18 +177,20 @@ class _ZoqiTroopArmyHulkSymbolicWhoever
         ? Container(
             height: widget.height,
             decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(12),
-                border: border,
-                color: color),
+              borderRadius: BorderRadius.circular(12),
+              border: border,
+              color: color,
+            ),
             padding: const EdgeInsetsDirectional.symmetric(horizontal: 4),
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
                 widget.preWidget != null ? widget.preWidget! : onlineWidget,
                 const SizedBox(width: 2),
-                onlineText
+                onlineText,
               ],
-            ))
+            ),
+          )
         : onlineWidget;
 
     if (widget.showLive && _status.isOnLiveStatus()) {

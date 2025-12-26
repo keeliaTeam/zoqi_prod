@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_abraham_spiner.dart';
+import 'zoqi_asparagus_piss.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_analytical.dart';
 import 'package:flutter/material.dart';
@@ -21,13 +21,14 @@ class ZoqiPropPukeGalleriaLullaby extends StatelessWidget {
     try {
       if (logic.arguments.showNavbar) {
         return Scaffold(
-            extendBodyBehindAppBar: false,
-            appBar: ZoqiTroopCall.zoqiTiramisuAffordable(Obx(() {
+          extendBodyBehindAppBar: false,
+          appBar: ZoqiTroopCall.zoqiTiramisuAffordable(
+            Obx(() {
               return Text(logic.pageTitle.value);
-            })),
-            body: SafeArea(
-              child: _zoqiSherlockGalleriaSting(),
-            ));
+            }),
+          ),
+          body: SafeArea(child: _zoqiSherlockGalleriaSting()),
+        );
       } else {
         return _zoqiSherlockGalleriaSting();
       }

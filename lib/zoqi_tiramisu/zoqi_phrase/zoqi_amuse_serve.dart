@@ -18,43 +18,59 @@ class ZoqiAmuseServe {
     VoidCallback? blockCallback,
   }) async {
     List<SheetAction<int>> actions = [];
-    actions.add(SheetAction(
+    actions.add(
+      SheetAction(
         label: isFollowed ? "zoqi_uber_kleezak".tr : "zoqi_uber_spot".tr,
-        key: 0));
+        key: 0,
+      ),
+    );
     actions.add(SheetAction(label: "zoqi_uber_amuse".tr, key: 1));
     if (isBlock) actions.add(SheetAction(label: "zoqi_uber_derail".tr, key: 2));
     final result = await showModalActionSheet<int>(
       context: context,
       actions: actions,
+      cancelLabel: "zoqi_uber_inspection".tr,
       builder: (context, child) => Theme(
-          data: ThemeData(
-            cupertinoOverrideTheme:
-                const CupertinoThemeData(primaryColor: ZoqiNewPheebs.b1),
+        data: ThemeData(
+          cupertinoOverrideTheme: const CupertinoThemeData(
+            primaryColor: ZoqiNewPheebs.b1,
           ),
-          child: child),
+        ),
+        child: child,
+      ),
     );
-    ZoqiScaredPheebs.nullSafe<int>(result, notNullBlock: (reportType) {
-      switch (reportType) {
-        case 0:
-          followCallback?.call();
-          break;
-        case 1:
-          _show(context, uid);
-          break;
-        case 2:
-          blockCallback?.call();
-          break;
-      }
-    });
+    ZoqiScaredPheebs.nullSafe<int>(
+      result,
+      notNullBlock: (reportType) {
+        switch (reportType) {
+          case 0:
+            followCallback?.call();
+            break;
+          case 1:
+            _show(context, uid);
+            break;
+          case 2:
+            blockCallback?.call();
+            break;
+        }
+      },
+    );
   }
 
-  static void showReportSheet(BuildContext context, int? targetUid,
-      {bool showOther = true}) {
+  static void showReportSheet(
+    BuildContext context,
+    int? targetUid, {
+    bool showOther = true,
+  }) {
     _show(context, targetUid, showOthers: showOther);
   }
 
-  static void _show(BuildContext context, int? targetUid,
-      {VoidCallback? reportEnd, bool showOthers = true}) async {
+  static void _show(
+    BuildContext context,
+    int? targetUid, {
+    VoidCallback? reportEnd,
+    bool showOthers = true,
+  }) async {
     if (targetUid == null) {
       return;
     }
@@ -64,36 +80,46 @@ class ZoqiAmuseServe {
       title: "zoqi_uber_amuse".tr,
       actions: actions,
       builder: (context, child) => Theme(
-          data: ThemeData(
-            cupertinoOverrideTheme:
-                const CupertinoThemeData(primaryColor: ZoqiNewPheebs.b1),
+        data: ThemeData(
+          cupertinoOverrideTheme: const CupertinoThemeData(
+            primaryColor: ZoqiNewPheebs.b1,
           ),
-          child: child),
+        ),
+        child: child,
+      ),
     );
-    ZoqiScaredPheebs.nullSafe<int>(result, notNullBlock: (type) async {
-      if (type == 99) {
-        var result = await showTextInputDialog(
+    ZoqiScaredPheebs.nullSafe<int>(
+      result,
+      notNullBlock: (type) async {
+        if (type == 99) {
+          var result = await showTextInputDialog(
             context: context,
             textFields: const [DialogTextField()],
             title: "zoqi_uber_paraphrase".tr,
             cancelLabel: "zoqi_uber_inspection".tr,
-            okLabel: "zoqi_uber_enhance".tr);
-        var input = result?.first ?? "";
-        if (!ZoqiScaredPheebs.isEmpty(input)) {
-          _reportUser(targetUid, type, reason: input, reportEnd: reportEnd);
+            okLabel: "zoqi_uber_enhance".tr,
+          );
+          var input = result?.first ?? "";
+          if (!ZoqiScaredPheebs.isEmpty(input)) {
+            _reportUser(targetUid, type, reason: input, reportEnd: reportEnd);
+          }
+        } else {
+          _reportUser(targetUid, type);
         }
-      } else {
-        _reportUser(targetUid, type);
-      }
-    });
+      },
+    );
   }
 
-  static _reportUser(int targetUid, int type,
-      {VoidCallback? reportEnd, String reason = ''}) async {
+  static _reportUser(
+    int targetUid,
+    int type, {
+    VoidCallback? reportEnd,
+    String reason = '',
+  }) async {
     Map<String, dynamic> params = {
       "uid": targetUid,
       "type": type,
-      "reason": reason
+      "reason": reason,
     };
     bool resp = await ZOQI.http.submit(7019, params);
     if (resp) {
@@ -107,8 +133,9 @@ class ZoqiAmuseServe {
   static List<SheetAction<int>> _actions(bool showOthers) {
     List<SheetAction<int>> actions = [];
     actions.add(SheetAction(label: "zoqi_uber_mango_electrode".tr, key: 1));
-    actions
-        .add(SheetAction(label: "zoqi_uber_bell_folly_invalidate".tr, key: 2));
+    actions.add(
+      SheetAction(label: "zoqi_uber_bell_folly_invalidate".tr, key: 2),
+    );
     actions.add(SheetAction(label: "zoqi_uber_fax_yourself".tr, key: 3));
     actions.add(SheetAction(label: "zoqi_uber_afford_washington".tr, key: 4));
     if (showOthers) {

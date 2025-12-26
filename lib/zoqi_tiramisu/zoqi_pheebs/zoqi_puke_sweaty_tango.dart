@@ -23,7 +23,7 @@ class ZoqiPukeSweatyTango {
   bool _isRegister = false;
   StreamSubscription<ZoqiPukeSaucyDeliver>? _paySuccessSubscription;
   StreamSubscription<ZoqiPukePriceAloofMadDeliver>?
-      _payCheckNetworkErrorSubscription;
+  _payCheckNetworkErrorSubscription;
 
   zoqiVenus() {
     _isRegister = true;
@@ -33,15 +33,15 @@ class ZoqiPukeSweatyTango {
       }
     });
 
-    _payCheckNetworkErrorSubscription =
-        ZOQI.listen<ZoqiPukePriceAloofMadDeliver>((event) {
-      if (event.orderId == _currentOrder?.order_id) {
-        if (!_currentOrderHasShowDialog) {
-          _currentOrderHasShowDialog = true;
-          _zoqiParadigmHowardKyle();
-        }
-      }
-    });
+    _payCheckNetworkErrorSubscription = ZOQI
+        .listen<ZoqiPukePriceAloofMadDeliver>((event) {
+          if (event.orderId == _currentOrder?.order_id) {
+            if (!_currentOrderHasShowDialog) {
+              _currentOrderHasShowDialog = true;
+              _zoqiParadigmHowardKyle();
+            }
+          }
+        });
   }
 
   void _zoqiParadigmHowardKyle() {
@@ -78,10 +78,14 @@ class ZoqiPukeSweatyTango {
     _payCheckNetworkErrorSubscription?.cancel();
   }
 
-  zoqiGoToPukeSweaty(
-      {required ZoqiOvertireUniversal option, required int fromType}) {
-    ZoqiTiramisuSacrificeTango.zoqiFirstbornCurly(option.id.toString(),
-        priceStr: option.trackIapPriceStr);
+  zoqiGoToPukeSweaty({
+    required ZoqiOvertireUniversal option,
+    required int fromType,
+  }) {
+    ZoqiTiramisuSacrificeTango.zoqiFirstbornCurly(
+      option.id.toString(),
+      priceStr: option.trackIapPriceStr,
+    );
     if (ZOQI.zoqiSense.isZoqiIOSBlendFringe()) {
       _currentOrderHasShowDialog = false;
       _currentOrder = null;
@@ -90,16 +94,22 @@ class ZoqiPukeSweatyTango {
       }
       ZoqiOvertireSpiner paymentMethod = ZoqiOvertireSpiner();
       paymentMethod.pay_mode = ZoqiPukeProsperScared.applePay.value;
-      ZoqiPukeTango.instance.zoqiGoPuke(option, fromType, paymentMethod,
-          onCreateOrderSuccess: (ZoqiPukeLid? order) {
-        if (order != null) {
-          _currentOrder = order;
-          _currentOrderHasShowDialog = false;
-        }
-      });
+      ZoqiPukeTango.instance.zoqiGoPuke(
+        option,
+        fromType,
+        paymentMethod,
+        onCreateOrderSuccess: (ZoqiPukeLid? order) {
+          if (order != null) {
+            _currentOrder = order;
+            _currentOrderHasShowDialog = false;
+          }
+        },
+      );
     } else {
-      ZOQI.toNamed(ZoqiPasadena.ZoqiPukeSweatyLullaby,
-          arguments: ZoqiPukeSweatyUrination(option, fromType));
+      ZOQI.toNamed(
+        ZoqiPasadena.ZoqiPukeSweatyLullaby,
+        arguments: ZoqiPukeSweatyUrination(option, fromType),
+      );
     }
   }
 }

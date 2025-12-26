@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_bings_educate.dart';
+import 'zoqi_blade_me.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_odd_disturbing_mug_indoor_bixby.dart';
@@ -53,38 +53,43 @@ class ZoqiColonyOddHumidityLullaby
         alignment: Alignment.center,
         children: [
           SizedBox(
-              width: Get.width,
-              height: 240,
-              child: Swiper(
-                  itemBuilder: (BuildContext context, int index) {
-                    double angle = 0;
-                    if (index < _currentIndex ||
-                        (_currentIndex == 0 &&
-                            index == logic.matchUserList.length - 1)) {
-                      angle = -pi / 18;
-                    } else if (index > _currentIndex) {
-                      angle = pi / 18;
-                    }
-                    return Stack(alignment: Alignment.center, children: [
-                      Transform.rotate(
-                        angle: angle,
-                        child: Opacity(
-                          opacity: index == _currentIndex ? 1 : 0.6,
-                          child: _zoqiArmyBaptize(index),
-                        ),
-                      )
-                    ]);
-                  },
-                  onIndexChanged: (int currentIndex) {
-                    _currentIndex = currentIndex;
-                  },
-                  viewportFraction: 0.4,
-                  scale: 0.7,
-                  autoplay: true,
-                  itemCount: logic.matchUserList.length,
-                  duration: 300,
-                  scrollDirection: Axis.horizontal,
-                  pagination: null))
+            width: Get.width,
+            height: 240,
+            child: Swiper(
+              itemBuilder: (BuildContext context, int index) {
+                double angle = 0;
+                if (index < _currentIndex ||
+                    (_currentIndex == 0 &&
+                        index == logic.matchUserList.length - 1)) {
+                  angle = -pi / 18;
+                } else if (index > _currentIndex) {
+                  angle = pi / 18;
+                }
+                return Stack(
+                  alignment: Alignment.center,
+                  children: [
+                    Transform.rotate(
+                      angle: angle,
+                      child: Opacity(
+                        opacity: index == _currentIndex ? 1 : 0.6,
+                        child: _zoqiArmyBaptize(index),
+                      ),
+                    ),
+                  ],
+                );
+              },
+              onIndexChanged: (int currentIndex) {
+                _currentIndex = currentIndex;
+              },
+              viewportFraction: 0.4,
+              scale: 0.7,
+              autoplay: true,
+              itemCount: logic.matchUserList.length,
+              duration: 300,
+              scrollDirection: Axis.horizontal,
+              pagination: null,
+            ),
+          ),
         ],
       ),
     );
@@ -96,42 +101,45 @@ class ZoqiColonyOddHumidityLullaby
       width: 140,
       height: 200,
       decoration: BoxDecoration(
-          color: ZoqiNewPheebs.white,
-          borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: ZoqiNewPheebs.white, width: 2),
-          boxShadow: index == _currentIndex
-              ? const [
-                  BoxShadow(
-                      color: Color(0xFFFF3EB5),
-                      offset: Offset(0.0, 0.0),
-                      blurRadius: 20,
-                      spreadRadius: 0)
-                ]
-              : []),
+        color: ZoqiNewPheebs.white,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: ZoqiNewPheebs.white, width: 2),
+        boxShadow: index == _currentIndex
+            ? const [
+                BoxShadow(
+                  color: Color(0xFFFF3EB5),
+                  offset: Offset(0.0, 0.0),
+                  blurRadius: 20,
+                  spreadRadius: 0,
+                ),
+              ]
+            : [],
+      ),
       child: Stack(
         alignment: Alignment.bottomCenter,
         children: [
           ZoqiLaughing.round(
-              url: matchUser.user?.avatarUrl ?? "",
-              width: 140,
-              height: 200,
-              fit: BoxFit.cover,
-              borderRadius: BorderRadius.circular(16),
-              clip: ImageClipType.small),
+            url: matchUser.user?.avatarUrl ?? "",
+            width: 140,
+            height: 200,
+            fit: BoxFit.cover,
+            borderRadius: BorderRadius.circular(16),
+            clip: ImageClipType.small,
+          ),
           Container(
             width: 140,
             height: 100,
             decoration: const BoxDecoration(
-                borderRadius: BorderRadius.only(
-                    bottomRight: Radius.circular(16),
-                    bottomLeft: Radius.circular(16)),
-                gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [
-                      ZoqiNewPheebs.black_00p,
-                      ZoqiNewPheebs.black_60p
-                    ])),
+              borderRadius: BorderRadius.only(
+                bottomRight: Radius.circular(16),
+                bottomLeft: Radius.circular(16),
+              ),
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [ZoqiNewPheebs.black_00p, ZoqiNewPheebs.black_60p],
+              ),
+            ),
           ),
           index != _currentIndex
               ? const SizedBox.shrink()
@@ -142,11 +150,14 @@ class ZoqiColonyOddHumidityLullaby
                   child: Row(
                     children: [
                       ZoqiTroopCall.zoqiAdvocateExpertiseUnleash(
-                          Text(matchUser.user?.nickName ?? '',
-                              style: ZoqiUnleashDiscourage.white16Bold,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis),
-                          94),
+                        Text(
+                          matchUser.user?.nickName ?? '',
+                          style: ZoqiUnleashDiscourage.white16Bold,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                        94,
+                      ),
                       const SizedBox(width: 2),
                       ZOQI.zoqiSense.isZoqiAiBlendFringe()
                           ? const SizedBox.shrink()
@@ -154,16 +165,20 @@ class ZoqiColonyOddHumidityLullaby
                               width: 16,
                               height: 16,
                               decoration: const BoxDecoration(
-                                  shape: BoxShape.circle,
-                                  color: Color(0xFFFFFFFF)),
+                                shape: BoxShape.circle,
+                                color: Color(0xFFFFFFFF),
+                              ),
                               alignment: Alignment.center,
                               child: ZoqiLaughing.circle(
-                                  url: matchUser.country?.flag ?? '',
-                                  size: 14,
-                                  clip: ImageClipType.origin,
-                                  fit: BoxFit.cover)),
+                                url: matchUser.country?.flag ?? '',
+                                size: 14,
+                                clip: ImageClipType.origin,
+                                fit: BoxFit.cover,
+                              ),
+                            ),
                     ],
-                  ))
+                  ),
+                ),
         ],
       ),
     );
@@ -191,12 +206,15 @@ class ZoqiColonyOddHumidityLullaby
         return ZoqiDough.zoqiGoateeMeemawDiffer.createShader(bounds);
       },
       blendMode: BlendMode.srcATop,
-      child: Text("zoqi_uber_percent_odd".tr,
-          style: const TextStyle(
-              fontSize: 24,
-              fontWeight: FontWeight.bold,
-              color: Color(0xFFFFDF8B),
-              height: 1.2)),
+      child: Text(
+        "zoqi_uber_percent_odd".tr,
+        style: const TextStyle(
+          fontSize: 24,
+          fontWeight: FontWeight.bold,
+          color: Color(0xFFFFDF8B),
+          height: 1.2,
+        ),
+      ),
     );
   }
 
@@ -213,26 +231,29 @@ class ZoqiColonyOddHumidityLullaby
                   child: Container(
                     width: Get.width - 60,
                     decoration: BoxDecoration(
-                        color: ZoqiNewPheebs.white_10p,
-                        borderRadius: BorderRadius.circular(16)),
+                      color: ZoqiNewPheebs.white_10p,
+                      borderRadius: BorderRadius.circular(16),
+                    ),
                     padding: const EdgeInsets.all(16),
                     child: Column(
                       children: [
                         Text(
                           "zoqi_uber_wyatt".tr,
                           style: ZoqiUnleashDiscourage.style(
-                              color: ZoqiDough.zoqiUnleashChanceIii,
-                              fontWeight: FontWeight.bold,
-                              fontSize: 12),
+                            color: ZoqiDough.zoqiUnleashChanceIii,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 12,
+                          ),
                         ),
                         Text(
                           "zoqi_uber_odd_piece_bubble".tr,
                           textAlign: TextAlign.center,
                           maxLines: 3,
                           style: ZoqiUnleashDiscourage.style(
-                              color: ZoqiDough.zoqiUnleashChanceIii,
-                              fontSize: 12),
-                        )
+                            color: ZoqiDough.zoqiUnleashChanceIii,
+                            fontSize: 12,
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -246,11 +267,12 @@ class ZoqiColonyOddHumidityLullaby
                 Positioned(
                   top: 14,
                   child: ZoqiTraumaChance(
-                      title: 'zoqi_uber_stray'.tr,
-                      width: 215,
-                      height: 56,
-                      radius: 28,
-                      onTap: logic.onZoqiStrayTrauma),
+                    title: 'zoqi_uber_stray'.tr,
+                    width: 215,
+                    height: 56,
+                    radius: 28,
+                    onTap: logic.onZoqiStrayTrauma,
+                  ),
                 ),
                 GetBuilder<ZoqiColonyOddHumidityBisexual>(
                   id: logic.zoqi_astrology_is_broderick,
@@ -261,28 +283,34 @@ class ZoqiColonyOddHumidityLullaby
                             right: isAR ? null : 0,
                             left: isAR ? 0 : null,
                             child: Container(
-                                height: 28,
-                                padding: const EdgeInsets.only(
-                                    left: 14, right: 14, top: 5, bottom: 7),
-                                decoration: BoxDecoration(
-                                    borderRadius: BorderRadius.circular(14),
-                                    gradient: ZoqiDough.zoqiSpenderBgDiffer),
-                                child:
-                                    GetBuilder<ZoqiColonyOddHumidityBisexual>(
-                                  id: logic.zoqi_astrology_spender_less,
-                                  builder: (logic) {
-                                    return Text(
-                                        '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
-                                        style: ZoqiDough
-                                            .zoqiSpenderUnleashDiscourage);
-                                  },
-                                )),
+                              height: 28,
+                              padding: const EdgeInsets.only(
+                                left: 14,
+                                right: 14,
+                                top: 5,
+                                bottom: 7,
+                              ),
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(14),
+                                gradient: ZoqiDough.zoqiSpenderBgDiffer,
+                              ),
+                              child: GetBuilder<ZoqiColonyOddHumidityBisexual>(
+                                id: logic.zoqi_astrology_spender_less,
+                                builder: (logic) {
+                                  return Text(
+                                    '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
+                                    style:
+                                        ZoqiDough.zoqiSpenderUnleashDiscourage,
+                                  );
+                                },
+                              ),
+                            ),
                           );
                   },
-                )
+                ),
               ],
             ),
-          )
+          ),
         ],
       ),
     );

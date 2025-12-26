@@ -13,8 +13,9 @@ class ZoqiPukePrice {
       ..result = ZoqiScaredPheebs.dynamicToIntNotNull(json['result'])
       ..timeout = ZoqiScaredPheebs.dynamicToBoolNotNull(json['timeout'])
       ..currency = json['currency']
-      ..total_price =
-          ZoqiScaredPheebs.dynamicToDoubleNotNull(json['total_price'])
+      ..total_price = ZoqiScaredPheebs.dynamicToDoubleNotNull(
+        json['total_price'],
+      )
       ..order_id = ZoqiScaredPheebs.dynamicToIntNotNull(json['order_id']);
   }
 
@@ -24,7 +25,7 @@ class ZoqiPukePrice {
       "timeout": timeout,
       "currency": currency,
       "total_price": total_price,
-      "order_id": order_id
+      "order_id": order_id,
     };
   }
 }

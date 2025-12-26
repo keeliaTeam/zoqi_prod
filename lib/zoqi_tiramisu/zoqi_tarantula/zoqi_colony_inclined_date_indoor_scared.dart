@@ -6,8 +6,7 @@ enum ZoqiColonyInclinedDateIndoorScared {
 
   DROPDOWN_NAV,
 
-  DROPDOWN_TOP,
-  ;
+  DROPDOWN_TOP;
 
   static ZoqiColonyInclinedDateIndoorScared valueOf(int? statusIndex) {
     try {

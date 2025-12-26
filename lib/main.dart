@@ -17,36 +17,41 @@ import 'zoqi_tiramisu/zoqi_phrase/zoqi_laughing_trauma.dart';
 import 'zoqi_tiramisu/zoqi_phrase/zoqi_surface_valve.dart';
 
 void main() {
-  runZonedGuarded(() async {
-    FlutterError.onError = (FlutterErrorDetails details) {
-      FlutterError.presentError(details);
-    };
+  runZonedGuarded(
+    () async {
+      FlutterError.onError = (FlutterErrorDetails details) {
+        FlutterError.presentError(details);
+      };
 
-    ErrorWidget.builder = (FlutterErrorDetails errorDetails) {
-      return Center(
+      ErrorWidget.builder = (FlutterErrorDetails errorDetails) {
+        return Center(
           child: CupertinoButton(
-        child: const Text(
-          "Something bad happen!",
-          style: TextStyle(
-              height: 1.3,
-              fontSize: 16,
-              fontWeight: FontWeight.w500,
-              color: Colors.white10),
-        ),
-        onPressed: () {
-          Get.back();
-        },
-      ));
-    };
+            child: const Text(
+              "Something bad happen!",
+              style: TextStyle(
+                height: 1.3,
+                fontSize: 16,
+                fontWeight: FontWeight.w500,
+                color: Colors.white10,
+              ),
+            ),
+            onPressed: () {
+              Get.back();
+            },
+          ),
+        );
+      };
 
-    initZoqiGoggles();
+      initZoqiGoggles();
 
-    runApp(ZoqiTiramisu());
+      runApp(ZoqiTiramisu());
 
-    _zoqiTiramisuSurface();
-  }, (Object error, StackTrace stack) {
-    ZoqiTiramisuSacrificeTango.zoqiPassportAye(1, error, stack);
-  });
+      _zoqiTiramisuSurface();
+    },
+    (Object error, StackTrace stack) {
+      ZoqiTiramisuSacrificeTango.zoqiPassportAye(1, error, stack);
+    },
+  );
 }
 
 void initZoqiGoggles() {
@@ -56,18 +61,23 @@ void initZoqiGoggles() {
     ZoqiConcernedLaughingFilter.kType: const JsonWidgetBuilderContainer(
       builder: ZoqiConcernedLaughingFilter.fromDynamic,
     ),
+
     ZoqiSuspectFilter.kType: const JsonWidgetBuilderContainer(
       builder: ZoqiSuspectFilter.fromDynamic,
     ),
+
     ZoqiLaughingTraumaFilter.kType: const JsonWidgetBuilderContainer(
       builder: ZoqiLaughingTraumaFilter.fromDynamic,
     ),
+
     ZoqiIiiTraumaFilter.kType: const JsonWidgetBuilderContainer(
       builder: ZoqiIiiTraumaFilter.fromDynamic,
     ),
+
     ZoqiPioneerAffordableFilter.kType: const JsonWidgetBuilderContainer(
       builder: ZoqiPioneerAffordableFilter.fromDynamic,
     ),
+
     ZoqiSurfaceValveFilter.kType: const JsonWidgetBuilderContainer(
       builder: ZoqiSurfaceValveFilter.fromDynamic,
     ),
@@ -75,10 +85,10 @@ void initZoqiGoggles() {
 
   registry.registerFunctions({
     "goto": ({args, required registry}) => () {
-          if (args != null && args.isNotEmpty) {
-            ZOQI.goto(args[0] as String);
-          }
-        }
+      if (args != null && args.isNotEmpty) {
+        ZOQI.goto(args[0] as String);
+      }
+    },
   });
 }
 

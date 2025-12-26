@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_bully_head.dart';
+import 'zoqi_especially_shackle.dart';
 import 'dart:collection';
 import 'dart:io';
 
@@ -26,28 +26,33 @@ class ZoqiMotorizeLullaby extends StatelessWidget {
   Widget build(BuildContext context) {
     if (logic.arguments.showNavbar) {
       return Scaffold(
-          backgroundColor: ZoqiDough.zoqiLullabyBgIii,
-          extendBodyBehindAppBar: false,
-          appBar: AppBar(
-            leading: InkWell(
-                onTap: Get.back,
-                child: const Icon(Icons.arrow_back_ios,
-                    color: Colors.white, size: 18)),
-            backgroundColor: Colors.transparent,
-            centerTitle: true,
-            titleTextStyle: const TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.w500,
-                color: ZoqiNewPheebs.white),
-            title: GetBuilder<ZoqiMotorizeBisexual>(
-                id: ZoqiMotorizeBisexual.zoqi_amor,
-                builder: (logic) {
-                  return Text(logic.pageTitle.value);
-                }),
+        backgroundColor: ZoqiDough.zoqiLullabyBgIii,
+        extendBodyBehindAppBar: false,
+        appBar: AppBar(
+          leading: InkWell(
+            onTap: Get.back,
+            child: const Icon(
+              Icons.arrow_back_ios,
+              color: Colors.white,
+              size: 18,
+            ),
           ),
-          body: SafeArea(
-            child: _zoqiSherlockGalleriaSting(),
-          ));
+          backgroundColor: Colors.transparent,
+          centerTitle: true,
+          titleTextStyle: const TextStyle(
+            fontSize: 18,
+            fontWeight: FontWeight.w500,
+            color: ZoqiNewPheebs.white,
+          ),
+          title: GetBuilder<ZoqiMotorizeBisexual>(
+            id: ZoqiMotorizeBisexual.zoqi_amor,
+            builder: (logic) {
+              return Text(logic.pageTitle.value);
+            },
+          ),
+        ),
+        body: SafeArea(child: _zoqiSherlockGalleriaSting()),
+      );
     } else {
       return _zoqiSherlockGalleriaSting();
     }
@@ -55,6 +60,8 @@ class ZoqiMotorizeLullaby extends StatelessWidget {
 
   Widget _zoqiSherlockGalleriaSting() {
     return ZoqiGalleriaSting(
-        url: logic.arguments.url, onTitleChanged: logic.onZoqiSeriousPossible);
+      url: logic.arguments.url,
+      onTitleChanged: logic.onZoqiSeriousPossible,
+    );
   }
 }

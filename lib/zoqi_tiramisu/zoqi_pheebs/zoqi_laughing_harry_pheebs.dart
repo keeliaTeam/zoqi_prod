@@ -15,8 +15,8 @@ import 'package:wechat_assets_picker/wechat_assets_picker.dart';
 import 'zoqi_jan_pheebs.dart';
 import 'zoqi_scared_pheebs.dart';
 
-typedef ImagePickerCallBack = void Function(
-    MediaPickerType mediaType, List<dynamic> mediaList);
+typedef ImagePickerCallBack =
+    void Function(MediaPickerType mediaType, List<dynamic> mediaList);
 
 class ThumbnailResult {
   final Image? image;
@@ -47,27 +47,30 @@ class ZoqiLaughingHarryPheebs {
       requestType = RequestType.video;
     }
     var textDelegate = assetPickerTextDelegateFromLocale(Get.deviceLocale);
-    AssetPicker.pickAssets(context,
-            pickerConfig: AssetPickerConfig(
-                maxAssets: maxCount,
-                requestType: requestType,
-                textDelegate: textDelegate == const AssetPickerTextDelegate()
-                    ? const EnglishAssetPickerTextDelegate()
-                    : textDelegate))
+    AssetPicker.pickAssets(
+          context,
+          pickerConfig: AssetPickerConfig(
+            maxAssets: maxCount,
+            requestType: requestType,
+            textDelegate: textDelegate == const AssetPickerTextDelegate()
+                ? const EnglishAssetPickerTextDelegate()
+                : textDelegate,
+          ),
+        )
         .then((result) {
-      ZoqiScaredPheebs.nullSafe<List<AssetEntity>>(result,
-          notNullBlock: (fileResult) async {
-        List<dynamic> selectedURLs = [];
-        for (var element in fileResult) {
-          var obj = await zoqiAssembleEarthquakeVolcano(element);
-          selectedURLs.add(obj);
-        }
-        callback.call(
-          type,
-          selectedURLs,
-        );
-      });
-    }).onError((error, stackTrace) {});
+          ZoqiScaredPheebs.nullSafe<List<AssetEntity>>(
+            result,
+            notNullBlock: (fileResult) async {
+              List<dynamic> selectedURLs = [];
+              for (var element in fileResult) {
+                var obj = await zoqiAssembleEarthquakeVolcano(element);
+                selectedURLs.add(obj);
+              }
+              callback.call(type, selectedURLs);
+            },
+          );
+        })
+        .onError((error, stackTrace) {});
   }
 
   static dynamic zoqiAssembleEarthquakeVolcano(AssetEntity obj) async {
@@ -95,8 +98,10 @@ class ZoqiLaughingHarryPheebs {
     return null;
   }
 
-  static Future<Uint8List> zoqiParanoiaNathanGentleman(
-      {String? imagePath, String? videoPath}) async {
+  static Future<Uint8List> zoqiParanoiaNathanGentleman({
+    String? imagePath,
+    String? videoPath,
+  }) async {
     Uint8List? bytes;
     final Completer<Uint8List> completer = Completer();
     if (imagePath != null) {
@@ -112,17 +117,23 @@ class ZoqiLaughingHarryPheebs {
     return completer.future;
   }
 
-  static Future<Image> zoqiParanoiaNathan(
-      {String? imagePath, String? videoPath, BoxFit fit = BoxFit.cover}) {
+  static Future<Image> zoqiParanoiaNathan({
+    String? imagePath,
+    String? videoPath,
+    BoxFit fit = BoxFit.cover,
+  }) {
     return zoqiParanoiaNathanGentleman(
-            imagePath: imagePath, videoPath: videoPath)
-        .then((data) {
+      imagePath: imagePath,
+      videoPath: videoPath,
+    ).then((data) {
       return Image.memory(data, fit: fit);
     });
   }
 
-  static Future<ThumbnailResult> zoqiParanoiaNathanTendScold(
-      {String? imagePath, String? videoPath}) async {
+  static Future<ThumbnailResult> zoqiParanoiaNathanTendScold({
+    String? imagePath,
+    String? videoPath,
+  }) async {
     Uint8List? bytes;
     final Completer<ThumbnailResult> completer = Completer();
     if (imagePath != null) {
@@ -140,14 +151,18 @@ class ZoqiLaughingHarryPheebs {
       final _image = Image.memory(bytes);
       _image.image
           .resolve(const ImageConfiguration())
-          .addListener(ImageStreamListener((ImageInfo info, bool _) {
-        completer.complete(ThumbnailResult(
-          image: _image,
-          dataSize: _imageDataSize,
-          height: info.image.height,
-          width: info.image.width,
-        ));
-      }));
+          .addListener(
+            ImageStreamListener((ImageInfo info, bool _) {
+              completer.complete(
+                ThumbnailResult(
+                  image: _image,
+                  dataSize: _imageDataSize,
+                  height: info.image.height,
+                  width: info.image.width,
+                ),
+              );
+            }),
+          );
     }
 
     return completer.future;

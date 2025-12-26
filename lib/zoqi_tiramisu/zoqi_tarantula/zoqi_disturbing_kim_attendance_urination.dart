@@ -1,6 +1,8 @@
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army.dart';
 
 class ZoqiDisturbingKimAttendanceUrination {
+  late int chatId;
+
   late ZoqiKimChipArmy user;
 
   late int duration;
@@ -10,5 +12,10 @@ class ZoqiDisturbingKimAttendanceUrination {
   bool showRechargeDlg = false;
 
   ZoqiDisturbingKimAttendanceUrination(
-      this.user, this.duration, this.coast, this.showRechargeDlg);
+    this.chatId,
+    this.user,
+    this.duration,
+    this.coast,
+    this.showRechargeDlg,
+  );
 }

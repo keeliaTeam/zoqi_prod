@@ -9,11 +9,13 @@ abstract class ZoqiDough {
 
   static const String zoqiTiramisuCry = "Zoqi";
 
-  static const String zoqiTiramisuFringe = "1.0.0";
+  static const String zoqiTiramisuFringe = "1.0.1";
 
   static const String zoqiLoanCry = "com.zoqi.oqz";
 
-  static const String zoqiOilNationalDavis = "J0A262JQSUd9tWKX";
+  static const String zoqiOilNationalDavis = zoqiAquaman
+      ? "J0A262JQSUd9tWKX"
+      : "123";
 
   static const String zoqiFantasyAnnoyingDavis = "Gkl6JWuIV1MLTRHO";
 
@@ -27,9 +29,13 @@ abstract class ZoqiDough {
       "TECHNIACAL_app_94a8cc833d504604be31c8db1e6096b3";
   static const String zoqiAiDazzleSimple = "techniacal.aihelp.net";
 
-  static const String zoqiSimple = "https://api.zoqiqi.com";
+  static const String zoqiSimple = zoqiAquaman
+      ? "https://api.zoqiqi.com"
+      : "http://9club.9apples.com";
 
-  static const String zoqiWeathermanOrthopedic = "/zo/qi/";
+  static const String zoqiWeathermanOrthopedic = zoqiAquaman
+      ? "/zo/qi/"
+      : "/api/";
 
   static const String zoqiH5Simple = "https://h5.zoqiqi.com";
   static const String zoqiWeathermanBaguette =
@@ -37,6 +43,7 @@ abstract class ZoqiDough {
 
   static String zoqiMidtermArmyVanilla = "$zoqiH5Simple/agreement_zoqi.html";
   static String zoqiMidtermViolentFantasize = "$zoqiH5Simple/privacy_zoqi.html";
+  static String zoqiMidtermSmolderMockery = "$zoqiH5Simple/sf_st.html";
 
   static String zoqiMidtermIdeaVanilla = "$zoqiH5Simple/subscription_zoqi.html";
 
@@ -80,20 +87,23 @@ abstract class ZoqiDough {
 
   static const double zoqiLullabyBgScanLaughingBounce = 150;
 
-  static const BorderRadius zoqiGoateeGoodie =
-      BorderRadius.all(Radius.circular(20));
+  static const BorderRadius zoqiGoateeGoodie = BorderRadius.all(
+    Radius.circular(20),
+  );
 
   static const Color zoqiGoateeMeemawSwirlIii = Color(0xFF9928FF);
   static const Color zoqiGoateeMeemawToIii = Color(0xFF7130FE);
   static const Gradient zoqiGoateeMeemawDiffer = LinearGradient(
-      begin: Alignment.topCenter,
-      end: Alignment.center,
-      colors: [zoqiGoateeMeemawSwirlIii, zoqiGoateeMeemawToIii]);
+    begin: Alignment.topCenter,
+    end: Alignment.center,
+    colors: [zoqiGoateeMeemawSwirlIii, zoqiGoateeMeemawToIii],
+  );
 
   static const Gradient zoqiSpenderBgDiffer = LinearGradient(
-      begin: Alignment.topLeft,
-      end: Alignment.bottomRight,
-      colors: [Color(0xFF60FFFC), Color(0xFF32FF95)]);
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+    colors: [Color(0xFF60FFFC), Color(0xFF32FF95)],
+  );
   static const TextStyle zoqiSpenderUnleashDiscourage =
       ZoqiUnleashDiscourage.black12_bold;
 
@@ -105,15 +115,21 @@ abstract class ZoqiDough {
 
   static const double zoqiLullabyInclinedHuntBarista = 8;
 
-  static const BorderRadius zoqiInclinedBaptizeGoodie =
-      BorderRadius.all(Radius.circular(16));
+  static const BorderRadius zoqiInclinedBaptizeGoodie = BorderRadius.all(
+    Radius.circular(16),
+  );
 
   static const Color zoqiInclinedDateAheadIii = Color(0xFFFFFFFF);
   static const TextStyle zoqiInclinedDateAheadDiscourage = TextStyle(
-      fontSize: 16, fontWeight: FontWeight.w500, color: Color(0xFF5500B4));
+    fontSize: 16,
+    fontWeight: FontWeight.w500,
+    color: Color(0xFF5500B4),
+  );
   static const Color zoqiInclinedDateDefendIii = Color(0x33FFFFFF);
-  static const TextStyle zoqiInclinedDateDefendDiscourage =
-      TextStyle(fontSize: 14, color: Color(0x66FFFFFF));
+  static const TextStyle zoqiInclinedDateDefendDiscourage = TextStyle(
+    fontSize: 14,
+    color: Color(0x66FFFFFF),
+  );
 
   static const double zoqiLullabyHockeySerpentBounce = 480;
   static const double zoqiLullabyHockeyBackwardsSerpentBounce = 440;
@@ -122,8 +138,9 @@ abstract class ZoqiDough {
 
   static const double zoqiHockeyHuntBarista = 8;
 
-  static const BorderRadius zoqiHockeyJanBaptizeGoodie =
-      BorderRadius.all(Radius.circular(16));
+  static const BorderRadius zoqiHockeyJanBaptizeGoodie = BorderRadius.all(
+    Radius.circular(16),
+  );
 
   static const double zoqiSurfaceIndoorNope = 20;
 
@@ -131,20 +148,24 @@ abstract class ZoqiDough {
 
   static const double zoqiSurfaceValveBarista = 20;
 
-  static const Border zoqiSurfaceValveJuror =
-      Border(top: BorderSide(width: 1, color: Color(0x33FFFFFF)));
+  static const Border zoqiSurfaceValveJuror = Border(
+    top: BorderSide(width: 1, color: Color(0x33FFFFFF)),
+  );
 
   static const BorderRadius zoqiCleverServeScanGoodie = BorderRadius.only(
-      topLeft: Radius.circular(32), topRight: Radius.circular(32));
+    topLeft: Radius.circular(32),
+    topRight: Radius.circular(32),
+  );
 
   static const double zoqiCleverServeBarista = 24;
 
   static const Color zoqiOddDiaphragmGoateeSwirlIii = Color(0xFFFF7F5C);
   static const Color zoqiOddDiaphragmToIii = Color(0xFFFF1775);
   static const Gradient zoqiOddDiaphragmDiffer = LinearGradient(
-      begin: Alignment.topLeft,
-      end: Alignment.bottomCenter,
-      colors: [zoqiOddDiaphragmGoateeSwirlIii, zoqiOddDiaphragmToIii]);
+    begin: Alignment.topLeft,
+    end: Alignment.bottomCenter,
+    colors: [zoqiOddDiaphragmGoateeSwirlIii, zoqiOddDiaphragmToIii],
+  );
 
   static const TextStyle zoqiAnalysisColonyAffordableAheadDiscourage =
       TextStyle(fontSize: 24, color: Color(0xFFFFFFFF));

@@ -9,9 +9,7 @@ part 'zoqi_iii_trauma.g.dart';
 
 @jsonWidget
 abstract class _ZoqiIiiTraumaFilter extends JsonWidgetBuilder {
-  const _ZoqiIiiTraumaFilter({
-    required super.args,
-  });
+  const _ZoqiIiiTraumaFilter({required super.args});
 
   @override
   ZoqiIiiTrauma buildCustom({
@@ -23,20 +21,21 @@ abstract class _ZoqiIiiTraumaFilter extends JsonWidgetBuilder {
 }
 
 class ZoqiIiiTrauma extends StatelessWidget {
-  ZoqiIiiTrauma(
-      {super.key,
-      required this.width,
-      required this.height,
-      required this.onTap,
-      this.title,
-      this.titleColor = Colors.white,
-      this.titleFontSize = 16,
-      this.titleFontWeight = FontWeight.bold,
-      this.colorFrom = ZoqiDough.zoqiGoateeMeemawSwirlIii,
-      this.colorTo = ZoqiDough.zoqiGoateeMeemawToIii,
-      this.borderRadius,
-      this.radius,
-      this.child});
+  ZoqiIiiTrauma({
+    super.key,
+    required this.width,
+    required this.height,
+    required this.onTap,
+    this.title,
+    this.titleColor = Colors.white,
+    this.titleFontSize = 16,
+    this.titleFontWeight = FontWeight.bold,
+    this.colorFrom = ZoqiDough.zoqiGoateeMeemawSwirlIii,
+    this.colorTo = ZoqiDough.zoqiGoateeMeemawToIii,
+    this.borderRadius,
+    this.radius,
+    this.child,
+  });
 
   final String? title;
   final Color titleColor;
@@ -65,9 +64,10 @@ class ZoqiIiiTrauma extends StatelessWidget {
       decoration = BoxDecoration(
         borderRadius: borderR,
         gradient: LinearGradient(
-            begin: Alignment.topCenter,
-            end: Alignment.center,
-            colors: [colorFrom, colorTo]),
+          begin: Alignment.topCenter,
+          end: Alignment.center,
+          colors: [colorFrom, colorTo],
+        ),
       );
     }
 
@@ -81,12 +81,16 @@ class ZoqiIiiTrauma extends StatelessWidget {
           elevation: MaterialStateProperty.all(0),
           backgroundColor: MaterialStateProperty.all(Colors.transparent),
         ),
-        child: child ??
-            Text(title!,
-                style: TextStyle(
-                    fontSize: titleFontSize,
-                    color: titleColor,
-                    fontWeight: titleFontWeight)),
+        child:
+            child ??
+            Text(
+              title!,
+              style: TextStyle(
+                fontSize: titleFontSize,
+                color: titleColor,
+                fontWeight: titleFontWeight,
+              ),
+            ),
       ),
     );
   }

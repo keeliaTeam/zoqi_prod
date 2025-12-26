@@ -43,7 +43,7 @@ class _ZoqiTiramisuWhoever extends State<ZoqiTiramisu>
       getPages: ZoqiTarantula.routes,
       navigatorObservers: [ZoqiPioneerTiming()],
       theme: ThemeData(
-        tabBarTheme: const TabBarTheme(dividerColor: Colors.transparent),
+        tabBarTheme: const TabBarThemeData(dividerColor: Colors.transparent),
       ),
       defaultTransition: ZoqiIOPheebs.isARLanguage()
           ? Transition.downToUp
@@ -61,11 +61,11 @@ class _ZoqiTiramisuWhoever extends State<ZoqiTiramisu>
       },
       builder: (BuildContext context, Widget? child) {
         return MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(textScaler: const TextScaler.linear(1.0)),
-            child: FlutterEasyLoading(
-              child: child,
-            ));
+          data: MediaQuery.of(
+            context,
+          ).copyWith(textScaler: const TextScaler.linear(1.0)),
+          child: FlutterEasyLoading(child: child),
+        );
       },
     );
   }
@@ -92,8 +92,9 @@ class _ZoqiTiramisuWhoever extends State<ZoqiTiramisu>
         ZOQI.deviceService.onResume();
         ZoqiPioneerTiming().onResume(Get.currentRoute);
       } else {}
-      ZoqiPukeTango.instance
-          .zoqiCrampPricePropPukeMuscleTrial(showToast: false);
+      ZoqiPukeTango.instance.zoqiCrampPricePropPukeMuscleTrial(
+        showToast: false,
+      );
       ZoqiArmyHulkSymbolicLord.instance.onAppForegroundChange(true);
       ZoqiTiramisuSacrificeTango.zoqiOnTiramisuOptimalUp(fromBackground: true);
       _hasPausedPrev = false;

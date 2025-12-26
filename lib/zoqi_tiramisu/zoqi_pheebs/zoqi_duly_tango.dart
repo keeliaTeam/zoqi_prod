@@ -74,7 +74,9 @@ class ZoqiDulyTango {
       }
       if (resp?.code == 30003) {
         ZoqiTiramisuSacrificeTango.clickLiveEvent(
-            "LIVE_JOIN_REJECT_KICK_OUT", liveId);
+          "LIVE_JOIN_REJECT_KICK_OUT",
+          liveId,
+        );
         Fluttertoast.showToast(msg: "zoqi_uber_maraca_duly_past".tr);
       } else {
         ZoqiTiramisuSacrificeTango.clickLiveEvent("LIVE_JOIN_ERROR", liveId);

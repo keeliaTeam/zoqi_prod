@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_gotten_molecular.dart';
+import 'zoqi_fax_harry.dart';
 import 'dart:async';
 
 import 'package:easy_refresh/easy_refresh.dart';
@@ -53,8 +53,10 @@ class _ZoqiAnalysisShepherdLullabyWhoever
       refreshController.callRefresh();
     });
     anchorShowType = anchorShowType =
-        ZoqiColonyInclinedTechniqueChickScared.valueOf(widget.args?.cardType ??
-            ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER.index);
+        ZoqiColonyInclinedTechniqueChickScared.valueOf(
+          widget.args?.cardType ??
+              ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER.index,
+        );
     onZoqiIndoorClearly(showLoading: true);
   }
 
@@ -80,11 +82,14 @@ class _ZoqiAnalysisShepherdLullabyWhoever
                 ? SliverToBoxAdapter(
                     child: isRefreshing
                         ? const SizedBox()
-                        : ZoqiAnalysisPheebs.zoqiNoGentlemanPresence())
+                        : ZoqiAnalysisPheebs.zoqiNoGentlemanPresence(),
+                  )
                 : SliverPadding(
                     padding: const EdgeInsets.all(
-                        ZoqiDough.zoqiLullabyInclinedHuntBarista),
-                    sliver: _zoqiInclinedHuntSting())
+                      ZoqiDough.zoqiLullabyInclinedHuntBarista,
+                    ),
+                    sliver: _zoqiInclinedHuntSting(),
+                  ),
           ],
         );
       },
@@ -96,8 +101,10 @@ class _ZoqiAnalysisShepherdLullabyWhoever
       isRefreshing = true;
     }
 
-    ZoqiSuffocateImpressive? rsp =
-        await zoqiSuccessfulImpressive(true, showLoading: showLoading);
+    ZoqiSuffocateImpressive? rsp = await zoqiSuccessfulImpressive(
+      true,
+      showLoading: showLoading,
+    );
     if (rsp != null) {
       countryMap = rsp.countryMap;
       followList = rsp.records;
@@ -123,20 +130,24 @@ class _ZoqiAnalysisShepherdLullabyWhoever
       followList.addAll(rsp.records);
     }
 
-    refreshController
-        .finishLoad(hasMore ? IndicatorResult.success : IndicatorResult.noMore);
+    refreshController.finishLoad(
+      hasMore ? IndicatorResult.success : IndicatorResult.noMore,
+    );
     setState(() {});
   }
 
-  Future<ZoqiSuffocateImpressive?> zoqiSuccessfulImpressive(bool refresh,
-      {bool showLoading = false}) async {
+  Future<ZoqiSuffocateImpressive?> zoqiSuccessfulImpressive(
+    bool refresh, {
+    bool showLoading = false,
+  }) async {
     Map<String, dynamic> params = {"page": refresh ? 1 : page + 1};
     ZoqiSuffocateImpressive? rsp = await ZOQI.http.rest(
-        3021,
-        params,
-        showLoadingUI: showLoading,
-        (p0) => ZoqiSuffocateImpressive.fromJson(p0),
-        autoToastOnError: true);
+      3021,
+      params,
+      showLoadingUI: showLoading,
+      (p0) => ZoqiSuffocateImpressive.fromJson(p0),
+      autoToastOnError: true,
+    );
     if (rsp != null) {
       page = rsp.page;
       hasMore = rsp.hasMore;
@@ -165,7 +176,10 @@ class _ZoqiAnalysisShepherdLullabyWhoever
         ZoqiArmy user = followList[index];
         CountryVO? country = countryMap[user.countryId];
         return ZoqiAnalysisPheebs.zoqiFrodoDefendBaptize(
-            user, country, anchorShowType);
+          user,
+          country,
+          anchorShowType,
+        );
       },
       itemCount: followList.length,
     );

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_vanilla_philosophy.dart';
+import 'zoqi_diaphragm_nearly.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
@@ -59,7 +59,7 @@ class ZoqiColonyOddLullaby
     'id',
     'hi',
     'vi',
-    'ur'
+    'ur',
   };
 
   Widget _zoqiSeriousUrinate(BuildContext context) {
@@ -71,37 +71,43 @@ class ZoqiColonyOddLullaby
 
     bool isAR = ZoqiIOPheebs.isARLanguage();
     return Positioned(
-        left: isAR ? null : 16,
-        right: isAR ? 16 : null,
-        top: Get.mediaQuery.padding.top,
-        child: ZoqiLaughing.local(
-            fileName: matchLogoPath,
-            width: 240,
-            height: 130,
-            fit: BoxFit.contain));
+      left: isAR ? null : 16,
+      right: isAR ? 16 : null,
+      top: Get.mediaQuery.padding.top,
+      child: ZoqiLaughing.local(
+        fileName: matchLogoPath,
+        width: 240,
+        height: 130,
+        fit: BoxFit.contain,
+      ),
+    );
   }
 
   Widget _zoqiSherlockStraySting() {
     return Positioned(
-        left: 16,
-        right: 16,
-        bottom: 32,
-        child: Column(
-          children: [
-            SizedBox(
-                width: Get.width - 32,
-                child: Text(
-                    ZOQI.zoqiSense.isZoqiAiBlendFringe()
-                        ? ""
-                        : 'zoqi_uber_odd_stray_bubble'.tr,
-                    textAlign: TextAlign.center,
-                    style: ZoqiUnleashDiscourage.style(
-                        fontSize: 14,
-                        fontWeight: FontWeight.bold,
-                        color: ZoqiNewPheebs.white))),
-            _zoqiSherlockStrayTrauma(),
-          ],
-        ));
+      left: 16,
+      right: 16,
+      bottom: 32,
+      child: Column(
+        children: [
+          SizedBox(
+            width: Get.width - 32,
+            child: Text(
+              ZOQI.zoqiSense.isZoqiAiBlendFringe()
+                  ? ""
+                  : 'zoqi_uber_odd_stray_bubble'.tr,
+              textAlign: TextAlign.center,
+              style: ZoqiUnleashDiscourage.style(
+                fontSize: 14,
+                fontWeight: FontWeight.bold,
+                color: ZoqiNewPheebs.white,
+              ),
+            ),
+          ),
+          _zoqiSherlockStrayTrauma(),
+        ],
+      ),
+    );
   }
 
   Widget _zoqiSherlockStrayTrauma() {
@@ -115,10 +121,11 @@ class ZoqiColonyOddLullaby
           Positioned(
             top: 14,
             child: ZoqiTraumaChance(
-                title: 'zoqi_uber_stray_odd'.tr,
-                width: 215,
-                height: 56,
-                onTap: logic.onZoqiStrayTrauma),
+              title: 'zoqi_uber_stray_odd'.tr,
+              width: 215,
+              height: 56,
+              onTap: logic.onZoqiStrayTrauma,
+            ),
           ),
           GetBuilder<ZoqiColonyOddBisexual>(
             id: logic.zoqi_astrology_is_broderick,
@@ -129,24 +136,30 @@ class ZoqiColonyOddLullaby
                       right: isAR ? null : 0,
                       left: isAR ? 0 : null,
                       child: Container(
-                          height: 28,
-                          padding: const EdgeInsets.only(
-                              left: 14, right: 14, top: 5, bottom: 7),
-                          decoration: BoxDecoration(
-                              borderRadius: BorderRadius.circular(14),
-                              gradient: ZoqiDough.zoqiSpenderBgDiffer),
-                          child: GetBuilder<ZoqiColonyOddBisexual>(
-                            id: logic.zoqi_astrology_spender_less,
-                            builder: (logic) {
-                              return Text(
-                                  '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
-                                  style:
-                                      ZoqiDough.zoqiSpenderUnleashDiscourage);
-                            },
-                          )),
+                        height: 28,
+                        padding: const EdgeInsets.only(
+                          left: 14,
+                          right: 14,
+                          top: 5,
+                          bottom: 7,
+                        ),
+                        decoration: BoxDecoration(
+                          borderRadius: BorderRadius.circular(14),
+                          gradient: ZoqiDough.zoqiSpenderBgDiffer,
+                        ),
+                        child: GetBuilder<ZoqiColonyOddBisexual>(
+                          id: logic.zoqi_astrology_spender_less,
+                          builder: (logic) {
+                            return Text(
+                              '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
+                              style: ZoqiDough.zoqiSpenderUnleashDiscourage,
+                            );
+                          },
+                        ),
+                      ),
                     );
             },
-          )
+          ),
         ],
       ),
     );
@@ -154,52 +167,63 @@ class ZoqiColonyOddLullaby
 
   Widget _zoqiSherlockCleverSting() {
     return Positioned(
-        left: 10,
-        right: 10,
-        bottom: 32,
-        child: Column(
-          children: [
-            SizedBox(
-                width: Get.width - 20,
-                child: Text('zoqi_uber_odd_geneva_plague'.tr,
-                    style: ZoqiUnleashDiscourage.style(
-                        fontSize: 14,
-                        fontWeight: FontWeight.bold,
-                        color: ZoqiNewPheebs.white))),
-            GestureDetector(
-              onTap: () {
-                logic.onZoqiParadigmBettyHarry();
-              },
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  GetBuilder<ZoqiColonyOddBisexual>(
-                    id: logic.zoqi_plague_jury,
-                    builder: (logic) {
-                      return _zoqiYoghurtExpiration(
-                          'zoqi_uber_jury'.tr, logic.month.value);
-                    },
-                  ),
-                  GetBuilder<ZoqiColonyOddBisexual>(
-                    id: logic.zoqi_plague_scroll,
-                    builder: (logic) {
-                      return _zoqiYoghurtExpiration(
-                          'zoqi_uber_scroll'.tr, logic.day.value);
-                    },
-                  ),
-                  GetBuilder<ZoqiColonyOddBisexual>(
-                    id: logic.zoqi_plague_calculus,
-                    builder: (logic) {
-                      return _zoqiYoghurtExpiration(
-                          'zoqi_uber_calculus'.tr, logic.year.value);
-                    },
-                  ),
-                  _zoqiSherlockGoTrauma(),
-                ],
+      left: 10,
+      right: 10,
+      bottom: 32,
+      child: Column(
+        children: [
+          SizedBox(
+            width: Get.width - 20,
+            child: Text(
+              'zoqi_uber_odd_geneva_plague'.tr,
+              style: ZoqiUnleashDiscourage.style(
+                fontSize: 14,
+                fontWeight: FontWeight.bold,
+                color: ZoqiNewPheebs.white,
               ),
-            )
-          ],
-        ));
+            ),
+          ),
+          GestureDetector(
+            onTap: () {
+              logic.onZoqiParadigmBettyHarry();
+            },
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                GetBuilder<ZoqiColonyOddBisexual>(
+                  id: logic.zoqi_plague_jury,
+                  builder: (logic) {
+                    return _zoqiYoghurtExpiration(
+                      'zoqi_uber_jury'.tr,
+                      logic.month.value,
+                    );
+                  },
+                ),
+                GetBuilder<ZoqiColonyOddBisexual>(
+                  id: logic.zoqi_plague_scroll,
+                  builder: (logic) {
+                    return _zoqiYoghurtExpiration(
+                      'zoqi_uber_scroll'.tr,
+                      logic.day.value,
+                    );
+                  },
+                ),
+                GetBuilder<ZoqiColonyOddBisexual>(
+                  id: logic.zoqi_plague_calculus,
+                  builder: (logic) {
+                    return _zoqiYoghurtExpiration(
+                      'zoqi_uber_calculus'.tr,
+                      logic.year.value,
+                    );
+                  },
+                ),
+                _zoqiSherlockGoTrauma(),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
   }
 
   Widget _zoqiSherlockGoTrauma() {
@@ -216,8 +240,9 @@ class ZoqiColonyOddLullaby
               width: 90,
               height: 60,
               decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(30),
-                  gradient: ZoqiDough.zoqiGoateeMeemawDiffer),
+                borderRadius: BorderRadius.circular(30),
+                gradient: ZoqiDough.zoqiGoateeMeemawDiffer,
+              ),
               child: ElevatedButton(
                 onPressed: logic.onZoqiGoAutograph,
                 style: ElevatedButton.styleFrom(
@@ -225,18 +250,23 @@ class ZoqiColonyOddLullaby
                   backgroundColor: Colors.transparent,
                   padding: const EdgeInsets.only(left: 6, right: 6),
                 ),
-                child:
-                    Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Text('zoqi_uber_go'.tr,
-                      style: ZoqiUnleashDiscourage.white14Bold),
-                  const SizedBox(width: 2),
-                  ZoqiLaughing.local(
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text(
+                      'zoqi_uber_go'.tr,
+                      style: ZoqiUnleashDiscourage.white14Bold,
+                    ),
+                    const SizedBox(width: 2),
+                    ZoqiLaughing.local(
                       fileName: isAR
                           ? 'zoqi_honorable_odd_go_facility_ar'
                           : 'zoqi_honorable_odd_go_facility',
                       width: 12,
-                      height: 10)
-                ]),
+                      height: 10,
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
@@ -248,20 +278,27 @@ class ZoqiColonyOddLullaby
                   : Container(
                       height: 28,
                       padding: const EdgeInsets.only(
-                          left: 14, right: 14, top: 5, bottom: 7),
+                        left: 14,
+                        right: 14,
+                        top: 5,
+                        bottom: 7,
+                      ),
                       decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(14),
-                          gradient: ZoqiDough.zoqiSpenderBgDiffer),
+                        borderRadius: BorderRadius.circular(14),
+                        gradient: ZoqiDough.zoqiSpenderBgDiffer,
+                      ),
                       child: GetBuilder<ZoqiColonyOddBisexual>(
                         id: logic.zoqi_astrology_spender_less,
                         builder: (logic) {
                           return Text(
-                              '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
-                              style: ZoqiDough.zoqiSpenderUnleashDiscourage);
+                            '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
+                            style: ZoqiDough.zoqiSpenderUnleashDiscourage,
+                          );
                         },
-                      ));
+                      ),
+                    );
             },
-          )
+          ),
         ],
       ),
     );
@@ -269,21 +306,32 @@ class ZoqiColonyOddLullaby
 
   Widget _zoqiYoghurtExpiration(String text, String value) {
     return Container(
-        width: 68,
-        height: 40,
-        decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(20),
-            color: ZoqiNewPheebs.white_20p,
-            border: Border.all(color: ZoqiNewPheebs.white_10p, width: 1)),
-        child: Column(children: [
-          Text(text,
-              style: ZoqiUnleashDiscourage.style(
-                  fontSize: 12, color: ZoqiNewPheebs.white_40p)),
-          Text(value,
-              style: ZoqiUnleashDiscourage.style(
-                  fontSize: 14,
-                  fontWeight: FontWeight.bold,
-                  color: ZoqiNewPheebs.white))
-        ]));
+      width: 68,
+      height: 40,
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        color: ZoqiNewPheebs.white_20p,
+        border: Border.all(color: ZoqiNewPheebs.white_10p, width: 1),
+      ),
+      child: Column(
+        children: [
+          Text(
+            text,
+            style: ZoqiUnleashDiscourage.style(
+              fontSize: 12,
+              color: ZoqiNewPheebs.white_40p,
+            ),
+          ),
+          Text(
+            value,
+            style: ZoqiUnleashDiscourage.style(
+              fontSize: 14,
+              fontWeight: FontWeight.bold,
+              color: ZoqiNewPheebs.white,
+            ),
+          ),
+        ],
+      ),
+    );
   }
 }

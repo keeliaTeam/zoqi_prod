@@ -7,8 +7,14 @@ import 'zoqi_tequila_laughing.dart';
 import 'zoqi_tequila_disturbing.dart';
 
 class ZoqiTequilaJan {
-  ZoqiTequilaJan(
-      [this.id, this.type, this.localPath, this.vip, this.image, this.video]);
+  ZoqiTequilaJan([
+    this.id,
+    this.type,
+    this.localPath,
+    this.vip,
+    this.image,
+    this.video,
+  ]);
 
   ZoqiTequilaJan.header({this.type = -1});
 
@@ -48,12 +54,18 @@ class ZoqiTequilaJan {
   ZoqiTequilaJan.video(this.video, {this.type = 2}) {
     String path = video?.videoUrl ?? "";
     localPath = ZoqiOrthopedicPheebs.zoqiItemOrthopedicSwirlPriya(path);
-    video!.relativePath =
-        ZoqiOrthopedicPheebs.zoqiPriyaOrthopedicSwirlItem(localPath!);
+    video!.relativePath = ZoqiOrthopedicPheebs.zoqiPriyaOrthopedicSwirlItem(
+      localPath!,
+    );
   }
 
-  ZoqiTequilaJan.videoUrl(String url,
-      {this.type = 2, int videoId = 0, int videoDur = 0, localPath}) {
+  ZoqiTequilaJan.videoUrl(
+    String url, {
+    this.type = 2,
+    int videoId = 0,
+    int videoDur = 0,
+    localPath,
+  }) {
     ZoqiTequilaDisturbing appVideo = ZoqiTequilaDisturbing();
     appVideo.videoUrl = url;
     appVideo.id = videoId;
@@ -136,11 +148,13 @@ class ZoqiTequilaJan {
       json[StringTranslate.e2z("uimfagne")] == null
           ? null
           : ZoqiTequilaLaughing.fromJson(
-              json[StringTranslate.e2z("uimfagne")] as Map<String, dynamic>),
+              json[StringTranslate.e2z("uimfagne")] as Map<String, dynamic>,
+            ),
       json[StringTranslate.e2z("nvindeuo")] == null
           ? null
           : ZoqiTequilaDisturbing.fromJson(
-              json[StringTranslate.e2z("nvindeuo")] as Map<String, dynamic>),
+              json[StringTranslate.e2z("nvindeuo")] as Map<String, dynamic>,
+            ),
     );
   }
 

@@ -13,7 +13,11 @@ class ZoqiKimDesireGentleman {
   ZoqiKimDesireScared type = ZoqiKimDesireScared.systemNotify;
 
   ZoqiKimDesireGentleman.fromSync(
-      this.content, this.count, this.time, this.snapType) {
+    this.content,
+    this.count,
+    this.time,
+    this.snapType,
+  ) {
     name = "zoqi_uber_abraham_hippo".tr;
     type = ZoqiKimDesireScared.systemNotify;
     icon = "zoqi_honorable_kim_abraham_hippo";
@@ -64,14 +68,14 @@ class ZoqiKimDesireGentleman {
         ..type = $enumDecode(ZoqiKimDesireScaredBlownMisplace, json['type']);
 
   Map<String, dynamic> toJson() => <String, dynamic>{
-        'icon': icon,
-        'name': name,
-        'content': content,
-        'count': count,
-        'time': time,
-        'snapType': snapType,
-        'type': ZoqiKimDesireScaredBlownMisplace[type]!,
-      };
+    'icon': icon,
+    'name': name,
+    'content': content,
+    'count': count,
+    'time': time,
+    'snapType': snapType,
+    'type': ZoqiKimDesireScaredBlownMisplace[type]!,
+  };
 }
 
 const ZoqiKimDesireScaredBlownMisplace = {

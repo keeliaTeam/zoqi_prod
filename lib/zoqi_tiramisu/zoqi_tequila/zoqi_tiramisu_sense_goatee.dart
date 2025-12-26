@@ -9,22 +9,26 @@ class ZoqiTiramisuSenseGoatee {
 
   static ZoqiTiramisuSenseGoatee fromJson(Map<String, dynamic> json) {
     return ZoqiTiramisuSenseGoatee()
-      ..hidePriceWhenAmountZero =
-          ZoqiMisplacePheebs.intDef(json, 'hide_price_when_amount_zero', 0)
+      ..hidePriceWhenAmountZero = ZoqiMisplacePheebs.intDef(
+        json,
+        'hide_price_when_amount_zero',
+        0,
+      )
       ..enableLive = ZoqiMisplacePheebs.boolDef(json, 'enable_live', false)
-      ..webViewInAppSchemeList = ZoqiMisplacePheebs.listByKey(
-                  json, 'webView_in_app_scheme_list') !=
+      ..webViewInAppSchemeList =
+          ZoqiMisplacePheebs.listByKey(json, 'webView_in_app_scheme_list') !=
               null
-          ? ZoqiMisplacePheebs.listByKey(json, 'webView_in_app_scheme_list')!
-              .map((item) => item.toString())
-              .toList()
+          ? ZoqiMisplacePheebs.listByKey(
+              json,
+              'webView_in_app_scheme_list',
+            )!.map((item) => item.toString()).toList()
           : [];
   }
 
   Map<String, dynamic> toJson() {
     return {
       "hide_price_when_amount_zero": hidePriceWhenAmountZero,
-      "enable_live": enableLive
+      "enable_live": enableLive,
     };
   }
 }

@@ -19,8 +19,9 @@ import '../zoqi_dough.dart';
 import 'package:path/path.dart' as Path;
 
 class ZoqiWrist {
-  static final ZoqiNational _aes =
-      ZoqiNational.create(ZoqiDough.zoqiOilNationalDavis);
+  static final ZoqiNational _aes = ZoqiNational.create(
+    ZoqiDough.zoqiOilNationalDavis,
+  );
 
   late GetConnect connect;
   late String signKey;
@@ -31,23 +32,28 @@ class ZoqiWrist {
   ZoqiWrist(this.connect, this.signKey, this.sessionId, this.api, this.timeout);
 
   factory ZoqiWrist.create(
-      String signKey, String? sessionId, String api, String userAgent,
-      {timeout = const Duration(seconds: 5),
-      followRedirects = true,
-      maxRedirects = 5,
-      sendUserAgent = true,
-      allowAutoSignedCert = false,
-      withCredentials = false,
-      contentType = 'application/json'}) {
+    String signKey,
+    String? sessionId,
+    String api,
+    String userAgent, {
+    timeout = const Duration(seconds: 5),
+    followRedirects = true,
+    maxRedirects = 5,
+    sendUserAgent = true,
+    allowAutoSignedCert = false,
+    withCredentials = false,
+    contentType = 'application/json',
+  }) {
     GetConnect connect = GetConnect(
-        userAgent: userAgent,
-        timeout: timeout,
-        followRedirects: followRedirects,
-        maxRedirects: maxRedirects,
-        sendUserAgent: sendUserAgent,
-        maxAuthRetries: 1,
-        allowAutoSignedCert: allowAutoSignedCert,
-        withCredentials: withCredentials);
+      userAgent: userAgent,
+      timeout: timeout,
+      followRedirects: followRedirects,
+      maxRedirects: maxRedirects,
+      sendUserAgent: sendUserAgent,
+      maxAuthRetries: 1,
+      allowAutoSignedCert: allowAutoSignedCert,
+      withCredentials: withCredentials,
+    );
 
     return ZoqiWrist(connect, signKey, sessionId, api, timeout);
   }
@@ -64,12 +70,16 @@ class ZoqiWrist {
     bool autoToastOnError = false,
     Duration? timeout,
   }) async {
-    bool? ret = await _rest<bool>(apiId, params, (p) {
-      return true;
-    },
-        showLoadingUI: showLoadingUI,
-        autoToastOnError: autoToastOnError,
-        timeout: timeout);
+    bool? ret = await _rest<bool>(
+      apiId,
+      params,
+      (p) {
+        return true;
+      },
+      showLoadingUI: showLoadingUI,
+      autoToastOnError: autoToastOnError,
+      timeout: timeout,
+    );
 
     if (ret == null) {
       return false;
@@ -85,15 +95,19 @@ class ZoqiWrist {
     bool autoToastOnError = false,
     Duration? timeout,
   }) async {
-    return _rest<R>(apiId, params, (p) {
-      if (p == null || p.isEmpty) {
-        return null;
-      }
-      return decoder.call(p);
-    },
-        showLoadingUI: showLoadingUI,
-        autoToastOnError: autoToastOnError,
-        timeout: timeout);
+    return _rest<R>(
+      apiId,
+      params,
+      (p) {
+        if (p == null || p.isEmpty) {
+          return null;
+        }
+        return decoder.call(p);
+      },
+      showLoadingUI: showLoadingUI,
+      autoToastOnError: autoToastOnError,
+      timeout: timeout,
+    );
   }
 
   Future<R?> _rest<R>(
@@ -106,18 +120,23 @@ class ZoqiWrist {
   }) async {
     int startTime = DateTime.now().millisecondsSinceEpoch;
     try {
-      ZoqiWristSuffocate resp = await _req(apiId, params,
-          showLoadingUI: showLoadingUI,
-          autoToastOnError: autoToastOnError,
-          startTime: startTime);
+      ZoqiWristSuffocate resp = await _req(
+        apiId,
+        params,
+        showLoadingUI: showLoadingUI,
+        autoToastOnError: autoToastOnError,
+        startTime: startTime,
+      );
       if (resp.hasError) {
         return null;
       }
 
-      httpRespond(apiId.toString(),
-          startTime: startTime,
-          resultCode: resp.httpCode,
-          decryptionTime: resp.decryptionTime);
+      httpRespond(
+        apiId.toString(),
+        startTime: startTime,
+        resultCode: resp.httpCode,
+        decryptionTime: resp.decryptionTime,
+      );
 
       if (resp.isSessionInvalid) {
         ZOQI.fire(ZoqiStadiumHippo(ZoqiStadiumSalvage.LOGOUT));
@@ -150,14 +169,19 @@ class ZoqiWrist {
       String reqJson = json.encode(form);
       String reqBody = _aes.encrypt(reqJson);
 
-      Response<dynamic> resp = await post(api, reqBody,
-          showLoadingUI: showLoadingUI, timeout: timeout);
+      Response<dynamic> resp = await post(
+        api,
+        reqBody,
+        showLoadingUI: showLoadingUI,
+        timeout: timeout,
+      );
 
       if (resp.hasError) {
         if (autoToastOnError) {
           Fluttertoast.showToast(
-              msg:
-                  "${ZoqiDough.zoqiGoateeHeatherMadMexican.tr} \n1-$apiId-${ZoqiDough.zoqiTiramisuFringe}-${resp.statusCode}-${resp.statusText}");
+            msg:
+                "${ZoqiDough.zoqiGoateeHeatherMadMexican.tr} \n1-$apiId-${ZoqiDough.zoqiTiramisuFringe}-${resp.statusCode}-${resp.statusText}",
+          );
         }
         return ZoqiWristSuffocate(false, -1);
       }
@@ -165,11 +189,14 @@ class ZoqiWrist {
       if (!resp.isOk) {
         if (autoToastOnError) {
           Fluttertoast.showToast(
-              msg:
-                  "${ZoqiDough.zoqiGoateeHeatherMadMexican.tr} \n2-$apiId-${ZoqiDough.zoqiTiramisuFringe}-${resp.statusCode}-${resp.statusText}");
+            msg:
+                "${ZoqiDough.zoqiGoateeHeatherMadMexican.tr} \n2-$apiId-${ZoqiDough.zoqiTiramisuFringe}-${resp.statusCode}-${resp.statusText}",
+          );
         }
         return ZoqiWristSuffocate(
-            false, resp.statusCode != null ? resp.statusCode! : -1);
+          false,
+          resp.statusCode != null ? resp.statusCode! : -1,
+        );
       }
 
       int decryptionTime = 0;
@@ -179,11 +206,14 @@ class ZoqiWrist {
       if (body == null) {
         if (autoToastOnError) {
           Fluttertoast.showToast(
-              msg:
-                  "${ZoqiDough.zoqiGoateeHeatherMadMexican.tr} \n3-$apiId-${ZoqiDough.zoqiTiramisuFringe}");
+            msg:
+                "${ZoqiDough.zoqiGoateeHeatherMadMexican.tr} \n3-$apiId-${ZoqiDough.zoqiTiramisuFringe}",
+          );
         }
         return ZoqiWristSuffocate(
-            false, resp.statusCode != null ? resp.statusCode! : -1);
+          false,
+          resp.statusCode != null ? resp.statusCode! : -1,
+        );
       } else if (body is Map) {
         bodyMap = body.cast<String, dynamic>();
       } else {
@@ -208,8 +238,9 @@ class ZoqiWrist {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(20002, e, stack);
       if (autoToastOnError) {
         Fluttertoast.showToast(
-            msg:
-                "${ZoqiDough.zoqiGoateeHeatherMadMexican.tr} \n4-$apiId-${ZoqiDough.zoqiTiramisuFringe}");
+          msg:
+              "${ZoqiDough.zoqiGoateeHeatherMadMexican.tr} \n4-$apiId-${ZoqiDough.zoqiTiramisuFringe}",
+        );
       }
 
       httpRespond(apiId.toString(), startTime: startTime, e: e, s: stack);
@@ -218,14 +249,17 @@ class ZoqiWrist {
     }
   }
 
-  Future<Response<T>> post<T>(String? url, dynamic body,
-      {String? contentType,
-      Map<String, String>? headers,
-      Map<String, dynamic>? query,
-      Decoder<T>? decoder,
-      Progress? uploadProgress,
-      bool showLoadingUI = false,
-      Duration? timeout}) async {
+  Future<Response<T>> post<T>(
+    String? url,
+    dynamic body, {
+    String? contentType,
+    Map<String, String>? headers,
+    Map<String, dynamic>? query,
+    Decoder<T>? decoder,
+    Progress? uploadProgress,
+    bool showLoadingUI = false,
+    Duration? timeout,
+  }) async {
     if (showLoadingUI) {
       EasyLoading.show();
     }
@@ -283,8 +317,9 @@ class ZoqiWrist {
       buffer.write(":");
     }
     buffer.write(signKey);
-    form['sig'] =
-        hex.encode(md5.convert(Utf8Encoder().convert(buffer.toString())).bytes);
+    form['sig'] = hex.encode(
+      md5.convert(Utf8Encoder().convert(buffer.toString())).bytes,
+    );
     return form;
   }
 
@@ -296,8 +331,10 @@ class ZoqiWrist {
     String? filePath;
     try {
       Uri uri = Uri.parse(url);
-      filePath =
-          Path.join(ZOQI.filePath, md5.convert(utf8.encode(url)).toString());
+      filePath = Path.join(
+        ZOQI.filePath,
+        md5.convert(utf8.encode(url)).toString(),
+      );
       String ext = Path.extension(uri.path);
       if (ext.isNotEmpty) {
         filePath = filePath + ext;
@@ -350,7 +387,8 @@ class ZoqiWrist {
       final HttpClientResponse response = await request.close();
 
       File tmpFile = File(
-          "${output}_${DateTime.now().millisecond}_${Random().nextInt(100000)}");
+        "${output}_${DateTime.now().millisecond}_${Random().nextInt(100000)}",
+      );
       if (await _consolidateHttpClientResponseBytes(response, tmpFile)) {
         await tmpFile.rename(output);
       }
@@ -368,36 +406,45 @@ class ZoqiWrist {
   }
 
   Future<bool> _consolidateHttpClientResponseBytes(
-      HttpClientResponse response, File output) {
+    HttpClientResponse response,
+    File output,
+  ) {
     final Completer<bool> completer = Completer<bool>.sync();
 
     IOSink sink = output.openWrite();
 
     late final StreamSubscription<List<int>> subscription;
-    subscription = response.listen((List<int> chunk) {
-      try {
-        sink.add(chunk);
-      } catch (error, stackTrace) {
-        ZoqiTiramisuSacrificeTango.zoqiPassportAye(20005, e, stackTrace);
-        httpRespond(output.uri.toString(), e: error, s: stackTrace);
-        completer.completeError(error, stackTrace);
-        subscription.cancel();
-        return;
-      }
-    }, onDone: () {
-      sink.close();
-      completer.complete(true);
-    }, onError: completer.completeError, cancelOnError: true);
+    subscription = response.listen(
+      (List<int> chunk) {
+        try {
+          sink.add(chunk);
+        } catch (error, stackTrace) {
+          ZoqiTiramisuSacrificeTango.zoqiPassportAye(20005, e, stackTrace);
+          httpRespond(output.uri.toString(), e: error, s: stackTrace);
+          completer.completeError(error, stackTrace);
+          subscription.cancel();
+          return;
+        }
+      },
+      onDone: () {
+        sink.close();
+        completer.complete(true);
+      },
+      onError: completer.completeError,
+      cancelOnError: true,
+    );
 
     return completer.future;
   }
 
-  void httpRespond(String url,
-      {int? startTime,
-      int resultCode = 200,
-      int decryptionTime = 0,
-      Object? e,
-      StackTrace? s}) {
+  void httpRespond(
+    String url, {
+    int? startTime,
+    int resultCode = 200,
+    int decryptionTime = 0,
+    Object? e,
+    StackTrace? s,
+  }) {
     int durationTime = 0;
     if (startTime != null) {
       durationTime = DateTime.now().millisecondsSinceEpoch - startTime;

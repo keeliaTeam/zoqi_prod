@@ -20,11 +20,17 @@ import 'zoqi_hockey_jan_disturbing_gentleman_innovative.dart';
 
 class ZoqiHockeyJanSpeechGentlemanInnovative
     extends MediaVideoViewerDataSource {
-  static showViewer(BuildContext context,
-      {List<dynamic>? list, dynamic? selectItem, int? uid}) {
+  static showViewer(
+    BuildContext context, {
+    List<dynamic>? list,
+    dynamic? selectItem,
+    int? uid,
+  }) {
     if ((list == null || list.isEmpty) && selectItem == null) return;
     ZoqiJanSpeechToys.show(
-        context, ZoqiHockeyJanSpeechGentlemanInnovative(list, selectItem, uid));
+      context,
+      ZoqiHockeyJanSpeechGentlemanInnovative(list, selectItem, uid),
+    );
   }
 
   final List<dynamic>? _items;
@@ -32,8 +38,10 @@ class ZoqiHockeyJanSpeechGentlemanInnovative
   final int? _uid;
 
   ZoqiHockeyJanSpeechGentlemanInnovative(
-      this._items, this._currentItem, this._uid)
-      : super() {
+    this._items,
+    this._currentItem,
+    this._uid,
+  ) : super() {
     super.showCustomChild = true;
     super.isHero = true;
     super.itemCount = _items != null ? _items!.length : 1;
@@ -63,11 +71,15 @@ class ZoqiHockeyJanSpeechGentlemanInnovative
     if (item!.width! < ZOQI.zoqiSense.imageSize.large &&
         item!.height! < ZOQI.zoqiSense.imageSize.large) {
       return CachedNetworkImageProvider(
-          ZoqiLaughingSpaghetti.zoqiLaughingURLTarp(imageUrl));
+        ZoqiLaughingSpaghetti.zoqiLaughingURLTarp(imageUrl),
+      );
     } else {
       return CachedNetworkImageProvider(
-          ZoqiLaughingSpaghetti.zoqiLaughingURLParrotHold(
-              imageUrl, ZOQI.zoqiSense.imageSize.large));
+        ZoqiLaughingSpaghetti.zoqiLaughingURLParrotHold(
+          imageUrl,
+          ZOQI.zoqiSense.imageSize.large,
+        ),
+      );
     }
   }
 
@@ -94,15 +106,20 @@ class ZoqiHockeyJanSpeechGentlemanInnovative
       children: [
         ZoqiLaughing.large(url: imageUrlString, fit: BoxFit.contain),
         Visibility(
-            visible: isVideo,
-            child: ZoqiLaughing.local(
-                    fileName: "zoqi_honorable_disturbing_interact_presence",
-                    width: 48,
-                    height: 48)
-                .click(() {
-              ZoqiHockeyJanDisturbingGentlemanInnovative.showViewer(
-                  Get.context!, [item], item);
-            })),
+          visible: isVideo,
+          child:
+              ZoqiLaughing.local(
+                fileName: "zoqi_honorable_disturbing_interact_presence",
+                width: 48,
+                height: 48,
+              ).click(() {
+                ZoqiHockeyJanDisturbingGentlemanInnovative.showViewer(
+                  Get.context!,
+                  [item],
+                  item,
+                );
+              }),
+        ),
         Visibility(
           visible: item.isVipOnly() && !ZOQI.isVip(),
           child: Stack(
@@ -116,19 +133,23 @@ class ZoqiHockeyJanSpeechGentlemanInnovative
                 width: 250,
                 padding: const EdgeInsets.all(24),
                 decoration: BoxDecoration(
-                    color: ZoqiNewPheebs.black_60p,
-                    borderRadius: BorderRadius.circular(24)),
+                  color: ZoqiNewPheebs.black_60p,
+                  borderRadius: BorderRadius.circular(24),
+                ),
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     ZoqiLaughing.local(
-                        fileName: "zoqi_honorable_broderick_express_presence",
-                        width: 40,
-                        height: 40),
+                      fileName: "zoqi_honorable_broderick_express_presence",
+                      width: 40,
+                      height: 40,
+                    ),
                     const SizedBox(height: 6),
-                    Text("zoqi_uber_hockey_speech_broderick_bubble".tr,
-                        style: ZoqiUnleashDiscourage.TextWhite_16_Medium,
-                        textAlign: TextAlign.center),
+                    Text(
+                      "zoqi_uber_hockey_speech_broderick_bubble".tr,
+                      style: ZoqiUnleashDiscourage.TextWhite_16_Medium,
+                      textAlign: TextAlign.center,
+                    ),
                     const SizedBox(height: 10),
                     Container(
                       width: 180,
@@ -137,21 +158,29 @@ class ZoqiHockeyJanSpeechGentlemanInnovative
                         borderRadius: BorderRadius.circular(20),
                         color: const Color(0xFF6900BE),
                         border: Border.all(
-                            color: const Color(0xFFFFBF44), width: 2),
+                          color: const Color(0xFFFFBF44),
+                          width: 2,
+                        ),
                       ),
                       alignment: Alignment.center,
-                      child: Text("zoqi_uber_foursome_broderick".tr,
-                          style: ZoqiUnleashDiscourage.white14),
-                    ).click(() => ZOQI.toNamed(
+                      child: Text(
+                        "zoqi_uber_foursome_broderick".tr,
+                        style: ZoqiUnleashDiscourage.white14,
+                      ),
+                    ).click(
+                      () => ZOQI.toNamed(
                         ZoqiPasadena.ZoqiBroderickKyleLullaby,
                         arguments: ZoqiBroderickKyleUrination(
-                            fromType: PayFromType.FROM_PROFILE_ALBUM)))
+                          fromType: PayFromType.FROM_PROFILE_ALBUM,
+                        ),
+                      ),
+                    ),
                   ],
                 ),
-              )
+              ),
             ],
           ),
-        )
+        ),
       ],
     );
   }

@@ -14,30 +14,32 @@ class ZoqiKimMackLaughingSting extends StatelessWidget {
   final ZoqiPremise snap;
 
   const ZoqiKimMackLaughingSting({Key? key, required this.snap})
-      : super(key: key);
+    : super(key: key);
 
   @override
   Widget build(BuildContext context) {
     Size size = ZoqiKimPheebs.imageVideoContainerSize(
-        true,
-        snap.image?.width?.toDouble() ?? 0,
-        snap.image?.height?.toDouble() ?? 0,
-        MediaQuery.of(context).size.width - 62.0);
+      true,
+      snap.image?.width?.toDouble() ?? 0,
+      snap.image?.height?.toDouble() ?? 0,
+      MediaQuery.of(context).size.width - 62.0,
+    );
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
       onTap: () {
         ZoqiKimJanSpeechGentlemanInnovative.showViewer(context, snap);
       },
       child: Container(
-          width: size.width,
-          height: size.height,
-          decoration: BoxDecoration(
-            color: ZoqiNewPheebs.white_20p,
-            borderRadius: snap.isMine
-                ? ZoqiKimPheebs.zoqiKimMackGoodieByEscape()
-                : ZoqiKimPheebs.zoqiKimMackGoodieByGive(),
-          ),
-          child: _zoqiLogTroop(size)),
+        width: size.width,
+        height: size.height,
+        decoration: BoxDecoration(
+          color: ZoqiNewPheebs.white_20p,
+          borderRadius: snap.isMine
+              ? ZoqiKimPheebs.zoqiKimMackGoodieByEscape()
+              : ZoqiKimPheebs.zoqiKimMackGoodieByGive(),
+        ),
+        child: _zoqiLogTroop(size),
+      ),
     );
   }
 
@@ -47,19 +49,24 @@ class ZoqiKimMackLaughingSting extends StatelessWidget {
         : ZoqiKimPheebs.zoqiKimMackGoodieByGive();
 
     return Hero(
-        tag: snap.hashCode.toString(),
-        child: !ZoqiScaredPheebs.isEmptyString(snap.image?.relativePath)
-            ? Container(
-                decoration: BoxDecoration(
-                    borderRadius: borderRadius,
-                    image: DecorationImage(
-                        image: FileImage(File(snap.image!.absolutePath!)))))
-            : ZoqiLaughing.round(
-                url: snap.image?.imgUrl ?? "",
-                width: size.width,
-                height: size.height,
-                clip: ImageClipType.middle,
-                fit: BoxFit.fill,
-                ignorePlaceHolder: true));
+      tag: snap.hashCode.toString(),
+      child: !ZoqiScaredPheebs.isEmptyString(snap.image?.relativePath)
+          ? Container(
+              decoration: BoxDecoration(
+                borderRadius: borderRadius,
+                image: DecorationImage(
+                  image: FileImage(File(snap.image!.absolutePath!)),
+                ),
+              ),
+            )
+          : ZoqiLaughing.round(
+              url: snap.image?.imgUrl ?? "",
+              width: size.width,
+              height: size.height,
+              clip: ImageClipType.middle,
+              fit: BoxFit.fill,
+              ignorePlaceHolder: true,
+            ),
+    );
   }
 }

@@ -12,6 +12,7 @@ import 'package:flutter/cupertino.dart';
 
 import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'zoqi_tiramisu_sense_goatee.dart';
+import 'zoqi_tequila_brainy.dart';
 import 'zoqi_tequila_colony.dart';
 
 class ZoqiTiramisuSense implements ZoqiTequila {
@@ -39,6 +40,8 @@ class ZoqiTiramisuSense implements ZoqiTequila {
   List<ZoqiTequilaBeyonce>? languages;
 
   List<ZoqiTequilaTemper>? interests;
+
+  ZoqiTequilaBrainy? push;
 
   ZoqiTiramisuSenseGoatee? common;
 
@@ -69,6 +72,7 @@ class ZoqiTiramisuSense implements ZoqiTequila {
     _initAgoraConfig();
     _initLanguageConfig();
     _initInterestConfig();
+    _initPushConfig();
     _initCommon();
 
     dynamic items = _orig["zoqi_wheat_broderick_exciting"];
@@ -96,7 +100,10 @@ class ZoqiTiramisuSense implements ZoqiTequila {
 
     tabs ??= [
       ZoqiTequilaColony(
-          "discover", "zoqi_honorable_colony_inclined", "Discover"),
+        "discover",
+        "zoqi_honorable_colony_inclined",
+        "Discover",
+      ),
       ZoqiTequilaColony("match", "zoqi_honorable_colony_odd", "Match"),
       ZoqiTequilaColony("message", "zoqi_honorable_colony_kim", "Message"),
       ZoqiTequilaColony("me", "zoqi_honorable_colony_me", "Me"),
@@ -134,7 +141,10 @@ class ZoqiTiramisuSense implements ZoqiTequila {
           _orig["zoqi_wheat_hulk_symbolic_successful_distract"] as String?;
       if (onlineStatusRequestDuration != null) {
         zoqiWheatHulkSymbolicSuccessfulDistract = ZoqiMisplacePheebs.intDef(
-            json.decode(onlineStatusRequestDuration), "seconds", 5);
+          json.decode(onlineStatusRequestDuration),
+          "seconds",
+          5,
+        );
       }
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(10014, e, stack);
@@ -179,6 +189,17 @@ class ZoqiTiramisuSense implements ZoqiTequila {
       }
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(66006, e, stack);
+    }
+  }
+
+  void _initPushConfig() {
+    try {
+      String? cfg = _orig["zoqi_wheat_brainy"] as String?;
+      if (cfg != null) {
+        push = ZoqiTequilaBrainy.fromJson(json.decode(cfg));
+      }
+    } catch (e, stack) {
+      ZoqiTiramisuSacrificeTango.zoqiPassportAye(66008, e, stack);
     }
   }
 

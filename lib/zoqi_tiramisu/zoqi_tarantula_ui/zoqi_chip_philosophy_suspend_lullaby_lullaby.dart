@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_overtire_jinx.dart';
+import 'zoqi_teepee_cake.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

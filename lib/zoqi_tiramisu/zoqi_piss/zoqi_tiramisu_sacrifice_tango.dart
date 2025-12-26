@@ -59,8 +59,11 @@ class ZoqiTiramisuSacrificeTango {
     }
   }
 
-  static String zoqiEricaAlibiLunge(Object? error, StackTrace? stack,
-      {int sourceCode = -10}) {
+  static String zoqiEricaAlibiLunge(
+    Object? error,
+    StackTrace? stack, {
+    int sourceCode = -10,
+  }) {
     if (stack == null) {
       String errorMsg = "NULL";
       if (error != null) errorMsg = error.toString();
@@ -128,14 +131,15 @@ class ZoqiTiramisuSacrificeTango {
   }
 
   static void zoqiMoodyDisturbing(
-      String type,
-      String relatedId,
-      int preBufferDuration,
-      int bufferingTimes,
-      int bufferingTotalDuration,
-      String closeType,
-      int progress,
-      {int popupsTimes = 0}) {
+    String type,
+    String relatedId,
+    int preBufferDuration,
+    int bufferingTimes,
+    int bufferingTotalDuration,
+    String closeType,
+    int progress, {
+    int popupsTimes = 0,
+  }) {
     final content = StringBuffer(type)
       ..write("|")
       ..write(relatedId)
@@ -155,11 +159,12 @@ class ZoqiTiramisuSacrificeTango {
     zoqiCosmologyTiramisuSacrificeWindshield(6, content.toString());
   }
 
-  static void _zoqiShenaniganManner(
-      {String name = "",
-      String param1 = "0",
-      String param2 = "0",
-      int durationTime = 0}) {
+  static void _zoqiShenaniganManner({
+    String name = "",
+    String param1 = "0",
+    String param2 = "0",
+    int durationTime = 0,
+  }) {
     var content = StringBuffer(name);
     content.write("|$param1");
     content.write("|$param2");
@@ -173,76 +178,95 @@ class ZoqiTiramisuSacrificeTango {
 
   static void zoqiLockCubbyDetermine(bool success, {int durationTime = 0}) {
     _zoqiShenaniganManner(
-        name: "AUTO_RECEIVE_COUPON",
-        param2: success ? "1" : "0",
-        durationTime: durationTime);
+      name: "AUTO_RECEIVE_COUPON",
+      param2: success ? "1" : "0",
+      durationTime: durationTime,
+    );
   }
 
   static void zoqiVisitDetermineKyle({int durationTime = 0}) {
     _zoqiShenaniganManner(
-        name: "HANDLE_COUPON_DIALOG", durationTime: durationTime);
+      name: "HANDLE_COUPON_DIALOG",
+      durationTime: durationTime,
+    );
   }
 
   static void zoqiParadigmAiChipIn(int type, int resultType) {
     _zoqiShenaniganManner(
-        name: "SHOW_AI_CALL_IN",
-        param1: type.toString(),
-        param2: resultType.toString());
+      name: "SHOW_AI_CALL_IN",
+      param1: type.toString(),
+      param2: resultType.toString(),
+    );
   }
 
-  static void zoqiVisitAiChipIn(int type, int resultType,
-      {int durationTime = 0}) {
+  static void zoqiVisitAiChipIn(
+    int type,
+    int resultType, {
+    int durationTime = 0,
+  }) {
     _zoqiShenaniganManner(
-        name: "HANDLE_AI_CALL_IN",
-        param1: type.toString(),
-        param2: resultType.toString(),
-        durationTime: durationTime);
+      name: "HANDLE_AI_CALL_IN",
+      param1: type.toString(),
+      param2: resultType.toString(),
+      durationTime: durationTime,
+    );
   }
 
   static void zoqiChipInFrankie(String param, int resultType) {
     _zoqiShenaniganManner(
-        name: "CALL_IN_BUSY", param1: param, param2: resultType.toString());
+      name: "CALL_IN_BUSY",
+      param1: param,
+      param2: resultType.toString(),
+    );
   }
 
   static void zoqiParadigmChipIn(int resultType, {int durationTime = 0}) {
     _zoqiShenaniganManner(
-        name: "SHOW_CALL_IN",
-        param2: resultType.toString(),
-        durationTime: durationTime);
+      name: "SHOW_CALL_IN",
+      param2: resultType.toString(),
+      durationTime: durationTime,
+    );
   }
 
   static void zoqiVisitChipIn(int resultType, {int durationTime = 0}) {
     _zoqiShenaniganManner(
-        name: "HANDLE_CALL_IN",
-        param2: resultType.toString(),
-        durationTime: durationTime);
+      name: "HANDLE_CALL_IN",
+      param2: resultType.toString(),
+      durationTime: durationTime,
+    );
   }
 
   static void zoqiChipTelephone(int type, int resultType) {
     _zoqiShenaniganManner(
-        name: "CALL_OUT",
-        param1: type.toString(),
-        param2: resultType.toString());
+      name: "CALL_OUT",
+      param1: type.toString(),
+      param2: resultType.toString(),
+    );
   }
 
   static void zoqiSessionUpSalvage(int resultType) {
     _zoqiShenaniganManner(
-        name: "PICK_UP_RESULT", param2: resultType.toString());
+      name: "PICK_UP_RESULT",
+      param2: resultType.toString(),
+    );
   }
 
   static void zoqiPaigeDiane(int type, int resultType) {
     _zoqiShenaniganManner(
-        name: "ASK_PERMISSION",
-        param1: type.toString(),
-        param2: resultType.toString());
+      name: "ASK_PERMISSION",
+      param1: type.toString(),
+      param2: resultType.toString(),
+    );
   }
 
-  static void zoqiWristMurderer(String url,
-      {int resultCode = 200,
-      int durationTime = 0,
-      int decryptionTime = 0,
-      Object? e,
-      StackTrace? s}) {
+  static void zoqiWristMurderer(
+    String url, {
+    int resultCode = 200,
+    int durationTime = 0,
+    int decryptionTime = 0,
+    Object? e,
+    StackTrace? s,
+  }) {
     String failReason = zoqiEricaAlibiLunge(e, s);
 
     StringBuffer content = StringBuffer(url)
@@ -257,11 +281,12 @@ class ZoqiTiramisuSacrificeTango {
     zoqiCosmologyTiramisuSacrificeWindshield(8, content.toString());
   }
 
-  static void _zoqiArmorManner(
-      {String name = "",
-      String type = "",
-      String result = "",
-      int durationTime = 0}) {
+  static void _zoqiArmorManner({
+    String name = "",
+    String type = "",
+    String result = "",
+    int durationTime = 0,
+  }) {
     StringBuffer content = StringBuffer(name);
     content.write("|");
     content.write(type);
@@ -282,7 +307,10 @@ class ZoqiTiramisuSacrificeTango {
 
   static void socketAuth(int type, {int result = 0}) {
     _zoqiArmorManner(
-        name: "AUTH", type: type.toString(), result: result.toString());
+      name: "AUTH",
+      type: type.toString(),
+      result: result.toString(),
+    );
   }
 
   static void socketError(Object error, StackTrace? stack) {
@@ -310,7 +338,10 @@ class ZoqiTiramisuSacrificeTango {
   }
 
   static void zoqiIllustrateSalvage(
-      int fromType, int result, int durationTime) {
+    int fromType,
+    int result,
+    int durationTime,
+  ) {
     String string = "$fromType/$result/$durationTime";
     _zoqiPukeManner(name: "IAP_RESULT", result: string);
   }
@@ -320,20 +351,32 @@ class ZoqiTiramisuSacrificeTango {
     _zoqiPukeManner(name: "CLICK_GOOD", result: string);
   }
 
-  static void zoqiPukeBeverage(int count,
-      {String productId = "0", double price = 0}) {
+  static void zoqiPukeBeverage(
+    int count, {
+    String productId = "0",
+    double price = 0,
+  }) {
     String string = "$count/$price";
     _zoqiPukeManner(name: "PAY_OPTIONS", result: string);
   }
 
   static void zoqiFirstbornPuke(
-      int payMode, String productId, String priceStr) {
+    int payMode,
+    String productId,
+    String priceStr,
+  ) {
     String string = "$payMode/$productId/$priceStr";
     _zoqiPukeManner(name: "CLICK_PAY", result: string);
   }
 
-  static void zoqiCroissantH5(String orderId, int payMode, String url,
-      bool success, int durationTime, String errorCode) {
+  static void zoqiCroissantH5(
+    String orderId,
+    int payMode,
+    String url,
+    bool success,
+    int durationTime,
+    String errorCode,
+  ) {
     int result = success ? 1 : 0;
     String string = "$orderId/$payMode/$url/$result/$durationTime/$errorCode";
     _zoqiPukeManner(name: "OPEN_H5", result: string);
@@ -360,14 +403,18 @@ class ZoqiTiramisuSacrificeTango {
       if (kDebugMode) return true;
       return trackTypes!.contains(type);
     } else {
-      saveWhenNotConnect
-          .add(ZoqiSacrificeWindshieldGentleman(type, content, time));
+      saveWhenNotConnect.add(
+        ZoqiSacrificeWindshieldGentleman(type, content, time),
+      );
       return false;
     }
   }
 
-  static void zoqiCosmologyTiramisuSacrificeWindshield(int type, String content,
-      {int time = -1}) async {
+  static void zoqiCosmologyTiramisuSacrificeWindshield(
+    int type,
+    String content, {
+    int time = -1,
+  }) async {
     try {
       if (!_zoqiPriceScared(type, content, time)) {
         return;
@@ -378,7 +425,10 @@ class ZoqiTiramisuSacrificeTango {
       }
 
       final record = ZoqiSacrificeWindshieldGentleman(
-          type, content, DateTime.now().millisecondsSinceEpoch);
+        type,
+        content,
+        DateTime.now().millisecondsSinceEpoch,
+      );
       if (zoqiIsArmorTattletale()) {
         zoqiCosmologySacrificeWindshield(record);
       } else {
@@ -401,12 +451,14 @@ class ZoqiTiramisuSacrificeTango {
   }
 
   static void zoqiCosmologySacrificeWindshield(
-      ZoqiSacrificeWindshieldGentleman data) {
+    ZoqiSacrificeWindshieldGentleman data,
+  ) {
     final req = AppTrackRecord.create();
     req.guid = ZOQI.zoqiEureka.getGUID().guid;
     req.deviceId = ZOQI.deviceService.deviceId();
     req.uid = ZoqiScaredPheebs.toInt64(
-        ZOQI.zoqiBeehive == null ? 0 : ZOQI.zoqiBeehive!.user.uid);
+      ZOQI.zoqiBeehive == null ? 0 : ZOQI.zoqiBeehive!.user.uid,
+    );
     req.type = data.type;
     req.time = ZoqiScaredPheebs.toInt64(data.time);
     req.content = data.content;
@@ -418,8 +470,11 @@ class ZoqiTiramisuSacrificeTango {
       if (!zoqiIsArmorTattletale()) return;
       if (saveWhenNotConnect.isNotEmpty) {
         ZoqiSacrificeWindshieldGentleman data = saveWhenNotConnect.removeAt(0);
-        zoqiCosmologyTiramisuSacrificeWindshield(data.type, data.content,
-            time: data.time);
+        zoqiCosmologyTiramisuSacrificeWindshield(
+          data.type,
+          data.content,
+          time: data.time,
+        );
         if (saveWhenNotConnect.isNotEmpty) {
           Future.delayed(const Duration(milliseconds: 200), (() {
             onSocketConnect();
@@ -433,12 +488,13 @@ class ZoqiTiramisuSacrificeTango {
     Map<String, dynamic> params = {
       "uid": ZOQI.uidOrZero(),
       "deviceId": ZOQI.deviceService.deviceId(),
-      "logs": logs
+      "logs": logs,
     };
     ZOQI.http
         .submit(1020, params, showLoadingUI: false, autoToastOnError: false)
-        .then((value) =>
-            logger.w("ZoqiSacrifice zoqiHomemadeIkea submit:$value"));
+        .then(
+          (value) => logger.w("ZoqiSacrifice zoqiHomemadeIkea submit:$value"),
+        );
   }
 
   static void pushNotificationClick(String pushUrl) {

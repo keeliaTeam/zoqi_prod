@@ -9,6 +9,7 @@ class ZoqiMotorizeUrination {
     this.title,
     this.url, {
     this.showNavbar = true,
+
     this.showHtmlTitle = false,
   });
 }

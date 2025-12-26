@@ -137,7 +137,9 @@ class ZoqiEureka {
   }
 
   List<T> getJsonList<T>(
-      String name, T Function(Map<String, dynamic>) decoder) {
+    String name,
+    T Function(Map<String, dynamic>) decoder,
+  ) {
     String? val = g.read(name);
     if (val == null) {
       return [];
@@ -180,8 +182,10 @@ class ZoqiEureka {
   }
 
   ZoqiTequilaCoupleScold? clientInfo() {
-    return getJson(zoqi_eureka_davis_couple_scold,
-        (p0) => ZoqiTequilaCoupleScold.fromJson(p0));
+    return getJson(
+      zoqi_eureka_davis_couple_scold,
+      (p0) => ZoqiTequilaCoupleScold.fromJson(p0),
+    );
   }
 
   static String? guid;
@@ -220,8 +224,10 @@ class ZoqiEureka {
   }
 
   ZoqiArmyMonologue? userRuntime(int uid) {
-    return getJson('$zoqi_eureka_davis_monologue_$uid',
-        (p0) => ZoqiArmyMonologue.fromJson(p0));
+    return getJson(
+      '$zoqi_eureka_davis_monologue_$uid',
+      (p0) => ZoqiArmyMonologue.fromJson(p0),
+    );
   }
 
   void setThirdPayOrdersString(int uid, String info) {
@@ -254,8 +260,10 @@ class ZoqiEureka {
   }
 
   ZoqiKimDesireGentleman? systemNotifyMsg() {
-    return getJson('$zoqi_eureka_davis_army_abraham_hippo${ZOQI.uid()}',
-        (p0) => ZoqiKimDesireGentleman.fromJson(p0));
+    return getJson(
+      '$zoqi_eureka_davis_army_abraham_hippo${ZOQI.uid()}',
+      (p0) => ZoqiKimDesireGentleman.fromJson(p0),
+    );
   }
 
   void saveUserSnapLastSyncKey(int uid, int syncKey) {
@@ -311,11 +319,15 @@ class ZoqiEureka {
   }
 
   ZoqiTequilaBeverageBixby? getPayOptions() {
-    getJson(zoqi_eureka_davis_beverage_bixby,
-        (p0) => {logger.d("getPayOptions json = $p0")});
+    getJson(
+      zoqi_eureka_davis_beverage_bixby,
+      (p0) => {logger.d("getPayOptions json = $p0")},
+    );
 
-    return getJson(zoqi_eureka_davis_beverage_bixby,
-        (p0) => ZoqiTequilaBeverageBixby.fromJson(p0));
+    return getJson(
+      zoqi_eureka_davis_beverage_bixby,
+      (p0) => ZoqiTequilaBeverageBixby.fromJson(p0),
+    );
   }
 
   int getEnterAppTimes() {
@@ -326,8 +338,10 @@ class ZoqiEureka {
     set(zoqi_eureka_davis_ceiling_tiramisu_toxic, times);
   }
 
-  int getMatchRemainingFreeCount(
-      {int maxFreeCount = 5, bool isEveryDayFree = true}) {
+  int getMatchRemainingFreeCount({
+    int maxFreeCount = 5,
+    bool isEveryDayFree = true,
+  }) {
     String oldTimeCount = get(zoqi_eureka_davis_odd_ambiguous_spender_less, "");
     if (ZoqiScaredPheebs.isEmpty(oldTimeCount)) {
       setMatchRemainingFreeCount(maxFreeCount);

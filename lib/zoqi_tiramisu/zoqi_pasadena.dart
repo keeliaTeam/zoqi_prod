@@ -150,7 +150,7 @@ class ZoqiPasadena {
       ZoqiMicrowaveJealousyKyleLullaby,
       ZoqiBroderickKyleLullaby,
       ZoqiJealousyIndoorLullaby,
-      ZoqiPukeSweatyLullaby
+      ZoqiPukeSweatyLullaby,
     ].contains(Get.currentRoute);
   }
 }
@@ -160,162 +160,202 @@ class ZoqiTarantula {
 
   static final routes = [
     GetPage(
-        name: ZoqiPasadena.ZoqiCathyLullaby,
-        page: () => ZoqiCathyLullaby(),
-        binding: ZoqiCathyImproperly()),
+      name: ZoqiPasadena.ZoqiCathyLullaby,
+      page: () => ZoqiCathyLullaby(),
+      binding: ZoqiCathyImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiHarmlessLullaby,
-        page: () => ZoqiHarmlessLullaby(),
-        binding: ZoqiHarmlessImproperly(),
-        transition: Transition.fadeIn),
+      name: ZoqiPasadena.ZoqiHarmlessLullaby,
+      page: () => ZoqiHarmlessLullaby(),
+      binding: ZoqiHarmlessImproperly(),
+      transition: Transition.fadeIn,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiStadiumLullaby,
-        page: () => ZoqiStadiumLullaby(),
-        binding: ZoqiStadiumImproperly(),
-        transition: Transition.fadeIn),
+      name: ZoqiPasadena.ZoqiStadiumLullaby,
+      page: () => ZoqiStadiumLullaby(),
+      binding: ZoqiStadiumImproperly(),
+      transition: Transition.fadeIn,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiStadiumKryptonian,
-        page: () => ZoqiStadiumKryptonianLullaby(),
-        binding: ZoqiStadiumKryptonianImproperly(),
-        opaque: false,
-        transition: Transition.downToUp),
+      name: ZoqiPasadena.ZoqiStadiumKryptonian,
+      page: () => ZoqiStadiumKryptonianLullaby(),
+      binding: ZoqiStadiumKryptonianImproperly(),
+      opaque: false,
+      transition: Transition.downToUp,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiChipHippoLullaby,
-        page: () => const ZoqiChipHippoLullaby(),
-        binding: ZoqiChipHippoImproperly()),
+      name: ZoqiPasadena.ZoqiChipHippoLullaby,
+      page: () => const ZoqiChipHippoLullaby(),
+      binding: ZoqiChipHippoImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiDisturbingKimLullaby,
-        page: () => const ZoqiDisturbingKimLullaby(),
-        binding: ZoqiDisturbingKimImproperly()),
+      name: ZoqiPasadena.ZoqiDisturbingKimLullaby,
+      page: () => const ZoqiDisturbingKimLullaby(),
+      binding: ZoqiDisturbingKimImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiDisturbingKimAttendanceLullaby,
-        page: () => ZoqiDisturbingKimAttendanceLullaby(),
-        binding: ZoqiDisturbingKimAttendanceImproperly()),
+      name: ZoqiPasadena.ZoqiDisturbingKimAttendanceLullaby,
+      page: () => ZoqiDisturbingKimAttendanceLullaby(),
+      binding: ZoqiDisturbingKimAttendanceImproperly(),
+    ),
+
     GetPage(
-        name: ZoqiPasadena.ZoqiMotorizeLullaby,
-        page: () => ZoqiMotorizeLullaby(),
-        binding: ZoqiMotorizeImproperly()),
+      name: ZoqiPasadena.ZoqiMotorizeLullaby,
+      page: () => ZoqiMotorizeLullaby(),
+      binding: ZoqiMotorizeImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiInstantlyTiramisuLullaby,
-        page: () => ZoqiInstantlyTiramisuLullaby(),
-        binding: ZoqiInstantlyTiramisuImproperly()),
+      name: ZoqiPasadena.ZoqiInstantlyTiramisuLullaby,
+      page: () => ZoqiInstantlyTiramisuLullaby(),
+      binding: ZoqiInstantlyTiramisuImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiHockeyLullaby,
-        page: () => ZoqiHockeyLullaby(),
-        binding: ZoqiHockeyImproperly()),
+      name: ZoqiPasadena.ZoqiHockeyLullaby,
+      page: () => ZoqiHockeyLullaby(),
+      binding: ZoqiHockeyImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiAutographLullaby,
-        page: () => ZoqiAutographLullaby(),
-        binding: ZoqiAutographImproperly(),
-        transition: Transition.noTransition),
+      name: ZoqiPasadena.ZoqiAutographLullaby,
+      page: () => ZoqiAutographLullaby(),
+      binding: ZoqiAutographImproperly(),
+      transition: Transition.noTransition,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiAutographBackwardsLullaby,
-        page: () => const ZoqiAutographBackwardsLullaby(),
-        binding: ZoqiAutographBackwardsImproperly(),
-        transition: Transition.noTransition),
+      name: ZoqiPasadena.ZoqiAutographBackwardsLullaby,
+      page: () => const ZoqiAutographBackwardsLullaby(),
+      binding: ZoqiAutographBackwardsImproperly(),
+      transition: Transition.noTransition,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiAutographDiaphragmLullaby,
-        page: () => ZoqiAutographDiaphragmLullaby(),
-        binding: ZoqiAutographDiaphragmImproperly(),
-        transition: Transition.noTransition),
+      name: ZoqiPasadena.ZoqiAutographDiaphragmLullaby,
+      page: () => ZoqiAutographDiaphragmLullaby(),
+      binding: ZoqiAutographDiaphragmImproperly(),
+      transition: Transition.noTransition,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiAutographPieceLullaby,
-        page: () => ZoqiAutographPieceLullaby(),
-        binding: ZoqiAutographPieceImproperly(),
-        transition: Transition.noTransition),
+      name: ZoqiPasadena.ZoqiAutographPieceLullaby,
+      page: () => ZoqiAutographPieceLullaby(),
+      binding: ZoqiAutographPieceImproperly(),
+      transition: Transition.noTransition,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiAutographHumidityLullaby,
-        page: () => ZoqiAutographHumidityLullaby(),
-        binding: ZoqiAutographHumidityImproperly(),
-        transition: Transition.noTransition),
+      name: ZoqiPasadena.ZoqiAutographHumidityLullaby,
+      page: () => ZoqiAutographHumidityLullaby(),
+      binding: ZoqiAutographHumidityImproperly(),
+      transition: Transition.noTransition,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiJealousyIndoorLullaby,
-        page: () => const ZoqiJealousyIndoorLullaby(),
-        binding: ZoqiJealousyIndoorImproperly()),
+      name: ZoqiPasadena.ZoqiJealousyIndoorLullaby,
+      page: () => const ZoqiJealousyIndoorLullaby(),
+      binding: ZoqiJealousyIndoorImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiMicrowaveJealousyKyleLullaby,
-        page: () => ZoqiMicrowaveJealousyKyleLullaby(),
-        binding: ZoqiMicrowaveJealousyKyleImproperly(),
-        opaque: false,
-        transition: Transition.downToUp),
+      name: ZoqiPasadena.ZoqiMicrowaveJealousyKyleLullaby,
+      page: () => ZoqiMicrowaveJealousyKyleLullaby(),
+      binding: ZoqiMicrowaveJealousyKyleImproperly(),
+      opaque: false,
+      transition: Transition.downToUp,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiBroderickIndoorLullaby,
-        page: () => const ZoqiBroderickIndoorLullaby(),
-        binding: ZoqiBroderickIndoorImproperly()),
+      name: ZoqiPasadena.ZoqiBroderickIndoorLullaby,
+      page: () => const ZoqiBroderickIndoorLullaby(),
+      binding: ZoqiBroderickIndoorImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiBroderickKyleLullaby,
-        page: () => ZoqiBroderickKyleLullaby(),
-        binding: ZoqiBroderickKyleImproperly(),
-        opaque: false,
-        transition: Transition.downToUp),
+      name: ZoqiPasadena.ZoqiBroderickKyleLullaby,
+      page: () => ZoqiBroderickKyleLullaby(),
+      binding: ZoqiBroderickKyleImproperly(),
+      opaque: false,
+      transition: Transition.downToUp,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiChipDetermineLullaby,
-        page: () => const ZoqiChipDetermineLullaby(),
-        binding: ZoqiChipDetermineImproperly(),
-        opaque: false,
-        transition: Transition.downToUp),
+      name: ZoqiPasadena.ZoqiChipDetermineLullaby,
+      page: () => const ZoqiChipDetermineLullaby(),
+      binding: ZoqiChipDetermineImproperly(),
+      opaque: false,
+      transition: Transition.downToUp,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiPukeSweatyLullaby,
-        page: () => const ZoqiPukeSweatyLullaby(),
-        binding: ZoqiPukeSweatyImproperly()),
+      name: ZoqiPasadena.ZoqiPukeSweatyLullaby,
+      page: () => const ZoqiPukeSweatyLullaby(),
+      binding: ZoqiPukeSweatyImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiSurfaceLullaby,
-        page: () => const ZoqiSurfaceLullaby(),
-        binding: ZoqiSurfaceImproperly()),
+      name: ZoqiPasadena.ZoqiSurfaceLullaby,
+      page: () => const ZoqiSurfaceLullaby(),
+      binding: ZoqiSurfaceImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiOveruseScoldLullaby,
-        page: () => const ZoqiOveruseScoldLullaby(),
-        binding: ZoqiOveruseScoldImproperly()),
+      name: ZoqiPasadena.ZoqiOveruseScoldLullaby,
+      page: () => const ZoqiOveruseScoldLullaby(),
+      binding: ZoqiOveruseScoldImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiDivertIndoorLullaby,
-        page: () => const ZoqiDivertIndoorLullaby(),
-        binding: ZoqiDivertIndoorImproperly()),
+      name: ZoqiPasadena.ZoqiDivertIndoorLullaby,
+      page: () => const ZoqiDivertIndoorLullaby(),
+      binding: ZoqiDivertIndoorImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiPropPukeGalleriaLullaby,
-        page: () => ZoqiPropPukeGalleriaLullaby(),
-        binding: ZoqiPropPukeGalleriaImproperly()),
+      name: ZoqiPasadena.ZoqiPropPukeGalleriaLullaby,
+      page: () => ZoqiPropPukeGalleriaLullaby(),
+      binding: ZoqiPropPukeGalleriaImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiUpsettingIndoorLullaby,
-        page: () => ZoqiUpsettingIndoorLullaby(),
-        binding: ZoqiUpsettingIndoorImproperly()),
+      name: ZoqiPasadena.ZoqiUpsettingIndoorLullaby,
+      page: () => ZoqiUpsettingIndoorLullaby(),
+      binding: ZoqiUpsettingIndoorImproperly(),
+    ),
+
     GetPage(
-        name: ZoqiPasadena.ZoqiKimIndoorLullaby,
-        page: () => ZoqiKimIndoorLullaby(),
-        binding: ZoqiKimIndoorImproperly()),
+      name: ZoqiPasadena.ZoqiKimIndoorLullaby,
+      page: () => ZoqiKimIndoorLullaby(),
+      binding: ZoqiKimIndoorImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiKimLullaby,
-        page: () => ZoqiKimLullaby(),
-        binding: ZoqiKimImproperly()),
+      name: ZoqiPasadena.ZoqiKimLullaby,
+      page: () => ZoqiKimLullaby(),
+      binding: ZoqiKimImproperly(),
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiAbrahamHippoLullaby,
-        page: () => const ZoqiAbrahamHippoLullaby(),
-        binding: ZoqiAbrahamHippoImproperly()),
+      name: ZoqiPasadena.ZoqiAbrahamHippoLullaby,
+      page: () => const ZoqiAbrahamHippoLullaby(),
+      binding: ZoqiAbrahamHippoImproperly(),
+    ),
+
     GetPage(
-        name: ZoqiPasadena.ZoqiExplosivePlaywrightLullaby,
-        page: () => const ZoqiExplosivePlaywrightLullaby(),
-        binding: ZoqiExplosivePlaywrightImproperly(),
-        opaque: false,
-        transition: Transition.downToUp),
+      name: ZoqiPasadena.ZoqiExplosivePlaywrightLullaby,
+      page: () => const ZoqiExplosivePlaywrightLullaby(),
+      binding: ZoqiExplosivePlaywrightImproperly(),
+      opaque: false,
+      transition: Transition.downToUp,
+    ),
+
     GetPage(
-        name: ZoqiPasadena.ZoqiSVGALullaby,
-        page: () => ZoqiAlcoholismSting(),
-        opaque: false,
-        transition: Transition.fade),
+      name: ZoqiPasadena.ZoqiSVGALullaby,
+      page: () => ZoqiAlcoholismSting(),
+      opaque: false,
+      transition: Transition.fade,
+    ),
     GetPage(
-        name: ZoqiPasadena.ZoqiDulyAttendanceLullaby,
-        page: () => ZoqiDulyAttendanceLullaby(),
-        opaque: false,
-        transition: Transition.fade),
+      name: ZoqiPasadena.ZoqiDulyAttendanceLullaby,
+      page: () => ZoqiDulyAttendanceLullaby(),
+      opaque: false,
+      transition: Transition.fade,
+    ),
+
     GetPage(
-        name: ZoqiPasadena.ZoqiMyConcedeLullaby,
-        page: () => ZoqiMyConcedeLullaby(),
-        binding: ZoqiMyConcedeImproperly(),
-        opaque: false,
-        transition: Transition.fade),
+      name: ZoqiPasadena.ZoqiMyConcedeLullaby,
+      page: () => ZoqiMyConcedeLullaby(),
+      binding: ZoqiMyConcedeImproperly(),
+      opaque: false,
+      transition: Transition.fade,
+    ),
+
     GetPage(
-        name: ZoqiPasadena.ZoqiDulyLullaby,
-        page: () => ZoqiDulyLullaby(),
-        binding: ZoqiDulyImproperly()),
+      name: ZoqiPasadena.ZoqiDulyLullaby,
+      page: () => ZoqiDulyLullaby(),
+      binding: ZoqiDulyImproperly(),
+    ),
   ];
 }
 
@@ -326,10 +366,34 @@ class ZoqiPioneerTiming extends NavigatorObserver {
 
   factory ZoqiPioneerTiming() => _instance;
 
-  Route<dynamic>? videoChatRoute;
-
   static ZoqiPioneerTiming getInstance() {
     return _instance;
+  }
+
+  static final List<Route> _appRoutes = [];
+
+  void _addRoute(Route? route) {
+    if (route == null) return;
+    _appRoutes.add(route);
+  }
+
+  static void _removeRoute(Route? route) {
+    _appRoutes.remove(route);
+  }
+
+  static bool hasPageRoute(String routeName) {
+    return _appRoutes
+            .where((element) => element.settings.name == routeName)
+            .lastOrNull !=
+        null;
+  }
+
+  static void removeRoute(String routeName) {
+    Route? route = _appRoutes
+        .where((element) => element.settings.name == routeName)
+        .lastOrNull;
+    if (route == null) return;
+    Get.removeRoute(route);
   }
 
   @override
@@ -337,18 +401,14 @@ class ZoqiPioneerTiming extends NavigatorObserver {
     super.didPush(route, previousRoute);
     onPause(previousRoute?.settings.name);
     onResume(route.settings.name);
-    if (route.settings.name == ZoqiPasadena.ZoqiDisturbingKimLullaby) {
-      videoChatRoute = route;
-    }
+    _addRoute(route);
   }
 
   @override
   void didPop(Route<dynamic> route, Route<dynamic>? previousRoute) {
     super.didPop(route, previousRoute);
     onPause(route.settings.name);
-    if (route.settings.name == ZoqiPasadena.ZoqiDisturbingKimLullaby) {
-      videoChatRoute = null;
-    }
+    _removeRoute(route);
     onResume(previousRoute?.settings.name);
   }
 
@@ -356,9 +416,7 @@ class ZoqiPioneerTiming extends NavigatorObserver {
   void didRemove(Route<dynamic> route, Route<dynamic>? previousRoute) {
     super.didRemove(route, previousRoute);
     onPause(route.settings.name);
-    if (route.settings.name == ZoqiPasadena.ZoqiDisturbingKimLullaby) {
-      videoChatRoute = null;
-    }
+    _removeRoute(route);
     onResume(previousRoute?.settings.name);
   }
 
@@ -366,15 +424,16 @@ class ZoqiPioneerTiming extends NavigatorObserver {
   void didReplace({Route<dynamic>? newRoute, Route<dynamic>? oldRoute}) {
     super.didReplace(newRoute: newRoute, oldRoute: oldRoute);
     onPause(oldRoute?.settings.name);
-    if (oldRoute?.settings.name == ZoqiPasadena.ZoqiDisturbingKimLullaby) {
-      videoChatRoute = null;
-    }
+    _removeRoute(oldRoute);
     onResume(newRoute?.settings.name);
+    _addRoute(newRoute);
   }
 
   @override
   void didStartUserGesture(
-      Route<dynamic> route, Route<dynamic>? previousRoute) {
+    Route<dynamic> route,
+    Route<dynamic>? previousRoute,
+  ) {
     super.didStartUserGesture(route, previousRoute);
   }
 
@@ -434,7 +493,8 @@ class ZoqiPioneerTiming extends NavigatorObserver {
         routeName.contains(ZoqiPasadena.ZoqiBroderickKyleLullaby) ||
         routeName.contains(ZoqiPasadena.ZoqiBroderickIndoorLullaby) ||
         routeName.contains(ZoqiPasadena.ZoqiPukeSweatyLullaby) ||
-        routeName.contains(ZoqiPasadena.ZoqiUpsettingIndoorLullaby)) {
+        routeName.contains(ZoqiPasadena.ZoqiUpsettingIndoorLullaby) ||
+        routeName.contains(ZoqiPasadena.ZoqiPropPukeGalleriaLullaby)) {
       return true;
     }
     return false;

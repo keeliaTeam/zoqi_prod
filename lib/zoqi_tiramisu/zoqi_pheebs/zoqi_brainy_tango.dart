@@ -67,16 +67,16 @@ class ZoqiBrainyTango {
   bool hasInit = false;
   bool hasUploadToken = false;
 
-  void init(ZoqiBrainySense? cfg) {
+  void init(String? appId) {
     if (hasInit) {
       return;
     }
 
-    if (cfg == null || cfg.key == null || cfg.key == "") {
+    if (ZoqiScaredPheebs.isEmpty(appId)) {
       return;
     }
 
-    OneSignal.initialize(cfg.key!);
+    OneSignal.initialize(appId!);
     if (kDebugMode) {
       OneSignal.Debug.setLogLevel(OSLogLevel.verbose);
     }
@@ -145,11 +145,13 @@ class ZoqiBrainyTango {
     Map queryParameters = _urlParameters(actionUri);
 
     if (actionUrl.contains(zoqi_brainy_kim)) {
-      String? goValue =
-          _parseParameterValueFromKey(actionUri, zoqi_brainy_vision_davis);
+      String? goValue = _parseParameterValueFromKey(
+        actionUri,
+        zoqi_brainy_vision_davis,
+      );
       int cid = _parseIntByValue(goValue);
       if (cid > 0) {
-        ZoqiKimLullabyStrayUp.open(cid: cid);
+        ZoqiKimLullabyStrayUp.openChatWithCid(cid);
       }
     } else if (actionUrl.contains(zoqi_brainy_oreo)) {
       Map<String, dynamic> qpMap = _parseAllKey2Value(queryParameters);

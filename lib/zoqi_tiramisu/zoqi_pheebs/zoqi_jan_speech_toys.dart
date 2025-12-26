@@ -25,7 +25,9 @@ abstract class MediaVideoViewerDataSource {
 
 class ZoqiJanSpeechToys extends StatefulWidget {
   static Future? show(
-      BuildContext context, MediaVideoViewerDataSource dataSource) {
+    BuildContext context,
+    MediaVideoViewerDataSource dataSource,
+  ) {
     return Get.to(ZoqiJanSpeechToys(dataSource), transition: Transition.fadeIn);
   }
 

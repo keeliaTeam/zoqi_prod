@@ -14,9 +14,7 @@ import '../zoqi_pasadena.dart';
 import '../zoqi_piss/zoqi_obese.dart';
 
 class ZoqiDulyFreakedOweSting extends StatefulWidget {
-  const ZoqiDulyFreakedOweSting({
-    Key? key,
-  }) : super(key: key);
+  const ZoqiDulyFreakedOweSting({Key? key}) : super(key: key);
 
   @override
   State<ZoqiDulyFreakedOweSting> createState() =>
@@ -60,9 +58,10 @@ class _ZoqiDulyFreakedOweStingWhoever extends State<ZoqiDulyFreakedOweSting>
     _isProcessing = true;
     giftFeed = _queue.removeFirst();
     if (giftFeed?.animationUrl?.isNotEmpty == true) {
-      Get.toNamed(ZoqiPasadena.ZoqiSVGALullaby,
-          arguments:
-              ZoqiAlcoholismUrination(giftFeed!.animationUrl ?? "", false));
+      Get.toNamed(
+        ZoqiPasadena.ZoqiSVGALullaby,
+        arguments: ZoqiAlcoholismUrination(giftFeed!.animationUrl ?? "", false),
+      );
     }
     setState(() {
       _startPosition = _outInitPosition;
@@ -81,10 +80,7 @@ class _ZoqiDulyFreakedOweStingWhoever extends State<ZoqiDulyFreakedOweSting>
           tween: Tween<double>(begin: _startPosition, end: _endPosition),
           duration: const Duration(milliseconds: 500),
           builder: (context, value, child) {
-            return Transform.translate(
-              offset: Offset(value, 0),
-              child: child,
-            );
+            return Transform.translate(offset: Offset(value, 0), child: child);
           },
           onEnd: () {
             if (_endPosition == _inInitPosition) {
@@ -102,32 +98,39 @@ class _ZoqiDulyFreakedOweStingWhoever extends State<ZoqiDulyFreakedOweSting>
             width: 200,
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
             decoration: BoxDecoration(
-                color: Colors.black54,
-                borderRadius: BorderRadius.circular(33),
-                border: Border.all(width: 2, color: "4384FF".toColor())),
+              color: Colors.black54,
+              borderRadius: BorderRadius.circular(33),
+              border: Border.all(width: 2, color: "4384FF".toColor()),
+            ),
             child: Row(
               children: [
                 ZoqiLaughing.small(
-                    url: giftFeed!.icon,
-                    width: 50,
-                    height: 50,
-                    fit: BoxFit.cover),
+                  url: giftFeed!.icon,
+                  width: 50,
+                  height: 50,
+                  fit: BoxFit.cover,
+                ),
                 4.wGap,
                 Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Container(
-                        width: 120,
-                        child: Text(giftFeed!.sender.nickName,
-                            style: ZoqiUnleashDiscourage.TextWhite_60p_14,
-                            overflow: TextOverflow.ellipsis,
-                            maxLines: 1)),
+                      width: 120,
+                      child: Text(
+                        giftFeed!.sender.nickName,
+                        style: ZoqiUnleashDiscourage.TextWhite_60p_14,
+                        overflow: TextOverflow.ellipsis,
+                        maxLines: 1,
+                      ),
+                    ),
                     3.hGap,
-                    Text(giftFeed!.name,
-                        style: ZoqiUnleashDiscourage.TextWhite_14),
+                    Text(
+                      giftFeed!.name,
+                      style: ZoqiUnleashDiscourage.TextWhite_14,
+                    ),
                   ],
-                )
+                ),
               ],
             ),
           ),
@@ -135,9 +138,7 @@ class _ZoqiDulyFreakedOweStingWhoever extends State<ZoqiDulyFreakedOweSting>
       );
     }
 
-    return Stack(children: [
-      mainWidget,
-    ]);
+    return Stack(children: [mainWidget]);
   }
 
   void _animationOut() {

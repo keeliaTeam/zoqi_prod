@@ -1,97 +1,78 @@
 import 'dart:math';
-import 'zoqi_idea_dentist.dart';
+import 'zoqi_betty_folly.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_chip_philosophy_suspend_lullaby_bisexual.dart';
 
 class ZoqiChipPhilosophySuspendLullabyImproperly extends Bindings {
-  bool laThickHi_ = true;
-  double goMyPalate_ = 0.0;
-  bool owIdeaAroma_ = false;
-  bool siStagShell_ = true;
-  bool elPhilosophySolstice_ = true;
-  String beArmyParadigm_ = "";
-  bool laCleverSergei_ = false;
+  bool byStraightenKansas_ = true;
+  bool efFlickSay_ = true;
+  bool anOccasionTemper_ = true;
+  int asVisionCaptain_ = 36;
+  bool ahKimDivide_ = false;
+  String myExplosiveSolstice_ = "";
 
-  void maExoticSnob() {
-    if (elPhilosophySolstice_ && laThickHi_ && siStagShell_) {
-      elPhilosophySolstice_ = !elPhilosophySolstice_;
-      laThickHi_ = elPhilosophySolstice_;
-      siStagShell_ = elPhilosophySolstice_;
+  void etHaleyOn() {
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
+    asVisionCaptain_ = asVisionCaptain_ + 1;
+
+    ahKimDivide_ = efFlickSay_ && byStraightenKansas_;
+    if (anOccasionTemper_ && ahKimDivide_ && byStraightenKansas_) {
+      anOccasionTemper_ = !anOccasionTemper_;
+      ahKimDivide_ = anOccasionTemper_;
+      byStraightenKansas_ = anOccasionTemper_;
     }
-    beArmyParadigm_ = beArmyParadigm_.toUpperCase();
-    goMyPalate_ = 60;
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
+    if (asVisionCaptain_ > 0) {
+      asVisionCaptain_ = asVisionCaptain_ - 4;
+    }
+    asVisionCaptain_ = asVisionCaptain_ + 1;
   }
 
-  void anBackwardsJinx() {
-    goMyPalate_ = 46;
-    beArmyParadigm_ = beArmyParadigm_.toUpperCase();
-    if (goMyPalate_ > 0) {
-      goMyPalate_ = goMyPalate_ - 1;
+  void omAfraidColony() {
+    if (efFlickSay_ || ahKimDivide_ || byStraightenKansas_) {
+      efFlickSay_ = !ahKimDivide_;
+      ahKimDivide_ = !byStraightenKansas_;
+      byStraightenKansas_ = !efFlickSay_;
     }
+    byStraightenKansas_ = ahKimDivide_ || anOccasionTemper_;
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
+    asVisionCaptain_ = 56;
 
-    if (goMyPalate_ > 0) {
-      goMyPalate_ = goMyPalate_ - 1;
-    }
-    goMyPalate_ = goMyPalate_ + 1;
-    laCleverSergei_ = elPhilosophySolstice_ && owIdeaAroma_;
-
-    siStagShell_ = laThickHi_ || laCleverSergei_;
-    beArmyParadigm_ = beArmyParadigm_.toUpperCase();
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
   }
 
-  void joFossilFlick() {
-    goMyPalate_ = 54;
-
-    beArmyParadigm_ = beArmyParadigm_.toUpperCase();
-    if (laThickHi_ && elPhilosophySolstice_ && owIdeaAroma_) {
-      laThickHi_ = !laThickHi_;
-      elPhilosophySolstice_ = laThickHi_;
-      owIdeaAroma_ = laThickHi_;
+  void maStingH3() {
+    if (asVisionCaptain_ > 0) {
+      asVisionCaptain_ = asVisionCaptain_ - 3;
     }
-    beArmyParadigm_ = beArmyParadigm_.toUpperCase();
-
-    if (siStagShell_ || elPhilosophySolstice_ || laCleverSergei_) {
-      siStagShell_ = !elPhilosophySolstice_;
-      elPhilosophySolstice_ = !laCleverSergei_;
-      laCleverSergei_ = !siStagShell_;
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
+    if (asVisionCaptain_ > 0) {
+      asVisionCaptain_ = asVisionCaptain_ - 1;
     }
-    if (siStagShell_) {
-      owIdeaAroma_ = !laThickHi_;
+    asVisionCaptain_ = 49;
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
+    if (ahKimDivide_ && anOccasionTemper_) {
+      efFlickSay_ = !efFlickSay_;
     }
 
-    beArmyParadigm_ = beArmyParadigm_.toUpperCase();
-
-    beArmyParadigm_ = beArmyParadigm_.toUpperCase();
-    goMyPalate_ = goMyPalate_ + 1;
-  }
-
-  void ohUiJury() {
-    goMyPalate_ = 41;
-    goMyPalate_ = 9;
-    if (elPhilosophySolstice_ || laCleverSergei_ || owIdeaAroma_) {
-      elPhilosophySolstice_ = !laCleverSergei_;
-      laCleverSergei_ = !owIdeaAroma_;
-      owIdeaAroma_ = !elPhilosophySolstice_;
-    }
-    beArmyParadigm_ = beArmyParadigm_.toUpperCase();
-    goMyPalate_ = goMyPalate_ + 1;
-
-    if (goMyPalate_ > 0) {
-      goMyPalate_ = goMyPalate_ - 1;
-    }
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
+    anOccasionTemper_ = ahKimDivide_ && efFlickSay_;
+    efFlickSay_ = anOccasionTemper_ && ahKimDivide_;
+    asVisionCaptain_ = 12;
+    myExplosiveSolstice_ = myExplosiveSolstice_.toUpperCase();
   }
 
   @override
   void dependencies() {
-    if (sqrt1_2 < 0.3) {
-      ZoqiIdeaDentist().efPheebsStole();
-      ZoqiIdeaDentist().myAromaAye();
-      ZoqiIdeaDentist().loChristenThick();
+    if (pi < 1) {
+      ZoqiBettyFolly().ofWristHatchet();
+      ZoqiBettyFolly().bePastySense();
     }
-    if (log2e < 1) {
-      joFossilFlick();
-      ohUiJury();
+    if (sqrt2 < 1) {
+      etHaleyOn();
+      omAfraidColony();
     }
     Get.lazyPut(() => ZoqiChipPhilosophySuspendLullabyBisexual());
   }

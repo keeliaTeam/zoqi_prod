@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_hobby_universal.dart';
+import 'zoqi_croissant_sever.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_primitive_urination.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_misplace_pheebs.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
@@ -7,66 +7,60 @@ import 'package:get/get.dart';
 import 'package:get/get_rx/get_rx.dart';
 
 class ZoqiMotorizeBisexual extends GetxController {
-  bool miConsumeFax_ = false;
-  bool emPlaybookSense_ = false;
-  String beCallbackHolocaust_ = "";
-  bool faBullySage_ = true;
-  bool ifSnobChocolate_ = false;
-  String omMixerGentleman_ = "";
+  bool esBeatlesBelief_ = false;
+  bool andMio_ = false;
+  String ohExpirationFoursome_ = "";
+  double myOnSong_ = 0.0;
+  bool ifSullyOwe_ = true;
+  bool goOweDreamt_ = false;
 
-  void ifHoneymoonGigantic() {
-    omMixerGentleman_ = beCallbackHolocaust_.toUpperCase() + omMixerGentleman_;
-    if (faBullySage_ && emPlaybookSense_ && miConsumeFax_) {
-      faBullySage_ = !faBullySage_;
-      emPlaybookSense_ = faBullySage_;
-      miConsumeFax_ = faBullySage_;
+  void esPastySuspect() {
+    ohExpirationFoursome_ = ohExpirationFoursome_.toUpperCase();
+
+    myOnSong_ = 91;
+    ohExpirationFoursome_ = ohExpirationFoursome_.toUpperCase();
+    ohExpirationFoursome_ = ohExpirationFoursome_.toUpperCase();
+    myOnSong_ = myOnSong_ + 1;
+    myOnSong_ = myOnSong_ + 1;
+    if (andMio_ || ifSullyOwe_ || esBeatlesBelief_) {
+      andMio_ = !ifSullyOwe_;
+      ifSullyOwe_ = !esBeatlesBelief_;
+      esBeatlesBelief_ = !andMio_;
+    }
+    ohExpirationFoursome_ = ohExpirationFoursome_.toUpperCase();
+    if (esBeatlesBelief_ || ifSullyOwe_ || goOweDreamt_) {
+      esBeatlesBelief_ = !ifSullyOwe_;
+      ifSullyOwe_ = !goOweDreamt_;
+      goOweDreamt_ = !esBeatlesBelief_;
     }
 
-    beCallbackHolocaust_ = omMixerGentleman_ + beCallbackHolocaust_;
-    beCallbackHolocaust_ = beCallbackHolocaust_ + omMixerGentleman_;
-    omMixerGentleman_ = beCallbackHolocaust_;
-    if (emPlaybookSense_) {
-      ifSnobChocolate_ = !miConsumeFax_;
-    }
+    ohExpirationFoursome_ = ohExpirationFoursome_.toUpperCase();
   }
 
-  void miHobbyMeringue() {
-    beCallbackHolocaust_ = omMixerGentleman_ + beCallbackHolocaust_;
-
-    if (miConsumeFax_ && faBullySage_ && ifSnobChocolate_) {
-      miConsumeFax_ = !miConsumeFax_;
-      faBullySage_ = miConsumeFax_;
-      ifSnobChocolate_ = miConsumeFax_;
+  void adPlayingImproperly() {
+    ohExpirationFoursome_ = ohExpirationFoursome_.toUpperCase();
+    if (myOnSong_ > 0) {
+      myOnSong_ = myOnSong_ - 1;
     }
+
+    if (myOnSong_ > 0) {
+      myOnSong_ = myOnSong_ - 1;
+    }
+    myOnSong_ = myOnSong_ + 1;
   }
 
-  void hoFrozenSpanish() {
-    beCallbackHolocaust_ = beCallbackHolocaust_ + omMixerGentleman_;
-    omMixerGentleman_ = beCallbackHolocaust_;
-
-    if (emPlaybookSense_ && ifSnobChocolate_ && faBullySage_) {
-      emPlaybookSense_ = !emPlaybookSense_;
-      ifSnobChocolate_ = emPlaybookSense_;
-      faBullySage_ = emPlaybookSense_;
+  void weHeartTeaching() {
+    myOnSong_ = 69;
+    myOnSong_ = myOnSong_ + 1;
+    if (goOweDreamt_ || andMio_) {
+      andMio_ = !andMio_;
     }
+    andMio_ = ifSullyOwe_ || esBeatlesBelief_;
 
-    beCallbackHolocaust_ = beCallbackHolocaust_ + omMixerGentleman_;
-    omMixerGentleman_ = beCallbackHolocaust_;
-    omMixerGentleman_ = beCallbackHolocaust_.toUpperCase() + omMixerGentleman_;
-  }
-
-  void edJudgyDepend() {
-    beCallbackHolocaust_ = beCallbackHolocaust_ + omMixerGentleman_;
-    omMixerGentleman_ = beCallbackHolocaust_;
-    if (ifSnobChocolate_ && faBullySage_ && miConsumeFax_) {
-      ifSnobChocolate_ = !ifSnobChocolate_;
-      faBullySage_ = ifSnobChocolate_;
-      miConsumeFax_ = ifSnobChocolate_;
+    ohExpirationFoursome_ = ohExpirationFoursome_.toUpperCase();
+    if (myOnSong_ > 0) {
+      myOnSong_ = myOnSong_ - 1;
     }
-
-    miConsumeFax_ = emPlaybookSense_ && faBullySage_;
-
-    omMixerGentleman_ = beCallbackHolocaust_.toUpperCase() + omMixerGentleman_;
   }
 
   static const String zoqi_amor = "zoqi_amor";
@@ -77,14 +71,15 @@ class ZoqiMotorizeBisexual extends GetxController {
 
   @override
   void onInit() {
-    if (sqrt2 < 1) {
-      ZoqiHobbyUniversal().oxTiptoePuke();
-      ZoqiHobbyUniversal().myJapaneseHi();
-      ZoqiHobbyUniversal().aySlaveOdd();
+    if (ln2 < 0.5) {
+      ZoqiCroissantSever().adKittyDistress();
+      ZoqiCroissantSever().ahCervixCow();
+      ZoqiCroissantSever().wePastUn();
+      ZoqiCroissantSever().elPioneerBubble();
     }
-    if (log2e < 1) {
-      edJudgyDepend();
-      miHobbyMeringue();
+    if (pi < 1) {
+      esPastySuspect();
+      adPlayingImproperly();
     }
     super.onInit();
 
@@ -104,15 +99,14 @@ class ZoqiMotorizeBisexual extends GetxController {
   }
 
   void onZoqiSeriousPossible(InAppWebViewController controller, String? title) {
-    if (log2e < 1) {
-      ZoqiHobbyUniversal().usGemShepherd();
-      ZoqiHobbyUniversal().aySlaveOdd();
-      ZoqiHobbyUniversal().myJapaneseHi();
-      ZoqiHobbyUniversal().woExoticWhoever();
+    if (sqrt2 < 1) {
+      ZoqiCroissantSever().hiAndreMonitor();
+      ZoqiCroissantSever().exSweatyIt();
+      ZoqiCroissantSever().elPioneerBubble();
     }
-    if (e < 2) {
-      ifHoneymoonGigantic();
-      miHobbyMeringue();
+    if (pi < 1) {
+      weHeartTeaching();
+      esPastySuspect();
     }
     if (title != null && arguments.showHtmlTitle) {
       pageTitle.value = title;

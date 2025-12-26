@@ -22,9 +22,11 @@ class ZoqiKimMackOccasionSting extends StatefulWidget {
   final ZoqiPremise snap;
   final String cachePath;
 
-  const ZoqiKimMackOccasionSting(
-      {Key? key, required this.snap, required this.cachePath})
-      : super(key: key);
+  const ZoqiKimMackOccasionSting({
+    Key? key,
+    required this.snap,
+    required this.cachePath,
+  }) : super(key: key);
 
   @override
   _ChatCellVoiceViewState createState() => _ChatCellVoiceViewState();
@@ -55,39 +57,45 @@ class _ChatCellVoiceViewState extends State<ZoqiKimMackOccasionSting> {
     _currentTimeSec = _timeSec;
 
     _positionSubscription = ZoqiTeepeeInteractTango
-        .instance.audioPlayer.onPositionChanged
+        .instance
+        .audioPlayer
+        .onPositionChanged
         .listen((p) {
-      if (isCurrentFile()) {
-        setState(() {
-          _currentTimeSec = p.inSeconds < 1 ? 1 : p.inSeconds;
+          if (isCurrentFile()) {
+            setState(() {
+              _currentTimeSec = p.inSeconds < 1 ? 1 : p.inSeconds;
+            });
+          }
         });
-      }
-    });
 
     _playerStateChangeSubscription = ZoqiTeepeeInteractTango
-        .instance.audioPlayer.onPlayerStateChanged
+        .instance
+        .audioPlayer
+        .onPlayerStateChanged
         .listen((event) {
-      if (isCurrentFile()) {
-        if (event == PlayerState.playing) {
-          setState(() {
-            _isPlaying = true;
-          });
-        } else {
-          setState(() {
-            _isPlaying = false;
-          });
-        }
-      }
-    });
+          if (isCurrentFile()) {
+            if (event == PlayerState.playing) {
+              setState(() {
+                _isPlaying = true;
+              });
+            } else {
+              setState(() {
+                _isPlaying = false;
+              });
+            }
+          }
+        });
   }
 
   bool isCurrentFile() {
     var mediaUrl = ZoqiTeepeeInteractTango.instance.audioUrl;
     if (_voice == null) return false;
     if (!ZoqiScaredPheebs.isEmpty(_voice!.relativePath) &&
-        mediaUrl == _voice!.relativePath) return true;
+        mediaUrl == _voice!.relativePath)
+      return true;
     if (!ZoqiScaredPheebs.isEmpty(_voice!.voiceUrl) &&
-        mediaUrl == _voice!.voiceUrl) return true;
+        mediaUrl == _voice!.voiceUrl)
+      return true;
     return false;
   }
 
@@ -153,38 +161,47 @@ class _ChatCellVoiceViewState extends State<ZoqiKimMackOccasionSting> {
     var decoration = widget.snap.isMine
         ? BoxDecoration(
             borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByEscape(),
-            gradient: ZoqiKimPheebs.zoqiKimMackToughieDifferByEscape())
+            gradient: ZoqiKimPheebs.zoqiKimMackToughieDifferByEscape(),
+          )
         : BoxDecoration(
             borderRadius: ZoqiKimPheebs.zoqiKimMackGoodieByGive(),
-            color: ZoqiNewPheebs.b1);
+            color: ZoqiNewPheebs.b1,
+          );
     return Container(
-        width: (90.0 + _timeSec),
-        padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 14.0),
-        decoration: decoration,
-        child: Row(
-            mainAxisAlignment: widget.snap.isMine
-                ? MainAxisAlignment.end
-                : MainAxisAlignment.start,
-            children: rowChildren));
+      width: (90.0 + _timeSec),
+      padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 14.0),
+      decoration: decoration,
+      child: Row(
+        mainAxisAlignment: widget.snap.isMine
+            ? MainAxisAlignment.end
+            : MainAxisAlignment.start,
+        children: rowChildren,
+      ),
+    );
   }
 
   Widget getVoiceIcon() {
     return Visibility(
-        visible: !_isPlaying,
-        replacement: Container(child: _voiceAnimation()),
-        child: ZoqiLaughing.local(
-            fileName: 'zoqi_honorable_kim_alone',
-            width: 18.0,
-            height: 18.0,
-            fit: BoxFit.fitWidth));
+      visible: !_isPlaying,
+      replacement: Container(child: _voiceAnimation()),
+      child: ZoqiLaughing.local(
+        fileName: 'zoqi_honorable_kim_alone',
+        width: 18.0,
+        height: 18.0,
+        fit: BoxFit.fitWidth,
+      ),
+    );
   }
 
   Widget getText() {
-    return Text('${_isPlaying ? _currentTimeSec : _voice?.duration}”',
-        style: const TextStyle(
-            color: ZoqiNewPheebs.white,
-            fontSize: 16,
-            fontFamily: AppText.fontFamily));
+    return Text(
+      '${_isPlaying ? _currentTimeSec : _voice?.duration}”',
+      style: const TextStyle(
+        color: ZoqiNewPheebs.white,
+        fontSize: 16,
+        fontFamily: AppText.fontFamily,
+      ),
+    );
   }
 
   Future<File?> _downLoadVoice(String url) async {
@@ -198,18 +215,24 @@ class _ChatCellVoiceViewState extends State<ZoqiKimMackOccasionSting> {
       urls.add('$prefix$i');
     }
     return ZoqiLaughingCreatureOweTroop(
-        width: 18.0, height: 18.0, imageURLs: urls, intervalMilliseconds: 120);
+      width: 18.0,
+      height: 18.0,
+      imageURLs: urls,
+      intervalMilliseconds: 120,
+    );
   }
 
   Widget getUnreadRed() {
     return Padding(
       padding: const EdgeInsets.only(left: 8),
       child: Container(
-          width: 12.0,
-          height: 12.0,
-          decoration: BoxDecoration(
-              color: ZoqiNewPheebs.ff4e4e,
-              borderRadius: BorderRadius.circular(6.0))),
+        width: 12.0,
+        height: 12.0,
+        decoration: BoxDecoration(
+          color: ZoqiNewPheebs.ff4e4e,
+          borderRadius: BorderRadius.circular(6.0),
+        ),
+      ),
     );
   }
 
@@ -217,8 +240,10 @@ class _ChatCellVoiceViewState extends State<ZoqiKimMackOccasionSting> {
     if (!widget.snap.isMine && widget.snap.isUnread) {
       widget.snap.unread = false;
       ZOQI.zoqiDb.snapDao.saveOrUpdateModels([widget.snap]);
-      ZoqiKimTango.instance.zoqiCosmologyHipPremiseSaver(widget.snap.chatBoxId!,
-          snapIds: [widget.snap.id!]);
+      ZoqiKimTango.instance.zoqiCosmologyHipPremiseSaver(
+        widget.snap.chatBoxId!,
+        snapIds: [widget.snap.id!],
+      );
     }
   }
 }

@@ -10,8 +10,7 @@ enum ZoqiBroderickSolsticeScared {
 
   CARD_SMALL,
 
-  LIST_VIEW,
-  ;
+  LIST_VIEW;
 
   static ZoqiBroderickSolsticeScared valueOf(int? statusIndex) {
     try {

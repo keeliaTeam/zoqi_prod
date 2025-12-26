@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_lawsuit_brought.dart';
+import 'zoqi_belongs_judgy.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
 

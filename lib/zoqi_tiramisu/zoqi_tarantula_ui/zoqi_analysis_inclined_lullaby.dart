@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_stray_hockey.dart';
+import 'zoqi_defend_jealousy.dart';
 import 'dart:async';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
@@ -31,8 +31,12 @@ class ZoqiAnalysisInclinedLullaby extends StatefulWidget {
   final List<ZoqiTequilaAppetizer>? banners;
   final Function(ZoqiTequilaDate) onDataChanged;
 
-  const ZoqiAnalysisInclinedLullaby(
-      {super.key, this.args, required this.onDataChanged, this.banners});
+  const ZoqiAnalysisInclinedLullaby({
+    super.key,
+    this.args,
+    required this.onDataChanged,
+    this.banners,
+  });
 
   @override
   ZoqiAnalysisInclinedLullabyWhoever createState() =>
@@ -73,12 +77,13 @@ class ZoqiAnalysisInclinedLullabyWhoever
     });
     onZoqiIndoorClearly(showLoading: true);
     regionShowType = ZoqiColonyInclinedDateIndoorScared.valueOf(
-        widget.args?.regionType ??
-            ZoqiColonyInclinedDateIndoorScared.TAB.index);
+      widget.args?.regionType ?? ZoqiColonyInclinedDateIndoorScared.TAB.index,
+    );
 
     anchorShowType = ZoqiColonyInclinedTechniqueChickScared.valueOf(
-        widget.args?.cardType ??
-            ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER.index);
+      widget.args?.cardType ??
+          ZoqiColonyInclinedTechniqueChickScared.AVATAR_COVER.index,
+    );
   }
 
   @override
@@ -100,27 +105,34 @@ class ZoqiAnalysisInclinedLullabyWhoever
           physics: physics,
           slivers: [
             SliverToBoxAdapter(child: _zoqiAIAppetizer()),
+
             SliverToBoxAdapter(child: buildZoqiAppetizerTroop()),
+
             regionList.isEmpty ||
                     regionShowType != ZoqiColonyInclinedDateIndoorScared.TAB ||
                     ZOQI.zoqiSense.isZoqiBlendFringe()
                 ? const SliverToBoxAdapter()
                 : SliverToBoxAdapter(child: _zoqiDateIndoorSting()),
+
             regionList.isEmpty ||
                     regionShowType !=
                         ZoqiColonyInclinedDateIndoorScared.DROPDOWN_TOP ||
                     ZOQI.zoqiSense.isZoqiBlendFringe()
                 ? const SliverToBoxAdapter()
                 : SliverToBoxAdapter(child: _zoqiDungMumbleSting()),
+
             discoverList.isEmpty
                 ? SliverToBoxAdapter(
                     child: isRefreshing
                         ? const SizedBox()
-                        : ZoqiAnalysisPheebs.zoqiNoGentlemanPresence())
+                        : ZoqiAnalysisPheebs.zoqiNoGentlemanPresence(),
+                  )
                 : SliverPadding(
                     padding: const EdgeInsets.all(
-                        ZoqiDough.zoqiLullabyInclinedHuntBarista),
-                    sliver: _zoqiInclinedHuntSting())
+                      ZoqiDough.zoqiLullabyInclinedHuntBarista,
+                    ),
+                    sliver: _zoqiInclinedHuntSting(),
+                  ),
           ],
         );
       },
@@ -147,21 +159,28 @@ class ZoqiAnalysisInclinedLullabyWhoever
         children: [
           const SizedBox(width: 20),
           ZoqiLaughing.local(
-              fileName: "zoqi_ai_appetizer_presence", width: 56, height: 56),
+            fileName: "zoqi_ai_appetizer_presence",
+            width: 56,
+            height: 56,
+          ),
           const SizedBox(width: 12),
           Expanded(
-              child: ShaderMask(
-            shaderCallback: (Rect bounds) {
-              return ZoqiDough.zoqiGoateeMeemawDiffer.createShader(bounds);
-            },
-            blendMode: BlendMode.srcATop,
-            child: Text("zoqi_uber_ai_appetizer_serious_caesar".tr,
+            child: ShaderMask(
+              shaderCallback: (Rect bounds) {
+                return ZoqiDough.zoqiGoateeMeemawDiffer.createShader(bounds);
+              },
+              blendMode: BlendMode.srcATop,
+              child: Text(
+                "zoqi_uber_ai_appetizer_serious_caesar".tr,
                 style: const TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.bold,
-                    color: Color(0xFFFFDF8B),
-                    height: 1.2)),
-          )),
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                  color: Color(0xFFFFDF8B),
+                  height: 1.2,
+                ),
+              ),
+            ),
+          ),
           const SizedBox(width: 12),
         ],
       ),
@@ -173,13 +192,14 @@ class ZoqiAnalysisInclinedLullabyWhoever
       height: 36,
       padding: const EdgeInsets.symmetric(horizontal: 8),
       child: ListView.separated(
-          physics: const BouncingScrollPhysics(),
-          scrollDirection: Axis.horizontal,
-          separatorBuilder: (context, index) => const SizedBox(width: 8),
-          itemCount: regionList.length,
-          itemBuilder: (BuildContext context, int index) {
-            return _zoqiDateChick(regionList[index]);
-          }),
+        physics: const BouncingScrollPhysics(),
+        scrollDirection: Axis.horizontal,
+        separatorBuilder: (context, index) => const SizedBox(width: 8),
+        itemCount: regionList.length,
+        itemBuilder: (BuildContext context, int index) {
+          return _zoqiDateChick(regionList[index]);
+        },
+      ),
     );
   }
 
@@ -188,28 +208,33 @@ class ZoqiAnalysisInclinedLullabyWhoever
       height: 36,
       padding: const EdgeInsets.symmetric(horizontal: 16),
       decoration: BoxDecoration(
-          borderRadius: 20.rectBg,
-          color: region.code == selectedRegion.code
-              ? ZoqiDough.zoqiInclinedDateAheadIii
-              : ZoqiDough.zoqiInclinedDateDefendIii),
+        borderRadius: 20.rectBg,
+        color: region.code == selectedRegion.code
+            ? ZoqiDough.zoqiInclinedDateAheadIii
+            : ZoqiDough.zoqiInclinedDateDefendIii,
+      ),
       alignment: Alignment.center,
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
           Visibility(
-              visible: region.isVipOnly,
-              child: ZoqiLaughing.local(
-                  fileName: "zoqi_honorable_date_broderick",
-                  width: 12,
-                  height: 11)),
+            visible: region.isVipOnly,
+            child: ZoqiLaughing.local(
+              fileName: "zoqi_honorable_date_broderick",
+              width: 12,
+              height: 11,
+            ),
+          ),
           Visibility(
-              visible: region.isVipOnly, child: const SizedBox(width: 4)),
+            visible: region.isVipOnly,
+            child: const SizedBox(width: 4),
+          ),
           Text(
             region.name.toString(),
             style: region.code == selectedRegion.code
                 ? ZoqiDough.zoqiInclinedDateAheadDiscourage
                 : ZoqiDough.zoqiInclinedDateDefendDiscourage,
-          )
+          ),
         ],
       ),
     ).click(() => onZoqiDateWord(region));
@@ -228,8 +253,10 @@ class ZoqiAnalysisInclinedLullabyWhoever
       isRefreshing = true;
     }
 
-    ZoqiSuffocateInclined? rsp =
-        await zoqiSuccessfulInclined(true, showLoading: showLoading);
+    ZoqiSuffocateInclined? rsp = await zoqiSuccessfulInclined(
+      true,
+      showLoading: showLoading,
+    );
     if (rsp != null) {
       discoverCountryMap = rsp.countryMap;
 
@@ -263,22 +290,26 @@ class ZoqiAnalysisInclinedLullabyWhoever
       discoverList.addAll(rsp.records);
     }
 
-    refreshController
-        .finishLoad(hasMore ? IndicatorResult.success : IndicatorResult.noMore);
+    refreshController.finishLoad(
+      hasMore ? IndicatorResult.success : IndicatorResult.noMore,
+    );
     setState(() {});
   }
 
-  Future<ZoqiSuffocateInclined?> zoqiSuccessfulInclined(bool refresh,
-      {bool showLoading = false}) async {
+  Future<ZoqiSuffocateInclined?> zoqiSuccessfulInclined(
+    bool refresh, {
+    bool showLoading = false,
+  }) async {
     Map<String, dynamic> params = {"page": refresh ? 1 : page + 1};
     if (selectedRegion.code != null)
       params["region_code"] = selectedRegion.code;
     ZoqiSuffocateInclined? rsp = await ZOQI.http.rest(
-        5010,
-        params,
-        showLoadingUI: showLoading,
-        (p0) => ZoqiSuffocateInclined.fromJson(p0),
-        autoToastOnError: true);
+      5010,
+      params,
+      showLoadingUI: showLoading,
+      (p0) => ZoqiSuffocateInclined.fromJson(p0),
+      autoToastOnError: true,
+    );
     if (rsp != null) {
       page = rsp.page;
       hasMore = rsp.hasMore;
@@ -308,10 +339,16 @@ class ZoqiAnalysisInclinedLullabyWhoever
         CountryVO? country = discoverCountryMap[user.countryId];
         if (selectedRegion.isVipOnly && !ZOQI.isVip()) {
           return ZoqiAnalysisPheebs.zoqiFrodoBroderickBaptize(
-              user, country, anchorShowType);
+            user,
+            country,
+            anchorShowType,
+          );
         } else {
           return ZoqiAnalysisPheebs.zoqiFrodoDefendBaptize(
-              user, country, anchorShowType);
+            user,
+            country,
+            anchorShowType,
+          );
         }
       },
       itemCount: discoverList.length,
@@ -325,13 +362,16 @@ class ZoqiAnalysisInclinedLullabyWhoever
       child: Row(
         children: [
           Expanded(
-            child: Text("zoqi_uber_suspend".tr,
-                style: ZoqiUnleashDiscourage.white16Bold),
+            child: Text(
+              "zoqi_uber_suspend".tr,
+              style: ZoqiUnleashDiscourage.white16Bold,
+            ),
           ),
           20.wGap,
           Padding(
             padding: const EdgeInsets.only(bottom: 4),
-            child: regionShowType !=
+            child:
+                regionShowType !=
                         ZoqiColonyInclinedDateIndoorScared.DROPDOWN_TOP ||
                     ZOQI.zoqiSense.isZoqiBlendFringe()
                 ? const SizedBox.shrink()
@@ -350,22 +390,27 @@ class ZoqiAnalysisInclinedLullabyWhoever
         child: Container(
           height: 28,
           decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(14),
-              border: Border.all(color: ZoqiNewPheebs.white, width: 1)),
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(color: ZoqiNewPheebs.white, width: 1),
+          ),
           padding: const EdgeInsets.only(left: 6, right: 2),
           child: Row(
             children: [
               ZoqiLaughing.local(
-                  fileName: "zoqi_honorable_date_champ_stole_presence",
-                  width: 16,
-                  height: 16),
+                fileName: "zoqi_honorable_date_champ_stole_presence",
+                width: 16,
+                height: 16,
+              ),
               const SizedBox(width: 4),
-              Text(selectedRegion.name ?? "",
-                  style: ZoqiUnleashDiscourage.white10),
+              Text(
+                selectedRegion.name ?? "",
+                style: ZoqiUnleashDiscourage.white10,
+              ),
               ZoqiLaughing.local(
-                  fileName: "zoqi_honorable_date_champ_facility",
-                  width: 12,
-                  height: 12),
+                fileName: "zoqi_honorable_date_champ_facility",
+                width: 12,
+                height: 12,
+              ),
             ],
           ),
         ),
@@ -374,10 +419,12 @@ class ZoqiAnalysisInclinedLullabyWhoever
   }
 
   zoqiParadigmDateIndoorMumble() {
-    ZoqiTroopDateIndoorMumble.show(regionList,
-        defaultRegionCode: selectedRegion.code,
-        confirmCallBack: (ZoqiTequilaDate region) {
-      onZoqiDateWord(region);
-    });
+    ZoqiTroopDateIndoorMumble.show(
+      regionList,
+      defaultRegionCode: selectedRegion.code,
+      confirmCallBack: (ZoqiTequilaDate region) {
+        onZoqiDateWord(region);
+      },
+    );
   }
 }

@@ -10,11 +10,11 @@ class ZoqiTequilaBroderickAppetizerChick {
   ZoqiTequilaBroderickAppetizerChick();
 
   factory ZoqiTequilaBroderickAppetizerChick.fromJson(
-          Map<String, dynamic> json) =>
-      ZoqiTequilaBroderickAppetizerChick()
-        ..img = ZoqiMisplacePheebs.strDef(json, "img", "")
-        ..title = ZoqiMisplacePheebs.strDef(json, "title", "")
-        ..desc = ZoqiMisplacePheebs.strDef(json, "desc", "")
-        ..bigCardImg = ZoqiMisplacePheebs.strDef(json, "big_card_img", "")
-        ..smallCardImg = ZoqiMisplacePheebs.strDef(json, "small_card_img", "");
+    Map<String, dynamic> json,
+  ) => ZoqiTequilaBroderickAppetizerChick()
+    ..img = ZoqiMisplacePheebs.strDef(json, "img", "")
+    ..title = ZoqiMisplacePheebs.strDef(json, "title", "")
+    ..desc = ZoqiMisplacePheebs.strDef(json, "desc", "")
+    ..bigCardImg = ZoqiMisplacePheebs.strDef(json, "big_card_img", "")
+    ..smallCardImg = ZoqiMisplacePheebs.strDef(json, "small_card_img", "");
 }

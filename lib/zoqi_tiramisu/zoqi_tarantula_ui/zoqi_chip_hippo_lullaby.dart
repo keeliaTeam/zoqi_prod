@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_decency_washington.dart';
+import 'zoqi_hatchet_d.dart';
 import 'dart:ui';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_dot.dart';
@@ -324,7 +324,7 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
             ),
           ),
           Visibility(
-            visible: user.height > 0,
+            visible: (user.height ?? 0) > 0,
             child: ZoqiTroopCall.zoqiScoldValve(
               "zoqi_uber_bounce".tr,
               "zoqi_honorable_bounce_presence",
@@ -332,7 +332,7 @@ class ZoqiChipHippoLullaby extends ZoqiMonitorLullaby<ZoqiChipHippoBisexual> {
             ),
           ),
           Visibility(
-            visible: user.weight > 0,
+            visible: (user.weight ?? 0) > 0,
             child: ZoqiTroopCall.zoqiScoldValve(
               "zoqi_uber_lean".tr,
               "zoqi_honorable_lean_presence",

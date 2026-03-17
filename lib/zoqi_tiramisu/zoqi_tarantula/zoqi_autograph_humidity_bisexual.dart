@@ -1,8 +1,9 @@
 import 'dart:math';
-import 'zoqi_illustrate_meringue.dart';
+import 'zoqi_pheebs_vi.dart';
 import 'dart:async';
 import 'dart:math';
 
+import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:get/get.dart';
 
@@ -18,82 +19,64 @@ import 'zoqi_autograph_humidity_urination.dart';
 import 'zoqi_puke_sweaty_urination.dart';
 
 class ZoqiAutographHumidityBisexual extends ZoqiMonitorWorkoutBisexual {
-  bool abMethodBy_ = false;
-  double woEarthMaraca_ = 13;
-  int enHockeyBlooper_ = 90;
-  bool faCaribbeanHippo_ = true;
-  bool ahAyeSediment_ = true;
-  bool joSpeechSlave_ = false;
+  bool myJinxHanker_ = false;
+  bool hiPassportPrefer_ = true;
+  bool anWyattSerious_ = false;
+  bool etToxicHandbook_ = false;
 
-  void paOccasionPheebs() {
-    enHockeyBlooper_ = enHockeyBlooper_ + 1;
-    if (woEarthMaraca_ > 0) {
-      woEarthMaraca_ = woEarthMaraca_ - 1;
+  void joCrampFreshener() {
+    if (anWyattSerious_) {
+      hiPassportPrefer_ = !myJinxHanker_;
     }
-    if (woEarthMaraca_ > 0) {
-      woEarthMaraca_ = woEarthMaraca_ - 1;
-    }
-    enHockeyBlooper_ = 94;
-
-    if (enHockeyBlooper_ > 0) {
-      enHockeyBlooper_ = enHockeyBlooper_ - 4;
-    }
-    if (woEarthMaraca_ > 0) {
-      woEarthMaraca_ = woEarthMaraca_ - 1;
+    if (hiPassportPrefer_ && anWyattSerious_ && etToxicHandbook_) {
+      hiPassportPrefer_ = !hiPassportPrefer_;
+      anWyattSerious_ = hiPassportPrefer_;
+      etToxicHandbook_ = hiPassportPrefer_;
     }
 
-    woEarthMaraca_ = woEarthMaraca_ + 1;
-    enHockeyBlooper_ = 12;
+    if (anWyattSerious_ && myJinxHanker_ && hiPassportPrefer_) {
+      anWyattSerious_ = !anWyattSerious_;
+      myJinxHanker_ = anWyattSerious_;
+      hiPassportPrefer_ = anWyattSerious_;
+    }
   }
 
-  void amStraightenPatel() {
-    woEarthMaraca_ = woEarthMaraca_ + 1;
-    if (woEarthMaraca_ > 0) {
-      woEarthMaraca_ = woEarthMaraca_ - 1;
-    }
-    enHockeyBlooper_ = 16;
-    joSpeechSlave_ = faCaribbeanHippo_ && ahAyeSediment_;
-    enHockeyBlooper_ = 71;
-    if (enHockeyBlooper_ > 0) {
-      enHockeyBlooper_ = enHockeyBlooper_ - 1;
-    }
+  void isQuarterScold() {
+    myJinxHanker_ = anWyattSerious_ && etToxicHandbook_;
 
-    if (enHockeyBlooper_ > 0) {
-      enHockeyBlooper_ = enHockeyBlooper_ - 3;
+    myJinxHanker_ = anWyattSerious_ || etToxicHandbook_;
+
+    if (etToxicHandbook_ && myJinxHanker_ && hiPassportPrefer_) {
+      etToxicHandbook_ = !etToxicHandbook_;
+      myJinxHanker_ = etToxicHandbook_;
+      hiPassportPrefer_ = etToxicHandbook_;
     }
-    enHockeyBlooper_ = enHockeyBlooper_ + 1;
-    if (woEarthMaraca_ > 0) {
-      woEarthMaraca_ = woEarthMaraca_ - 1;
-    }
-    woEarthMaraca_ = 16;
-    ahAyeSediment_ = joSpeechSlave_ || faCaribbeanHippo_;
-    if (joSpeechSlave_ && faCaribbeanHippo_ && ahAyeSediment_) {
-      joSpeechSlave_ = !joSpeechSlave_;
-      faCaribbeanHippo_ = joSpeechSlave_;
-      ahAyeSediment_ = joSpeechSlave_;
-    }
-    enHockeyBlooper_ = 45;
-    woEarthMaraca_ = woEarthMaraca_ + 1;
-    if (ahAyeSediment_ && joSpeechSlave_ && faCaribbeanHippo_) {
-      ahAyeSediment_ = !ahAyeSediment_;
-      joSpeechSlave_ = ahAyeSediment_;
-      faCaribbeanHippo_ = ahAyeSediment_;
-    }
-    enHockeyBlooper_ = 59;
+    myJinxHanker_ = anWyattSerious_ || etToxicHandbook_;
   }
 
-  void enVisionAr() {
-    enHockeyBlooper_ = 1;
+  void exBuffayAgonize() {
+    myJinxHanker_ = etToxicHandbook_ || anWyattSerious_;
 
-    woEarthMaraca_ = 98;
-    woEarthMaraca_ = woEarthMaraca_ + 1;
-    enHockeyBlooper_ = enHockeyBlooper_ + 1;
-    woEarthMaraca_ = woEarthMaraca_ + 1;
-    woEarthMaraca_ = woEarthMaraca_ + 1;
-    abMethodBy_ = ahAyeSediment_ || faCaribbeanHippo_;
-    joSpeechSlave_ = faCaribbeanHippo_ && abMethodBy_;
-    if (joSpeechSlave_ && abMethodBy_) {
-      faCaribbeanHippo_ = !faCaribbeanHippo_;
+    if (etToxicHandbook_ && myJinxHanker_) {
+      hiPassportPrefer_ = !hiPassportPrefer_;
+    }
+
+    anWyattSerious_ = etToxicHandbook_ || hiPassportPrefer_;
+  }
+
+  void hiExpressHappily() {
+    if (etToxicHandbook_) {
+      myJinxHanker_ = !hiPassportPrefer_;
+    }
+
+    myJinxHanker_ = anWyattSerious_ && hiPassportPrefer_;
+
+    if (etToxicHandbook_ || myJinxHanker_) {
+      myJinxHanker_ = !myJinxHanker_;
+    }
+
+    if (anWyattSerious_ || myJinxHanker_) {
+      myJinxHanker_ = !myJinxHanker_;
     }
   }
 
@@ -134,13 +117,14 @@ class ZoqiAutographHumidityBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onInit() {
-    if (log2e < 1) {
-      ZoqiIllustrateMeringue().opAbsolutelyParadigm();
-      ZoqiIllustrateMeringue().itHumUniversal();
+    if (log10e / 2 < 0.1) {
+      ZoqiPheebsVi().omHopelesslyTapioca();
+      ZoqiPheebsVi().weHankerCeiling();
+      ZoqiPheebsVi().elSageStalemate();
     }
-    if (sqrt2 < 1) {
-      enVisionAr();
-      amStraightenPatel();
+    if (log10e / 2 < 0.1) {
+      joCrampFreshener();
+      hiExpressHappily();
     }
     super.onInit();
     ZoqiAutographHumidityUrination arguments = Get.arguments;
@@ -154,13 +138,15 @@ class ZoqiAutographHumidityBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onClose() {
-    if (log10e / 2 < 0.1) {
-      ZoqiIllustrateMeringue().itHumUniversal();
-      ZoqiIllustrateMeringue().noMeringueSandwich();
+    if (sqrt1_2 < 0.3) {
+      ZoqiPheebsVi().orAsFolly();
+      ZoqiPheebsVi().atYourselfAgonize();
+      ZoqiPheebsVi().opCareerSure();
+      ZoqiPheebsVi().omHopelesslyTapioca();
     }
-    if (log10e / 2 < 0.1) {
-      enVisionAr();
-      amStraightenPatel();
+    if (e < 2) {
+      isQuarterScold();
+      hiExpressHappily();
     }
     super.onClose();
     isMatching.value = false;
@@ -202,6 +188,22 @@ class ZoqiAutographHumidityBisexual extends ZoqiMonitorWorkoutBisexual {
           if (vo.user == null || vo.country == null) {
             if (isMatching.value == true) {
               _zoqiStraySuccessfulOddDisturbingJungle();
+            }
+            return;
+          }
+
+          if (ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()) {
+            if (vo.user != null) {
+              _zoqiInspectionJungle();
+              isMatching.value = false;
+              matchUser.value = vo;
+              _zoqiSuccessfulOriginOddSalvage(1);
+              ZoqiDisturbingKimTango.instance.inviteMatchCall(
+                ZoqiKimChipArmy.fromMatchUser(vo),
+                PayFromType.FROM_MATCHING,
+                isOffPage: true,
+                needShowInsufficientBalanceDialog: false,
+              );
             }
             return;
           }
@@ -272,13 +274,14 @@ class ZoqiAutographHumidityBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiKim() {
-    if (pi < 1) {
-      ZoqiIllustrateMeringue().noMeringueSandwich();
-      ZoqiIllustrateMeringue().itHumUniversal();
+    if (sqrt2 < 1) {
+      ZoqiPheebsVi().atUrinationImpromptu();
+      ZoqiPheebsVi().orAsFolly();
+      ZoqiPheebsVi().omHopelesslyTapioca();
     }
     if (ln10 < 2) {
-      amStraightenPatel();
-      enVisionAr();
+      hiExpressHappily();
+      joCrampFreshener();
     }
     _zoqiSuccessfulOriginOddSalvage(0);
     ZoqiKimLullabyStrayUp.openChatWithUser(
@@ -288,40 +291,35 @@ class ZoqiAutographHumidityBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiChip() {
-    if (ln10 < 2) {
-      ZoqiIllustrateMeringue().itHumUniversal();
-      ZoqiIllustrateMeringue().opAbsolutelyParadigm();
+    if (pi < 1) {
+      ZoqiPheebsVi().omHopelesslyTapioca();
+      ZoqiPheebsVi().atUrinationImpromptu();
+      ZoqiPheebsVi().weHankerCeiling();
+      ZoqiPheebsVi().opCareerSure();
     }
     if (sqrt2 < 1) {
-      paOccasionPheebs();
-      enVisionAr();
+      hiExpressHappily();
+      joCrampFreshener();
     }
     _zoqiSuccessfulOriginOddSalvage(1);
-    ZoqiDisturbingKimTango.instance
-        .zoqiChocolateDisturbingKimParrotPrice(
-          matchUser.value.user!.uid,
-          PayFromType.FROM_MATCHING,
-          isOffPage: true,
-          needShowInsufficientBalanceDialog: false,
-        )
-        .then((value) {
-          if (value == 0) {
-            Get.back();
-          } else if (value == -1) {
-            userNoMoney = true;
-            update([zoqi_army_no_invalidate]);
-          }
-        });
+    ZoqiDisturbingKimTango.instance.inviteMatchCall(
+      ZoqiKimChipArmy.fromMatchUser(matchUser.value),
+      PayFromType.FROM_MATCHING,
+      isOffPage: true,
+      needShowInsufficientBalanceDialog: false,
+    );
   }
 
   void onZoqiFirstbornAdorable() {
-    if (sqrt1_2 < 0.3) {
-      ZoqiIllustrateMeringue().noMeringueSandwich();
-      ZoqiIllustrateMeringue().itHumUniversal();
+    if (ln10 < 2) {
+      ZoqiPheebsVi().weHankerCeiling();
+      ZoqiPheebsVi().omTangoWindshield();
+      ZoqiPheebsVi().orAsFolly();
+      ZoqiPheebsVi().opCareerSure();
     }
     if (log2e < 1) {
-      paOccasionPheebs();
-      amStraightenPatel();
+      hiExpressHappily();
+      exBuffayAgonize();
     }
     if (!ZoqiScaredPheebs.isEmpty(matchUser.value.user?.uid)) {
       _zoqiSuccessfulOriginOddSalvage(0);

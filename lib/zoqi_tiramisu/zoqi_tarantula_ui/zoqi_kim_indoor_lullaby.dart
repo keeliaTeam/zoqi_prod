@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_diaphragm_nearly.dart';
+import 'zoqi_christen_carriage.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_kim_desire_gentleman.dart';

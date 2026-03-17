@@ -862,17 +862,32 @@ class UserStatus extends $pb.GeneratedMessage {
               : 'status',
           $pb.PbFieldType.OU3,
         )
+        ..a<$fixnum.Int64>(
+          3,
+          const $core.bool.fromEnvironment('protobuf.omit_field_names')
+              ? ''
+              : 'liveId',
+          $pb.PbFieldType.OU6,
+          defaultOrMaker: $fixnum.Int64.ZERO,
+        )
         ..hasRequiredFields = false;
 
   UserStatus._() : super();
 
-  factory UserStatus({$fixnum.Int64? uid, $core.int? status}) {
+  factory UserStatus({
+    $fixnum.Int64? uid,
+    $core.int? status,
+    $fixnum.Int64? liveId,
+  }) {
     final _result = create();
     if (uid != null) {
       _result.uid = uid;
     }
     if (status != null) {
       _result.status = status;
+    }
+    if (liveId != null) {
+      _result.liveId = liveId;
     }
     return _result;
   }
@@ -942,4 +957,18 @@ class UserStatus extends $pb.GeneratedMessage {
 
   @$pb.TagNumber(2)
   void clearStatus() => clearField(2);
+
+  @$pb.TagNumber(3)
+  $fixnum.Int64 get liveId => $_getI64(2);
+
+  @$pb.TagNumber(3)
+  set liveId($fixnum.Int64 v) {
+    $_setInt64(2, v);
+  }
+
+  @$pb.TagNumber(3)
+  $core.bool hasLiveId() => $_has(2);
+
+  @$pb.TagNumber(3)
+  void clearLiveId() => clearField(3);
 }

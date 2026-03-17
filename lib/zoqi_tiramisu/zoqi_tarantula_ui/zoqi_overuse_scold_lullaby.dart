@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_fringe_date.dart';
+import 'zoqi_vanilla_least.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_temper.dart';
@@ -239,6 +239,7 @@ class ZoqiOveruseScoldLullaby
     return Container(
       width: Get.width,
       padding: const EdgeInsets.all(ZoqiDough.zoqiCleverServeBarista),
+      margin: EdgeInsets.only(bottom: Get.mediaQuery.padding.bottom),
       decoration: const BoxDecoration(
         borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,
         color: ZoqiDough.zoqiKyleBgBuffayIii,
@@ -317,6 +318,7 @@ class ZoqiOveruseScoldLullaby
     return Container(
       width: Get.width,
       padding: const EdgeInsets.all(ZoqiDough.zoqiCleverServeBarista),
+      margin: EdgeInsets.only(bottom: Get.mediaQuery.padding.bottom),
       decoration: const BoxDecoration(
         borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,
         color: ZoqiDough.zoqiKyleBgBuffayIii,

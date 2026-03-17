@@ -1,95 +1,106 @@
 import 'dart:math';
-import 'zoqi_national_franklin.dart';
+import 'zoqi_iced_stag.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_instantly_tiramisu.dart';
 import 'package:get/get.dart';
 
 class ZoqiInstantlyTiramisuBisexual extends GetxController {
-  String anEarthKg_ = "";
-  bool faDefendDeliver_ = false;
-  String odViHoward_ = "";
-  int okOveruseHumidity_ = 0;
-  int loOccasion6_ = 0;
-  bool ahToughieMonologue_ = true;
-  int myHarryExplosive_ = 0;
-  bool edFormidableAndre_ = false;
-  bool joLaughingDo_ = false;
-  double etImpromptuAsleep_ = 0.0;
+  bool inFrontMakeup_ = true;
+  int anDulySpectrum_ = 0;
+  double ofSmokeyHockey_ = 0.0;
+  bool isHiAffordable_ = false;
+  bool loByPitcher_ = false;
+  bool hiFrodoBoat_ = false;
+  int hoHonestyC2_ = 73;
+  bool laPaigeAlcoholism_ = false;
 
-  void exWhatchaOccasion() {
-    loOccasion6_ = 615;
-    myHarryExplosive_ = 119;
-    okOveruseHumidity_ = loOccasion6_ + myHarryExplosive_;
-    if (etImpromptuAsleep_ > 0) {
-      etImpromptuAsleep_ = etImpromptuAsleep_ - 1;
+  void reBoxerIn() {
+    if (anDulySpectrum_ > hoHonestyC2_) {
+      anDulySpectrum_ = anDulySpectrum_ + hoHonestyC2_;
     }
-    odViHoward_ = anEarthKg_.toUpperCase() + odViHoward_;
-    anEarthKg_ = anEarthKg_ + odViHoward_;
-    odViHoward_ = anEarthKg_;
-    myHarryExplosive_ = okOveruseHumidity_;
-    loOccasion6_ = okOveruseHumidity_;
-    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
-    if (etImpromptuAsleep_ > 0) {
-      etImpromptuAsleep_ = etImpromptuAsleep_ - 1;
+    if (isHiAffordable_ || hiFrodoBoat_) {
+      hiFrodoBoat_ = !hiFrodoBoat_;
     }
-    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
-    joLaughingDo_ = ahToughieMonologue_ && faDefendDeliver_;
-    if (faDefendDeliver_) {
-      edFormidableAndre_ = !joLaughingDo_;
+    inFrontMakeup_ = hiFrodoBoat_ || isHiAffordable_;
+    if (ofSmokeyHockey_ > 0) {
+      ofSmokeyHockey_ = ofSmokeyHockey_ - 1;
     }
-    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
-    odViHoward_ = anEarthKg_.toUpperCase() + odViHoward_;
-    for (int i = 0; i < loOccasion6_; i++) {
-      myHarryExplosive_ += 1;
-      okOveruseHumidity_ += myHarryExplosive_;
+    if (isHiAffordable_) {
+      hiFrodoBoat_ = !inFrontMakeup_;
     }
-    etImpromptuAsleep_ = 85;
-    anEarthKg_ = odViHoward_ + anEarthKg_;
-  }
 
-  void joGrindMonologue() {
-    if (okOveruseHumidity_ > loOccasion6_) {
-      myHarryExplosive_ = loOccasion6_ - okOveruseHumidity_;
-    } else {
-      myHarryExplosive_ = okOveruseHumidity_ - loOccasion6_;
+    if (loByPitcher_) {
+      hiFrodoBoat_ = !isHiAffordable_;
     }
-    edFormidableAndre_ = joLaughingDo_ && ahToughieMonologue_;
-    for (int i = 0; i < loOccasion6_; i++) {
-      okOveruseHumidity_ += 1;
-      myHarryExplosive_ += okOveruseHumidity_;
+    if (anDulySpectrum_ > hoHonestyC2_) {
+      anDulySpectrum_ = anDulySpectrum_ + hoHonestyC2_;
     }
-    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
-    anEarthKg_ = anEarthKg_ + odViHoward_;
-    odViHoward_ = anEarthKg_;
-    odViHoward_ = anEarthKg_.toUpperCase() + odViHoward_;
-    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
-    etImpromptuAsleep_ = 74;
-    anEarthKg_ = anEarthKg_ + odViHoward_;
-    odViHoward_ = anEarthKg_;
-    if (loOccasion6_ > okOveruseHumidity_) {
-      myHarryExplosive_ = okOveruseHumidity_ - loOccasion6_;
-    } else {
-      myHarryExplosive_ = loOccasion6_ - okOveruseHumidity_;
+    if (hiFrodoBoat_) {
+      inFrontMakeup_ = !loByPitcher_;
     }
   }
 
-  void oxDistractOccasion() {
-    loOccasion6_ = myHarryExplosive_ * okOveruseHumidity_;
-    odViHoward_ = anEarthKg_.toUpperCase() + odViHoward_;
-    anEarthKg_ = odViHoward_ + anEarthKg_;
-    etImpromptuAsleep_ = 32;
-    if (edFormidableAndre_) {
-      ahToughieMonologue_ = !faDefendDeliver_;
+  void ofDwellHolocaust() {
+    if (ofSmokeyHockey_ > 0) {
+      ofSmokeyHockey_ = ofSmokeyHockey_ - 1;
     }
-    if (myHarryExplosive_ > okOveruseHumidity_) {
-      loOccasion6_ = okOveruseHumidity_ - myHarryExplosive_;
-    } else {
-      loOccasion6_ = myHarryExplosive_ - okOveruseHumidity_;
+    if (isHiAffordable_ && loByPitcher_) {
+      hiFrodoBoat_ = !hiFrodoBoat_;
     }
-    etImpromptuAsleep_ = etImpromptuAsleep_ + 1;
-    ahToughieMonologue_ = edFormidableAndre_ && faDefendDeliver_;
-    etImpromptuAsleep_ = 62;
-    if (etImpromptuAsleep_ > 0) {
-      etImpromptuAsleep_ = etImpromptuAsleep_ - 1;
+
+    ofSmokeyHockey_ = ofSmokeyHockey_ + 1;
+    ofSmokeyHockey_ = 12;
+    if (anDulySpectrum_ > hoHonestyC2_) {
+      anDulySpectrum_ = anDulySpectrum_ + hoHonestyC2_;
+    }
+    if (anDulySpectrum_ > hoHonestyC2_) {
+      anDulySpectrum_ = anDulySpectrum_ + hoHonestyC2_;
+    }
+    ofSmokeyHockey_ = 24;
+
+    ofSmokeyHockey_ = 51;
+  }
+
+  void siMenialSully() {
+    if (laPaigeAlcoholism_) {
+      hiFrodoBoat_ = !inFrontMakeup_;
+    }
+    anDulySpectrum_ = anDulySpectrum_ * hoHonestyC2_;
+    ofSmokeyHockey_ = ofSmokeyHockey_ + 1;
+    anDulySpectrum_ = 62;
+    hoHonestyC2_ = 83;
+    if (inFrontMakeup_ || laPaigeAlcoholism_) {
+      laPaigeAlcoholism_ = !laPaigeAlcoholism_;
+    }
+    ofSmokeyHockey_ = ofSmokeyHockey_ + 1;
+    anDulySpectrum_ = anDulySpectrum_ * hoHonestyC2_;
+    if (ofSmokeyHockey_ > 0) {
+      ofSmokeyHockey_ = ofSmokeyHockey_ - 1;
+    }
+    if (isHiAffordable_ && inFrontMakeup_) {
+      loByPitcher_ = !loByPitcher_;
+    }
+    anDulySpectrum_ = anDulySpectrum_ * hoHonestyC2_;
+    if (laPaigeAlcoholism_ || inFrontMakeup_) {
+      inFrontMakeup_ = !inFrontMakeup_;
+    }
+  }
+
+  void etIllustrateMusic() {
+    ofSmokeyHockey_ = ofSmokeyHockey_ + 1;
+
+    if (inFrontMakeup_ && hiFrodoBoat_) {
+      loByPitcher_ = !loByPitcher_;
+    }
+    if (isHiAffordable_ && loByPitcher_ && inFrontMakeup_) {
+      isHiAffordable_ = !isHiAffordable_;
+      loByPitcher_ = isHiAffordable_;
+      inFrontMakeup_ = isHiAffordable_;
+    }
+    anDulySpectrum_ = anDulySpectrum_ * hoHonestyC2_;
+    ofSmokeyHockey_ = 23;
+    ofSmokeyHockey_ = 48;
+    if (ofSmokeyHockey_ > 0) {
+      ofSmokeyHockey_ = ofSmokeyHockey_ - 1;
     }
   }
 
@@ -97,13 +108,13 @@ class ZoqiInstantlyTiramisuBisexual extends GetxController {
 
   @override
   void onInit() {
-    if (ln10 < 2) {
-      ZoqiNationalFranklin().inSmokerYourself();
-      ZoqiNationalFranklin().mmPoliteOreo();
-    }
     if (sqrt1_2 < 0.3) {
-      oxDistractOccasion();
-      joGrindMonologue();
+      ZoqiIcedStag().ohExcitingTeaching();
+      ZoqiIcedStag().anBeheadBedroom();
+    }
+    if (log2e < 1) {
+      ofDwellHolocaust();
+      reBoxerIn();
     }
     super.onInit();
 

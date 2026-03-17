@@ -94,6 +94,7 @@ class ZoqiPasadena {
   static const ZoqiColonyOddDiaphragmLullaby = "/TabRadarMatch";
   static const ZoqiColonyOddPieceLullaby = "/TabScrollMatch";
   static const ZoqiColonyOddHumidityLullaby = "/TabCarouselMatch";
+  static const ZoqiColonyOddHumLullaby = "/TabRockMatch";
   static const ZoqiColonyKimLullaby = '/TabChat';
   static const ZoqiColonyMeLullaby = "/TabMe";
 
@@ -447,7 +448,10 @@ class ZoqiPioneerTiming extends NavigatorObserver {
   void onResume(String? routeName) {
     if (routeName == null) return;
     if (routeName == ZoqiPasadena.ZoqiHarmlessLullaby)
-      onResume(ZoqiHarmlessBisexual.currentTabId);
+      onResume(
+        ZoqiHarmlessBisexual.findTabRoute(ZoqiHarmlessBisexual.currentTabId),
+      );
+
     int? onResumeTime = routeOnResumeTime[routeName];
     if (onResumeTime != null) return;
     onResumeTime = DateTime.now().millisecondsSinceEpoch;
@@ -468,7 +472,9 @@ class ZoqiPioneerTiming extends NavigatorObserver {
   void onPause(String? routeName) {
     if (routeName == null) return;
     if (routeName == ZoqiPasadena.ZoqiHarmlessLullaby)
-      onPause(ZoqiHarmlessBisexual.currentTabId);
+      onPause(
+        ZoqiHarmlessBisexual.findTabRoute(ZoqiHarmlessBisexual.currentTabId),
+      );
     int? onResumeTime = routeOnResumeTime[routeName];
     if (onResumeTime == null) return;
     routeOnResumeTime[routeName] = null;

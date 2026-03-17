@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_mexican_dim.dart';
+import 'zoqi_divide_date.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
@@ -232,6 +232,8 @@ class ZoqiColonyMeLullaby
                 fileName: isAR
                     ? 'zoqi_honorable_me_capsule_bg_ar'
                     : 'zoqi_honorable_me_capsule_bg',
+                width: Get.width - 32,
+                height: 108,
                 fit: BoxFit.fill,
               ),
               Padding(
@@ -278,6 +280,18 @@ class ZoqiColonyMeLullaby
                             color: ZoqiNewPheebs.white,
                           ),
                         ),
+                        12.wGap,
+                        ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode() &&
+                                ZOQI.zoqiArmyMonologue!
+                                    .zoqiArrogantThighDetermine()
+                            ? ZoqiLaughing.local(
+                                fileName:
+                                    'zoqi_honorable_determine_spender_presence',
+                                width: 52,
+                                height: 28,
+                                fit: BoxFit.contain,
+                              )
+                            : const SizedBox.shrink(),
                       ],
                     ),
                   ],
@@ -425,6 +439,15 @@ class ZoqiColonyMeLullaby
                     ],
                   ),
                 ),
+                ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode() &&
+                        ZOQI.zoqiArmyMonologue!.zoqiArrogantThighDetermine()
+                    ? ZoqiLaughing.local(
+                        fileName: 'zoqi_honorable_determine_spender_presence',
+                        width: 52,
+                        height: 28,
+                        fit: BoxFit.contain,
+                      )
+                    : const SizedBox.shrink(),
                 12.wGap,
                 Container(
                   height: 40,
@@ -632,6 +655,10 @@ class ZoqiColonyMeLullaby
       for (ZoqiTequilaJugheadUnleashFollow item in logic.actionItemList) {
         if (item.text == "MYLIKE") {
           children.add(_zoqiMyConcedeBaptize());
+        } else if (item.text == "FEEDBACK") {
+          children.add(_zoqiLoganProposalBaptize());
+        } else if (item.text == "CHILDREN") {
+          children.add(_zoqiSmolderBaptize());
         } else if (item.text == "FEEDBACK") {
           children.add(_zoqiLoganProposalBaptize());
         } else if (item.text == "DISTURB") {
@@ -905,6 +932,34 @@ class ZoqiColonyMeLullaby
         ],
       ),
       onTap: () => logic.onZoqiLoganProposal(),
+    );
+  }
+
+  Widget _zoqiSmolderBaptize() {
+    return _zoqiMannerBaptize(
+      Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ZoqiLaughing.local(
+            fileName: 'zoqi_honorable_articulate_whirl_presence',
+            width: 44,
+            height: 44,
+          ),
+          12.hGap,
+          Text(
+            "zoqi_uber_articulate_gentlemen".tr,
+            style: ZoqiUnleashDiscourage.style(
+              fontSize: 16,
+              color: ZoqiNewPheebs.white,
+              height: 0.9,
+            ),
+            maxLines: 2,
+            overflow: TextOverflow.visible,
+          ),
+        ],
+      ),
+      onTap: () => logic.onZoqiSmolderGentlemen(),
     );
   }
 

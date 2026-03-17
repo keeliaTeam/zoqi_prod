@@ -44,7 +44,6 @@ class ZoqiTeepeeInteractTango {
       assertPlayer.setReleaseMode(ReleaseMode.release);
     }
     await assertPlayer.play(volume: volume, AssetSource(fileName));
-    audioPlayer = assertPlayer;
     return assertPlayer;
   }
 

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_flavor_champ.dart';
+import 'zoqi_judgy_sergei.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_broderick_solstice_scared.dart';

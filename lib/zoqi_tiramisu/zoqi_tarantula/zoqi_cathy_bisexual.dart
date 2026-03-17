@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_wrist_tummy.dart';
+import 'zoqi_creature_asparagus.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pasadena.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:get/get.dart';
@@ -7,87 +7,125 @@ import 'package:get/get.dart';
 import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 
 class ZoqiCathyBisexual extends GetxController {
-  bool myThrobBelow_ = true;
-  int ofSuspendLogan_ = 89;
-  bool taNicotineOrder_ = true;
-  bool byNewSoho_ = false;
+  double myBeehiveHitler_ = 0.0;
+  double esPaigeC2_ = 22;
+  int odOveruseSpot_ = 26;
+  String enWinnerHappily_ = "";
+  bool omProposalInclined_ = false;
+  String isC1Deliver_ = "";
+  int usNationalPinocchio_ = 0;
+  bool abOrangesVi_ = false;
+  bool orCognitiveBeehive_ = true;
+  String taFoxSmudge_ = "";
 
-  void atMonitorImpeccable() {
-    if (taNicotineOrder_ || myThrobBelow_ || byNewSoho_) {
-      taNicotineOrder_ = !myThrobBelow_;
-      myThrobBelow_ = !byNewSoho_;
-      byNewSoho_ = !taNicotineOrder_;
+  void okBoogyingTeaching() {
+    if (myBeehiveHitler_ > esPaigeC2_) {
+      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
     }
-
-    if (byNewSoho_ || myThrobBelow_ || taNicotineOrder_) {
-      byNewSoho_ = !myThrobBelow_;
-      myThrobBelow_ = !taNicotineOrder_;
-      taNicotineOrder_ = !byNewSoho_;
+    enWinnerHappily_ = taFoxSmudge_ + isC1Deliver_;
+    myBeehiveHitler_ = 15;
+    esPaigeC2_ = 72;
+    if (omProposalInclined_ || abOrangesVi_) {
+      abOrangesVi_ = !abOrangesVi_;
     }
-
-    if (ofSuspendLogan_ > 0) {
-      ofSuspendLogan_ = ofSuspendLogan_ - 0;
+    isC1Deliver_ = enWinnerHappily_ + taFoxSmudge_;
+    if (abOrangesVi_ || orCognitiveBeehive_ || omProposalInclined_) {
+      abOrangesVi_ = !orCognitiveBeehive_;
+      orCognitiveBeehive_ = !omProposalInclined_;
+      omProposalInclined_ = !abOrangesVi_;
     }
-
-    ofSuspendLogan_ = 60;
-    taNicotineOrder_ = byNewSoho_ && myThrobBelow_;
-    if (byNewSoho_ || myThrobBelow_ || taNicotineOrder_) {
-      byNewSoho_ = !myThrobBelow_;
-      myThrobBelow_ = !taNicotineOrder_;
-      taNicotineOrder_ = !byNewSoho_;
+    if (odOveruseSpot_ > usNationalPinocchio_) {
+      odOveruseSpot_ = odOveruseSpot_ + usNationalPinocchio_;
     }
+    if (myBeehiveHitler_ > esPaigeC2_) {
+      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
+    }
+    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
+    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
+    if (myBeehiveHitler_ > esPaigeC2_) {
+      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
+    }
+    if (abOrangesVi_) {
+      orCognitiveBeehive_ = !omProposalInclined_;
+    }
+    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
   }
 
-  void efImpressiveToughie() {
-    if (taNicotineOrder_ && byNewSoho_) {
-      myThrobBelow_ = !myThrobBelow_;
+  void atBeheadExplosive() {
+    omProposalInclined_ = abOrangesVi_ || orCognitiveBeehive_;
+    if (taFoxSmudge_.length > 4) {
+      enWinnerHappily_ = taFoxSmudge_;
+    } else {
+      isC1Deliver_ = enWinnerHappily_;
     }
-
-    if (myThrobBelow_ && byNewSoho_) {
-      taNicotineOrder_ = !taNicotineOrder_;
+    abOrangesVi_ = omProposalInclined_ && orCognitiveBeehive_;
+    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
+    if (abOrangesVi_ || omProposalInclined_) {
+      omProposalInclined_ = !omProposalInclined_;
     }
-    if (myThrobBelow_ || byNewSoho_) {
-      byNewSoho_ = !byNewSoho_;
+    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
+    taFoxSmudge_ = enWinnerHappily_ + isC1Deliver_;
+    omProposalInclined_ = abOrangesVi_ || orCognitiveBeehive_;
+    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
+    omProposalInclined_ = abOrangesVi_ && orCognitiveBeehive_;
+    isC1Deliver_ = taFoxSmudge_ + enWinnerHappily_;
+    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
+    if (odOveruseSpot_ > usNationalPinocchio_) {
+      odOveruseSpot_ = odOveruseSpot_ + usNationalPinocchio_;
     }
-
-    if (byNewSoho_ && myThrobBelow_ && taNicotineOrder_) {
-      byNewSoho_ = !byNewSoho_;
-      myThrobBelow_ = byNewSoho_;
-      taNicotineOrder_ = byNewSoho_;
+    if (orCognitiveBeehive_ || omProposalInclined_ || abOrangesVi_) {
+      orCognitiveBeehive_ = !omProposalInclined_;
+      omProposalInclined_ = !abOrangesVi_;
+      abOrangesVi_ = !orCognitiveBeehive_;
     }
-
-    ofSuspendLogan_ = ofSuspendLogan_ + 1;
-    if (myThrobBelow_ || taNicotineOrder_ || byNewSoho_) {
-      myThrobBelow_ = !taNicotineOrder_;
-      taNicotineOrder_ = !byNewSoho_;
-      byNewSoho_ = !myThrobBelow_;
+    enWinnerHappily_ = isC1Deliver_;
+    taFoxSmudge_ = enWinnerHappily_;
+    isC1Deliver_ = taFoxSmudge_;
+    if (myBeehiveHitler_ > esPaigeC2_) {
+      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
     }
-
-    ofSuspendLogan_ = 72;
+    orCognitiveBeehive_ = omProposalInclined_ && abOrangesVi_;
+    if (orCognitiveBeehive_ || omProposalInclined_ || abOrangesVi_) {
+      orCognitiveBeehive_ = !omProposalInclined_;
+      omProposalInclined_ = !abOrangesVi_;
+      abOrangesVi_ = !orCognitiveBeehive_;
+    }
+    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
   }
 
-  void omPhraseBulldog() {
-    myThrobBelow_ = taNicotineOrder_ || byNewSoho_;
-
-    ofSuspendLogan_ = 17;
-  }
-
-  void mmHotOveruse() {
-    taNicotineOrder_ = myThrobBelow_ && byNewSoho_;
-
-    ofSuspendLogan_ = ofSuspendLogan_ + 1;
+  void weSymbolicEngineer() {
+    orCognitiveBeehive_ = abOrangesVi_ && omProposalInclined_;
+    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
+    myBeehiveHitler_ = 43;
+    esPaigeC2_ = 21;
+    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
+    if (myBeehiveHitler_ > esPaigeC2_) {
+      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
+    }
+    enWinnerHappily_ = taFoxSmudge_ + isC1Deliver_;
+    if (odOveruseSpot_ > usNationalPinocchio_) {
+      odOveruseSpot_ = odOveruseSpot_ + usNationalPinocchio_;
+    }
+    if (abOrangesVi_ && omProposalInclined_) {
+      orCognitiveBeehive_ = !orCognitiveBeehive_;
+    }
+    omProposalInclined_ = orCognitiveBeehive_ && abOrangesVi_;
+    odOveruseSpot_ = 97;
+    usNationalPinocchio_ = 30;
+    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
   }
 
   @override
   void onInit() {
-    if (log2e < 1) {
-      ZoqiWristTummy().oxAromaScotch();
-      ZoqiWristTummy().opGemIii();
-      ZoqiWristTummy().hoHaleyUnleash();
+    if (ln10 < 2) {
+      ZoqiCreatureAsparagus().weEquityHarmless();
+      ZoqiCreatureAsparagus().anActivateLuggage();
+      ZoqiCreatureAsparagus().efWorkoutConsume();
+      ZoqiCreatureAsparagus().maFantasyMeemaw();
     }
-    if (log10e / 2 < 0.1) {
-      atMonitorImpeccable();
-      efImpressiveToughie();
+    if (ln2 < 0.5) {
+      weSymbolicEngineer();
+      atBeheadExplosive();
     }
     try {
       super.onInit();

@@ -1,147 +1,124 @@
 import 'dart:math';
-import 'zoqi_wrist_tummy.dart';
+import 'zoqi_baptize_joey.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_explosive_playwright_kinda.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_monitor_bisexual.dart';
 import 'package:get/get.dart';
 
 class ZoqiExplosivePlaywrightBisexual extends ZoqiMonitorBisexual {
-  bool soBedroomIm_ = true;
-  bool amMioBoson_ = true;
-  int exProximityJohn_ = 54;
-  bool etQuoteJealousy_ = true;
-  int ofHotAlcoholism_ = 58;
-  double moTraitHandbook_ = 64;
-  bool okEmilyAlrighty_ = false;
-  bool idPhilosophyMeemaw_ = false;
-  bool goBroderickProposal_ = true;
-  String doSerpentBedroom_ = "";
+  String weMoodyQuiet_ = "";
+  String maConcedeDiffer_ = "";
+  String ohDistractStimulate_ = "";
+  String exSergeiCathy_ = "";
+  bool edPunchBlend_ = false;
+  bool inOvertireArmor_ = true;
+  bool taExpressFringe_ = false;
+  String enExcludeMoody_ = "";
+  int myAiFantasy_ = 45;
+  int noHonorablePt_ = 0;
 
-  void ayImprintBulldog() {
-    if (etQuoteJealousy_) {
-      okEmilyAlrighty_ = !goBroderickProposal_;
+  void myBlowUrination() {
+    if (myAiFantasy_ > noHonorablePt_) {
+      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
     }
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    if (moTraitHandbook_ > 0) {
-      moTraitHandbook_ = moTraitHandbook_ - 1;
+    if (myAiFantasy_ > noHonorablePt_) {
+      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
     }
-    amMioBoson_ = idPhilosophyMeemaw_ || soBedroomIm_;
-    exProximityJohn_ = 56;
-    ofHotAlcoholism_ = 99;
-    if (goBroderickProposal_ || okEmilyAlrighty_ || idPhilosophyMeemaw_) {
-      goBroderickProposal_ = !okEmilyAlrighty_;
-      okEmilyAlrighty_ = !idPhilosophyMeemaw_;
-      idPhilosophyMeemaw_ = !goBroderickProposal_;
+    ohDistractStimulate_ = exSergeiCathy_;
+    weMoodyQuiet_ = ohDistractStimulate_;
+    exSergeiCathy_ = weMoodyQuiet_;
+    edPunchBlend_ = taExpressFringe_ && inOvertireArmor_;
+    if (myAiFantasy_ > noHonorablePt_) {
+      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
     }
-    goBroderickProposal_ = okEmilyAlrighty_ || soBedroomIm_;
-    exProximityJohn_ = 78;
-    ofHotAlcoholism_ = 97;
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    if (amMioBoson_ || okEmilyAlrighty_) {
-      okEmilyAlrighty_ = !okEmilyAlrighty_;
+    inOvertireArmor_ = edPunchBlend_ && taExpressFringe_;
+  }
+
+  void moBlowViolation() {
+    edPunchBlend_ = taExpressFringe_ && inOvertireArmor_;
+    if (ohDistractStimulate_.length > 4) {
+      maConcedeDiffer_ = ohDistractStimulate_;
+    } else {
+      exSergeiCathy_ = maConcedeDiffer_;
+    }
+    myAiFantasy_ = 31;
+    noHonorablePt_ = 29;
+    if (myAiFantasy_ > noHonorablePt_) {
+      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
+    }
+    myAiFantasy_ = 95;
+    noHonorablePt_ = 37;
+    enExcludeMoody_ = maConcedeDiffer_;
+    weMoodyQuiet_ = maConcedeDiffer_;
+  }
+
+  void opFoursomeAfford() {
+    if (taExpressFringe_ && inOvertireArmor_) {
+      edPunchBlend_ = !edPunchBlend_;
+    }
+    edPunchBlend_ = taExpressFringe_ && inOvertireArmor_;
+    myAiFantasy_ = 98;
+    noHonorablePt_ = 65;
+    maConcedeDiffer_ = exSergeiCathy_;
+    weMoodyQuiet_ = maConcedeDiffer_;
+    exSergeiCathy_ = weMoodyQuiet_;
+    exSergeiCathy_ = maConcedeDiffer_;
+    ohDistractStimulate_ = exSergeiCathy_;
+    maConcedeDiffer_ = ohDistractStimulate_;
+
+    maConcedeDiffer_ = ohDistractStimulate_ + weMoodyQuiet_;
+    if (inOvertireArmor_ || edPunchBlend_ || taExpressFringe_) {
+      inOvertireArmor_ = !edPunchBlend_;
+      edPunchBlend_ = !taExpressFringe_;
+      taExpressFringe_ = !inOvertireArmor_;
+    }
+    exSergeiCathy_ = ohDistractStimulate_;
+    enExcludeMoody_ = exSergeiCathy_;
+    ohDistractStimulate_ = enExcludeMoody_;
+
+    ohDistractStimulate_ = maConcedeDiffer_;
+    exSergeiCathy_ = ohDistractStimulate_;
+    maConcedeDiffer_ = exSergeiCathy_;
+    if (myAiFantasy_ > noHonorablePt_) {
+      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
+    }
+    taExpressFringe_ = edPunchBlend_ && inOvertireArmor_;
+    if (taExpressFringe_) {
+      inOvertireArmor_ = !edPunchBlend_;
     }
   }
 
-  void exMethodEureka() {
-    if (exProximityJohn_ > ofHotAlcoholism_) {
-      exProximityJohn_ = exProximityJohn_ + ofHotAlcoholism_;
+  void miPastKinda() {
+    if (myAiFantasy_ > noHonorablePt_) {
+      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
     }
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    if (etQuoteJealousy_ && amMioBoson_ && soBedroomIm_) {
-      etQuoteJealousy_ = !etQuoteJealousy_;
-      amMioBoson_ = etQuoteJealousy_;
-      soBedroomIm_ = etQuoteJealousy_;
+    if (edPunchBlend_ && inOvertireArmor_) {
+      taExpressFringe_ = !taExpressFringe_;
     }
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    if (moTraitHandbook_ > 0) {
-      moTraitHandbook_ = moTraitHandbook_ - 1;
-    }
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    exProximityJohn_ = exProximityJohn_ * ofHotAlcoholism_;
-    exProximityJohn_ = exProximityJohn_ * ofHotAlcoholism_;
-    idPhilosophyMeemaw_ = goBroderickProposal_ && etQuoteJealousy_;
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    etQuoteJealousy_ = goBroderickProposal_ && idPhilosophyMeemaw_;
-    moTraitHandbook_ = moTraitHandbook_ + 1;
-    exProximityJohn_ = exProximityJohn_ * ofHotAlcoholism_;
-    if (amMioBoson_ && idPhilosophyMeemaw_) {
-      soBedroomIm_ = !soBedroomIm_;
-    }
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    moTraitHandbook_ = moTraitHandbook_ + 1;
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-  }
+    inOvertireArmor_ = edPunchBlend_ && taExpressFringe_;
 
-  void loFranklinIn() {
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    if (exProximityJohn_ > ofHotAlcoholism_) {
-      exProximityJohn_ = exProximityJohn_ + ofHotAlcoholism_;
+    myAiFantasy_ = 9;
+    noHonorablePt_ = 22;
+    if (inOvertireArmor_ && edPunchBlend_) {
+      taExpressFringe_ = !taExpressFringe_;
     }
-    okEmilyAlrighty_ = soBedroomIm_ && amMioBoson_;
-    exProximityJohn_ = exProximityJohn_ * ofHotAlcoholism_;
-    exProximityJohn_ = exProximityJohn_ * ofHotAlcoholism_;
-    if (etQuoteJealousy_ || soBedroomIm_) {
-      soBedroomIm_ = !soBedroomIm_;
+    if (taExpressFringe_) {
+      edPunchBlend_ = !inOvertireArmor_;
     }
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    moTraitHandbook_ = 75;
-    if (okEmilyAlrighty_ && amMioBoson_ && soBedroomIm_) {
-      okEmilyAlrighty_ = !okEmilyAlrighty_;
-      amMioBoson_ = okEmilyAlrighty_;
-      soBedroomIm_ = okEmilyAlrighty_;
-    }
-    if (amMioBoson_ && soBedroomIm_ && etQuoteJealousy_) {
-      amMioBoson_ = !amMioBoson_;
-      soBedroomIm_ = amMioBoson_;
-      etQuoteJealousy_ = amMioBoson_;
-    }
-    if (goBroderickProposal_ || etQuoteJealousy_ || soBedroomIm_) {
-      goBroderickProposal_ = !etQuoteJealousy_;
-      etQuoteJealousy_ = !soBedroomIm_;
-      soBedroomIm_ = !goBroderickProposal_;
-    }
-    if (okEmilyAlrighty_ && soBedroomIm_) {
-      goBroderickProposal_ = !goBroderickProposal_;
-    }
-    moTraitHandbook_ = 13;
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    moTraitHandbook_ = moTraitHandbook_ + 1;
-    moTraitHandbook_ = moTraitHandbook_ + 1;
-  }
 
-  void moAttendanceElectrode() {
-    exProximityJohn_ = exProximityJohn_ * ofHotAlcoholism_;
-    if (soBedroomIm_ && goBroderickProposal_ && amMioBoson_) {
-      soBedroomIm_ = !soBedroomIm_;
-      goBroderickProposal_ = soBedroomIm_;
-      amMioBoson_ = soBedroomIm_;
+    if (edPunchBlend_ && taExpressFringe_) {
+      inOvertireArmor_ = !inOvertireArmor_;
     }
-    if (etQuoteJealousy_ || idPhilosophyMeemaw_) {
-      idPhilosophyMeemaw_ = !idPhilosophyMeemaw_;
+    myAiFantasy_ = 98;
+    noHonorablePt_ = 47;
+    myAiFantasy_ = myAiFantasy_ * noHonorablePt_;
+    maConcedeDiffer_ = ohDistractStimulate_;
+    exSergeiCathy_ = maConcedeDiffer_;
+    ohDistractStimulate_ = exSergeiCathy_;
+    if (taExpressFringe_ || inOvertireArmor_) {
+      inOvertireArmor_ = !inOvertireArmor_;
     }
-    if (okEmilyAlrighty_ && soBedroomIm_) {
-      amMioBoson_ = !amMioBoson_;
-    }
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    goBroderickProposal_ = idPhilosophyMeemaw_ || amMioBoson_;
-    exProximityJohn_ = 17;
-    ofHotAlcoholism_ = 58;
-    moTraitHandbook_ = 90;
-    exProximityJohn_ = exProximityJohn_ * ofHotAlcoholism_;
-    moTraitHandbook_ = 21;
-    exProximityJohn_ = exProximityJohn_ * ofHotAlcoholism_;
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    doSerpentBedroom_ = doSerpentBedroom_.toUpperCase();
-    exProximityJohn_ = 86;
-    ofHotAlcoholism_ = 4;
-    moTraitHandbook_ = moTraitHandbook_ + 1;
-    if (okEmilyAlrighty_ && soBedroomIm_ && etQuoteJealousy_) {
-      okEmilyAlrighty_ = !okEmilyAlrighty_;
-      soBedroomIm_ = okEmilyAlrighty_;
-      etQuoteJealousy_ = okEmilyAlrighty_;
+    if (taExpressFringe_ || edPunchBlend_) {
+      edPunchBlend_ = !edPunchBlend_;
     }
   }
 
@@ -151,14 +128,13 @@ class ZoqiExplosivePlaywrightBisexual extends ZoqiMonitorBisexual {
   @override
   void onInit() {
     if (log2e < 1) {
-      ZoqiWristTummy().hoHaleyUnleash();
-      ZoqiWristTummy().oxAromaScotch();
-      ZoqiWristTummy().opGemIii();
-      ZoqiWristTummy().loParaphraseSoothe();
+      ZoqiBaptizeJoey().anTickLord();
+      ZoqiBaptizeJoey().asSeriousInt();
+      ZoqiBaptizeJoey().joDependPrefer();
     }
-    if (sqrt1_2 < 0.3) {
-      exMethodEureka();
-      moAttendanceElectrode();
+    if (ln2 < 0.5) {
+      miPastKinda();
+      opFoursomeAfford();
     }
     super.onInit();
     ZoqiExplosivePlaywrightKinda arg = Get.arguments;

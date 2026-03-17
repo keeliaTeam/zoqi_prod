@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_improperly_nosy.dart';
+import 'zoqi_urination_scroll.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_meemaw_unleash.dart';

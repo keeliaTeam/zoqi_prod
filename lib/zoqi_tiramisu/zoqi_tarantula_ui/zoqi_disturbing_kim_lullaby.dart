@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_teepee_cake.dart';
+import 'zoqi_volunteer_pioneer.dart';
 import 'package:agora_rtc_engine/agora_rtc_engine.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dot.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_kim_chip.dart';
@@ -18,12 +18,13 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_smokey_lullaby_hot.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_vixen_owe_filter.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_callback.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_laughing.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_troop_order.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_troop_pheebs.dart';
-import 'package:better_player_plus/better_player_plus.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
+import 'package:video_player/video_player.dart';
 
 import '../zoqi_tarantula/zoqi_disturbing_kim_bisexual.dart';
 import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
@@ -74,16 +75,6 @@ class ZoqiDisturbingKimLullaby
                 _zoqiSherlockJavierMakeup(),
                 _zoqiSherlockStagMakeup(),
                 Positioned(
-                  top: 0,
-                  bottom: 0,
-                  right: 0,
-                  left: 0,
-                  child: Visibility(
-                    visible: !logic.zoqiCouncilman(),
-                    child: Container(color: ZoqiNewPheebs.black_40p),
-                  ),
-                ),
-                Positioned(
                   top: 120,
                   left: 40,
                   right: 40,
@@ -113,47 +104,6 @@ class ZoqiDisturbingKimLullaby
                   left: 12,
                   height: 100,
                   child: _zoqiSherlockScan(),
-                ),
-                Positioned(
-                  top: 150.0,
-                  child: Visibility(
-                    visible: !logic.zoqiCouncilman(),
-                    child: Column(
-                      children: [
-                        ClipOval(
-                          child: Container(
-                            padding: const EdgeInsets.all(2.0),
-                            color: ZoqiNewPheebs.white,
-                            child: ZoqiLaughing.circle(
-                              url: logic.zoqiInduceKimChip().user.avatarUrl,
-                              size: 140,
-                              clip: ImageClipType.middle,
-                            ),
-                          ),
-                        ),
-                        ZoqiCallback.vGap16,
-                        Text(
-                          logic.zoqiInduceKimChip().user.nickName,
-                          style: const TextStyle(
-                            fontSize: 28,
-                            fontWeight: FontWeight.bold,
-                            color: ZoqiNewPheebs.white,
-                          ),
-                        ),
-                        ZoqiCallback.vGap6,
-                        ZoqiTroopCall.zoqiArmyScoldFlavor(
-                          logic.zoqiInduceKimChip().user,
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-                Positioned(
-                  bottom: 53,
-                  child: Visibility(
-                    visible: !logic.zoqiCouncilman(),
-                    child: _zoqiSherlockPoliteTroop(),
-                  ),
                 ),
                 Positioned(
                   right: 16,
@@ -256,11 +206,93 @@ class ZoqiDisturbingKimLullaby
                   right: 16,
                   child: _zoqiSherlockEucalyptusJungle(context),
                 ),
+                Positioned.fill(
+                  child: Visibility(
+                    visible: !logic.zoqiCouncilman(),
+                    child: Container(
+                      color: ZoqiNewPheebs.black_40p,
+                      child: logic.showMatchCallAnim()
+                          ? _zoqiOddChipDwell()
+                          : Column(
+                              crossAxisAlignment: CrossAxisAlignment.center,
+                              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                              children: [
+                                buildCallUserInfo(),
+
+                                _zoqiSherlockPoliteTroop(),
+                              ],
+                            ),
+                    ),
+                  ),
+                ),
                 _zoqiSherlockDishChipEucalyptus(),
               ],
             ),
           ),
         ),
+      ),
+    );
+  }
+
+  Widget _zoqiOddChipDwell() {
+    return GetBuilder<ZoqiDisturbingKimBisexual>(
+      id: ZoqiDisturbingKimBisexual.zoqi_odd_chip_dwell,
+      builder: (logic) {
+        return Stack(
+          alignment: Alignment.center,
+          children: [
+            Container(
+              alignment: Alignment.topCenter,
+              color: ZoqiDough.zoqiLullabyBgIii,
+              child: ZoqiLaughing.local(
+                fileName: ZoqiDough.zoqiLullabyBgScanLaughing,
+                height: ZoqiDough.zoqiLullabyBgScanLaughingBounce,
+                fit: BoxFit.fill,
+                width: double.infinity,
+              ),
+            ),
+            ZoqiTroopOrder.buildAvatarsAnim(
+              ZOQI.user().avatarUrl,
+              logic.zoqiInduceKimChip().user.avatarUrl,
+              logic.startAnimation,
+            ),
+          ],
+        );
+      },
+    );
+  }
+
+  Widget buildCallUserInfo() {
+    return Container(
+      width: Get.width,
+      height: Get.height / 2,
+      alignment: Alignment.center,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ClipOval(
+            child: Container(
+              padding: const EdgeInsets.all(2.0),
+              color: ZoqiNewPheebs.white,
+              child: ZoqiLaughing.circle(
+                url: logic.zoqiInduceKimChip().user.avatarUrl,
+                size: 140,
+                clip: ImageClipType.middle,
+              ),
+            ),
+          ),
+          ZoqiCallback.vGap16,
+          Text(
+            logic.zoqiInduceKimChip().user.nickName,
+            style: const TextStyle(
+              fontSize: 28,
+              fontWeight: FontWeight.bold,
+              color: ZoqiNewPheebs.white,
+            ),
+          ),
+          ZoqiCallback.vGap6,
+          ZoqiTroopCall.zoqiArmyScoldFlavor(logic.zoqiInduceKimChip().user),
+        ],
       ),
     );
   }
@@ -447,11 +479,9 @@ class ZoqiDisturbingKimLullaby
           : FittedBox(
               fit: BoxFit.cover,
               child: SizedBox(
-                width:
-                    controller.videoPlayerController?.value.aspectRatio ??
-                    Get.width / Get.height,
+                width: controller.value.aspectRatio,
                 height: 1,
-                child: BetterPlayer(controller: controller),
+                child: VideoPlayer(controller),
               ),
             );
     } else {
@@ -874,8 +904,9 @@ class ZoqiDisturbingKimLullaby
                   ZoqiCallback.hGap4,
                   ZoqiLaughing.circle(
                     url: user.avatarUrl,
-                    size: 40,
+                    size: 32,
                     clip: ImageClipType.small,
+                    fit: BoxFit.fill,
                   ),
                   ZoqiCallback.hGap4,
                   Expanded(

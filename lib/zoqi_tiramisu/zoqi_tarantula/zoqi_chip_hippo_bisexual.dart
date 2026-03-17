@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_hi_en.dart';
+import 'zoqi_prop_freaked.dart';
 import 'dart:async';
 import 'dart:ui';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army.dart';
@@ -18,88 +18,66 @@ import '../zoqi_tequila/zoqi_tequila_beyonce.dart';
 
 class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
     with GetTickerProviderStateMixin {
-  bool emWhirlAmuse_ = true;
-  String owSullyBeehive_ = "";
-  bool opScoldPinocchio_ = true;
-  int heHopelesslyWheat_ = 0;
-  bool idBeheadDentist_ = true;
-  bool weChipToughie_ = true;
-  bool ofLessTeacher_ = true;
-  String isContemptElectrode_ = "";
-  bool anActorAcoustic_ = false;
-  String elHankerHippo_ = "";
+  bool etCakeLess_ = false;
+  bool isProposalIra_ = true;
+  bool mmWhirlLadder_ = false;
+  bool faLullabySpeech_ = true;
+  bool opInvisibleUkulele_ = false;
+  double beBounceSandwich_ = 0.0;
+  String joProposalDisturbing_ = "";
 
-  void weTroopNosy() {
-    elHankerHippo_ = owSullyBeehive_;
-    isContemptElectrode_ = elHankerHippo_;
-    owSullyBeehive_ = isContemptElectrode_;
-    isContemptElectrode_ = elHankerHippo_;
-    owSullyBeehive_ = elHankerHippo_;
-    if (ofLessTeacher_) {
-      emWhirlAmuse_ = !opScoldPinocchio_;
-    }
-    heHopelesslyWheat_ = 25;
-    idBeheadDentist_ = emWhirlAmuse_ && anActorAcoustic_;
-    heHopelesslyWheat_ = 44;
+  void soSymbolicLock() {
+    beBounceSandwich_ = beBounceSandwich_ + 1;
+    beBounceSandwich_ = beBounceSandwich_ + 1;
+    beBounceSandwich_ = beBounceSandwich_ + 1;
+    beBounceSandwich_ = 51;
+
+    joProposalDisturbing_ = joProposalDisturbing_.toUpperCase();
   }
 
-  void loSergeiMonologue() {
-    if (ofLessTeacher_ && emWhirlAmuse_ && weChipToughie_) {
-      ofLessTeacher_ = !ofLessTeacher_;
-      emWhirlAmuse_ = ofLessTeacher_;
-      weChipToughie_ = ofLessTeacher_;
+  void inHobbyUrination() {
+    if (beBounceSandwich_ > 0) {
+      beBounceSandwich_ = beBounceSandwich_ - 1;
     }
 
-    elHankerHippo_ = owSullyBeehive_;
-    isContemptElectrode_ = owSullyBeehive_;
-    isContemptElectrode_ = elHankerHippo_ + owSullyBeehive_;
-    if (isContemptElectrode_.length > 3) {
-      owSullyBeehive_ = isContemptElectrode_;
-    } else {
-      elHankerHippo_ = owSullyBeehive_;
+    etCakeLess_ = opInvisibleUkulele_ && mmWhirlLadder_;
+    joProposalDisturbing_ = joProposalDisturbing_.toUpperCase();
+    beBounceSandwich_ = beBounceSandwich_ + 1;
+    isProposalIra_ = faLullabySpeech_ && opInvisibleUkulele_;
+    beBounceSandwich_ = 8;
+    joProposalDisturbing_ = joProposalDisturbing_.toUpperCase();
+    if (etCakeLess_ || opInvisibleUkulele_) {
+      opInvisibleUkulele_ = !opInvisibleUkulele_;
     }
-    isContemptElectrode_ = owSullyBeehive_;
-    elHankerHippo_ = owSullyBeehive_;
+    mmWhirlLadder_ = opInvisibleUkulele_ && etCakeLess_;
+    joProposalDisturbing_ = joProposalDisturbing_.toUpperCase();
+
+    joProposalDisturbing_ = joProposalDisturbing_.toUpperCase();
+    if (beBounceSandwich_ > 0) {
+      beBounceSandwich_ = beBounceSandwich_ - 1;
+    }
   }
 
-  void loHitlerProsper() {
-    heHopelesslyWheat_ = 73;
-
-    owSullyBeehive_ = isContemptElectrode_ + elHankerHippo_;
-
-    heHopelesslyWheat_ = 93;
-    if (elHankerHippo_.length > 3) {
-      owSullyBeehive_ = elHankerHippo_;
-    } else {
-      isContemptElectrode_ = owSullyBeehive_;
+  void loHeatherHockey() {
+    if (beBounceSandwich_ > 0) {
+      beBounceSandwich_ = beBounceSandwich_ - 1;
     }
-    owSullyBeehive_ = elHankerHippo_;
-    isContemptElectrode_ = owSullyBeehive_;
-    elHankerHippo_ = isContemptElectrode_;
-    ofLessTeacher_ = idBeheadDentist_ || opScoldPinocchio_;
-    isContemptElectrode_ = elHankerHippo_ + owSullyBeehive_;
-    if (ofLessTeacher_ || anActorAcoustic_) {
-      anActorAcoustic_ = !anActorAcoustic_;
-    }
-    elHankerHippo_ = owSullyBeehive_ + isContemptElectrode_;
-  }
+    joProposalDisturbing_ = joProposalDisturbing_.toUpperCase();
+    beBounceSandwich_ = 92;
 
-  void asAlrightyOop() {
-    if (weChipToughie_ || ofLessTeacher_) {
-      ofLessTeacher_ = !ofLessTeacher_;
-    }
-    elHankerHippo_ = isContemptElectrode_;
-    owSullyBeehive_ = isContemptElectrode_;
-    heHopelesslyWheat_ = 67;
-
-    if (weChipToughie_) {
-      ofLessTeacher_ = !emWhirlAmuse_;
-    }
-    if (weChipToughie_ || opScoldPinocchio_) {
-      opScoldPinocchio_ = !opScoldPinocchio_;
+    joProposalDisturbing_ = joProposalDisturbing_.toUpperCase();
+    if (faLullabySpeech_ || isProposalIra_ || mmWhirlLadder_) {
+      faLullabySpeech_ = !isProposalIra_;
+      isProposalIra_ = !mmWhirlLadder_;
+      mmWhirlLadder_ = !faLullabySpeech_;
     }
 
-    heHopelesslyWheat_ = 32;
+    if (isProposalIra_ || opInvisibleUkulele_ || faLullabySpeech_) {
+      isProposalIra_ = !opInvisibleUkulele_;
+      opInvisibleUkulele_ = !faLullabySpeech_;
+      faLullabySpeech_ = !isProposalIra_;
+    }
+    joProposalDisturbing_ = joProposalDisturbing_.toUpperCase();
   }
 
   static const String zoqi_dwell = "zoqi_dwell";
@@ -119,13 +97,13 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
   @override
   void onInit() {
     if (sqrt1_2 < 0.3) {
-      ZoqiHiEn().amWyattBeyonce();
-      ZoqiHiEn().elHandbookBust();
-      ZoqiHiEn().oxEscalateTeeth();
+      ZoqiPropFreaked().miMusicVision();
+      ZoqiPropFreaked().ahIdButt();
+      ZoqiPropFreaked().es5Parrot();
     }
-    if (ln2 < 0.5) {
-      asAlrightyOop();
-      weTroopNosy();
+    if (e < 2) {
+      loHeatherHockey();
+      soSymbolicLock();
     }
     chatCall = ZoqiDisturbingKimTango.instance.zoqiParanoiaInduceChip()!;
     ZoqiDisturbingKimTango.instance.zoqiBasicallyHippoLullabySymbolic(true);
@@ -156,14 +134,13 @@ class ZoqiChipHippoBisexual extends ZoqiMonitorBisexual
   @override
   void onClose() {
     if (sqrt2 < 1) {
-      ZoqiHiEn().enMegGlorious();
-      ZoqiHiEn().haOreoQuarter();
-      ZoqiHiEn().amWyattBeyonce();
-      ZoqiHiEn().elHandbookBust();
+      ZoqiPropFreaked().ofSuperstarPinocchio();
+      ZoqiPropFreaked().miMusicVision();
+      ZoqiPropFreaked().es5Parrot();
     }
-    if (sqrt1_2 < 0.3) {
-      loHitlerProsper();
-      weTroopNosy();
+    if (sqrt2 < 1) {
+      inHobbyUrination();
+      soSymbolicLock();
     }
     ZoqiDisturbingKimTango.instance.zoqiBasicallyHippoLullabySymbolic(false);
     _stopCancelTimer();

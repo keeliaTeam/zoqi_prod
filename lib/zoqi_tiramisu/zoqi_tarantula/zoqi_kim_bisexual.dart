@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_serpent_successful.dart';
+import 'zoqi_pheebs_vi.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
@@ -48,99 +48,62 @@ import 'zoqi_broderick_kyle_urination.dart';
 enum ChatLoadDirection { normal, forward, backward }
 
 class ZoqiKimBisexual extends ZoqiMonitorWorkoutBisexual {
-  bool hoInDefile_ = false;
-  int atDiscourageToys_ = 43;
-  bool ofVisionOrthopedic_ = false;
-  bool byTummyJourney_ = false;
+  double asTeacherMack_ = 0.0;
+  bool beStolePlaying_ = false;
+  bool etEscalateSpiner_ = true;
+  bool ohImprintPoet_ = false;
 
-  void ofSequelAd() {
-    atDiscourageToys_ = 43;
+  void opHoneyKryptonian() {
+    etEscalateSpiner_ = beStolePlaying_ && ohImprintPoet_;
 
-    atDiscourageToys_ = 4;
-    atDiscourageToys_ = 81;
-    if (atDiscourageToys_ > 0) {
-      atDiscourageToys_ = atDiscourageToys_ - 8;
+    if (asTeacherMack_ > 0) {
+      asTeacherMack_ = asTeacherMack_ - 1;
     }
-    if (atDiscourageToys_ > 0) {
-      atDiscourageToys_ = atDiscourageToys_ - 6;
-    }
+    asTeacherMack_ = 22;
+    beStolePlaying_ = ohImprintPoet_ || etEscalateSpiner_;
 
-    if (byTummyJourney_ && ofVisionOrthopedic_) {
-      hoInDefile_ = !hoInDefile_;
-    }
+    asTeacherMack_ = asTeacherMack_ + 1;
 
-    if (ofVisionOrthopedic_) {
-      hoInDefile_ = !byTummyJourney_;
-    }
-    atDiscourageToys_ = 80;
-    if (ofVisionOrthopedic_) {
-      byTummyJourney_ = !hoInDefile_;
-    }
+    asTeacherMack_ = asTeacherMack_ + 1;
 
-    ofVisionOrthopedic_ = hoInDefile_ || byTummyJourney_;
-    hoInDefile_ = ofVisionOrthopedic_ || byTummyJourney_;
+    if (etEscalateSpiner_ || beStolePlaying_) {
+      beStolePlaying_ = !beStolePlaying_;
+    }
+    etEscalateSpiner_ = beStolePlaying_ && ohImprintPoet_;
+    beStolePlaying_ = ohImprintPoet_ || etEscalateSpiner_;
+
+    asTeacherMack_ = asTeacherMack_ + 1;
   }
 
-  void ayInvisibleExclude() {
-    atDiscourageToys_ = 53;
-    if (ofVisionOrthopedic_ || byTummyJourney_) {
-      byTummyJourney_ = !byTummyJourney_;
-    }
-
-    if (atDiscourageToys_ > 0) {
-      atDiscourageToys_ = atDiscourageToys_ - 9;
-    }
-    ofVisionOrthopedic_ = byTummyJourney_ || hoInDefile_;
-    if (byTummyJourney_ || ofVisionOrthopedic_) {
-      ofVisionOrthopedic_ = !ofVisionOrthopedic_;
-    }
-
-    atDiscourageToys_ = atDiscourageToys_ + 1;
-
-    atDiscourageToys_ = atDiscourageToys_ + 1;
-
-    if (atDiscourageToys_ > 0) {
-      atDiscourageToys_ = atDiscourageToys_ - 1;
+  void abKansasPaige() {
+    if (etEscalateSpiner_ && beStolePlaying_ && ohImprintPoet_) {
+      etEscalateSpiner_ = !etEscalateSpiner_;
+      beStolePlaying_ = etEscalateSpiner_;
+      ohImprintPoet_ = etEscalateSpiner_;
     }
   }
 
-  void itMethodTummy() {
-    if (ofVisionOrthopedic_) {
-      byTummyJourney_ = !hoInDefile_;
+  void usMusicTechnique() {
+    if (ohImprintPoet_) {
+      beStolePlaying_ = !etEscalateSpiner_;
     }
-    atDiscourageToys_ = atDiscourageToys_ + 1;
-    atDiscourageToys_ = atDiscourageToys_ + 1;
-    if (atDiscourageToys_ > 0) {
-      atDiscourageToys_ = atDiscourageToys_ - 7;
-    }
-    atDiscourageToys_ = 69;
-    if (byTummyJourney_) {
-      hoInDefile_ = !ofVisionOrthopedic_;
-    }
+
+    asTeacherMack_ = 45;
+    asTeacherMack_ = 31;
   }
 
-  void ifSedimentUrination() {
-    if (ofVisionOrthopedic_ && hoInDefile_) {
-      byTummyJourney_ = !byTummyJourney_;
+  void esDentistThrob() {
+    if (etEscalateSpiner_ || beStolePlaying_ || ohImprintPoet_) {
+      etEscalateSpiner_ = !beStolePlaying_;
+      beStolePlaying_ = !ohImprintPoet_;
+      ohImprintPoet_ = !etEscalateSpiner_;
     }
-    atDiscourageToys_ = atDiscourageToys_ + 1;
-    ofVisionOrthopedic_ = hoInDefile_ && byTummyJourney_;
-    ofVisionOrthopedic_ = hoInDefile_ && byTummyJourney_;
-
-    if (atDiscourageToys_ > 0) {
-      atDiscourageToys_ = atDiscourageToys_ - 8;
+    if (asTeacherMack_ > 0) {
+      asTeacherMack_ = asTeacherMack_ - 1;
     }
 
-    if (atDiscourageToys_ > 0) {
-      atDiscourageToys_ = atDiscourageToys_ - 9;
-    }
-    atDiscourageToys_ = atDiscourageToys_ + 1;
-    if (atDiscourageToys_ > 0) {
-      atDiscourageToys_ = atDiscourageToys_ - 8;
-    }
-
-    atDiscourageToys_ = 96;
-    atDiscourageToys_ = 13;
+    asTeacherMack_ = asTeacherMack_ + 1;
+    beStolePlaying_ = ohImprintPoet_ || etEscalateSpiner_;
   }
 
   final String zoqi_vw_kim_indoor = "zoqi_vw_kim_indoor";
@@ -213,14 +176,14 @@ class ZoqiKimBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onInit() {
-    if (log10e / 2 < 0.1) {
-      ZoqiSerpentSuccessful().byViolationContempt();
-      ZoqiSerpentSuccessful().goJuryHolocaust();
-      ZoqiSerpentSuccessful().okDuncanBy();
+    if (ln2 < 0.5) {
+      ZoqiPheebsVi().atUrinationImpromptu();
+      ZoqiPheebsVi().atYourselfAgonize();
+      ZoqiPheebsVi().opCareerSure();
     }
-    if (e < 2) {
-      ayInvisibleExclude();
-      ofSequelAd();
+    if (log2e < 1) {
+      abKansasPaige();
+      usMusicTechnique();
     }
 
     arguments = Get.arguments;
@@ -296,20 +259,24 @@ class ZoqiKimBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onReady() {
-    if (ln10 < 2) {
-      ZoqiSerpentSuccessful().goBlooperDwell();
-      ZoqiSerpentSuccessful().okDuncanBy();
-      ZoqiSerpentSuccessful().elC2Courtside();
+    if (sqrt2 < 1) {
+      ZoqiPheebsVi().omHopelesslyTapioca();
+      ZoqiPheebsVi().opCareerSure();
+      ZoqiPheebsVi().elSageStalemate();
     }
-    if (pi < 1) {
-      itMethodTummy();
-      ayInvisibleExclude();
+    if (ln10 < 2) {
+      esDentistThrob();
+      opHoneyKryptonian();
     }
     if (chatId > 0) {
       _zoqiUkuleleAbuGentleman(ChatLoadDirection.normal).then((loaded) {
         if (!loaded) return;
         _zoqiImportantKimLullabyKimIndoor();
-        _zoqiPieceToScan(animated: false);
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          Future.delayed(const Duration(milliseconds: 300), () {
+            zoqiPieceToClever(animated: false);
+          });
+        });
       });
     }
     super.onReady();
@@ -317,14 +284,14 @@ class ZoqiKimBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onClose() {
-    if (ln10 < 2) {
-      ZoqiSerpentSuccessful().anExpressBixby();
-      ZoqiSerpentSuccessful().okDuncanBy();
-      ZoqiSerpentSuccessful().goBlooperDwell();
+    if (pi < 1) {
+      ZoqiPheebsVi().elSageStalemate();
+      ZoqiPheebsVi().atYourselfAgonize();
+      ZoqiPheebsVi().omTangoWindshield();
     }
-    if (sqrt1_2 < 0.3) {
-      ofSequelAd();
-      ifSedimentUrination();
+    if (log2e < 1) {
+      esDentistThrob();
+      usMusicTechnique();
     }
     _zoqiStingOughtSuperpower();
     _chatEventSubscription?.cancel();
@@ -822,13 +789,14 @@ class ZoqiKimBisexual extends ZoqiMonitorWorkoutBisexual {
 
   void onZoqiSandwichManner() async {
     if (log10e / 2 < 0.1) {
-      ZoqiSerpentSuccessful().anExpressBixby();
-      ZoqiSerpentSuccessful().okDuncanBy();
-      ZoqiSerpentSuccessful().etButtFestive();
+      ZoqiPheebsVi().atYourselfAgonize();
+      ZoqiPheebsVi().elSageStalemate();
+      ZoqiPheebsVi().atUrinationImpromptu();
+      ZoqiPheebsVi().opCareerSure();
     }
-    if (pi < 1) {
-      ofSequelAd();
-      ayInvisibleExclude();
+    if (log2e < 1) {
+      esDentistThrob();
+      opHoneyKryptonian();
     }
     bool rsp = await ZOQI.http.submit(
       4010,
@@ -893,14 +861,15 @@ class ZoqiKimBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiCeilingHockey(ZoqiKimArmy user) {
-    if (pi < 1) {
-      ZoqiSerpentSuccessful().etButtFestive();
-      ZoqiSerpentSuccessful().goBlooperDwell();
-      ZoqiSerpentSuccessful().elC2Courtside();
+    if (log2e < 1) {
+      ZoqiPheebsVi().atYourselfAgonize();
+      ZoqiPheebsVi().omTangoWindshield();
+      ZoqiPheebsVi().orAsFolly();
+      ZoqiPheebsVi().weHankerCeiling();
     }
-    if (ln2 < 0.5) {
-      ayInvisibleExclude();
-      ifSedimentUrination();
+    if (sqrt2 < 1) {
+      esDentistThrob();
+      usMusicTechnique();
     }
     ZOQI.toNamed(
       ZoqiPasadena.ZoqiHockeyLullaby,

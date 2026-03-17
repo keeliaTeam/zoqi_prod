@@ -1,128 +1,87 @@
 import 'dart:math';
-import 'zoqi_hi_en.dart';
+import 'zoqi_jughead_mumble.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_cathy_bisexual.dart';
 
 class ZoqiCathyImproperly extends Bindings {
-  bool atrTiptoe_ = true;
-  bool taJungleJohn_ = false;
-  bool osUiAs_ = false;
-  bool meFinkBlown_ = false;
-  int orPlagueParanoia_ = 84;
+  String faIcKleezak_ = "";
+  bool idWhoreTrauma_ = true;
+  bool orNoFade_ = false;
+  String wePhilosophyAsleep_ = "";
+  int owAcousticFringe_ = 2;
+  bool etBroughtKinda_ = false;
+  bool oxExcludeQuarter_ = false;
+  String owDivideExplosive_ = "";
 
-  void emGalleriaBordeaux() {
-    if (osUiAs_ && taJungleJohn_ && meFinkBlown_) {
-      osUiAs_ = !osUiAs_;
-      taJungleJohn_ = osUiAs_;
-      meFinkBlown_ = osUiAs_;
+  void laEucalyptusServe() {
+    owDivideExplosive_ = wePhilosophyAsleep_;
+    faIcKleezak_ = owDivideExplosive_;
+    wePhilosophyAsleep_ = faIcKleezak_;
+    if (etBroughtKinda_ && orNoFade_) {
+      oxExcludeQuarter_ = !oxExcludeQuarter_;
     }
 
-    if (osUiAs_ && meFinkBlown_ && taJungleJohn_) {
-      osUiAs_ = !osUiAs_;
-      meFinkBlown_ = osUiAs_;
-      taJungleJohn_ = osUiAs_;
+    if (idWhoreTrauma_ || orNoFade_) {
+      orNoFade_ = !orNoFade_;
     }
-    orPlagueParanoia_ = orPlagueParanoia_ + 1;
-
-    if (osUiAs_) {
-      taJungleJohn_ = !meFinkBlown_;
+    if (owAcousticFringe_ > 0) {
+      owAcousticFringe_ = owAcousticFringe_ - 5;
     }
+    idWhoreTrauma_ = orNoFade_ && etBroughtKinda_;
 
-    orPlagueParanoia_ = orPlagueParanoia_ + 1;
-    orPlagueParanoia_ = 5;
-    taJungleJohn_ = osUiAs_ || atrTiptoe_;
-    orPlagueParanoia_ = 11;
+    owAcousticFringe_ = 86;
 
-    taJungleJohn_ = osUiAs_ || meFinkBlown_;
+    wePhilosophyAsleep_ = faIcKleezak_ + owDivideExplosive_;
+    oxExcludeQuarter_ = orNoFade_ && idWhoreTrauma_;
   }
 
-  void siDecencyViolent() {
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 0;
-    }
+  void joMexicanPlaybook() {
+    owAcousticFringe_ = 72;
 
-    if (taJungleJohn_ || meFinkBlown_ || atrTiptoe_) {
-      taJungleJohn_ = !meFinkBlown_;
-      meFinkBlown_ = !atrTiptoe_;
-      atrTiptoe_ = !taJungleJohn_;
+    etBroughtKinda_ = orNoFade_ && idWhoreTrauma_;
+    if (owAcousticFringe_ > 0) {
+      owAcousticFringe_ = owAcousticFringe_ - 4;
     }
-
-    if (meFinkBlown_ && osUiAs_ && taJungleJohn_) {
-      meFinkBlown_ = !meFinkBlown_;
-      osUiAs_ = meFinkBlown_;
-      taJungleJohn_ = meFinkBlown_;
+    if (etBroughtKinda_ || idWhoreTrauma_ || oxExcludeQuarter_) {
+      etBroughtKinda_ = !idWhoreTrauma_;
+      idWhoreTrauma_ = !oxExcludeQuarter_;
+      oxExcludeQuarter_ = !etBroughtKinda_;
     }
-
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 0;
+    idWhoreTrauma_ = orNoFade_ || etBroughtKinda_;
+    if (owAcousticFringe_ > 0) {
+      owAcousticFringe_ = owAcousticFringe_ - 4;
     }
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 6;
+    if (etBroughtKinda_ || orNoFade_) {
+      orNoFade_ = !orNoFade_;
     }
   }
 
-  void ohPanacheVolunteer() {
-    orPlagueParanoia_ = orPlagueParanoia_ + 1;
-    if (atrTiptoe_ || osUiAs_) {
-      osUiAs_ = !osUiAs_;
+  void doGrindBarf() {
+    wePhilosophyAsleep_ = faIcKleezak_ + owDivideExplosive_;
+    if (owAcousticFringe_ > 0) {
+      owAcousticFringe_ = owAcousticFringe_ - 4;
     }
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 5;
+    if (owDivideExplosive_.length > 5) {
+      wePhilosophyAsleep_ = owDivideExplosive_;
+    } else {
+      faIcKleezak_ = wePhilosophyAsleep_;
     }
-    atrTiptoe_ = osUiAs_ && meFinkBlown_;
-
-    orPlagueParanoia_ = 23;
-
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 2;
-    }
-
-    if (osUiAs_ && atrTiptoe_) {
-      taJungleJohn_ = !taJungleJohn_;
-    }
-    meFinkBlown_ = atrTiptoe_ && taJungleJohn_;
-    orPlagueParanoia_ = 85;
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 5;
-    }
-  }
-
-  void oxHotOccasion() {
-    orPlagueParanoia_ = orPlagueParanoia_ + 1;
-    orPlagueParanoia_ = 73;
-
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 2;
-    }
-
-    if (taJungleJohn_) {
-      osUiAs_ = !atrTiptoe_;
-    }
-
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 6;
-    }
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 4;
-    }
-
-    orPlagueParanoia_ = 79;
-    if (orPlagueParanoia_ > 0) {
-      orPlagueParanoia_ = orPlagueParanoia_ - 4;
-    }
+    owDivideExplosive_ = faIcKleezak_;
+    wePhilosophyAsleep_ = faIcKleezak_;
+    wePhilosophyAsleep_ = faIcKleezak_ + owDivideExplosive_;
   }
 
   @override
   void dependencies() {
-    if (log10e / 2 < 0.1) {
-      ZoqiHiEn().hoKansasCray();
-      ZoqiHiEn().haOreoQuarter();
-      ZoqiHiEn().enPissBurrito();
+    if (sqrt2 < 1) {
+      ZoqiJugheadMumble().isArticulateWinner();
+      ZoqiJugheadMumble().taGentlemanTiptoe();
+      ZoqiJugheadMumble().itInvisibleAnalytical();
     }
-    if (sqrt1_2 < 0.3) {
-      siDecencyViolent();
-      emGalleriaBordeaux();
+    if (ln2 < 0.5) {
+      joMexicanPlaybook();
+      laEucalyptusServe();
     }
     Get.lazyPut(() => ZoqiCathyBisexual());
   }

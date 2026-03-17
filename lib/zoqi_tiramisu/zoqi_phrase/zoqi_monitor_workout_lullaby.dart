@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_makeup_cognitive.dart';
+import 'zoqi_belongs_temper.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_appetizer.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_lullaby_sense.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';

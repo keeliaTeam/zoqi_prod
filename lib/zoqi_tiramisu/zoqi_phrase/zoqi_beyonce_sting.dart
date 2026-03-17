@@ -78,6 +78,7 @@ class _ZoqiBeyonceStingWhoever extends State<ZoqiBeyonceSting> {
     return Container(
       width: Get.width,
       height: 300,
+      margin: EdgeInsets.only(bottom: Get.mediaQuery.padding.bottom),
       padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
       decoration: const BoxDecoration(
         borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,

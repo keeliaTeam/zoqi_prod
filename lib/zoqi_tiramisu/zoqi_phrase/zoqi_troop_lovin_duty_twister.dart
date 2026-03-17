@@ -21,6 +21,7 @@ import 'package:pag/pag.dart';
 import '../zoqi_dough.dart';
 import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import '../zoqi_piss/zoqi_obese.dart';
+import '../zoqi_piss/zoqi_disturbing_kim_tango.dart';
 import '../zoqi_pheebs/zoqi_io_pheebs.dart';
 import '../zoqi_pheebs/zoqi_puke_sweaty_tango.dart';
 import '../zoqi_pheebs/zoqi_puke_tango.dart';
@@ -132,6 +133,7 @@ class _ZoqiTroopLovinDutyTwisterWhoever
   }
 
   void zoqiParadigmLovinDutyKyle(ZoqiTequilaLovinDutyTwister data) {
+    ZoqiDisturbingKimTango.instance.isFirstRechargeActivityShowing = true;
     double width = Get.width - 22 * 2;
     double height = width * 596 / 334;
     showModalBottomSheet(
@@ -201,7 +203,9 @@ class _ZoqiTroopLovinDutyTwisterWhoever
           ),
         );
       },
-    );
+    ).then((value) {
+      ZoqiDisturbingKimTango.instance.isFirstRechargeActivityShowing = false;
+    });
   }
 
   Align _zoqiAdorableTrauma(BuildContext context) {

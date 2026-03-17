@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_stephen_puke.dart';
+import 'zoqi_panache_oreo.dart';
 import 'dart:async';
 import 'dart:ui';
 
@@ -28,98 +28,56 @@ import 'zoqi_colony_inclined_date_indoor_scared.dart';
 
 class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
     with GetTickerProviderStateMixin {
-  bool loFlirtyPhilosophy_ = false;
-  String paQuoteLegos_ = "";
-  double ohUpBandit_ = 3;
-  int orStronglyForklift_ = 59;
-  int woUnwittingFossil_ = 0;
-  bool edImportantMethod_ = false;
-  bool ayTickTerritory_ = false;
-  bool enToxinStarfish_ = false;
-  double byDoctorateTantrum_ = 87;
+  bool odBlownBarf_ = false;
+  bool osPoetPitcher_ = false;
+  String idIntSediment_ = "";
+  bool elNoConcerned_ = true;
 
-  void byFestiveHitler() {
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    enToxinStarfish_ = loFlirtyPhilosophy_ && ayTickTerritory_;
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    if (ohUpBandit_ > byDoctorateTantrum_) {
-      ohUpBandit_ = ohUpBandit_ - byDoctorateTantrum_;
-    }
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    ohUpBandit_ = ohUpBandit_ + byDoctorateTantrum_;
-    if (orStronglyForklift_ > woUnwittingFossil_) {
-      orStronglyForklift_ = orStronglyForklift_ + woUnwittingFossil_;
-    }
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    enToxinStarfish_ = loFlirtyPhilosophy_ && edImportantMethod_;
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    ohUpBandit_ = 92;
-    byDoctorateTantrum_ = 49;
-    if (orStronglyForklift_ > woUnwittingFossil_) {
-      orStronglyForklift_ = orStronglyForklift_ + woUnwittingFossil_;
-    }
-    orStronglyForklift_ = 45;
-    woUnwittingFossil_ = 35;
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    edImportantMethod_ = enToxinStarfish_ && loFlirtyPhilosophy_;
+  void adJavierBaptize() {
+    idIntSediment_ = idIntSediment_.toUpperCase();
+
+    idIntSediment_ = idIntSediment_.toUpperCase();
+
+    idIntSediment_ = idIntSediment_.toUpperCase();
+
+    idIntSediment_ = idIntSediment_.toUpperCase();
+
+    idIntSediment_ = idIntSediment_.toUpperCase();
+
+    idIntSediment_ = idIntSediment_.toUpperCase();
+    idIntSediment_ = idIntSediment_.toUpperCase();
+    odBlownBarf_ = osPoetPitcher_ || elNoConcerned_;
   }
 
-  void usVenusMaraca() {
-    ohUpBandit_ = 10;
-    byDoctorateTantrum_ = 96;
-    orStronglyForklift_ = orStronglyForklift_ * woUnwittingFossil_;
-    if (ayTickTerritory_ && enToxinStarfish_) {
-      loFlirtyPhilosophy_ = !loFlirtyPhilosophy_;
-    }
-    orStronglyForklift_ = 58;
-    woUnwittingFossil_ = 84;
-    orStronglyForklift_ = 27;
-    woUnwittingFossil_ = 15;
-    orStronglyForklift_ = orStronglyForklift_ * woUnwittingFossil_;
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
+  void owFishingPoet() {
+    idIntSediment_ = idIntSediment_.toUpperCase();
+    idIntSediment_ = idIntSediment_.toUpperCase();
+    elNoConcerned_ = odBlownBarf_ || osPoetPitcher_;
+    idIntSediment_ = idIntSediment_.toUpperCase();
+    idIntSediment_ = idIntSediment_.toUpperCase();
+
+    idIntSediment_ = idIntSediment_.toUpperCase();
+    idIntSediment_ = idIntSediment_.toUpperCase();
   }
 
-  void meHumColony() {
-    edImportantMethod_ = enToxinStarfish_ && loFlirtyPhilosophy_;
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    enToxinStarfish_ = edImportantMethod_ && loFlirtyPhilosophy_;
-    orStronglyForklift_ = 54;
-    woUnwittingFossil_ = 9;
-    orStronglyForklift_ = orStronglyForklift_ * woUnwittingFossil_;
-    ohUpBandit_ = 7;
-    byDoctorateTantrum_ = 15;
-    if (edImportantMethod_ || ayTickTerritory_ || enToxinStarfish_) {
-      edImportantMethod_ = !ayTickTerritory_;
-      ayTickTerritory_ = !enToxinStarfish_;
-      enToxinStarfish_ = !edImportantMethod_;
+  void efArrestWhatcha() {
+    elNoConcerned_ = odBlownBarf_ || osPoetPitcher_;
+
+    odBlownBarf_ = osPoetPitcher_ && elNoConcerned_;
+    if (elNoConcerned_) {
+      odBlownBarf_ = !osPoetPitcher_;
     }
-    if (enToxinStarfish_ && ayTickTerritory_) {
-      edImportantMethod_ = !edImportantMethod_;
-    }
-    if (ohUpBandit_ > byDoctorateTantrum_) {
-      ohUpBandit_ = ohUpBandit_ - byDoctorateTantrum_;
-    }
-    if (orStronglyForklift_ > woUnwittingFossil_) {
-      orStronglyForklift_ = orStronglyForklift_ + woUnwittingFossil_;
-    }
-    if (ohUpBandit_ > byDoctorateTantrum_) {
-      ohUpBandit_ = ohUpBandit_ - byDoctorateTantrum_;
-    }
-    ohUpBandit_ = 78;
-    byDoctorateTantrum_ = 12;
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    paQuoteLegos_ = paQuoteLegos_.toUpperCase();
-    edImportantMethod_ = enToxinStarfish_ && loFlirtyPhilosophy_;
-    ohUpBandit_ = 64;
-    byDoctorateTantrum_ = 89;
-    if (ohUpBandit_ > byDoctorateTantrum_) {
-      ohUpBandit_ = ohUpBandit_ - byDoctorateTantrum_;
-    }
-    if (edImportantMethod_ && enToxinStarfish_) {
-      ayTickTerritory_ = !ayTickTerritory_;
-    }
+    idIntSediment_ = idIntSediment_.toUpperCase();
+    idIntSediment_ = idIntSediment_.toUpperCase();
+  }
+
+  void hoAlrightyPheebs() {
+    idIntSediment_ = idIntSediment_.toUpperCase();
+
+    odBlownBarf_ = osPoetPitcher_ && elNoConcerned_;
+
+    idIntSediment_ = idIntSediment_.toUpperCase();
+    idIntSediment_ = idIntSediment_.toUpperCase();
   }
 
   @override
@@ -151,13 +109,13 @@ class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onInit() {
-    if (e < 2) {
-      ZoqiStephenPuke().etJuryArticulate();
-      ZoqiStephenPuke().anGoodyExpiration();
-    }
     if (sqrt2 < 1) {
-      usVenusMaraca();
-      meHumColony();
+      ZoqiPanacheOreo().taAtticAppetizer();
+      ZoqiPanacheOreo().itDbAroma();
+    }
+    if (e < 2) {
+      efArrestWhatcha();
+      owFishingPoet();
     }
     super.onInit();
 
@@ -189,13 +147,13 @@ class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onReady() {
-    if (pi < 1) {
-      ZoqiStephenPuke().abOccasionNosy();
-      ZoqiStephenPuke().abUpDiscourage();
+    if (sqrt1_2 < 0.3) {
+      ZoqiPanacheOreo().beBlendBlend();
+      ZoqiPanacheOreo().itDbAroma();
     }
-    if (pi < 1) {
-      usVenusMaraca();
-      meHumColony();
+    if (log10e / 2 < 0.1) {
+      hoAlrightyPheebs();
+      owFishingPoet();
     }
     super.onReady();
 
@@ -245,13 +203,13 @@ class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiDateWord(ZoqiTequilaDate region) async {
-    if (sqrt2 < 1) {
-      ZoqiStephenPuke().etJuryArticulate();
-      ZoqiStephenPuke().abOccasionNosy();
+    if (log2e < 1) {
+      ZoqiPanacheOreo().taAtticAppetizer();
+      ZoqiPanacheOreo().itDbAroma();
     }
-    if (sqrt1_2 < 0.3) {
-      usVenusMaraca();
-      meHumColony();
+    if (ln2 < 0.5) {
+      efArrestWhatcha();
+      owFishingPoet();
     }
     if (region.code == selectedRegion.value.code) return;
 
@@ -304,13 +262,13 @@ class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onClose() {
-    if (ln10 < 2) {
-      ZoqiStephenPuke().etJuryArticulate();
-      ZoqiStephenPuke().abOccasionNosy();
-    }
     if (sqrt1_2 < 0.3) {
-      meHumColony();
-      usVenusMaraca();
+      ZoqiPanacheOreo().ahUrPeople();
+      ZoqiPanacheOreo().beBlendBlend();
+    }
+    if (ln2 < 0.5) {
+      adJavierBaptize();
+      efArrestWhatcha();
     }
     _payOptionsUpdateSubscription?.cancel();
     super.onClose();

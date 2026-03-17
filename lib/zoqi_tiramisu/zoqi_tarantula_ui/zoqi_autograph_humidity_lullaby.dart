@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_blooper_spiner.dart';
+import 'zoqi_prosper_marital.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_sequel.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -303,7 +303,10 @@ class ZoqiAutographHumidityLullaby
                           ),
                         ),
                         Text(
-                          "zoqi_uber_odd_piece_bubble".tr,
+                          ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()
+                              ? ZOQI.zoqiSense
+                                    .regionMatchFirst20sChargeModeDesc()
+                              : "zoqi_uber_odd_piece_bubble".tr,
                           textAlign: TextAlign.center,
                           maxLines: 3,
                           style: ZoqiUnleashDiscourage.style(

@@ -8,6 +8,7 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army_monologue.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';
+import 'package:get/get.dart';
 
 import '../zoqi_wrist_suffocate/zoqi_suffocate_sense.dart';
 import 'zoqi_tequila_temper.dart';
@@ -104,5 +105,39 @@ class ZoqiSense {
 
   String? getPushKey() {
     return configs.push?.key;
+  }
+
+  bool isRegionMatchFirst20sChargeMode() {
+    if (configs.matchDiscount != null &&
+        configs.matchDiscount!.matchDiscountRegions.isNotEmpty &&
+        configs.matchDiscount!.matchDiscountRegions.contains(
+          ZOQI.user().regionCode,
+        )) {
+      return true;
+    }
+    return false;
+  }
+
+  String regionMatchFirst20sChargeModeDesc() {
+    int matchFreeSeconds = 20;
+    int matchCostCoins = 15;
+    int matchCallCost = 30;
+    if (configs.matchDiscount != null) {
+      matchCostCoins = configs.matchDiscount!.matchCostCoins;
+      matchCallCost = configs.matchDiscount!.matchCallCost;
+      matchFreeSeconds = configs.matchDiscount!.matchFreeSeconds;
+    }
+    return "zoqi_uber_stimulate_odd_kansas".tr
+        .replaceAll("{seconds}", "$matchFreeSeconds")
+        .replaceAll("{firstPrice}", "$matchCostCoins")
+        .replaceAll("{price}", "$matchCallCost");
+  }
+
+  int regionMatchFirst20sChargeModeMatchCostCoins() {
+    int matchCostCoins = 15;
+    if (configs.matchDiscount != null) {
+      matchCostCoins = configs.matchDiscount!.matchCostCoins;
+    }
+    return matchCostCoins;
   }
 }

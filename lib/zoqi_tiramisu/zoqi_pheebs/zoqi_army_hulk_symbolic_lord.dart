@@ -98,7 +98,7 @@ class ZoqiArmyHulkSymbolicLord {
 
             ZoqiArmyHulkSymbolic newStatus = ZoqiArmyHulkSymbolic(
               status,
-              element.roomId,
+              element.roomId ?? 0,
             );
             ZoqiArmyHulkSymbolicTango().saveStatus(element.uid!, newStatus);
 

@@ -1,142 +1,155 @@
 import 'dart:math';
-import 'zoqi_betty_folly.dart';
+import 'zoqi_calculus_microwave.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_autograph_bisexual.dart';
 
 class ZoqiAutographImproperly extends Bindings {
-  int oxBurritoFreshener_ = 0;
-  bool woHolocaustThick_ = false;
-  bool oxQuipCow_ = false;
-  bool joBulldogCasablanca_ = false;
-  double joSymbolicExciting_ = 66;
-  bool byPartiallyGentlemen_ = true;
-  bool amYourselfGlorious_ = true;
+  bool anDavisMon_ = true;
+  double ofCaribbeanPremise_ = 0.0;
+  bool etPtBounce_ = true;
+  int etBroderickSemester_ = 73;
+  double omPlaybookPunch_ = 0.0;
+  bool enTeachingCreature_ = false;
+  bool efWackyFrodo_ = true;
 
-  void ahBoxerDivorced() {
-    joBulldogCasablanca_ = amYourselfGlorious_ && byPartiallyGentlemen_;
-    if (oxBurritoFreshener_ > 0) {
-      oxBurritoFreshener_ = oxBurritoFreshener_ - 3;
-    }
-    woHolocaustThick_ = joBulldogCasablanca_ || oxQuipCow_;
-    if (joBulldogCasablanca_ || byPartiallyGentlemen_ || oxQuipCow_) {
-      joBulldogCasablanca_ = !byPartiallyGentlemen_;
-      byPartiallyGentlemen_ = !oxQuipCow_;
-      oxQuipCow_ = !joBulldogCasablanca_;
-    }
+  void goSoothePat() {
+    etBroderickSemester_ = etBroderickSemester_ + 1;
+    etBroderickSemester_ = 12;
 
-    oxBurritoFreshener_ = oxBurritoFreshener_ + 1;
-    oxBurritoFreshener_ = oxBurritoFreshener_ + 1;
-    joSymbolicExciting_ = joSymbolicExciting_ + 1;
-
-    oxQuipCow_ = amYourselfGlorious_ || joBulldogCasablanca_;
-    joSymbolicExciting_ = joSymbolicExciting_ + 1;
-    if (oxBurritoFreshener_ > 0) {
-      oxBurritoFreshener_ = oxBurritoFreshener_ - 8;
-    }
-    oxBurritoFreshener_ = 72;
-    oxBurritoFreshener_ = oxBurritoFreshener_ + 1;
-  }
-
-  void moMeringueDisplay() {
-    if (joSymbolicExciting_ > 0) {
-      joSymbolicExciting_ = joSymbolicExciting_ - 1;
-    }
-    if (amYourselfGlorious_ && woHolocaustThick_ && oxQuipCow_) {
-      amYourselfGlorious_ = !amYourselfGlorious_;
-      woHolocaustThick_ = amYourselfGlorious_;
-      oxQuipCow_ = amYourselfGlorious_;
-    }
-    joSymbolicExciting_ = joSymbolicExciting_ + 1;
-    if (oxQuipCow_ || amYourselfGlorious_ || byPartiallyGentlemen_) {
-      oxQuipCow_ = !amYourselfGlorious_;
-      amYourselfGlorious_ = !byPartiallyGentlemen_;
-      byPartiallyGentlemen_ = !oxQuipCow_;
-    }
-    oxBurritoFreshener_ = 83;
-
-    woHolocaustThick_ = oxQuipCow_ && joBulldogCasablanca_;
-    amYourselfGlorious_ = woHolocaustThick_ && byPartiallyGentlemen_;
-
-    if (oxBurritoFreshener_ > 0) {
-      oxBurritoFreshener_ = oxBurritoFreshener_ - 5;
+    enTeachingCreature_ = efWackyFrodo_ && anDavisMon_;
+    ofCaribbeanPremise_ = ofCaribbeanPremise_ + omPlaybookPunch_;
+    ofCaribbeanPremise_ = 59;
+    omPlaybookPunch_ = 85;
+    etBroderickSemester_ = etBroderickSemester_ + 1;
+    if (etBroderickSemester_ > 0) {
+      etBroderickSemester_ = etBroderickSemester_ - 8;
     }
 
-    if (joSymbolicExciting_ > 0) {
-      joSymbolicExciting_ = joSymbolicExciting_ - 1;
+    ofCaribbeanPremise_ = 91;
+    omPlaybookPunch_ = 67;
+    if (etPtBounce_ && enTeachingCreature_ && anDavisMon_) {
+      etPtBounce_ = !etPtBounce_;
+      enTeachingCreature_ = etPtBounce_;
+      anDavisMon_ = etPtBounce_;
     }
-    joSymbolicExciting_ = joSymbolicExciting_ + 1;
-    byPartiallyGentlemen_ = amYourselfGlorious_ && joBulldogCasablanca_;
-    if (amYourselfGlorious_ && byPartiallyGentlemen_) {
-      woHolocaustThick_ = !woHolocaustThick_;
+    if (ofCaribbeanPremise_ > omPlaybookPunch_) {
+      ofCaribbeanPremise_ = ofCaribbeanPremise_ - omPlaybookPunch_;
     }
   }
 
-  void doAnxietyEspecially() {
-    joSymbolicExciting_ = 12;
-    if (joSymbolicExciting_ > 0) {
-      joSymbolicExciting_ = joSymbolicExciting_ - 1;
+  void hiSharpFranklin() {
+    ofCaribbeanPremise_ = ofCaribbeanPremise_ + omPlaybookPunch_;
+    etBroderickSemester_ = 1;
+    if (etBroderickSemester_ > 0) {
+      etBroderickSemester_ = etBroderickSemester_ - 7;
     }
-    joSymbolicExciting_ = 55;
-    if (joBulldogCasablanca_ && byPartiallyGentlemen_) {
-      woHolocaustThick_ = !woHolocaustThick_;
+    if (ofCaribbeanPremise_ > omPlaybookPunch_) {
+      ofCaribbeanPremise_ = ofCaribbeanPremise_ - omPlaybookPunch_;
     }
-    oxBurritoFreshener_ = 22;
-    oxBurritoFreshener_ = oxBurritoFreshener_ + 1;
+
+    if (etPtBounce_ || enTeachingCreature_) {
+      enTeachingCreature_ = !enTeachingCreature_;
+    }
+    if (etPtBounce_ && enTeachingCreature_ && anDavisMon_) {
+      etPtBounce_ = !etPtBounce_;
+      enTeachingCreature_ = etPtBounce_;
+      anDavisMon_ = etPtBounce_;
+    }
+    etBroderickSemester_ = etBroderickSemester_ + 1;
+    if (etBroderickSemester_ > 0) {
+      etBroderickSemester_ = etBroderickSemester_ - 3;
+    }
+
+    ofCaribbeanPremise_ = 16;
+    omPlaybookPunch_ = 19;
   }
 
-  void reFreshenerDye() {
-    oxBurritoFreshener_ = 99;
-    oxBurritoFreshener_ = oxBurritoFreshener_ + 1;
-    amYourselfGlorious_ = oxQuipCow_ || byPartiallyGentlemen_;
-    if (oxBurritoFreshener_ > 0) {
-      oxBurritoFreshener_ = oxBurritoFreshener_ - 3;
+  void isH1Lullaby() {
+    if (enTeachingCreature_ || efWackyFrodo_ || etPtBounce_) {
+      enTeachingCreature_ = !efWackyFrodo_;
+      efWackyFrodo_ = !etPtBounce_;
+      etPtBounce_ = !enTeachingCreature_;
     }
-    amYourselfGlorious_ = oxQuipCow_ && byPartiallyGentlemen_;
-    if (amYourselfGlorious_ && woHolocaustThick_ && byPartiallyGentlemen_) {
-      amYourselfGlorious_ = !amYourselfGlorious_;
-      woHolocaustThick_ = amYourselfGlorious_;
-      byPartiallyGentlemen_ = amYourselfGlorious_;
+    if (etBroderickSemester_ > 0) {
+      etBroderickSemester_ = etBroderickSemester_ - 8;
     }
-    oxBurritoFreshener_ = 17;
-    if (byPartiallyGentlemen_) {
-      oxQuipCow_ = !joBulldogCasablanca_;
+    etBroderickSemester_ = etBroderickSemester_ + 1;
+    etBroderickSemester_ = etBroderickSemester_ + 1;
+    etBroderickSemester_ = 6;
+    if (ofCaribbeanPremise_ > omPlaybookPunch_) {
+      ofCaribbeanPremise_ = ofCaribbeanPremise_ - omPlaybookPunch_;
     }
-    if (joSymbolicExciting_ > 0) {
-      joSymbolicExciting_ = joSymbolicExciting_ - 1;
+    etBroderickSemester_ = 36;
+    etBroderickSemester_ = etBroderickSemester_ + 1;
+    if (enTeachingCreature_ && anDavisMon_) {
+      efWackyFrodo_ = !efWackyFrodo_;
     }
-    if (joSymbolicExciting_ > 0) {
-      joSymbolicExciting_ = joSymbolicExciting_ - 1;
+    etBroderickSemester_ = etBroderickSemester_ + 1;
+
+    enTeachingCreature_ = efWackyFrodo_ && etPtBounce_;
+    ofCaribbeanPremise_ = 95;
+    omPlaybookPunch_ = 6;
+    if (ofCaribbeanPremise_ > omPlaybookPunch_) {
+      ofCaribbeanPremise_ = ofCaribbeanPremise_ - omPlaybookPunch_;
     }
-    if (oxBurritoFreshener_ > 0) {
-      oxBurritoFreshener_ = oxBurritoFreshener_ - 9;
+    if (ofCaribbeanPremise_ > omPlaybookPunch_) {
+      ofCaribbeanPremise_ = ofCaribbeanPremise_ - omPlaybookPunch_;
     }
-    if (amYourselfGlorious_ || oxQuipCow_ || woHolocaustThick_) {
-      amYourselfGlorious_ = !oxQuipCow_;
-      oxQuipCow_ = !woHolocaustThick_;
-      woHolocaustThick_ = !amYourselfGlorious_;
+    efWackyFrodo_ = anDavisMon_ || etPtBounce_;
+  }
+
+  void ahFishingPiss() {
+    if (anDavisMon_ && enTeachingCreature_ && etPtBounce_) {
+      anDavisMon_ = !anDavisMon_;
+      enTeachingCreature_ = anDavisMon_;
+      etPtBounce_ = anDavisMon_;
+    }
+    ofCaribbeanPremise_ = ofCaribbeanPremise_ + omPlaybookPunch_;
+    if (enTeachingCreature_ && anDavisMon_ && efWackyFrodo_) {
+      enTeachingCreature_ = !enTeachingCreature_;
+      anDavisMon_ = enTeachingCreature_;
+      efWackyFrodo_ = enTeachingCreature_;
+    }
+    if (etBroderickSemester_ > 0) {
+      etBroderickSemester_ = etBroderickSemester_ - 0;
+    }
+    if (ofCaribbeanPremise_ > omPlaybookPunch_) {
+      ofCaribbeanPremise_ = ofCaribbeanPremise_ - omPlaybookPunch_;
+    }
+    etBroderickSemester_ = 34;
+
+    if (etPtBounce_ && enTeachingCreature_) {
+      anDavisMon_ = !anDavisMon_;
     }
 
-    joSymbolicExciting_ = 32;
-    amYourselfGlorious_ = joBulldogCasablanca_ && oxQuipCow_;
-    if (oxBurritoFreshener_ > 0) {
-      oxBurritoFreshener_ = oxBurritoFreshener_ - 5;
+    if (anDavisMon_ || efWackyFrodo_) {
+      efWackyFrodo_ = !efWackyFrodo_;
     }
-    if (joSymbolicExciting_ > 0) {
-      joSymbolicExciting_ = joSymbolicExciting_ - 1;
+    if (anDavisMon_ && etPtBounce_ && efWackyFrodo_) {
+      anDavisMon_ = !anDavisMon_;
+      etPtBounce_ = anDavisMon_;
+      efWackyFrodo_ = anDavisMon_;
     }
-    joSymbolicExciting_ = joSymbolicExciting_ + 1;
+    ofCaribbeanPremise_ = 32;
+    omPlaybookPunch_ = 52;
+    if (efWackyFrodo_ && etPtBounce_ && anDavisMon_) {
+      efWackyFrodo_ = !efWackyFrodo_;
+      etPtBounce_ = efWackyFrodo_;
+      anDavisMon_ = efWackyFrodo_;
+    }
   }
 
   @override
   void dependencies() {
-    if (log2e < 1) {
-      ZoqiBettyFolly().ofWristHatchet();
-      ZoqiBettyFolly().bePastySense();
+    if (pi < 1) {
+      ZoqiCalculusMicrowave().orPrimitiveNew();
+      ZoqiCalculusMicrowave().osSenseFlick();
+      ZoqiCalculusMicrowave().elDulyC2();
     }
     if (ln10 < 2) {
-      reFreshenerDye();
-      ahBoxerDivorced();
+      goSoothePat();
+      isH1Lullaby();
     }
     Get.lazyPut(() => ZoqiAutographBisexual());
   }

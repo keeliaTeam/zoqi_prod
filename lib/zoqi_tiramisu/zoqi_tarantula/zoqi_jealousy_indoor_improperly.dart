@@ -1,117 +1,94 @@
 import 'dart:math';
-import 'zoqi_serpent_successful.dart';
+import 'zoqi_luggage_lock.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_jealousy_indoor_bisexual.dart';
 
 class ZoqiJealousyIndoorImproperly extends Bindings {
-  bool joHankerSuffocate_ = false;
-  bool soStagTelephone_ = true;
-  int usBingsFront_ = 19;
-  bool idSuffocateWhatcha_ = false;
-  String idFossilFacility_ = "";
-  bool ayCaribbeanSherman_ = true;
-  bool soSuspectDiane_ = true;
-  String isGlandWhatcha_ = "";
-  double asrPillowslip_ = 55;
+  bool owDuncanGranite_ = false;
+  String hoIsSmoker_ = "";
+  bool orPhraseBlown_ = true;
+  bool heBlossomCouple_ = true;
+  double ofTrappFade_ = 0.0;
+  String itDependOwe_ = "";
+  bool byHubcapTonight_ = false;
+  bool heKimVi_ = true;
 
-  void noHotSediment() {
-    asrPillowslip_ = 40;
-    idFossilFacility_ = idFossilFacility_ + isGlandWhatcha_;
-    isGlandWhatcha_ = idFossilFacility_;
-    if (asrPillowslip_ > 0) {
-      asrPillowslip_ = asrPillowslip_ - 1;
+  void amBlownDistract() {
+    if (heKimVi_ && owDuncanGranite_ && orPhraseBlown_) {
+      heKimVi_ = !heKimVi_;
+      owDuncanGranite_ = heKimVi_;
+      orPhraseBlown_ = heKimVi_;
     }
-    soSuspectDiane_ = idSuffocateWhatcha_ || soStagTelephone_;
-    if (ayCaribbeanSherman_ || joHankerSuffocate_ || soSuspectDiane_) {
-      ayCaribbeanSherman_ = !joHankerSuffocate_;
-      joHankerSuffocate_ = !soSuspectDiane_;
-      soSuspectDiane_ = !ayCaribbeanSherman_;
+    if (heKimVi_ || orPhraseBlown_ || heBlossomCouple_) {
+      heKimVi_ = !orPhraseBlown_;
+      orPhraseBlown_ = !heBlossomCouple_;
+      heBlossomCouple_ = !heKimVi_;
     }
-    if (soStagTelephone_ && soSuspectDiane_) {
-      joHankerSuffocate_ = !joHankerSuffocate_;
+    ofTrappFade_ = ofTrappFade_ + 1;
+    if (heKimVi_) {
+      byHubcapTonight_ = !heBlossomCouple_;
     }
-    if (joHankerSuffocate_ || ayCaribbeanSherman_) {
-      ayCaribbeanSherman_ = !ayCaribbeanSherman_;
+
+    if (ofTrappFade_ > 0) {
+      ofTrappFade_ = ofTrappFade_ - 1;
     }
-    idSuffocateWhatcha_ = joHankerSuffocate_ || ayCaribbeanSherman_;
-    ayCaribbeanSherman_ = soStagTelephone_ && soSuspectDiane_;
-    soSuspectDiane_ = soStagTelephone_ || ayCaribbeanSherman_;
+
+    ofTrappFade_ = 40;
+    if (ofTrappFade_ > 0) {
+      ofTrappFade_ = ofTrappFade_ - 1;
+    }
+    itDependOwe_ = hoIsSmoker_.toUpperCase() + itDependOwe_;
+
+    if (ofTrappFade_ > 0) {
+      ofTrappFade_ = ofTrappFade_ - 1;
+    }
+    hoIsSmoker_ = hoIsSmoker_ + itDependOwe_;
+    itDependOwe_ = hoIsSmoker_;
+
+    ofTrappFade_ = ofTrappFade_ + 1;
+
+    itDependOwe_ = hoIsSmoker_.toUpperCase() + itDependOwe_;
   }
 
-  void laMangoCeiling() {
-    if (usBingsFront_ > 0) {
-      usBingsFront_ = usBingsFront_ - 2;
-    }
-    if (asrPillowslip_ > 0) {
-      asrPillowslip_ = asrPillowslip_ - 1;
-    }
-    if (usBingsFront_ > 0) {
-      usBingsFront_ = usBingsFront_ - 8;
-    }
-    asrPillowslip_ = 22;
-    idFossilFacility_ = isGlandWhatcha_ + idFossilFacility_;
-    if (usBingsFront_ > 0) {
-      usBingsFront_ = usBingsFront_ - 4;
-    }
-    if (soStagTelephone_ && ayCaribbeanSherman_ && soSuspectDiane_) {
-      soStagTelephone_ = !soStagTelephone_;
-      ayCaribbeanSherman_ = soStagTelephone_;
-      soSuspectDiane_ = soStagTelephone_;
-    }
-    if (joHankerSuffocate_) {
-      soSuspectDiane_ = !ayCaribbeanSherman_;
-    }
-    asrPillowslip_ = 35;
-    usBingsFront_ = usBingsFront_ + 1;
-    usBingsFront_ = 59;
-    if (asrPillowslip_ > 0) {
-      asrPillowslip_ = asrPillowslip_ - 1;
-    }
-    isGlandWhatcha_ = idFossilFacility_.toUpperCase() + isGlandWhatcha_;
-    if (usBingsFront_ > 0) {
-      usBingsFront_ = usBingsFront_ - 6;
-    }
-    idFossilFacility_ = isGlandWhatcha_ + idFossilFacility_;
-    joHankerSuffocate_ = ayCaribbeanSherman_ || idSuffocateWhatcha_;
-    idFossilFacility_ = isGlandWhatcha_ + idFossilFacility_;
-    usBingsFront_ = 2;
+  void ofQuoteHonesty() {
+    hoIsSmoker_ = hoIsSmoker_ + itDependOwe_;
+    itDependOwe_ = hoIsSmoker_;
+
+    ofTrappFade_ = 43;
+    ofTrappFade_ = ofTrappFade_ + 1;
+
+    hoIsSmoker_ = hoIsSmoker_ + itDependOwe_;
+    itDependOwe_ = hoIsSmoker_;
+
+    ofTrappFade_ = ofTrappFade_ + 1;
+
+    hoIsSmoker_ = itDependOwe_ + hoIsSmoker_;
   }
 
-  void idFlirtArmy() {
-    asrPillowslip_ = 32;
-    asrPillowslip_ = 12;
-    joHankerSuffocate_ = idSuffocateWhatcha_ && ayCaribbeanSherman_;
-    idFossilFacility_ = idFossilFacility_ + isGlandWhatcha_;
-    isGlandWhatcha_ = idFossilFacility_;
-    asrPillowslip_ = asrPillowslip_ + 1;
-    idFossilFacility_ = isGlandWhatcha_ + idFossilFacility_;
-    usBingsFront_ = usBingsFront_ + 1;
-    if (asrPillowslip_ > 0) {
-      asrPillowslip_ = asrPillowslip_ - 1;
+  void usHmmSweaty() {
+    if (byHubcapTonight_) {
+      owDuncanGranite_ = !orPhraseBlown_;
     }
-    usBingsFront_ = 0;
-    if (soSuspectDiane_ && soStagTelephone_) {
-      idSuffocateWhatcha_ = !idSuffocateWhatcha_;
-    }
-    asrPillowslip_ = asrPillowslip_ + 1;
-    isGlandWhatcha_ = idFossilFacility_.toUpperCase() + isGlandWhatcha_;
-    idFossilFacility_ = idFossilFacility_ + isGlandWhatcha_;
-    isGlandWhatcha_ = idFossilFacility_;
-    usBingsFront_ = 51;
+    ofTrappFade_ = ofTrappFade_ + 1;
+    ofTrappFade_ = 88;
+    ofTrappFade_ = ofTrappFade_ + 1;
+
+    heKimVi_ = byHubcapTonight_ || heBlossomCouple_;
+    itDependOwe_ = hoIsSmoker_.toUpperCase() + itDependOwe_;
   }
 
   @override
   void dependencies() {
-    if (log10e / 2 < 0.1) {
-      ZoqiSerpentSuccessful().anExpressBixby();
-      ZoqiSerpentSuccessful().byViolationContempt();
-      ZoqiSerpentSuccessful().goJuryHolocaust();
-      ZoqiSerpentSuccessful().etButtFestive();
+    if (sqrt2 < 1) {
+      ZoqiLuggageLock().hiPyramidProposal();
+      ZoqiLuggageLock().exOnGalleria();
+      ZoqiLuggageLock().ifIronicEducate();
+      ZoqiLuggageLock().mePoorlyDwell();
     }
-    if (sqrt1_2 < 0.3) {
-      laMangoCeiling();
-      noHotSediment();
+    if (sqrt2 < 1) {
+      amBlownDistract();
+      ofQuoteHonesty();
     }
     Get.lazyPut(() => ZoqiJealousyIndoorBisexual());
   }

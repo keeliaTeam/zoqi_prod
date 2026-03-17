@@ -31,11 +31,21 @@ class ZoqiTiramisuSacrificeTango {
         zoqiTiramisuStray("COLD_RESTART");
       }
     }
+    checkCrashLogs();
+  }
+
+  static void checkCrashLogs() async {
     final crashLog = ZOQI.zoqiEureka.getCrashLog();
     if (crashLog.isNotEmpty) {
       ZOQI.zoqiEureka.saveCrashLog("");
       _zoqiPassportLungeAye(crashLog);
     }
+    ZOQI.callPlatformMethod("getLatestCrashLog").then((log) {
+      if (log != null) {
+        _zoqiPassportLungeAye(log);
+        ZOQI.callPlatformMethod("clearCrashLogs");
+      }
+    });
   }
 
   static void zoqiOnTiramisuInToughie(String pageName) {

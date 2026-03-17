@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_c1_yoghurt.dart';
+import 'zoqi_panache_howard.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_colony.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_sequel.dart';

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_im_playing.dart';
+import 'zoqi_cactus_outgo.dart';
 import 'dart:async';
 import 'dart:collection';
 import 'dart:math';
@@ -415,12 +415,13 @@ class AppGiftPageItemState extends State<AppGiftPageItem> {
           var balance = ZOQI.zoqiArmyMonologue?.balance ?? 0;
           if (balance >= gift.price) {
             onSendGift(gift);
+            Navigator.of(context).pop(gift);
           } else {
+            Navigator.of(context).pop();
             ZoqiUiKyle.zoqiMicrowaveJealousyKyle(
               fromType: PayFromType.FROM_IM_SEND_GIFT,
             );
           }
-          Navigator.of(context).pop();
         }
       },
       child: Container(

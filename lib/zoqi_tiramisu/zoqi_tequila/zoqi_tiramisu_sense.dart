@@ -12,6 +12,7 @@ import 'package:flutter/cupertino.dart';
 
 import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'zoqi_tiramisu_sense_goatee.dart';
+import 'zoqi_tiramisu_sense_odd_quarter.dart';
 import 'zoqi_tequila_brainy.dart';
 import 'zoqi_tequila_colony.dart';
 
@@ -45,6 +46,8 @@ class ZoqiTiramisuSense implements ZoqiTequila {
 
   ZoqiTiramisuSenseGoatee? common;
 
+  ZoqiTiramisuSenseOddQuarter? matchDiscount;
+
   static ZoqiTiramisuSense fromJson(Map<String, dynamic> json) {
     ZoqiTiramisuSense cfg = ZoqiTiramisuSense().._orig = json;
     cfg._init();
@@ -74,6 +77,7 @@ class ZoqiTiramisuSense implements ZoqiTequila {
     _initInterestConfig();
     _initPushConfig();
     _initCommon();
+    _initMatchDiscountConfig();
 
     dynamic items = _orig["zoqi_wheat_broderick_exciting"];
     if (items == null) {
@@ -211,6 +215,17 @@ class ZoqiTiramisuSense implements ZoqiTequila {
       }
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(11001, e, stack);
+    }
+  }
+
+  _initMatchDiscountConfig() {
+    try {
+      String? cfg = _orig["zoqi_wheat_odd_quarter_sense"] as String?;
+      if (cfg != null) {
+        matchDiscount = ZoqiTiramisuSenseOddQuarter.fromJson(json.decode(cfg));
+      }
+    } catch (e, stack) {
+      ZoqiTiramisuSacrificeTango.zoqiPassportAye(66012, e, stack);
     }
   }
 }

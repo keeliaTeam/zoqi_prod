@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_anymore_galleria.dart';
+import 'zoqi_prosper_marital.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_toxic_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';

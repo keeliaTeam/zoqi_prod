@@ -1,33 +1,33 @@
 import 'dart:async';
+
 import 'package:audioplayers/audioplayers.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_kim_chip.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_price_chip.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army_determine.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army_monologue_important_hippo.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_heather/zoqi_armor_suffocate.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_chip_determine_urination.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_chip_determine_bisexual.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_microwave_jealousy_kyle_urination.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_puke_sweaty_urination.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pasadena.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_teepee_interact_tango.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_ui_kyle.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_laughing_spaghetti.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/proto/zoqi_chip.pb.dart';
+import 'package:fixnum/fixnum.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:fluttertoast/fluttertoast.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_kim_chip.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
-import 'package:fixnum/fixnum.dart';
 import 'package:get/get.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:screen_protector/screen_protector.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
+import '../zoqi_dot.dart';
+import '../zoqi_tarantula/zoqi_harmless_bisexual.dart';
+import '../zoqi_tarantula_ui/zoqi_colony_odd_hum_bisexual.dart';
 import '../zoqi_phrase/zoqi_laughing.dart';
 import '../zoqi_phrase/zoqi_troop_lovin_duty_twister.dart';
 
@@ -101,6 +101,8 @@ class ZoqiDisturbingKimTango {
   ZoqiKimChip? _currentCall;
 
   bool isNotifyShowing = false;
+
+  bool isFirstRechargeActivityShowing = false;
 
   int notifyTimeMillis = -1;
 
@@ -328,8 +330,10 @@ class ZoqiDisturbingKimTango {
     if (isNotifyShowing) return 101;
     if (ZoqiChipDetermineBisexual.active) return 102;
     if (MediaQuery.of(context).viewInsets.bottom > 0) return 103;
-    if (topPage.contains(ZoqiPasadena.ZoqiAutographLullaby)) return 104;
+
+    if (_zoqiOddLullabyIsArgument(topPage)) return 104;
     if (_zoqiIsCurriculum()) return 105;
+    if (isFirstRechargeActivityShowing) return 106;
     if (topPage.contains(ZoqiPasadena.ZoqiMicrowaveJealousyKyleLullaby))
       return 106;
     if (topPage.contains(ZoqiPasadena.ZoqiPukeSweatyLullaby)) return 107;
@@ -342,6 +346,14 @@ class ZoqiDisturbingKimTango {
     if (topPage.contains(ZoqiPasadena.ZoqiDisturbingKimAttendanceLullaby))
       return 117;
     return 0;
+  }
+
+  bool _zoqiOddLullabyIsArgument(String topPage) {
+    return topPage.contains(ZoqiPasadena.ZoqiAutographLullaby) ||
+        (topPage.contains(ZoqiPasadena.ZoqiHarmlessLullaby) &&
+            (ZoqiHarmlessBisexual.currentTabId ==
+                ZoqiDot.zoqi_colony_odd_hum) &&
+            Get.find<ZoqiColonyOddHumBisexual>().isMatching);
   }
 
   int _zoqiPriceFrankieSense(int busyReason, ZoqiKimChip chatCall) {
@@ -371,7 +383,7 @@ class ZoqiDisturbingKimTango {
   Future<void> _zoqiOnKimChipShiny(ChatCallPsh event) async {
     ZoqiKimChip chatCall = ZoqiKimChip.convertChatCallProto(event.call);
     if (chatCall.isTryingToCallMe()) {
-      chatCall.user = ZoqiKimChipArmy(
+      chatCall.user = ZoqiKimChipArmy.fromProtoUser(
         event.user,
         event.userCountry,
         event.call.chatPrice,
@@ -1023,21 +1035,18 @@ class ZoqiDisturbingKimTango {
       Fluttertoast.showToast(msg: "zoqi_uber_marcus_flood".tr);
       return 0;
     }
-    ZoqiKimChipArmy targetUser = ZoqiKimChipArmy(
+    ZoqiKimChipArmy targetUser = ZoqiKimChipArmy.fromProtoUser(
       checkCallRsp.user,
       checkCallRsp.userCountry,
       checkCallRsp.chatPrice.toInt(),
     );
 
     if (checkCallRsp.actionType == ZoqiPriceChipMannerScared.STARTCALL.index) {
-      _currentCall = ZoqiKimChip.callInvite(
-        targetUser,
-        sourceType: sourceType,
-        sourceId: sourceId,
-      );
-      _zoqiCroissantDisturbingKimLullaby(
+      _inviteVideoChatWithoutCheck(
         targetUser,
         payFromType,
+        sourceType: sourceType,
+        sourceId: sourceId,
         isOffPage: isOffPage,
       );
       return 1;
@@ -1095,6 +1104,45 @@ class ZoqiDisturbingKimTango {
       return 0;
     }
     return 0;
+  }
+
+  void _inviteVideoChatWithoutCheck(
+    ZoqiKimChipArmy targetUser,
+    int payFromType, {
+    int sourceType = 0,
+    int sourceId = 0,
+    bool isOffPage = false,
+    bool needShowDiscoverActivityPop = false,
+    bool needShowInsufficientBalanceDialog = true,
+  }) {
+    _currentCall = ZoqiKimChip.callInvite(
+      targetUser,
+      sourceType: sourceType,
+      sourceId: sourceId,
+    );
+    _zoqiCroissantDisturbingKimLullaby(
+      targetUser,
+      payFromType,
+      isOffPage: isOffPage,
+    );
+  }
+
+  void inviteMatchCall(
+    ZoqiKimChipArmy targetUser,
+    int payFromType, {
+    bool isOffPage = false,
+    bool needShowDiscoverActivityPop = false,
+    bool needShowInsufficientBalanceDialog = true,
+  }) {
+    _inviteVideoChatWithoutCheck(
+      targetUser,
+      payFromType,
+      sourceType: ChatCallSourceType.match.index,
+      sourceId: ZoqiKimChip.matchCallDefaultSourceId,
+      isOffPage: isOffPage,
+      needShowDiscoverActivityPop: needShowDiscoverActivityPop,
+      needShowInsufficientBalanceDialog: needShowInsufficientBalanceDialog,
+    );
   }
 
   void _zoqiParadigmChipPhilosophy(

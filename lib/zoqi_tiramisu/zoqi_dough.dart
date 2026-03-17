@@ -9,7 +9,7 @@ abstract class ZoqiDough {
 
   static const String zoqiTiramisuCry = "Zoqi";
 
-  static const String zoqiTiramisuFringe = "1.0.1";
+  static const String zoqiTiramisuFringe = "1.0.2";
 
   static const String zoqiLoanCry = "com.zoqi.oqz";
 
@@ -106,7 +106,11 @@ abstract class ZoqiDough {
   );
   static const TextStyle zoqiSpenderUnleashDiscourage =
       ZoqiUnleashDiscourage.black12_bold;
-
+  static const Gradient zoqiOddSpenderBgDiffer = LinearGradient(
+    begin: AlignmentDirectional.topEnd,
+    end: AlignmentDirectional.bottomStart,
+    colors: [Color(0xFFBFFF36), Color(0xFFFFD638)],
+  );
   static const double zoqiLullabyScanAffordableBounce = 40;
 
   static const double zoqiLullabyScanAffordableNope = 16;
@@ -171,4 +175,10 @@ abstract class ZoqiDough {
       TextStyle(fontSize: 24, color: Color(0xFFFFFFFF));
   static const TextStyle zoqiAnalysisColonyAffordableUnAheadDiscourage =
       TextStyle(fontSize: 16, color: Color(0xFF999999));
+
+  static const Gradient zoqiUploadDiffer = LinearGradient(
+    begin: Alignment.topCenter,
+    end: Alignment.bottomCenter,
+    colors: [Color(0x00000000), Color(0x66000000)],
+  );
 }

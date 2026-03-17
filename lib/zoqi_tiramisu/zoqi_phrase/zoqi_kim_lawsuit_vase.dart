@@ -397,8 +397,6 @@ class ZoqiKimLawsuitVaseWhoever extends State<ZoqiKimLawsuitVase>
         fontWeight: FontWeight.w500,
         color: ZoqiNewPheebs.b3,
       ),
-      enableSuggestions: false,
-      autocorrect: false,
       focusNode: _editFocus,
       controller: _editController,
       decoration: const BoxDecoration(color: ZoqiNewPheebs.transparent),

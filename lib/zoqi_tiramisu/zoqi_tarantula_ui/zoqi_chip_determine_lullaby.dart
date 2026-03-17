@@ -1,8 +1,9 @@
 import 'dart:math';
-import 'zoqi_gentlemen_anticipate.dart';
+import 'zoqi_h3_cry.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_kyle_discourage_scared.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_laughing_spaghetti.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_io_pheebs.dart';
@@ -97,20 +98,29 @@ class ZoqiChipDetermineLullaby
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Padding(
-                    padding: const EdgeInsets.only(top: 20),
+                    padding: const EdgeInsets.only(left: 16, top: 20),
                     child: Text(
-                      "+${logic.coupon.diamondAmount} ${"zoqi_uber_capsule".tr}",
+                      ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()
+                          ? "zoqi_uber_determine_kyle_spender_baptize_serious"
+                                .tr
+                          : "+${logic.coupon.diamondAmount} ${"zoqi_uber_capsule".tr}",
                       style: ZoqiUnleashDiscourage.style(
-                        fontSize: 32,
+                        fontSize: 24,
                         fontWeight: FontWeight.bold,
                         color: const Color(0xFF5A2CF2),
                       ),
                     ),
                   ),
                   ZoqiLaughingSpaghetti.zoqiUkuleleHandbookLaughing(
-                    "zoqi_honorable_determine_kyle_head",
-                    width: 110,
-                    height: 110,
+                    ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()
+                        ? "zoqi_honorable_determine_kyle_head_spender_presence"
+                        : "zoqi_honorable_determine_kyle_head",
+                    width: ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()
+                        ? 140
+                        : 110,
+                    height: ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()
+                        ? 120
+                        : 110,
                     fit: BoxFit.contain,
                   ),
                 ],
@@ -123,6 +133,15 @@ class ZoqiChipDetermineLullaby
   }
 
   Widget buildRichText() {
+    if (ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()) {
+      return Text(
+        "zoqi_uber_determine_kyle_spender_baptize_kansas".tr,
+        style: ZoqiUnleashDiscourage.style(
+          fontSize: 16,
+          color: ZoqiNewPheebs.black,
+        ),
+      );
+    }
     String desc = "zoqi_uber_determine_kansas".tr;
     try {
       String front = desc.split("%s")[0];

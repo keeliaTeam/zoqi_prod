@@ -44,44 +44,59 @@ class ZoqiTroopCapsuleChampWhoever extends State<ZoqiTroopCapsuleChamp> {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      height: 28,
-      padding: const EdgeInsets.all(1),
-      decoration: BoxDecoration(
-        borderRadius: 18.rectBg,
-        color: CupertinoColors.black,
-        border: Border.all(color: ZoqiNewPheebs.white_40p, width: 1),
-      ),
-      alignment: Alignment.center,
-      child: Container(
-        height: 26,
-        padding: const EdgeInsetsDirectional.fromSTEB(8, 5, 8, 5),
-        decoration: BoxDecoration(borderRadius: 18.rectBg),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            ZoqiLaughing.local(
-              fileName: 'zoqi_honorable_playwright_stag_presence',
-              width: 16,
-              height: 16,
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode() &&
+                ZOQI.zoqiArmyMonologue!.zoqiArrogantThighDetermine()
+            ? ZoqiLaughing.local(
+                fileName: 'zoqi_honorable_determine_spender_presence',
+                width: 52,
+                height: 28,
+                fit: BoxFit.contain,
+              )
+            : const SizedBox(),
+        const SizedBox(width: 8),
+        Container(
+          height: 28,
+          padding: const EdgeInsets.all(1),
+          decoration: BoxDecoration(
+            borderRadius: 18.rectBg,
+            color: CupertinoColors.black,
+            border: Border.all(color: ZoqiNewPheebs.white_40p, width: 1),
+          ),
+          alignment: Alignment.center,
+          child: Container(
+            height: 26,
+            padding: const EdgeInsetsDirectional.fromSTEB(8, 5, 8, 5),
+            decoration: BoxDecoration(borderRadius: 18.rectBg),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                ZoqiLaughing.local(
+                  fileName: 'zoqi_honorable_playwright_stag_presence',
+                  width: 16,
+                  height: 16,
+                ),
+                2.wGap,
+                Text(
+                  userRuntime == null
+                      ? ''
+                      : userRuntime.zoqiCapsuleParrotDetermine(),
+                  style: ZoqiUnleashDiscourage.style(
+                    fontSize: 14,
+                    fontWeight: FontWeight.bold,
+                    color: const Color(0xFFFFFFFF),
+                    height: 1.2,
+                  ),
+                ),
+              ],
             ),
-            2.wGap,
-            Text(
-              userRuntime == null
-                  ? ''
-                  : userRuntime.zoqiCapsuleParrotDetermine(),
-              style: ZoqiUnleashDiscourage.style(
-                fontSize: 14,
-                fontWeight: FontWeight.bold,
-                color: const Color(0xFFFFFFFF),
-                height: 1.2,
-              ),
-            ),
-          ],
-        ),
-      ),
-    ).click(() {
-      ZOQI.goto(ZoqiPasadena.ZoqiJealousyIndoorLullaby);
-    });
+          ),
+        ).click(() {
+          ZOQI.goto(ZoqiPasadena.ZoqiJealousyIndoorLullaby);
+        }),
+      ],
+    );
   }
 }

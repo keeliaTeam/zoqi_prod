@@ -36,7 +36,11 @@ class ZoqiArmyHulkSymbolicTango {
           ZoqiArmyHulkSymbolicBlown status = ZoqiArmyHulkSymbolicBlown.valueOf(
             e.status,
           );
-          ZoqiArmyHulkSymbolic newStatus = save2(e.uid.toInt(), status);
+          ZoqiArmyHulkSymbolic newStatus = save2(
+            e.uid.toInt(),
+            e.liveId.toInt(),
+            status,
+          );
           ZOQI.fire(
             ZoqiArmyHulkSymbolicImportantDeliver(e.uid.toInt(), newStatus),
           );
@@ -68,19 +72,26 @@ class ZoqiArmyHulkSymbolicTango {
   }
 
   ZoqiArmyHulkSymbolic save(int uid, int status) {
-    return save2(uid, ZoqiArmyHulkSymbolicBlown.valueOf(status));
+    return save2(uid, null, ZoqiArmyHulkSymbolicBlown.valueOf(status));
   }
 
-  ZoqiArmyHulkSymbolic save2(int uid, ZoqiArmyHulkSymbolicBlown status) {
+  ZoqiArmyHulkSymbolic save2(
+    int uid,
+    int? liveId,
+    ZoqiArmyHulkSymbolicBlown status,
+  ) {
     ZoqiArmyHulkSymbolic? prev = _lruMap.get(uid);
     if (prev == null) {
       ZoqiArmyHulkSymbolic newStatus = ZoqiArmyHulkSymbolic.simple(status);
+      if (liveId != null) {
+        newStatus.liveId = liveId;
+      }
       saveStatus(uid, newStatus);
       return newStatus;
     } else {
       prev.status = status;
-      if (status != ZoqiArmyHulkSymbolicBlown.online) {
-        prev.liveId = null;
+      if (liveId != null) {
+        prev.liveId = liveId;
       }
       saveStatus(uid, prev);
       return prev;

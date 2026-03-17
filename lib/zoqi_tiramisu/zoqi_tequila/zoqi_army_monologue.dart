@@ -81,6 +81,9 @@ class ZoqiArmyMonologue {
   }
 
   String zoqiCapsuleParrotDetermine() {
+    if (ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()) {
+      return "$balance";
+    }
     return (zoqiArrogantThighDetermine()
             ? balance + coupons![0].diamondAmount
             : balance)

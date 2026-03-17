@@ -1,8 +1,8 @@
+import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_odd_disturbing_mug_indoor_bixby.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_flavor.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_misplace_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_army_hulk_symbolic_tango.dart';
-import 'package:zoqi/zoqi_tiramisu/proto/zoqi_chip.pb.dart';
 import 'package:zoqi/zoqi_tiramisu/proto/object.pb.dart';
 
 class ZoqiArmy {
@@ -19,10 +19,10 @@ class ZoqiArmy {
 
   late String signature;
 
-  late String? tagIds;
-  late String? languages;
-  late int weight;
-  late int height;
+  String? tagIds;
+  String? languages;
+  int? weight;
+  int? height;
 
   static ZoqiArmy fromJson(Map<String, dynamic> json) {
     ZoqiArmy user = ZoqiArmy()
@@ -46,7 +46,9 @@ class ZoqiArmy {
 class ZoqiKimChipArmy extends ZoqiArmy {
   ZoqiTequilaFlavor? country;
 
-  ZoqiKimChipArmy(
+  ZoqiKimChipArmy();
+
+  static ZoqiKimChipArmy fromProtoUser(
     User user,
     Country country,
     int price, {
@@ -55,22 +57,40 @@ class ZoqiKimChipArmy extends ZoqiArmy {
     int weight = 0,
     int height = 0,
   }) {
-    uid = user.uid.toInt();
-    ucode = ZoqiScaredPheebs.stringToInt(user.ucode) ?? 0;
-    nickName = user.nickName;
-    avatarUrl = user.avatarUrl;
-    countryId = 0;
+    ZoqiKimChipArmy callUser = ZoqiKimChipArmy();
+    callUser.uid = user.uid.toInt();
+    callUser.ucode = ZoqiScaredPheebs.stringToInt(user.ucode) ?? 0;
+    callUser.nickName = user.nickName;
+    callUser.avatarUrl = user.avatarUrl;
+    callUser.countryId = 0;
     ZoqiTequilaFlavor countryModel = ZoqiTequilaFlavor();
     countryModel.code = country.code;
     countryModel.flag = country.icon;
     countryModel.name = country.name;
-    this.country = countryModel;
-    this.price = price;
-    signature = user.signature;
-    tagIds = tags;
-    languages = language;
-    this.weight = weight;
-    this.height = height;
+    callUser.country = countryModel;
+    callUser.price = price;
+    callUser.signature = user.signature;
+    callUser.tagIds = tags;
+    callUser.languages = language;
+    callUser.weight = weight;
+    callUser.height = height;
+    return callUser;
+  }
+
+  static ZoqiKimChipArmy fromMatchUser(ZoqiOddArmy matchUser) {
+    ZoqiKimChipArmy callUser = ZoqiKimChipArmy();
+    callUser.uid = matchUser.user?.uid ?? 0;
+    callUser.ucode = matchUser.user?.ucode ?? 0;
+    callUser.nickName = matchUser.user?.nickName ?? "";
+    callUser.avatarUrl = matchUser.user?.avatarUrl ?? "";
+    callUser.country = matchUser.country;
+    callUser.price = matchUser.user?.price ?? 0;
+    callUser.signature = matchUser.user?.signature ?? "";
+    callUser.tagIds = matchUser.user?.tagIds;
+    callUser.languages = matchUser.user?.languages;
+    callUser.weight = matchUser.user?.weight ?? 0;
+    callUser.height = matchUser.user?.height ?? 0;
+    return callUser;
   }
 
   Map<String, dynamic> toJson() => <String, dynamic>{

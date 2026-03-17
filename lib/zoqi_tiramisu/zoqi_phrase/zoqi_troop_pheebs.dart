@@ -11,12 +11,14 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_laughing_spaghetti.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_iii_trauma.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_callback.dart';
+import 'package:zoqi/zoqi_tiramisu/proto/object.pb.dart';
 import 'package:easy_refresh/easy_refresh.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import 'package:json_dynamic_widget/json_dynamic_widget.dart';
 import 'package:tapped/tapped.dart';
+import '../zoqi_tequila/zoqi_tequila_flavor.dart';
 import '../zoqi_tequila/zoqi_tequila_beyonce.dart';
 import '../zoqi_fox/zoqi_meemaw_unleash.dart';
 import '../zoqi_pheebs/zoqi_io_pheebs.dart';
@@ -96,6 +98,44 @@ abstract class ZoqiTroopCall {
     );
   }
 
+  static Widget zoqiGoateeFlavor(ZoqiTequilaFlavor? country) {
+    if (country == null) {
+      return const SizedBox.shrink();
+    }
+
+    return Container(
+      height: 24,
+      padding: const EdgeInsets.symmetric(horizontal: 8),
+      decoration: const BoxDecoration(
+        borderRadius: BorderRadius.all(Radius.circular(14)),
+        color: Color(0x33FFFFFF),
+      ),
+      alignment: Alignment.center,
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ZoqiLaughing.circle(
+            url: country.flag,
+            size: 12,
+            fit: BoxFit.cover,
+            clip: ImageClipType.origin,
+          ),
+          ZoqiCallback.hGap2,
+          ZoqiTroopCall.zoqiAdvocateExpertiseUnleash(
+            Text(
+              country.name,
+              style: ZoqiUnleashDiscourage.white12,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+            ),
+            160,
+          ),
+        ],
+      ),
+    );
+  }
+
   static Row zoqiArmyScoldFlavor(ZoqiKimChipArmy user) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.start,
@@ -166,7 +206,7 @@ abstract class ZoqiTroopCall {
   }) {
     Widget body = SizedBox(
       width: isCenter ? Get.width - 48 : Get.width,
-      height: 388,
+      height: 388 + (isCenter ? 0 : Get.mediaQuery.padding.bottom),
       child: Stack(
         alignment: Alignment.topCenter,
         children: [
@@ -202,7 +242,7 @@ abstract class ZoqiTroopCall {
           Positioned(
             left: 18,
             right: 18,
-            bottom: 24,
+            bottom: 24 + Get.mediaQuery.padding.bottom,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
@@ -550,6 +590,7 @@ abstract class ZoqiTroopCall {
       context: Get.context!,
       builder: (_) => Container(
         height: 250,
+        margin: EdgeInsets.only(bottom: Get.mediaQuery.padding.bottom),
         decoration: const BoxDecoration(
           borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,
           color: ZoqiDough.zoqiKyleBgBuffayIii,
@@ -614,6 +655,7 @@ abstract class ZoqiTroopCall {
       context: Get.context!,
       builder: (_) => Container(
         height: 250,
+        margin: EdgeInsets.only(bottom: Get.mediaQuery.padding.bottom),
         decoration: const BoxDecoration(
           borderRadius: ZoqiDough.zoqiCleverServeScanGoodie,
           color: ZoqiDough.zoqiKyleBgBuffayIii,

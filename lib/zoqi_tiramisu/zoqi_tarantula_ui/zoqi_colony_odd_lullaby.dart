@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_diaphragm_nearly.dart';
+import 'zoqi_urination_scroll.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
@@ -19,6 +19,7 @@ import '../zoqi_phrase/zoqi_monitor_workout_lullaby.dart';
 import '../zoqi_phrase/zoqi_laughing.dart';
 import '../zoqi_fox/zoqi_activate.dart';
 import '../zoqi_tarantula/zoqi_colony_odd_bisexual.dart';
+import '../zoqi_phrase/zoqi_odd_pasty_capsule_sale.dart';
 
 class ZoqiColonyOddLullaby
     extends ZoqiMonitorWorkoutLullaby<ZoqiColonyOddBisexual> {
@@ -84,6 +85,12 @@ class ZoqiColonyOddLullaby
   }
 
   Widget _zoqiSherlockStraySting() {
+    String title = logic.isRegionMatchFirst20sChargeMode
+        ? ZOQI.zoqiSense.regionMatchFirst20sChargeModeDesc()
+        : 'zoqi_uber_odd_stray_bubble'.tr;
+    if (ZOQI.zoqiSense.isZoqiAiBlendFringe()) {
+      title = "Quickly match with an AI friend";
+    }
     return Positioned(
       left: 16,
       right: 16,
@@ -93,9 +100,7 @@ class ZoqiColonyOddLullaby
           SizedBox(
             width: Get.width - 32,
             child: Text(
-              ZOQI.zoqiSense.isZoqiAiBlendFringe()
-                  ? ""
-                  : 'zoqi_uber_odd_stray_bubble'.tr,
+              title,
               textAlign: TextAlign.center,
               style: ZoqiUnleashDiscourage.style(
                 fontSize: 14,
@@ -104,6 +109,7 @@ class ZoqiColonyOddLullaby
               ),
             ),
           ),
+          const SizedBox(height: 4),
           _zoqiSherlockStrayTrauma(),
         ],
       ),
@@ -127,39 +133,46 @@ class ZoqiColonyOddLullaby
               onTap: logic.onZoqiStrayTrauma,
             ),
           ),
-          GetBuilder<ZoqiColonyOddBisexual>(
-            id: logic.zoqi_astrology_is_broderick,
-            builder: (logic) {
-              return logic.isVIP.value || logic.maxFreeCount < 0
-                  ? const SizedBox()
-                  : Positioned(
-                      right: isAR ? null : 0,
-                      left: isAR ? 0 : null,
-                      child: Container(
-                        height: 28,
-                        padding: const EdgeInsets.only(
-                          left: 14,
-                          right: 14,
-                          top: 5,
-                          bottom: 7,
-                        ),
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(14),
-                          gradient: ZoqiDough.zoqiSpenderBgDiffer,
-                        ),
-                        child: GetBuilder<ZoqiColonyOddBisexual>(
-                          id: logic.zoqi_astrology_spender_less,
-                          builder: (logic) {
-                            return Text(
-                              '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
-                              style: ZoqiDough.zoqiSpenderUnleashDiscourage,
-                            );
-                          },
-                        ),
-                      ),
-                    );
-            },
-          ),
+          logic.isRegionMatchFirst20sChargeMode
+              ? Positioned(
+                  right: isAR ? null : 0,
+                  left: isAR ? 0 : null,
+                  child: const ZoqiOddPastyCapsuleSale(),
+                )
+              : GetBuilder<ZoqiColonyOddBisexual>(
+                  id: logic.zoqi_astrology_is_broderick,
+                  builder: (logic) {
+                    return logic.isVIP.value || logic.maxFreeCount < 0
+                        ? const SizedBox()
+                        : Positioned(
+                            right: isAR ? null : 0,
+                            left: isAR ? 0 : null,
+                            child: Container(
+                              height: 28,
+                              padding: const EdgeInsets.only(
+                                left: 14,
+                                right: 14,
+                                top: 5,
+                                bottom: 7,
+                              ),
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(14),
+                                gradient: ZoqiDough.zoqiSpenderBgDiffer,
+                              ),
+                              child: GetBuilder<ZoqiColonyOddBisexual>(
+                                id: logic.zoqi_astrology_spender_less,
+                                builder: (logic) {
+                                  return Text(
+                                    '${'zoqi_uber_spender'.tr} x${logic.remainingFreeCount}',
+                                    style:
+                                        ZoqiDough.zoqiSpenderUnleashDiscourage,
+                                  );
+                                },
+                              ),
+                            ),
+                          );
+                  },
+                ),
         ],
       ),
     );

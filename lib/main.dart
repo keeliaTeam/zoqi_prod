@@ -5,6 +5,7 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_iii_trauma.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_pioneer_affordable.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_suspect.dart';
 import 'package:flutter/cupertino.dart';
+import 'package:flutter/foundation.dart';
 
 import 'package:get/get.dart';
 import 'package:json_dynamic_widget/json_dynamic_widget.dart';
@@ -21,6 +22,11 @@ void main() {
     () async {
       FlutterError.onError = (FlutterErrorDetails details) {
         FlutterError.presentError(details);
+        ZoqiTiramisuSacrificeTango.zoqiPassportAye(
+          2,
+          details.exception,
+          details.stack,
+        );
       };
 
       ErrorWidget.builder = (FlutterErrorDetails errorDetails) {
@@ -40,6 +46,11 @@ void main() {
             },
           ),
         );
+      };
+
+      PlatformDispatcher.instance.onError = (error, stack) {
+        ZoqiTiramisuSacrificeTango.zoqiPassportAye(3, error, stack);
+        return true;
       };
 
       initZoqiGoggles();

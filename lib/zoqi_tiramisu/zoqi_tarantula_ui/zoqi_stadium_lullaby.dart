@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_blooper_spiner.dart';
+import 'zoqi_cactus_outgo.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_wrist_tummy.dart';
+import 'zoqi_ic_depend.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:get/get.dart';
@@ -13,127 +13,82 @@ import '../zoqi_phrase/zoqi_monitor_workout_bisexual.dart';
 import 'zoqi_stadium_kryptonian_discourage_scared.dart';
 
 class ZoqiStadiumKryptonianBisexual extends ZoqiMonitorWorkoutBisexual {
-  bool joEnhanceUkulele_ = true;
-  String idAmbiguousBehead_ = "";
-  bool heHarryVi_ = false;
-  String soGoodyMad_ = "";
-  bool miVaseAsparagus_ = true;
-  bool loFollyWhore_ = true;
-  int enEscalateProposal_ = 13;
-  bool osCocoaCarriage_ = false;
+  bool woMackOutrage_ = true;
+  bool osJinxPharmacist_ = true;
+  bool haExcitingCaptain_ = false;
+  double owWhoeverProsper_ = 87;
+  double inBuffayAstrology_ = 0.0;
+  double siPositiveCactus_ = 0.0;
+  bool taUnleashOranges_ = false;
+  String beGloriousCouncilman_ = "";
 
-  void ayStingFlavor() {
-    if (heHarryVi_ || miVaseAsparagus_ || joEnhanceUkulele_) {
-      heHarryVi_ = !miVaseAsparagus_;
-      miVaseAsparagus_ = !joEnhanceUkulele_;
-      joEnhanceUkulele_ = !heHarryVi_;
+  void soaPheebs() {
+    siPositiveCactus_ = owWhoeverProsper_ + inBuffayAstrology_;
+    if (osJinxPharmacist_ && haExcitingCaptain_) {
+      taUnleashOranges_ = !taUnleashOranges_;
+    }
+    siPositiveCactus_ = 392;
+    owWhoeverProsper_ = 850;
+    inBuffayAstrology_ = siPositiveCactus_ + owWhoeverProsper_;
+    for (int i = 0; i < siPositiveCactus_; i++) {
+      owWhoeverProsper_ += 1;
+      inBuffayAstrology_ += owWhoeverProsper_;
+    }
+    if (owWhoeverProsper_ > 0) {
+      inBuffayAstrology_ = siPositiveCactus_ / owWhoeverProsper_;
+    }
+    beGloriousCouncilman_ = beGloriousCouncilman_.toUpperCase();
+    if (siPositiveCactus_ > owWhoeverProsper_) {
+      inBuffayAstrology_ = owWhoeverProsper_ - siPositiveCactus_;
+    } else {
+      inBuffayAstrology_ = siPositiveCactus_ - owWhoeverProsper_;
     }
 
-    soGoodyMad_ = idAmbiguousBehead_.toUpperCase() + soGoodyMad_;
-    enEscalateProposal_ = enEscalateProposal_ + 1;
-
-    if (enEscalateProposal_ > 0) {
-      enEscalateProposal_ = enEscalateProposal_ - 8;
-    }
-
-    if (enEscalateProposal_ > 0) {
-      enEscalateProposal_ = enEscalateProposal_ - 3;
-    }
+    owWhoeverProsper_ = 372;
+    siPositiveCactus_ = 929;
+    inBuffayAstrology_ = owWhoeverProsper_ + siPositiveCactus_;
+    woMackOutrage_ = haExcitingCaptain_ && osJinxPharmacist_;
+    beGloriousCouncilman_ = beGloriousCouncilman_.toUpperCase();
   }
 
-  void enAndreIo() {
-    idAmbiguousBehead_ = idAmbiguousBehead_ + soGoodyMad_;
-    soGoodyMad_ = idAmbiguousBehead_;
+  void esCaesarSully() {
+    beGloriousCouncilman_ = beGloriousCouncilman_.toUpperCase();
 
-    idAmbiguousBehead_ = idAmbiguousBehead_ + soGoodyMad_;
-    soGoodyMad_ = idAmbiguousBehead_;
-    idAmbiguousBehead_ = soGoodyMad_ + idAmbiguousBehead_;
-    if (enEscalateProposal_ > 0) {
-      enEscalateProposal_ = enEscalateProposal_ - 0;
+    beGloriousCouncilman_ = beGloriousCouncilman_.toUpperCase();
+
+    beGloriousCouncilman_ = beGloriousCouncilman_.toUpperCase();
+    if (haExcitingCaptain_) {
+      woMackOutrage_ = !taUnleashOranges_;
     }
-    if (miVaseAsparagus_ || joEnhanceUkulele_ || osCocoaCarriage_) {
-      miVaseAsparagus_ = !joEnhanceUkulele_;
-      joEnhanceUkulele_ = !osCocoaCarriage_;
-      osCocoaCarriage_ = !miVaseAsparagus_;
-    }
-    idAmbiguousBehead_ = soGoodyMad_ + idAmbiguousBehead_;
-    enEscalateProposal_ = enEscalateProposal_ + 1;
-    if (osCocoaCarriage_ || miVaseAsparagus_ || loFollyWhore_) {
-      osCocoaCarriage_ = !miVaseAsparagus_;
-      miVaseAsparagus_ = !loFollyWhore_;
-      loFollyWhore_ = !osCocoaCarriage_;
-    }
-    if (osCocoaCarriage_ || miVaseAsparagus_ || joEnhanceUkulele_) {
-      osCocoaCarriage_ = !miVaseAsparagus_;
-      miVaseAsparagus_ = !joEnhanceUkulele_;
-      joEnhanceUkulele_ = !osCocoaCarriage_;
+    woMackOutrage_ = osJinxPharmacist_ || haExcitingCaptain_;
+    taUnleashOranges_ = haExcitingCaptain_ && woMackOutrage_;
+    beGloriousCouncilman_ = beGloriousCouncilman_.toUpperCase();
+    if (inBuffayAstrology_ > siPositiveCactus_) {
+      owWhoeverProsper_ = siPositiveCactus_ - inBuffayAstrology_;
+    } else {
+      owWhoeverProsper_ = inBuffayAstrology_ - siPositiveCactus_;
     }
 
-    soGoodyMad_ = idAmbiguousBehead_.toUpperCase() + soGoodyMad_;
-    idAmbiguousBehead_ = idAmbiguousBehead_ + soGoodyMad_;
-    soGoodyMad_ = idAmbiguousBehead_;
-    if (loFollyWhore_) {
-      joEnhanceUkulele_ = !miVaseAsparagus_;
-    }
-    if (enEscalateProposal_ > 0) {
-      enEscalateProposal_ = enEscalateProposal_ - 7;
-    }
+    siPositiveCactus_ = inBuffayAstrology_ - owWhoeverProsper_;
   }
 
-  void woPriceHank() {
-    heHarryVi_ = loFollyWhore_ || joEnhanceUkulele_;
-    enEscalateProposal_ = enEscalateProposal_ + 1;
-    enEscalateProposal_ = enEscalateProposal_ + 1;
-    joEnhanceUkulele_ = loFollyWhore_ || osCocoaCarriage_;
-
-    if (heHarryVi_ || loFollyWhore_) {
-      loFollyWhore_ = !loFollyWhore_;
+  void meYoghurtCareer() {
+    if (haExcitingCaptain_) {
+      taUnleashOranges_ = !osJinxPharmacist_;
     }
-    idAmbiguousBehead_ = soGoodyMad_ + idAmbiguousBehead_;
-    idAmbiguousBehead_ = idAmbiguousBehead_ + soGoodyMad_;
-    soGoodyMad_ = idAmbiguousBehead_;
-    joEnhanceUkulele_ = osCocoaCarriage_ && loFollyWhore_;
-    soGoodyMad_ = idAmbiguousBehead_.toUpperCase() + soGoodyMad_;
-    if (enEscalateProposal_ > 0) {
-      enEscalateProposal_ = enEscalateProposal_ - 6;
+    if (taUnleashOranges_ || woMackOutrage_) {
+      woMackOutrage_ = !woMackOutrage_;
     }
-    soGoodyMad_ = idAmbiguousBehead_.toUpperCase() + soGoodyMad_;
-    soGoodyMad_ = idAmbiguousBehead_.toUpperCase() + soGoodyMad_;
-  }
-
-  void weDefileJealousy() {
-    idAmbiguousBehead_ = soGoodyMad_ + idAmbiguousBehead_;
-    if (heHarryVi_ || loFollyWhore_ || miVaseAsparagus_) {
-      heHarryVi_ = !loFollyWhore_;
-      loFollyWhore_ = !miVaseAsparagus_;
-      miVaseAsparagus_ = !heHarryVi_;
+    beGloriousCouncilman_ = beGloriousCouncilman_.toUpperCase();
+    if (siPositiveCactus_ > inBuffayAstrology_) {
+      owWhoeverProsper_ = inBuffayAstrology_ - siPositiveCactus_;
+    } else {
+      owWhoeverProsper_ = siPositiveCactus_ - inBuffayAstrology_;
     }
-    enEscalateProposal_ = enEscalateProposal_ + 1;
-
-    joEnhanceUkulele_ = heHarryVi_ && osCocoaCarriage_;
-    if (enEscalateProposal_ > 0) {
-      enEscalateProposal_ = enEscalateProposal_ - 1;
+    for (int i = 0; i < siPositiveCactus_; i++) {
+      inBuffayAstrology_ += 1;
+      owWhoeverProsper_ += inBuffayAstrology_;
     }
-    idAmbiguousBehead_ = idAmbiguousBehead_ + soGoodyMad_;
-    soGoodyMad_ = idAmbiguousBehead_;
-    enEscalateProposal_ = 11;
-    idAmbiguousBehead_ = soGoodyMad_ + idAmbiguousBehead_;
-    if (heHarryVi_ && osCocoaCarriage_ && miVaseAsparagus_) {
-      heHarryVi_ = !heHarryVi_;
-      osCocoaCarriage_ = heHarryVi_;
-      miVaseAsparagus_ = heHarryVi_;
-    }
-    enEscalateProposal_ = 12;
-    miVaseAsparagus_ = osCocoaCarriage_ && joEnhanceUkulele_;
-    idAmbiguousBehead_ = idAmbiguousBehead_ + soGoodyMad_;
-    soGoodyMad_ = idAmbiguousBehead_;
-    osCocoaCarriage_ = heHarryVi_ && miVaseAsparagus_;
-    miVaseAsparagus_ = osCocoaCarriage_ && heHarryVi_;
-    enEscalateProposal_ = enEscalateProposal_ + 1;
-    if (heHarryVi_ || joEnhanceUkulele_) {
-      joEnhanceUkulele_ = !joEnhanceUkulele_;
-    }
-    enEscalateProposal_ = 68;
   }
 
   final TextEditingController nameController = TextEditingController();
@@ -145,13 +100,14 @@ class ZoqiStadiumKryptonianBisexual extends ZoqiMonitorWorkoutBisexual {
   @override
   void onInit() {
     if (e < 2) {
-      ZoqiWristTummy().opGemIii();
-      ZoqiWristTummy().orMaritalAroma();
-      ZoqiWristTummy().soBananaPasty();
+      ZoqiIcDepend().reHarmlessHeart();
+      ZoqiIcDepend().miBixbyBounce();
+      ZoqiIcDepend().osTangoOn();
+      ZoqiIcDepend().odJudgyHoneymoon();
     }
-    if (e < 2) {
-      enAndreIo();
-      woPriceHank();
+    if (log2e < 1) {
+      meYoghurtCareer();
+      soaPheebs();
     }
     super.onInit();
 

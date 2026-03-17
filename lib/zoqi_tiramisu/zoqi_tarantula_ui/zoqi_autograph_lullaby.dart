@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_monologue_tequila.dart';
+import 'zoqi_fan_sage.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
@@ -68,12 +68,16 @@ class ZoqiAutographLullaby
   }
 
   Widget _zoqiAutographBubbleTroop() {
+    String title = logic.isRegionMatchFirst20sChargeMode
+        ? ZOQI.zoqiSense.regionMatchFirst20sChargeModeDesc()
+        : 'zoqi_uber_odd_stray_bubble'.tr;
+    if (ZOQI.zoqiSense.isZoqiAiBlendFringe()) {
+      title = "Quickly match with an AI friend";
+    }
     return SizedBox(
       width: Get.width - 32,
       child: Text(
-        ZOQI.zoqiSense.isZoqiAiBlendFringe()
-            ? "Quickly match with an AI friend"
-            : 'zoqi_uber_odd_stray_bubble'.tr,
+        title,
         textAlign: TextAlign.center,
         style: ZoqiUnleashDiscourage.style(
           fontSize: 14,

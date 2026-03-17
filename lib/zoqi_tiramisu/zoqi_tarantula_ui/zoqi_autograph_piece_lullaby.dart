@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_diaphragm_nearly.dart';
+import 'zoqi_volunteer_pioneer.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -189,7 +189,10 @@ class ZoqiAutographPieceLullaby
                           ),
                         ),
                         Text(
-                          "zoqi_uber_odd_piece_bubble".tr,
+                          ZOQI.zoqiSense.isRegionMatchFirst20sChargeMode()
+                              ? ZOQI.zoqiSense
+                                    .regionMatchFirst20sChargeModeDesc()
+                              : "zoqi_uber_odd_piece_bubble".tr,
                           textAlign: TextAlign.center,
                           maxLines: 3,
                           style: ZoqiUnleashDiscourage.style(

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_contrary_fink.dart';
+import 'zoqi_tumble_pt.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_laughing.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';

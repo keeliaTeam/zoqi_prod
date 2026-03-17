@@ -5,31 +5,29 @@ import 'dart:math';
 import 'package:adjust_sdk/adjust.dart';
 import 'package:adjust_sdk/adjust_event.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dot.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_stadium_hippo.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_wrist_suffocate/zoqi_suffocate_sense.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_couple_scold.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_stadium_hippo.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_stadium_army.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_couple_scold.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army_monologue.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_army_monologue_important_hippo.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_heather/zoqi_armor.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_instantly_tiramisu.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_disturbing_kim_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tick_superstar.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_uber_anxiety.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_disturbing_kim_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_kim_tango.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_boat_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_aye_shirt.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_puke_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_brainy_tango.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_boat_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_scared_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_army_hulk_symbolic_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_concerned_laughing.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_troop_pheebs.dart';
-import 'package:zoqi/zoqi_tiramisu/proto/zoqi_chip.pb.dart';
 import 'package:event_bus/event_bus.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -37,7 +35,7 @@ import 'package:flutter_aihelp/flutter_aihelp.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
 import 'package:logger/logger.dart';
-import 'package:onesignal_flutter/onesignal_flutter.dart';
+import 'package:path/path.dart' as Path;
 import 'package:path_provider/path_provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -46,17 +44,16 @@ import '../zoqi_tequila/zoqi_tiramisu_sense.dart';
 import '../zoqi_tequila/zoqi_sense.dart';
 import '../zoqi_tequila/zoqi_beehive.dart';
 import '../zoqi_tequila/zoqi_army_determine.dart';
+import '../zoqi_heather/zoqi_wrist.dart';
 import '../zoqi_heather/zoqi_armor_nearly_venus.dart';
 import '../zoqi_tarantula/zoqi_explosive_playwright_kinda.dart';
 import '../zoqi_tarantula/zoqi_primitive_urination.dart';
 import '../zoqi_pasadena.dart';
-import '../zoqi_heather/zoqi_wrist.dart';
 import '../proto/zoqi_journey.pb.dart';
 import '../proto/common.pb.dart';
 import '../proto/object.pb.dart';
 import 'zoqi_db.dart';
 import 'zoqi_eureka.dart';
-import 'package:path/path.dart' as Path;
 
 class ZoqiObese {
   EventBus eventBus = EventBus(sync: false);
@@ -88,7 +85,7 @@ class ZoqiObese {
   bool socketInit = false;
   late ZoqiArmor socket;
 
-  late MethodChannel? methodChannel;
+  MethodChannel? methodChannel;
 
   late String filePath;
   late String cachePath;
@@ -126,15 +123,8 @@ class ZoqiObese {
     ZoqiSuffocateSense? cachedConfig = zoqiEureka.respConfig();
 
     http = _buildZoqiWrist(cachedConfig?.router.http);
-    if (zoqiBeehive != null) {
-      ZoqiPukeTango.instance.zoqiVenus();
-      ZoqiPukeTango.instance.zoqiUkuleleTendBeverage();
-
-      initCustom();
-    }
 
     deviceService.initAdjust();
-    ZoqiTiramisuSacrificeTango.zoqiOnTiramisuOptimalUp();
 
     await refreshZoqiSense(
       quickRefresh: false,
@@ -195,7 +185,15 @@ class ZoqiObese {
       _loadInstallReferrer();
     }
 
+    if (zoqiBeehive != null) {
+      ZoqiPukeTango.instance.zoqiVenus();
+      ZoqiPukeTango.instance.zoqiUkuleleTendBeverage();
+
+      initCustom();
+    }
+
     isInitDone = true;
+    ZoqiTiramisuSacrificeTango.zoqiOnTiramisuOptimalUp();
   }
 
   String rootRouteName = ZoqiPasadena.ZoqiCathyLullaby;
@@ -660,6 +658,7 @@ class ZoqiObese {
     dynamic arguments,
   ]) async {
     try {
+      if (methodChannel == null) {}
       return await methodChannel?.invokeMethod(methodName, arguments);
     } catch (e, stack) {
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(50004, e, stack);

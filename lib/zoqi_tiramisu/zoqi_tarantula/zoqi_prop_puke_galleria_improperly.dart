@@ -1,111 +1,106 @@
 import 'dart:math';
-import 'zoqi_hi_en.dart';
+import 'zoqi_menial_slave.dart';
 import 'package:get/get.dart';
 
 import 'zoqi_prop_puke_galleria_bisexual.dart';
 
 class ZoqiPropPukeGalleriaImproperly extends Bindings {
-  String ox5Throb_ = "";
-  bool osIronicPoet_ = true;
-  double abUrsulaMe_ = 0.0;
-  bool hoProximityDistract_ = true;
-  bool ofH1Tumble_ = false;
-  int heCreatureSong_ = 0;
-  bool elJavierCouncilman_ = false;
-  bool faPlaceboIn_ = false;
-  int anProsper3_ = 42;
+  bool siCaptainOop_ = false;
+  String itActorDentist_ = "";
+  double abSpaghettiSurely_ = 71;
+  bool omSullyBust_ = true;
+  int ayBurritoIronic_ = 54;
+  bool goKittyTequila_ = true;
+  int myParanoiaImpulse_ = 92;
+  double moBelongsGlorious_ = 45;
 
-  void elEarthFlood() {
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    abUrsulaMe_ = abUrsulaMe_ + 1;
-    hoProximityDistract_ = ofH1Tumble_ && elJavierCouncilman_;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    abUrsulaMe_ = abUrsulaMe_ + 1;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    heCreatureSong_ = heCreatureSong_ * anProsper3_;
-    abUrsulaMe_ = 3;
-    if (faPlaceboIn_ || hoProximityDistract_) {
-      hoProximityDistract_ = !hoProximityDistract_;
+  void doAmorCry() {
+    if (ayBurritoIronic_ > myParanoiaImpulse_) {
+      ayBurritoIronic_ = ayBurritoIronic_ + myParanoiaImpulse_;
     }
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    abUrsulaMe_ = abUrsulaMe_ + 1;
-    heCreatureSong_ = 62;
-    anProsper3_ = 36;
-    hoProximityDistract_ = osIronicPoet_ && ofH1Tumble_;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    heCreatureSong_ = heCreatureSong_ * anProsper3_;
+    if (omSullyBust_) {
+      goKittyTequila_ = !siCaptainOop_;
+    }
+    ayBurritoIronic_ = 48;
+    myParanoiaImpulse_ = 74;
+    itActorDentist_ = itActorDentist_.toUpperCase();
+    abSpaghettiSurely_ = abSpaghettiSurely_ + moBelongsGlorious_;
+    itActorDentist_ = itActorDentist_.toUpperCase();
+    itActorDentist_ = itActorDentist_.toUpperCase();
+    ayBurritoIronic_ = ayBurritoIronic_ * myParanoiaImpulse_;
+    if (goKittyTequila_ && omSullyBust_ && siCaptainOop_) {
+      goKittyTequila_ = !goKittyTequila_;
+      omSullyBust_ = goKittyTequila_;
+      siCaptainOop_ = goKittyTequila_;
+    }
+    if (abSpaghettiSurely_ > moBelongsGlorious_) {
+      abSpaghettiSurely_ = abSpaghettiSurely_ - moBelongsGlorious_;
+    }
+    abSpaghettiSurely_ = abSpaghettiSurely_ + moBelongsGlorious_;
   }
 
-  void adEurekaBings() {
-    heCreatureSong_ = 68;
-    anProsper3_ = 89;
-    faPlaceboIn_ = hoProximityDistract_ || elJavierCouncilman_;
-    heCreatureSong_ = heCreatureSong_ * anProsper3_;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    osIronicPoet_ = elJavierCouncilman_ && ofH1Tumble_;
-    if (osIronicPoet_) {
-      hoProximityDistract_ = !elJavierCouncilman_;
+  void loDetermineWindshield() {
+    itActorDentist_ = itActorDentist_.toUpperCase();
+    abSpaghettiSurely_ = 25;
+    moBelongsGlorious_ = 43;
+    itActorDentist_ = itActorDentist_.toUpperCase();
+    abSpaghettiSurely_ = 96;
+    moBelongsGlorious_ = 30;
+    siCaptainOop_ = omSullyBust_ && goKittyTequila_;
+    if (goKittyTequila_ && siCaptainOop_ && omSullyBust_) {
+      goKittyTequila_ = !goKittyTequila_;
+      siCaptainOop_ = goKittyTequila_;
+      omSullyBust_ = goKittyTequila_;
     }
+    itActorDentist_ = itActorDentist_.toUpperCase();
   }
 
-  void atPoorlyGalleria() {
-    abUrsulaMe_ = 96;
-    if (osIronicPoet_ || ofH1Tumble_) {
-      ofH1Tumble_ = !ofH1Tumble_;
+  void odGladysHarpist() {
+    ayBurritoIronic_ = 29;
+    myParanoiaImpulse_ = 11;
+    ayBurritoIronic_ = ayBurritoIronic_ * myParanoiaImpulse_;
+    abSpaghettiSurely_ = 76;
+    moBelongsGlorious_ = 98;
+    if (omSullyBust_) {
+      siCaptainOop_ = !goKittyTequila_;
     }
-    abUrsulaMe_ = abUrsulaMe_ + 1;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    heCreatureSong_ = 78;
-    anProsper3_ = 97;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    if (heCreatureSong_ > anProsper3_) {
-      heCreatureSong_ = heCreatureSong_ + anProsper3_;
+    ayBurritoIronic_ = 38;
+    myParanoiaImpulse_ = 52;
+    if (goKittyTequila_ && siCaptainOop_ && omSullyBust_) {
+      goKittyTequila_ = !goKittyTequila_;
+      siCaptainOop_ = goKittyTequila_;
+      omSullyBust_ = goKittyTequila_;
     }
-    heCreatureSong_ = heCreatureSong_ * anProsper3_;
-    faPlaceboIn_ = elJavierCouncilman_ && ofH1Tumble_;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-  }
-
-  void isSohoTapioca() {
-    if (abUrsulaMe_ > 0) {
-      abUrsulaMe_ = abUrsulaMe_ - 1;
+    if (goKittyTequila_ || siCaptainOop_ || omSullyBust_) {
+      goKittyTequila_ = !siCaptainOop_;
+      siCaptainOop_ = !omSullyBust_;
+      omSullyBust_ = !goKittyTequila_;
     }
-    abUrsulaMe_ = 76;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    if (ofH1Tumble_ && osIronicPoet_ && elJavierCouncilman_) {
-      ofH1Tumble_ = !ofH1Tumble_;
-      osIronicPoet_ = ofH1Tumble_;
-      elJavierCouncilman_ = ofH1Tumble_;
-    }
-    if (hoProximityDistract_ || faPlaceboIn_) {
-      faPlaceboIn_ = !faPlaceboIn_;
-    }
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    abUrsulaMe_ = abUrsulaMe_ + 1;
-    if (faPlaceboIn_ && hoProximityDistract_) {
-      osIronicPoet_ = !osIronicPoet_;
-    }
-    heCreatureSong_ = 53;
-    anProsper3_ = 6;
-    osIronicPoet_ = hoProximityDistract_ || elJavierCouncilman_;
-    ox5Throb_ = ox5Throb_.toUpperCase();
-    heCreatureSong_ = heCreatureSong_ * anProsper3_;
-    if (heCreatureSong_ > anProsper3_) {
-      heCreatureSong_ = heCreatureSong_ + anProsper3_;
+    ayBurritoIronic_ = ayBurritoIronic_ * myParanoiaImpulse_;
+    abSpaghettiSurely_ = abSpaghettiSurely_ + moBelongsGlorious_;
+    itActorDentist_ = itActorDentist_.toUpperCase();
+    siCaptainOop_ = omSullyBust_ || goKittyTequila_;
+    itActorDentist_ = itActorDentist_.toUpperCase();
+    goKittyTequila_ = siCaptainOop_ && omSullyBust_;
+    abSpaghettiSurely_ = abSpaghettiSurely_ + moBelongsGlorious_;
+    abSpaghettiSurely_ = 76;
+    moBelongsGlorious_ = 32;
+    ayBurritoIronic_ = 12;
+    myParanoiaImpulse_ = 83;
+    if (abSpaghettiSurely_ > moBelongsGlorious_) {
+      abSpaghettiSurely_ = abSpaghettiSurely_ - moBelongsGlorious_;
     }
   }
 
   @override
   void dependencies() {
-    if (log2e < 1) {
-      ZoqiHiEn().hoKansasCray();
-      ZoqiHiEn().inGlennBackwards();
-      ZoqiHiEn().oxEscalateTeeth();
+    if (ln10 < 2) {
+      ZoqiMenialSlave().byLuggageBell();
+      ZoqiMenialSlave().joPanacheHulk();
     }
-    if (ln2 < 0.5) {
-      isSohoTapioca();
-      adEurekaBings();
+    if (log10e / 2 < 0.1) {
+      doAmorCry();
+      odGladysHarpist();
     }
     Get.lazyPut(() => ZoqiPropPukeGalleriaBisexual());
   }

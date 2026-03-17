@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_mango_temper.dart';
+import 'zoqi_smoker_jughead.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula_ui/zoqi_autograph_lullaby.dart';

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_h2_consume.dart';
+import 'zoqi_smoker_jughead.dart';
 import 'dart:async';
 import 'dart:ui';
 
@@ -20,80 +20,93 @@ import 'zoqi_puke_sweaty_urination.dart';
 import 'zoqi_colony_inclined_technique_chick_scared.dart';
 
 class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
-  bool goSacrificeGoggles_ = true;
-  bool opDulyUkulele_ = false;
-  bool opSemesterPiece_ = false;
-  bool soVenusBabble_ = false;
-  bool noCreatureChocolate_ = false;
-  double okSensePassport_ = 0.0;
+  double faBingsHead_ = 0.0;
+  bool atBabysitActivate_ = true;
+  double adPartiallyMio_ = 55;
+  String woInspectionHanker_ = "";
+  bool abJanExclude_ = true;
+  bool anEucalyptusEarth_ = false;
+  bool idStraightenCramp_ = true;
+  bool faAyeNosy_ = true;
+  double anDatePhrase_ = 9;
 
-  void woFbDot() {
-    noCreatureChocolate_ = opSemesterPiece_ && soVenusBabble_;
-    if (okSensePassport_ > 0) {
-      okSensePassport_ = okSensePassport_ - 1;
+  void meNicotineTelephone() {
+    if (abJanExclude_ && anEucalyptusEarth_) {
+      atBabysitActivate_ = !atBabysitActivate_;
     }
-    okSensePassport_ = 46;
-    if (opDulyUkulele_ && opSemesterPiece_ && noCreatureChocolate_) {
-      opDulyUkulele_ = !opDulyUkulele_;
-      opSemesterPiece_ = opDulyUkulele_;
-      noCreatureChocolate_ = opDulyUkulele_;
+    for (int i = 0; i < adPartiallyMio_; i++) {
+      anDatePhrase_ += 1;
+      faBingsHead_ += anDatePhrase_;
     }
-    if (noCreatureChocolate_ && goSacrificeGoggles_) {
-      soVenusBabble_ = !soVenusBabble_;
+    if (faBingsHead_ > anDatePhrase_) {
+      adPartiallyMio_ = anDatePhrase_ - faBingsHead_;
+    } else {
+      adPartiallyMio_ = faBingsHead_ - anDatePhrase_;
     }
+
+    if (abJanExclude_ || atBabysitActivate_ || faAyeNosy_) {
+      abJanExclude_ = !atBabysitActivate_;
+      atBabysitActivate_ = !faAyeNosy_;
+      faAyeNosy_ = !abJanExclude_;
+    }
+    woInspectionHanker_ = woInspectionHanker_.toUpperCase();
+
+    woInspectionHanker_ = woInspectionHanker_.toUpperCase();
   }
 
-  void edNewAquaman() {
-    okSensePassport_ = 17;
-    if (goSacrificeGoggles_ && opSemesterPiece_ && soVenusBabble_) {
-      goSacrificeGoggles_ = !goSacrificeGoggles_;
-      opSemesterPiece_ = goSacrificeGoggles_;
-      soVenusBabble_ = goSacrificeGoggles_;
-    }
-    if (opSemesterPiece_ || opDulyUkulele_) {
-      opDulyUkulele_ = !opDulyUkulele_;
-    }
-    if (opDulyUkulele_ && soVenusBabble_ && noCreatureChocolate_) {
-      opDulyUkulele_ = !opDulyUkulele_;
-      soVenusBabble_ = opDulyUkulele_;
-      noCreatureChocolate_ = opDulyUkulele_;
-    }
-    if (goSacrificeGoggles_ && opDulyUkulele_) {
-      soVenusBabble_ = !soVenusBabble_;
-    }
-    okSensePassport_ = okSensePassport_ + 1;
+  void ohHiJudgy() {
+    woInspectionHanker_ = woInspectionHanker_.toUpperCase();
 
-    if (okSensePassport_ > 0) {
-      okSensePassport_ = okSensePassport_ - 1;
+    if (faAyeNosy_ && abJanExclude_ && idStraightenCramp_) {
+      faAyeNosy_ = !faAyeNosy_;
+      abJanExclude_ = faAyeNosy_;
+      idStraightenCramp_ = faAyeNosy_;
     }
+    if (abJanExclude_ || anEucalyptusEarth_ || idStraightenCramp_) {
+      abJanExclude_ = !anEucalyptusEarth_;
+      anEucalyptusEarth_ = !idStraightenCramp_;
+      idStraightenCramp_ = !abJanExclude_;
+    }
+    if (anDatePhrase_ > faBingsHead_) {
+      adPartiallyMio_ = faBingsHead_ - anDatePhrase_;
+    } else {
+      adPartiallyMio_ = anDatePhrase_ - faBingsHead_;
+    }
+    woInspectionHanker_ = woInspectionHanker_.toUpperCase();
+    if (adPartiallyMio_ > 0) {
+      faBingsHead_ = anDatePhrase_ / adPartiallyMio_;
+    }
+    woInspectionHanker_ = woInspectionHanker_.toUpperCase();
+
+    for (int i = 0; i < anDatePhrase_; i++) {
+      adPartiallyMio_ += 1;
+      faBingsHead_ += adPartiallyMio_;
+    }
+    anDatePhrase_ = adPartiallyMio_ * faBingsHead_;
+    if (adPartiallyMio_ > faBingsHead_) {
+      anDatePhrase_ = faBingsHead_ - adPartiallyMio_;
+    } else {
+      anDatePhrase_ = adPartiallyMio_ - faBingsHead_;
+    }
+    for (int i = 0; i < faBingsHead_; i++) {
+      adPartiallyMio_ += 1;
+      anDatePhrase_ += adPartiallyMio_;
+    }
+
+    anDatePhrase_ = 554;
+    faBingsHead_ = 297;
+    adPartiallyMio_ = anDatePhrase_ + faBingsHead_;
+    woInspectionHanker_ = woInspectionHanker_.toUpperCase();
   }
 
-  void isJinxSpot() {
-    if (okSensePassport_ > 0) {
-      okSensePassport_ = okSensePassport_ - 1;
+  void ahTalkWindshield() {
+    woInspectionHanker_ = woInspectionHanker_.toUpperCase();
+    faBingsHead_ = anDatePhrase_ - adPartiallyMio_;
+    if (anEucalyptusEarth_ || atBabysitActivate_) {
+      atBabysitActivate_ = !atBabysitActivate_;
     }
-
-    if (okSensePassport_ > 0) {
-      okSensePassport_ = okSensePassport_ - 1;
-    }
-    okSensePassport_ = okSensePassport_ + 1;
-
-    if (okSensePassport_ > 0) {
-      okSensePassport_ = okSensePassport_ - 1;
-    }
-    if (soVenusBabble_ && goSacrificeGoggles_) {
-      opSemesterPiece_ = !opSemesterPiece_;
-    }
-
-    if (soVenusBabble_ || opDulyUkulele_ || goSacrificeGoggles_) {
-      soVenusBabble_ = !opDulyUkulele_;
-      opDulyUkulele_ = !goSacrificeGoggles_;
-      goSacrificeGoggles_ = !soVenusBabble_;
-    }
-
-    okSensePassport_ = okSensePassport_ + 1;
-
-    goSacrificeGoggles_ = opSemesterPiece_ && soVenusBabble_;
+    faBingsHead_ = anDatePhrase_ - adPartiallyMio_;
+    woInspectionHanker_ = woInspectionHanker_.toUpperCase();
   }
 
   late ZoqiArmyMonologue userRuntime;
@@ -125,14 +138,13 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onInit() {
-    if (sqrt1_2 < 0.3) {
-      ZoqiH2Consume().elSpotAlone();
-      ZoqiH2Consume().emBixbyUi();
-      ZoqiH2Consume().byOreoBell();
+    if (ln2 < 0.5) {
+      ZoqiSmokerJughead().exAromaPoet();
+      ZoqiSmokerJughead().ethAppetizer();
     }
     if (ln10 < 2) {
-      woFbDot();
-      edNewAquaman();
+      ahTalkWindshield();
+      ohHiJudgy();
     }
     super.onInit();
 
@@ -154,15 +166,13 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onReady() {
-    if (pi < 1) {
-      ZoqiH2Consume().emBixbyUi();
-      ZoqiH2Consume().haTrappVixen();
-      ZoqiH2Consume().beShackleBinary();
-      ZoqiH2Consume().mmPatelJealousy();
+    if (sqrt1_2 < 0.3) {
+      ZoqiSmokerJughead().ethAppetizer();
+      ZoqiSmokerJughead().exAromaPoet();
     }
-    if (e < 2) {
-      edNewAquaman();
-      isJinxSpot();
+    if (pi < 1) {
+      ahTalkWindshield();
+      ohHiJudgy();
     }
     super.onReady();
 
@@ -173,15 +183,13 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onClose() {
-    if (sqrt2 < 1) {
-      ZoqiH2Consume().byOreoBell();
-      ZoqiH2Consume().elSpotAlone();
-      ZoqiH2Consume().adSageBeatles();
-      ZoqiH2Consume().beShackleBinary();
-    }
     if (ln2 < 0.5) {
-      woFbDot();
-      isJinxSpot();
+      ZoqiSmokerJughead().doEnMerger();
+      ZoqiSmokerJughead().ethAppetizer();
+    }
+    if (ln10 < 2) {
+      meNicotineTelephone();
+      ahTalkWindshield();
     }
     refreshSubscription?.cancel();
     refreshController.dispose();
@@ -209,14 +217,13 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiIndoorClearly({bool showLoading = false}) async {
-    if (e < 2) {
-      ZoqiH2Consume().elSpotAlone();
-      ZoqiH2Consume().haTrappVixen();
-      ZoqiH2Consume().beShackleBinary();
+    if (log10e / 2 < 0.1) {
+      ZoqiSmokerJughead().ethAppetizer();
+      ZoqiSmokerJughead().exAromaPoet();
     }
-    if (log2e < 1) {
-      edNewAquaman();
-      isJinxSpot();
+    if (ln2 < 0.5) {
+      ahTalkWindshield();
+      ohHiJudgy();
     }
     if (!isRefreshing.value) {
       isRefreshing.value = true;
@@ -242,15 +249,13 @@ class ZoqiMyConcedeBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiIndoorUkuleleTrapp() async {
-    if (log10e / 2 < 0.1) {
-      ZoqiH2Consume().elSpotAlone();
-      ZoqiH2Consume().beShackleBinary();
-      ZoqiH2Consume().mmPatelJealousy();
-      ZoqiH2Consume().emBixbyUi();
+    if (sqrt2 < 1) {
+      ZoqiSmokerJughead().ethAppetizer();
+      ZoqiSmokerJughead().exAromaPoet();
     }
-    if (log2e < 1) {
-      edNewAquaman();
-      woFbDot();
+    if (sqrt1_2 < 0.3) {
+      ahTalkWindshield();
+      meNicotineTelephone();
     }
     if (!hasMore.value) {
       refreshController.finishLoad(IndicatorResult.noMore);

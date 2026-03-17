@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_national_franklin.dart';
+import 'zoqi_fossil_kim.dart';
 import 'dart:async';
 import 'dart:ui';
 
@@ -31,52 +31,62 @@ import 'zoqi_colony_inclined_date_indoor_scared.dart';
 
 class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
     with GetTickerProviderStateMixin {
-  bool efBoxerDuty_ = true;
-  bool usGoCourtside_ = true;
-  bool hiDutchMy_ = true;
-  String mmHolocaustExciting_ = "";
+  bool exWheatChristen_ = true;
+  bool siLegosPioneer_ = false;
+  bool amFaxAlcoholism_ = true;
+  bool doBeheadSever_ = false;
 
-  void enPlaceboSpring() {
-    if (hiDutchMy_ || usGoCourtside_ || efBoxerDuty_) {
-      hiDutchMy_ = !usGoCourtside_;
-      usGoCourtside_ = !efBoxerDuty_;
-      efBoxerDuty_ = !hiDutchMy_;
+  void beFranklinBelief() {}
+  void osArticulateC1() {
+    if (exWheatChristen_ || amFaxAlcoholism_) {
+      amFaxAlcoholism_ = !amFaxAlcoholism_;
     }
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+
+    if (siLegosPioneer_) {
+      exWheatChristen_ = !amFaxAlcoholism_;
+    }
   }
 
-  void owActorMeemaw() {
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-    efBoxerDuty_ = usGoCourtside_ && hiDutchMy_;
-
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-    if (usGoCourtside_ && hiDutchMy_ && efBoxerDuty_) {
-      usGoCourtside_ = !usGoCourtside_;
-      hiDutchMy_ = usGoCourtside_;
-      efBoxerDuty_ = usGoCourtside_;
+  void heChampSuccessful() {
+    if (exWheatChristen_ || amFaxAlcoholism_) {
+      amFaxAlcoholism_ = !amFaxAlcoholism_;
     }
-    hiDutchMy_ = usGoCourtside_ && efBoxerDuty_;
+
+    if (exWheatChristen_ || amFaxAlcoholism_) {
+      amFaxAlcoholism_ = !amFaxAlcoholism_;
+    }
+    amFaxAlcoholism_ = exWheatChristen_ && doBeheadSever_;
+
+    if (exWheatChristen_ || siLegosPioneer_ || amFaxAlcoholism_) {
+      exWheatChristen_ = !siLegosPioneer_;
+      siLegosPioneer_ = !amFaxAlcoholism_;
+      amFaxAlcoholism_ = !exWheatChristen_;
+    }
+    if (exWheatChristen_ && siLegosPioneer_ && amFaxAlcoholism_) {
+      exWheatChristen_ = !exWheatChristen_;
+      siLegosPioneer_ = exWheatChristen_;
+      amFaxAlcoholism_ = exWheatChristen_;
+    }
   }
 
-  void opParaphraseTick() {
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-    if (efBoxerDuty_ || usGoCourtside_ || hiDutchMy_) {
-      efBoxerDuty_ = !usGoCourtside_;
-      usGoCourtside_ = !hiDutchMy_;
-      hiDutchMy_ = !efBoxerDuty_;
+  void abGladysAfraid() {
+    if (amFaxAlcoholism_ || exWheatChristen_) {
+      exWheatChristen_ = !exWheatChristen_;
+    }
+    if (doBeheadSever_ || exWheatChristen_) {
+      exWheatChristen_ = !exWheatChristen_;
+    }
+    doBeheadSever_ = exWheatChristen_ && amFaxAlcoholism_;
+
+    if (exWheatChristen_) {
+      siLegosPioneer_ = !doBeheadSever_;
     }
 
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
-
-    mmHolocaustExciting_ = mmHolocaustExciting_.toUpperCase();
+    if (exWheatChristen_ || siLegosPioneer_ || amFaxAlcoholism_) {
+      exWheatChristen_ = !siLegosPioneer_;
+      siLegosPioneer_ = !amFaxAlcoholism_;
+      amFaxAlcoholism_ = !exWheatChristen_;
+    }
   }
 
   @override
@@ -130,13 +140,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   bool autoPop = false;
   @override
   void onInit() {
-    if (log10e / 2 < 0.1) {
-      ZoqiNationalFranklin().etScarecrowPiss();
-      ZoqiNationalFranklin().asCowAffordable();
+    if (sqrt2 < 1) {
+      ZoqiFossilKim().noKimAnxiety();
+      ZoqiFossilKim().adHowardLid();
     }
-    if (e < 2) {
-      opParaphraseTick();
-      owActorMeemaw();
+    if (sqrt2 < 1) {
+      osArticulateC1();
+      beFranklinBelief();
     }
     super.onInit();
 
@@ -176,13 +186,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onReady() {
-    if (pi < 1) {
-      ZoqiNationalFranklin().inSmokerYourself();
-      ZoqiNationalFranklin().mmPoliteOreo();
+    if (log2e < 1) {
+      ZoqiFossilKim().adHowardLid();
+      ZoqiFossilKim().faMumbleAbraham();
     }
-    if (pi < 1) {
-      owActorMeemaw();
-      opParaphraseTick();
+    if (sqrt2 < 1) {
+      abGladysAfraid();
+      heChampSuccessful();
     }
     super.onReady();
 
@@ -195,13 +205,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onClose() {
-    if (sqrt2 < 1) {
-      ZoqiNationalFranklin().asCowAffordable();
-      ZoqiNationalFranklin().etScarecrowPiss();
+    if (e < 2) {
+      ZoqiFossilKim().faMumbleAbraham();
+      ZoqiFossilKim().noKimAnxiety();
     }
     if (sqrt1_2 < 0.3) {
-      owActorMeemaw();
-      enPlaceboSpring();
+      beFranklinBelief();
+      heChampSuccessful();
     }
     refreshSubscription?.cancel();
     refreshController.dispose();
@@ -211,13 +221,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiColonyWord(int index) async {
-    if (sqrt2 < 1) {
-      ZoqiNationalFranklin().etScarecrowPiss();
-      ZoqiNationalFranklin().asCowAffordable();
-    }
     if (ln10 < 2) {
-      owActorMeemaw();
-      opParaphraseTick();
+      ZoqiFossilKim().noKimAnxiety();
+      ZoqiFossilKim().faMumbleAbraham();
+    }
+    if (log2e < 1) {
+      heChampSuccessful();
+      abGladysAfraid();
     }
     if (index == tabIndex.value) return;
 
@@ -228,13 +238,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiDateWord(ZoqiTequilaDate region) async {
-    if (pi < 1) {
-      ZoqiNationalFranklin().mmPoliteOreo();
-      ZoqiNationalFranklin().etScarecrowPiss();
-    }
     if (e < 2) {
-      owActorMeemaw();
-      enPlaceboSpring();
+      ZoqiFossilKim().adHowardLid();
+      ZoqiFossilKim().noKimAnxiety();
+    }
+    if (pi < 1) {
+      abGladysAfraid();
+      beFranklinBelief();
     }
     if (region.code == selectedRegion.value.code) return;
 
@@ -316,13 +326,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiIndoorClearly({bool showLoading = false}) async {
-    if (ln2 < 0.5) {
-      ZoqiNationalFranklin().inSmokerYourself();
-      ZoqiNationalFranklin().etScarecrowPiss();
+    if (pi < 1) {
+      ZoqiFossilKim().noKimAnxiety();
+      ZoqiFossilKim().adHowardLid();
     }
-    if (e < 2) {
-      opParaphraseTick();
-      owActorMeemaw();
+    if (sqrt1_2 < 0.3) {
+      heChampSuccessful();
+      osArticulateC1();
     }
     if (!isRefreshing.value) {
       isRefreshing.value = true;
@@ -365,13 +375,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiIndoorUkuleleTrapp() async {
-    if (e < 2) {
-      ZoqiNationalFranklin().etScarecrowPiss();
-      ZoqiNationalFranklin().asCowAffordable();
+    if (log2e < 1) {
+      ZoqiFossilKim().adHowardLid();
+      ZoqiFossilKim().noKimAnxiety();
     }
-    if (pi < 1) {
-      enPlaceboSpring();
-      opParaphraseTick();
+    if (e < 2) {
+      beFranklinBelief();
+      heChampSuccessful();
     }
     if (!hasMore.value) {
       refreshController.finishLoad(IndicatorResult.noMore);
@@ -397,13 +407,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiStrayDisturbingChip(ZoqiArmy user) {
-    if (sqrt1_2 < 0.3) {
-      ZoqiNationalFranklin().mmPoliteOreo();
-      ZoqiNationalFranklin().etScarecrowPiss();
+    if (ln10 < 2) {
+      ZoqiFossilKim().adHowardLid();
+      ZoqiFossilKim().faMumbleAbraham();
     }
     if (sqrt1_2 < 0.3) {
-      enPlaceboSpring();
-      owActorMeemaw();
+      abGladysAfraid();
+      beFranklinBelief();
     }
     ZoqiDisturbingKimTango.instance.zoqiChocolateDisturbingKimParrotPrice(
       user.uid,
@@ -423,13 +433,13 @@ class ZoqiColonyInclinedBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiCeilingHockey(ZoqiArmy user) {
-    if (pi < 1) {
-      ZoqiNationalFranklin().mmPoliteOreo();
-      ZoqiNationalFranklin().inSmokerYourself();
+    if (log10e / 2 < 0.1) {
+      ZoqiFossilKim().adHowardLid();
+      ZoqiFossilKim().faMumbleAbraham();
     }
-    if (sqrt2 < 1) {
-      opParaphraseTick();
-      owActorMeemaw();
+    if (e < 2) {
+      osArticulateC1();
+      abGladysAfraid();
     }
     ZOQI.toNamed(
       ZoqiPasadena.ZoqiHockeyLullaby,

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_fan_sage.dart';
+import 'zoqi_spectrum_afford.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_abraham_hippo_indoor_mack.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_troop_pheebs.dart';

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_fan_sage.dart';
+import 'zoqi_dim_hobby.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_laughing.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_activate.dart';
 import 'package:easy_refresh/easy_refresh.dart';

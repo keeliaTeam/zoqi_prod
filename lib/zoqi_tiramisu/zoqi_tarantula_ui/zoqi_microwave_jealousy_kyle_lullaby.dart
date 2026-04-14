@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_panache_howard.dart';
+import 'zoqi_dim_hobby.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_microwave_jealousy_kyle_bisexual.dart';

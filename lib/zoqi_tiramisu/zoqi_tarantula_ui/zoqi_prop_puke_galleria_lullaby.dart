@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_fan_sage.dart';
+import 'zoqi_spectrum_afford.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_analytical.dart';
 import 'package:flutter/material.dart';

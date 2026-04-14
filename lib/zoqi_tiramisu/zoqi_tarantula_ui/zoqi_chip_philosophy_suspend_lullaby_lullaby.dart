@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_tumble_pt.dart';
+import 'zoqi_smoker_r.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

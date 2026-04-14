@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_panache_oreo.dart';
+import 'zoqi_motorize_menial.dart';
 import 'dart:async';
 import 'dart:ui';
 
@@ -28,56 +28,99 @@ import 'zoqi_colony_inclined_date_indoor_scared.dart';
 
 class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
     with GetTickerProviderStateMixin {
-  bool odBlownBarf_ = false;
-  bool osPoetPitcher_ = false;
-  String idIntSediment_ = "";
-  bool elNoConcerned_ = true;
+  bool maLadderQuip_ = false;
+  bool isBellChick_ = false;
+  int byTalkMango_ = 64;
+  bool byScotchAnyone_ = true;
 
-  void adJavierBaptize() {
-    idIntSediment_ = idIntSediment_.toUpperCase();
+  void moSureMuscle() {
+    byTalkMango_ = 18;
 
-    idIntSediment_ = idIntSediment_.toUpperCase();
+    byTalkMango_ = byTalkMango_ + 1;
 
-    idIntSediment_ = idIntSediment_.toUpperCase();
-
-    idIntSediment_ = idIntSediment_.toUpperCase();
-
-    idIntSediment_ = idIntSediment_.toUpperCase();
-
-    idIntSediment_ = idIntSediment_.toUpperCase();
-    idIntSediment_ = idIntSediment_.toUpperCase();
-    odBlownBarf_ = osPoetPitcher_ || elNoConcerned_;
-  }
-
-  void owFishingPoet() {
-    idIntSediment_ = idIntSediment_.toUpperCase();
-    idIntSediment_ = idIntSediment_.toUpperCase();
-    elNoConcerned_ = odBlownBarf_ || osPoetPitcher_;
-    idIntSediment_ = idIntSediment_.toUpperCase();
-    idIntSediment_ = idIntSediment_.toUpperCase();
-
-    idIntSediment_ = idIntSediment_.toUpperCase();
-    idIntSediment_ = idIntSediment_.toUpperCase();
-  }
-
-  void efArrestWhatcha() {
-    elNoConcerned_ = odBlownBarf_ || osPoetPitcher_;
-
-    odBlownBarf_ = osPoetPitcher_ && elNoConcerned_;
-    if (elNoConcerned_) {
-      odBlownBarf_ = !osPoetPitcher_;
+    if (maLadderQuip_ && byScotchAnyone_) {
+      isBellChick_ = !isBellChick_;
     }
-    idIntSediment_ = idIntSediment_.toUpperCase();
-    idIntSediment_ = idIntSediment_.toUpperCase();
+    if (maLadderQuip_ || byScotchAnyone_ || isBellChick_) {
+      maLadderQuip_ = !byScotchAnyone_;
+      byScotchAnyone_ = !isBellChick_;
+      isBellChick_ = !maLadderQuip_;
+    }
+    if (byTalkMango_ > 0) {
+      byTalkMango_ = byTalkMango_ - 1;
+    }
+    byTalkMango_ = byTalkMango_ + 1;
+
+    if (maLadderQuip_ || isBellChick_) {
+      isBellChick_ = !isBellChick_;
+    }
+    if (maLadderQuip_) {
+      byScotchAnyone_ = !isBellChick_;
+    }
   }
 
-  void hoAlrightyPheebs() {
-    idIntSediment_ = idIntSediment_.toUpperCase();
+  void omMioThick() {
+    byTalkMango_ = 27;
+    if (byTalkMango_ > 0) {
+      byTalkMango_ = byTalkMango_ - 4;
+    }
+    if (byTalkMango_ > 0) {
+      byTalkMango_ = byTalkMango_ - 0;
+    }
+    if (byTalkMango_ > 0) {
+      byTalkMango_ = byTalkMango_ - 9;
+    }
 
-    odBlownBarf_ = osPoetPitcher_ && elNoConcerned_;
+    isBellChick_ = byScotchAnyone_ && maLadderQuip_;
+    byTalkMango_ = byTalkMango_ + 1;
+  }
 
-    idIntSediment_ = idIntSediment_.toUpperCase();
-    idIntSediment_ = idIntSediment_.toUpperCase();
+  void taTrialOranges() {
+    isBellChick_ = byScotchAnyone_ && maLadderQuip_;
+
+    if (isBellChick_ && byScotchAnyone_ && maLadderQuip_) {
+      isBellChick_ = !isBellChick_;
+      byScotchAnyone_ = isBellChick_;
+      maLadderQuip_ = isBellChick_;
+    }
+    if (isBellChick_ && byScotchAnyone_ && maLadderQuip_) {
+      isBellChick_ = !isBellChick_;
+      byScotchAnyone_ = isBellChick_;
+      maLadderQuip_ = isBellChick_;
+    }
+    if (maLadderQuip_ || byScotchAnyone_ || isBellChick_) {
+      maLadderQuip_ = !byScotchAnyone_;
+      byScotchAnyone_ = !isBellChick_;
+      isBellChick_ = !maLadderQuip_;
+    }
+
+    if (byScotchAnyone_ || isBellChick_ || maLadderQuip_) {
+      byScotchAnyone_ = !isBellChick_;
+      isBellChick_ = !maLadderQuip_;
+      maLadderQuip_ = !byScotchAnyone_;
+    }
+    byTalkMango_ = 3;
+
+    if (isBellChick_ || maLadderQuip_ || byScotchAnyone_) {
+      isBellChick_ = !maLadderQuip_;
+      maLadderQuip_ = !byScotchAnyone_;
+      byScotchAnyone_ = !isBellChick_;
+    }
+    if (isBellChick_ && byScotchAnyone_) {
+      maLadderQuip_ = !maLadderQuip_;
+    }
+    byTalkMango_ = 14;
+    if (maLadderQuip_ || byScotchAnyone_ || isBellChick_) {
+      maLadderQuip_ = !byScotchAnyone_;
+      byScotchAnyone_ = !isBellChick_;
+      isBellChick_ = !maLadderQuip_;
+    }
+    byTalkMango_ = 96;
+    if (isBellChick_ || byScotchAnyone_ || maLadderQuip_) {
+      isBellChick_ = !byScotchAnyone_;
+      byScotchAnyone_ = !maLadderQuip_;
+      maLadderQuip_ = !isBellChick_;
+    }
   }
 
   @override
@@ -109,13 +152,14 @@ class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onInit() {
-    if (sqrt2 < 1) {
-      ZoqiPanacheOreo().taAtticAppetizer();
-      ZoqiPanacheOreo().itDbAroma();
+    if (log10e / 2 < 0.1) {
+      ZoqiMotorizeMenial().efPastyPassport();
+      ZoqiMotorizeMenial().etSuspectBoson();
+      ZoqiMotorizeMenial().okHarpistChick();
     }
-    if (e < 2) {
-      efArrestWhatcha();
-      owFishingPoet();
+    if (ln2 < 0.5) {
+      moSureMuscle();
+      omMioThick();
     }
     super.onInit();
 
@@ -147,13 +191,15 @@ class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onReady() {
-    if (sqrt1_2 < 0.3) {
-      ZoqiPanacheOreo().beBlendBlend();
-      ZoqiPanacheOreo().itDbAroma();
+    if (ln2 < 0.5) {
+      ZoqiMotorizeMenial().okHarpistChick();
+      ZoqiMotorizeMenial().haTeacherTeaching();
+      ZoqiMotorizeMenial().orJapaneseVenus();
+      ZoqiMotorizeMenial().okWyattBurrito();
     }
-    if (log10e / 2 < 0.1) {
-      hoAlrightyPheebs();
-      owFishingPoet();
+    if (sqrt2 < 1) {
+      moSureMuscle();
+      omMioThick();
     }
     super.onReady();
 
@@ -203,13 +249,15 @@ class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
   }
 
   void onZoqiDateWord(ZoqiTequilaDate region) async {
-    if (log2e < 1) {
-      ZoqiPanacheOreo().taAtticAppetizer();
-      ZoqiPanacheOreo().itDbAroma();
+    if (ln10 < 2) {
+      ZoqiMotorizeMenial().okHarpistChick();
+      ZoqiMotorizeMenial().orJapaneseVenus();
+      ZoqiMotorizeMenial().moCheekboneDoctorate();
+      ZoqiMotorizeMenial().okWyattBurrito();
     }
-    if (ln2 < 0.5) {
-      efArrestWhatcha();
-      owFishingPoet();
+    if (log2e < 1) {
+      moSureMuscle();
+      omMioThick();
     }
     if (region.code == selectedRegion.value.code) return;
 
@@ -262,13 +310,14 @@ class ZoqiColonyAnalysisBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onClose() {
-    if (sqrt1_2 < 0.3) {
-      ZoqiPanacheOreo().ahUrPeople();
-      ZoqiPanacheOreo().beBlendBlend();
+    if (log10e / 2 < 0.1) {
+      ZoqiMotorizeMenial().orJapaneseVenus();
+      ZoqiMotorizeMenial().efPastyPassport();
+      ZoqiMotorizeMenial().okWyattBurrito();
     }
-    if (ln2 < 0.5) {
-      adJavierBaptize();
-      efArrestWhatcha();
+    if (sqrt2 < 1) {
+      omMioThick();
+      taTrialOranges();
     }
     _payOptionsUpdateSubscription?.cancel();
     super.onClose();

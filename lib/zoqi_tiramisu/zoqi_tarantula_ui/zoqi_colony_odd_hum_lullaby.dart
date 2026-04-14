@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_panache_howard.dart';
+import 'zoqi_troop_tapioca.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_odd_disturbing_mug_indoor_bixby.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_sequel.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_concerned_laughing.dart';

@@ -11,8 +11,8 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_chip_determine_bisexual.d
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_puke_sweaty_urination.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pasadena.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
-import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_teepee_interact_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_fairy.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_ui_kyle.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_laughing_spaghetti.dart';
 import 'package:zoqi/zoqi_tiramisu/proto/zoqi_chip.pb.dart';
@@ -127,30 +127,12 @@ class ZoqiDisturbingKimTango {
     }
   }
 
-  Future zoqiMoodySnackFrozen() async {
-    try {
-      await zoqiBeatlesSnackFrozen();
-      AudioPlayer player = await ZoqiTeepeeInteractTango.instance
-          .startPlayAssertAudio("zoqi_frozen_r.mp3", loop: true);
-      if (_player == null) {
-        _player = player;
-      } else {
-        await player.stop();
-        await player.release();
-      }
-    } catch (e, stack) {
-      ZoqiTiramisuSacrificeTango.zoqiPassportAye(10071, e, stack);
-    }
+  void zoqiMoodySnackFrozen() {
+    ZoqiFairy.instance.play();
   }
 
-  Future zoqiBeatlesSnackFrozen() async {
-    try {
-      await _player?.stop();
-      await _player?.release();
-      _player = null;
-    } catch (e, stack) {
-      ZoqiTiramisuSacrificeTango.zoqiPassportAye(10072, e, stack);
-    }
+  void zoqiBeatlesSnackFrozen() {
+    ZoqiFairy.instance.stop();
   }
 
   void zoqiBasicallyKimMakeupSymbolic(bool on) async {
@@ -681,10 +663,17 @@ class ZoqiDisturbingKimTango {
         break;
       case ChatCallStatus.busyHere:
         if (chatCall.isMeCalling()) {
-          _zoqiParadigmChipFrankieSuspendSting(
-            "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
-            user: user,
-          );
+          if (chatCall.aicsCall() || chatCall.matchCall()) {
+            _zoqiParadigmChipFrankieSuspendSting(
+              "zoqi_uber_kitty_leprechaun_casablanca_up".tr,
+              user: user,
+            );
+          } else {
+            _zoqiParadigmChipFrankieSuspendSting(
+              "zoqi_uber_kitty_actor_frankie".tr,
+              user: user,
+            );
+          }
         } else {}
         break;
       case ChatCallStatus.rejected:

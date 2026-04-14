@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_divide_date.dart';
+import 'zoqi_torment_vw.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_odd_disturbing_mug_indoor_bixby.dart';

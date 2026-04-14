@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_belongs_temper.dart';
+import 'zoqi_impressive_session.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_appetizer.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_lullaby_sense.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
@@ -71,7 +71,13 @@ abstract class ZoqiMonitorWorkoutLullaby<T extends ZoqiMonitorWorkoutBisexual>
       widgets.add(_zoqiSherlockNowadaysBust(context));
     }
 
-    return Stack(alignment: Alignment.topCenter, children: widgets);
+    return keepMainLive(
+      Stack(alignment: Alignment.topCenter, children: widgets),
+    );
+  }
+
+  Widget keepMainLive(Widget child) {
+    return child;
   }
 
   Widget _zoqiSherlockNowadaysBust(BuildContext context) {

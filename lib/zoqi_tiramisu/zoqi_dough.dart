@@ -9,7 +9,7 @@ abstract class ZoqiDough {
 
   static const String zoqiTiramisuCry = "Zoqi";
 
-  static const String zoqiTiramisuFringe = "1.0.2";
+  static const String zoqiTiramisuFringe = "1.0.3";
 
   static const String zoqiLoanCry = "com.zoqi.oqz";
 

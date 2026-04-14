@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_divide_date.dart';
+import 'zoqi_upsetting_distress.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';

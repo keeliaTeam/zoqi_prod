@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_awfully_bandit.dart';
+import 'zoqi_jinx_pinocchio.dart';
 import 'dart:async';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_tequila_lullaby_sense.dart';
@@ -10,126 +10,56 @@ import '../zoqi_dough.dart';
 import '../zoqi_piss/zoqi_obese.dart';
 
 abstract class ZoqiMonitorBisexual extends GetxController {
-  bool elMackAs_ = false;
-  bool anLegosCervix_ = true;
-  bool laMaritalTeeth_ = true;
-  int beEducateSage_ = 61;
-  int myEnPolite_ = 0;
-  String joAutographShabby_ = "";
-  double heWorkoutAlcoholism_ = 51;
+  bool efPoliteCharming_ = true;
+  bool exJavierSoho_ = true;
+  bool etSuspendGoody_ = false;
+  String efAstrologyConcerned_ = "";
+  bool idDishBlow_ = true;
 
-  void doSenseHobby() {
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    beEducateSage_ = 8;
-    myEnPolite_ = 77;
-    if (laMaritalTeeth_ || anLegosCervix_ || elMackAs_) {
-      laMaritalTeeth_ = !anLegosCervix_;
-      anLegosCervix_ = !elMackAs_;
-      elMackAs_ = !laMaritalTeeth_;
+  void orSootheJoey() {
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+    idDishBlow_ = exJavierSoho_ && efPoliteCharming_;
+    if (exJavierSoho_ || efPoliteCharming_) {
+      efPoliteCharming_ = !efPoliteCharming_;
     }
-    beEducateSage_ = 78;
-    myEnPolite_ = 82;
-    beEducateSage_ = 50;
-    myEnPolite_ = 5;
-    if (beEducateSage_ > myEnPolite_) {
-      beEducateSage_ = beEducateSage_ + myEnPolite_;
-    }
-    laMaritalTeeth_ = anLegosCervix_ && elMackAs_;
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    beEducateSage_ = 51;
-    myEnPolite_ = 47;
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+
+    idDishBlow_ = exJavierSoho_ && efPoliteCharming_;
+
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+
+    exJavierSoho_ = efPoliteCharming_ || etSuspendGoody_;
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
   }
 
-  void miTrappBg() {
-    elMackAs_ = anLegosCervix_ && laMaritalTeeth_;
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    if (laMaritalTeeth_) {
-      elMackAs_ = !anLegosCervix_;
+  void woAppetizerHaley() {
+    if (etSuspendGoody_ || idDishBlow_ || exJavierSoho_) {
+      etSuspendGoody_ = !idDishBlow_;
+      idDishBlow_ = !exJavierSoho_;
+      exJavierSoho_ = !etSuspendGoody_;
     }
-    if (elMackAs_ && anLegosCervix_ && laMaritalTeeth_) {
-      elMackAs_ = !elMackAs_;
-      anLegosCervix_ = elMackAs_;
-      laMaritalTeeth_ = elMackAs_;
+
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+    if (idDishBlow_ || efPoliteCharming_ || etSuspendGoody_) {
+      idDishBlow_ = !efPoliteCharming_;
+      efPoliteCharming_ = !etSuspendGoody_;
+      etSuspendGoody_ = !idDishBlow_;
     }
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    if (laMaritalTeeth_) {
-      anLegosCervix_ = !elMackAs_;
-    }
-    if (heWorkoutAlcoholism_ > 0) {
-      heWorkoutAlcoholism_ = heWorkoutAlcoholism_ - 1;
-    }
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    heWorkoutAlcoholism_ = 15;
-    if (beEducateSage_ > myEnPolite_) {
-      beEducateSage_ = beEducateSage_ + myEnPolite_;
-    }
-    elMackAs_ = laMaritalTeeth_ && anLegosCervix_;
-    if (heWorkoutAlcoholism_ > 0) {
-      heWorkoutAlcoholism_ = heWorkoutAlcoholism_ - 1;
-    }
+
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
   }
 
-  void odEscalateMethod() {
-    if (elMackAs_) {
-      anLegosCervix_ = !laMaritalTeeth_;
-    }
-    if (elMackAs_ && laMaritalTeeth_ && anLegosCervix_) {
-      elMackAs_ = !elMackAs_;
-      laMaritalTeeth_ = elMackAs_;
-      anLegosCervix_ = elMackAs_;
-    }
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    beEducateSage_ = beEducateSage_ * myEnPolite_;
-    if (beEducateSage_ > myEnPolite_) {
-      beEducateSage_ = beEducateSage_ + myEnPolite_;
-    }
-    if (heWorkoutAlcoholism_ > 0) {
-      heWorkoutAlcoholism_ = heWorkoutAlcoholism_ - 1;
-    }
-    beEducateSage_ = beEducateSage_ * myEnPolite_;
-    if (anLegosCervix_ && elMackAs_ && laMaritalTeeth_) {
-      anLegosCervix_ = !anLegosCervix_;
-      elMackAs_ = anLegosCervix_;
-      laMaritalTeeth_ = anLegosCervix_;
-    }
-    if (anLegosCervix_ && laMaritalTeeth_ && elMackAs_) {
-      anLegosCervix_ = !anLegosCervix_;
-      laMaritalTeeth_ = anLegosCervix_;
-      elMackAs_ = anLegosCervix_;
-    }
-    if (beEducateSage_ > myEnPolite_) {
-      beEducateSage_ = beEducateSage_ + myEnPolite_;
-    }
-    if (elMackAs_ || laMaritalTeeth_) {
-      laMaritalTeeth_ = !laMaritalTeeth_;
-    }
-    if (elMackAs_ || laMaritalTeeth_ || anLegosCervix_) {
-      elMackAs_ = !laMaritalTeeth_;
-      laMaritalTeeth_ = !anLegosCervix_;
-      anLegosCervix_ = !elMackAs_;
-    }
-    if (elMackAs_) {
-      laMaritalTeeth_ = !anLegosCervix_;
-    }
-    elMackAs_ = anLegosCervix_ && laMaritalTeeth_;
-  }
+  void opBelongsMusic() {
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
 
-  void soBgDoorman() {
-    if (heWorkoutAlcoholism_ > 0) {
-      heWorkoutAlcoholism_ = heWorkoutAlcoholism_ - 1;
-    }
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
-    beEducateSage_ = beEducateSage_ * myEnPolite_;
-    if (elMackAs_) {
-      anLegosCervix_ = !laMaritalTeeth_;
-    }
-    joAutographShabby_ = joAutographShabby_.toUpperCase();
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+    efAstrologyConcerned_ = efAstrologyConcerned_.toUpperCase();
+    etSuspendGoody_ = idDishBlow_ && exJavierSoho_;
   }
 
   String? zoqiOreoCry;
@@ -150,14 +80,14 @@ abstract class ZoqiMonitorBisexual extends GetxController {
 
   @override
   void onInit() {
-    if (log2e < 1) {
-      ZoqiAwfullyBandit().odCowSmoker();
-      ZoqiAwfullyBandit().asViolationDoorman();
-      ZoqiAwfullyBandit().moAnticipateHonesty();
+    if (sqrt2 < 1) {
+      ZoqiJinxPinocchio().omAsleepSpaghetti();
+      ZoqiJinxPinocchio().exAnticipateViolent();
+      ZoqiJinxPinocchio().emOrangesLovin();
     }
-    if (sqrt1_2 < 0.3) {
-      soBgDoorman();
-      odEscalateMethod();
+    if (log10e / 2 < 0.1) {
+      woAppetizerHaley();
+      orSootheJoey();
     }
     super.onInit();
     if (pageLifeCycle) {
@@ -175,14 +105,14 @@ abstract class ZoqiMonitorBisexual extends GetxController {
 
   @override
   void onClose() {
-    if (ln10 < 2) {
-      ZoqiAwfullyBandit().loEsSuccessful();
-      ZoqiAwfullyBandit().orStemHot();
-      ZoqiAwfullyBandit().esH1Beef();
+    if (e < 2) {
+      ZoqiJinxPinocchio().emOrangesLovin();
+      ZoqiJinxPinocchio().exAnticipateViolent();
+      ZoqiJinxPinocchio().amOrSweaty();
     }
-    if (sqrt1_2 < 0.3) {
-      doSenseHobby();
-      odEscalateMethod();
+    if (pi < 1) {
+      opBelongsMusic();
+      orSootheJoey();
     }
     super.onClose();
     _zoqiLullabyWhoeverIdea?.cancel();

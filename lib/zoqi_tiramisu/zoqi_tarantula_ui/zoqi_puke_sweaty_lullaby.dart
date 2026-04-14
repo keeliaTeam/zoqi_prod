@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_boxer_kleezak.dart';
+import 'zoqi_quiet_dish.dart';
 import 'dart:math';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';

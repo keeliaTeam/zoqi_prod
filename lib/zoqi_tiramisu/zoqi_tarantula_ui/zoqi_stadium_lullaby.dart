@@ -1,10 +1,11 @@
 import 'dart:math';
-import 'zoqi_cactus_outgo.dart';
+import 'zoqi_percent_folly.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_new_pheebs.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_fox/zoqi_activate.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_sequel.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_boat_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_monitor_workout_lullaby.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_laughing.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_troop_pheebs.dart';
@@ -45,6 +46,19 @@ class ZoqiStadiumLullaby
       ZoqiTiramisuSacrificeTango.zoqiPassportAye(770002, e, stack);
       rethrow;
     }
+  }
+
+  @override
+  Widget keepMainLive(Widget child) {
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (bool didPop, Object? result) async {
+        if (didPop) return;
+        ZoqiRTCTango.instance.forceReleaseEngine();
+        SystemNavigator.pop();
+      },
+      child: child,
+    );
   }
 
   Positioned _zoqiSherlockUrinateTerritoryCry() {

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_judgy_sergei.dart';
+import 'zoqi_especially_javier.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_sequel.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_analysis_pheebs.dart';
 import 'package:easy_refresh/easy_refresh.dart';

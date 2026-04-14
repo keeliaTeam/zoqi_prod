@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_flirty_cosmology.dart';
+import 'zoqi_stadium_anticipate.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';

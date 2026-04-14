@@ -1,5 +1,6 @@
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_puke_tango.dart';
+import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_boat_tango.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_army_hulk_symbolic_tango.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
@@ -106,6 +107,9 @@ class _ZoqiTiramisuWhoever extends State<ZoqiTiramisu>
       ZOQI.deviceService.onPause();
       ZoqiPioneerTiming().onPause(Get.currentRoute);
       ZoqiArmyHulkSymbolicLord.instance.onAppForegroundChange(false);
-    } else if (state == AppLifecycleState.inactive) {}
+    } else if (state == AppLifecycleState.inactive) {
+    } else if (state == AppLifecycleState.detached) {
+      ZoqiRTCTango.instance.forceReleaseEngine();
+    }
   }
 }

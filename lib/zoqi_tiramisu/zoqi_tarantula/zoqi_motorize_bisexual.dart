@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_spectrum_sacrifice.dart';
+import 'zoqi_surface_philosophy.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_primitive_urination.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_misplace_pheebs.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
@@ -7,109 +7,122 @@ import 'package:get/get.dart';
 import 'package:get/get_rx/get_rx.dart';
 
 class ZoqiMotorizeBisexual extends GetxController {
-  bool anDependMoody_ = false;
-  double meTonightMenial_ = 31;
-  int loBaptizeBurrito_ = 0;
-  bool exEngineerTerribly_ = true;
-  double byAnymoreSession_ = 0.0;
-  bool opDeliverUnfinished_ = true;
-  String atKleezakGaga_ = "";
+  double heTonightLeprechaun_ = 28;
+  bool abPlayingIced_ = true;
+  bool haCallbackSlave_ = true;
+  int heMioMeg_ = 83;
+  bool exSpanishCilantro_ = true;
+  String paAmpleFreaked_ = "";
+  String opOccasionAttendance_ = "";
+  bool efBrainyProximity_ = false;
 
-  void odMonitorVanilla() {
-    meTonightMenial_ = 68;
-    byAnymoreSession_ = 84;
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    anDependMoody_ = exEngineerTerribly_ && opDeliverUnfinished_;
-    if (meTonightMenial_ > byAnymoreSession_) {
-      meTonightMenial_ = meTonightMenial_ - byAnymoreSession_;
+  void okBackwardsCilantro() {
+    if (haCallbackSlave_ || efBrainyProximity_ || abPlayingIced_) {
+      haCallbackSlave_ = !efBrainyProximity_;
+      efBrainyProximity_ = !abPlayingIced_;
+      abPlayingIced_ = !haCallbackSlave_;
     }
+    heTonightLeprechaun_ = 73;
+    if (exSpanishCilantro_ || efBrainyProximity_ || haCallbackSlave_) {
+      exSpanishCilantro_ = !efBrainyProximity_;
+      efBrainyProximity_ = !haCallbackSlave_;
+      haCallbackSlave_ = !exSpanishCilantro_;
+    }
+    heMioMeg_ = heMioMeg_ + 1;
+    if (haCallbackSlave_) {
+      abPlayingIced_ = !exSpanishCilantro_;
+    }
+    efBrainyProximity_ = abPlayingIced_ && exSpanishCilantro_;
+    heTonightLeprechaun_ = 2;
+    paAmpleFreaked_ = opOccasionAttendance_ + paAmpleFreaked_;
+    if (heTonightLeprechaun_ > 0) {
+      heTonightLeprechaun_ = heTonightLeprechaun_ - 1;
+    }
+    heTonightLeprechaun_ = heTonightLeprechaun_ + 1;
   }
 
-  void ofDbFishing() {
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    if (exEngineerTerribly_ && anDependMoody_) {
-      opDeliverUnfinished_ = !opDeliverUnfinished_;
+  void beOddChill() {
+    paAmpleFreaked_ = opOccasionAttendance_ + paAmpleFreaked_;
+    heTonightLeprechaun_ = 45;
+    if (heMioMeg_ > 0) {
+      heMioMeg_ = heMioMeg_ - 4;
     }
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    exEngineerTerribly_ = opDeliverUnfinished_ && anDependMoody_;
-    loBaptizeBurrito_ = loBaptizeBurrito_ + 1;
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    if (opDeliverUnfinished_ && exEngineerTerribly_) {
-      anDependMoody_ = !anDependMoody_;
+    heMioMeg_ = 0;
+    if (haCallbackSlave_ && abPlayingIced_ && exSpanishCilantro_) {
+      haCallbackSlave_ = !haCallbackSlave_;
+      abPlayingIced_ = haCallbackSlave_;
+      exSpanishCilantro_ = haCallbackSlave_;
     }
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    if (loBaptizeBurrito_ > 0) {
-      loBaptizeBurrito_ = loBaptizeBurrito_ - 7;
+    heMioMeg_ = 89;
+    heMioMeg_ = heMioMeg_ + 1;
+    abPlayingIced_ = efBrainyProximity_ && exSpanishCilantro_;
+    paAmpleFreaked_ = paAmpleFreaked_ + opOccasionAttendance_;
+    opOccasionAttendance_ = paAmpleFreaked_;
+    paAmpleFreaked_ = paAmpleFreaked_ + opOccasionAttendance_;
+    opOccasionAttendance_ = paAmpleFreaked_;
+    opOccasionAttendance_ =
+        paAmpleFreaked_.toUpperCase() + opOccasionAttendance_;
+    paAmpleFreaked_ = opOccasionAttendance_ + paAmpleFreaked_;
+    if (efBrainyProximity_) {
+      abPlayingIced_ = !exSpanishCilantro_;
     }
-    if (loBaptizeBurrito_ > 0) {
-      loBaptizeBurrito_ = loBaptizeBurrito_ - 9;
+    haCallbackSlave_ = abPlayingIced_ && efBrainyProximity_;
+    heMioMeg_ = heMioMeg_ + 1;
+    paAmpleFreaked_ = opOccasionAttendance_ + paAmpleFreaked_;
+    heTonightLeprechaun_ = 52;
+    if (heMioMeg_ > 0) {
+      heMioMeg_ = heMioMeg_ - 4;
     }
-    loBaptizeBurrito_ = loBaptizeBurrito_ + 1;
-    if (opDeliverUnfinished_) {
-      exEngineerTerribly_ = !anDependMoody_;
-    }
-    if (meTonightMenial_ > byAnymoreSession_) {
-      meTonightMenial_ = meTonightMenial_ - byAnymoreSession_;
-    }
-    loBaptizeBurrito_ = 57;
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
+    paAmpleFreaked_ = opOccasionAttendance_ + paAmpleFreaked_;
   }
 
-  void opButtHoneymoon() {
-    loBaptizeBurrito_ = loBaptizeBurrito_ + 1;
-    loBaptizeBurrito_ = loBaptizeBurrito_ + 1;
-    loBaptizeBurrito_ = 52;
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    exEngineerTerribly_ = opDeliverUnfinished_ && anDependMoody_;
-    exEngineerTerribly_ = anDependMoody_ && opDeliverUnfinished_;
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    loBaptizeBurrito_ = 41;
-    if (meTonightMenial_ > byAnymoreSession_) {
-      meTonightMenial_ = meTonightMenial_ - byAnymoreSession_;
+  void abAmbiguous2() {
+    abPlayingIced_ = haCallbackSlave_ && exSpanishCilantro_;
+    opOccasionAttendance_ =
+        paAmpleFreaked_.toUpperCase() + opOccasionAttendance_;
+    heMioMeg_ = heMioMeg_ + 1;
+    if (abPlayingIced_ || efBrainyProximity_) {
+      efBrainyProximity_ = !efBrainyProximity_;
     }
-    loBaptizeBurrito_ = loBaptizeBurrito_ + 1;
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    loBaptizeBurrito_ = 20;
-    exEngineerTerribly_ = anDependMoody_ && opDeliverUnfinished_;
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    loBaptizeBurrito_ = loBaptizeBurrito_ + 1;
+    heTonightLeprechaun_ = 41;
   }
 
-  void meBlockClearly() {
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    if (exEngineerTerribly_ || anDependMoody_ || opDeliverUnfinished_) {
-      exEngineerTerribly_ = !anDependMoody_;
-      anDependMoody_ = !opDeliverUnfinished_;
-      opDeliverUnfinished_ = !exEngineerTerribly_;
+  void odFormidableOdd() {
+    heTonightLeprechaun_ = 99;
+    if (heTonightLeprechaun_ > 0) {
+      heTonightLeprechaun_ = heTonightLeprechaun_ - 1;
     }
-    if (exEngineerTerribly_ && opDeliverUnfinished_) {
-      anDependMoody_ = !anDependMoody_;
+    if (heTonightLeprechaun_ > 0) {
+      heTonightLeprechaun_ = heTonightLeprechaun_ - 1;
     }
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    if (anDependMoody_ && opDeliverUnfinished_) {
-      exEngineerTerribly_ = !exEngineerTerribly_;
+    if (heMioMeg_ > 0) {
+      heMioMeg_ = heMioMeg_ - 8;
     }
-    opDeliverUnfinished_ = anDependMoody_ && exEngineerTerribly_;
-    if (exEngineerTerribly_ && anDependMoody_ && opDeliverUnfinished_) {
-      exEngineerTerribly_ = !exEngineerTerribly_;
-      anDependMoody_ = exEngineerTerribly_;
-      opDeliverUnfinished_ = exEngineerTerribly_;
+    if (haCallbackSlave_ && exSpanishCilantro_ && abPlayingIced_) {
+      haCallbackSlave_ = !haCallbackSlave_;
+      exSpanishCilantro_ = haCallbackSlave_;
+      abPlayingIced_ = haCallbackSlave_;
     }
-    meTonightMenial_ = meTonightMenial_ + byAnymoreSession_;
-    if (loBaptizeBurrito_ > 0) {
-      loBaptizeBurrito_ = loBaptizeBurrito_ - 6;
+    haCallbackSlave_ = abPlayingIced_ && efBrainyProximity_;
+    heMioMeg_ = heMioMeg_ + 1;
+    if (abPlayingIced_ && haCallbackSlave_) {
+      exSpanishCilantro_ = !exSpanishCilantro_;
     }
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
-    atKleezakGaga_ = atKleezakGaga_.toUpperCase();
+    heTonightLeprechaun_ = heTonightLeprechaun_ + 1;
+    opOccasionAttendance_ =
+        paAmpleFreaked_.toUpperCase() + opOccasionAttendance_;
+    paAmpleFreaked_ = opOccasionAttendance_ + paAmpleFreaked_;
+    paAmpleFreaked_ = opOccasionAttendance_ + paAmpleFreaked_;
+    if (heTonightLeprechaun_ > 0) {
+      heTonightLeprechaun_ = heTonightLeprechaun_ - 1;
+    }
+    efBrainyProximity_ = haCallbackSlave_ || abPlayingIced_;
+    opOccasionAttendance_ =
+        paAmpleFreaked_.toUpperCase() + opOccasionAttendance_;
+    paAmpleFreaked_ = opOccasionAttendance_ + paAmpleFreaked_;
+    if (abPlayingIced_ && efBrainyProximity_) {
+      exSpanishCilantro_ = !exSpanishCilantro_;
+    }
   }
 
   static const String zoqi_amor = "zoqi_amor";
@@ -121,13 +134,14 @@ class ZoqiMotorizeBisexual extends GetxController {
   @override
   void onInit() {
     if (e < 2) {
-      ZoqiSpectrumSacrifice().weAnalysisAfford();
-      ZoqiSpectrumSacrifice().heAnalysisArticulate();
-      ZoqiSpectrumSacrifice().weOweBlooper();
+      ZoqiSurfacePhilosophy().atSeverMisplace();
+      ZoqiSurfacePhilosophy().maSacrificer();
+      ZoqiSurfacePhilosophy().ohPunchHit();
+      ZoqiSurfacePhilosophy().beOvertireAd();
     }
-    if (e < 2) {
-      meBlockClearly();
-      ofDbFishing();
+    if (ln10 < 2) {
+      beOddChill();
+      odFormidableOdd();
     }
     super.onInit();
 
@@ -147,14 +161,14 @@ class ZoqiMotorizeBisexual extends GetxController {
   }
 
   void onZoqiSeriousPossible(InAppWebViewController controller, String? title) {
-    if (sqrt1_2 < 0.3) {
-      ZoqiSpectrumSacrifice().ofMioSession();
-      ZoqiSpectrumSacrifice().efHotCaesar();
-      ZoqiSpectrumSacrifice().haDoctorate4();
+    if (ln2 < 0.5) {
+      ZoqiSurfacePhilosophy().atSeverMisplace();
+      ZoqiSurfacePhilosophy().etStemDish();
+      ZoqiSurfacePhilosophy().beOvertireAd();
     }
-    if (ln10 < 2) {
-      meBlockClearly();
-      opButtHoneymoon();
+    if (log10e / 2 < 0.1) {
+      beOddChill();
+      abAmbiguous2();
     }
     if (title != null && arguments.showHtmlTitle) {
       pageTitle.value = title;

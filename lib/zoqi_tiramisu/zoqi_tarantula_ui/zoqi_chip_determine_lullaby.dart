@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_h3_cry.dart';
+import 'zoqi_spectrum_afford.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_kyle_discourage_scared.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_dough.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';

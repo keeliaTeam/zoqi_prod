@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_volunteer_pioneer.dart';
+import 'zoqi_dim_hobby.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

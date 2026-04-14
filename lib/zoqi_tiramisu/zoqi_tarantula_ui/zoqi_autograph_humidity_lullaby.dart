@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_prosper_marital.dart';
+import 'zoqi_impeccable_to.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pheebs/zoqi_sequel.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';

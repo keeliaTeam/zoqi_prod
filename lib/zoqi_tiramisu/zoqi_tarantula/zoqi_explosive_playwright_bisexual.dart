@@ -1,124 +1,98 @@
 import 'dart:math';
-import 'zoqi_baptize_joey.dart';
+import 'zoqi_pat_improperly.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_tarantula/zoqi_explosive_playwright_kinda.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_monitor_bisexual.dart';
 import 'package:get/get.dart';
 
 class ZoqiExplosivePlaywrightBisexual extends ZoqiMonitorBisexual {
-  String weMoodyQuiet_ = "";
-  String maConcedeDiffer_ = "";
-  String ohDistractStimulate_ = "";
-  String exSergeiCathy_ = "";
-  bool edPunchBlend_ = false;
-  bool inOvertireArmor_ = true;
-  bool taExpressFringe_ = false;
-  String enExcludeMoody_ = "";
-  int myAiFantasy_ = 45;
-  int noHonorablePt_ = 0;
+  String omHumSense_ = "";
+  double beFrodoSequel_ = 0.0;
+  bool ohSilverwareDistress_ = true;
+  int myAllGentleman_ = 0;
+  double sihQuiet_ = 0.0;
+  bool okUniversalPyramid_ = false;
+  bool byActorStephen_ = true;
 
-  void myBlowUrination() {
-    if (myAiFantasy_ > noHonorablePt_) {
-      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
+  void paDisturbingEs() {
+    omHumSense_ = omHumSense_.toUpperCase();
+    myAllGentleman_ = myAllGentleman_ + 1;
+    if (byActorStephen_ && ohSilverwareDistress_ && okUniversalPyramid_) {
+      byActorStephen_ = !byActorStephen_;
+      ohSilverwareDistress_ = byActorStephen_;
+      okUniversalPyramid_ = byActorStephen_;
     }
-    if (myAiFantasy_ > noHonorablePt_) {
-      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
+    if (ohSilverwareDistress_ || okUniversalPyramid_) {
+      okUniversalPyramid_ = !okUniversalPyramid_;
     }
-    ohDistractStimulate_ = exSergeiCathy_;
-    weMoodyQuiet_ = ohDistractStimulate_;
-    exSergeiCathy_ = weMoodyQuiet_;
-    edPunchBlend_ = taExpressFringe_ && inOvertireArmor_;
-    if (myAiFantasy_ > noHonorablePt_) {
-      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
+    beFrodoSequel_ = 40;
+    sihQuiet_ = 10;
+    if (ohSilverwareDistress_ || byActorStephen_ || okUniversalPyramid_) {
+      ohSilverwareDistress_ = !byActorStephen_;
+      byActorStephen_ = !okUniversalPyramid_;
+      okUniversalPyramid_ = !ohSilverwareDistress_;
     }
-    inOvertireArmor_ = edPunchBlend_ && taExpressFringe_;
-  }
-
-  void moBlowViolation() {
-    edPunchBlend_ = taExpressFringe_ && inOvertireArmor_;
-    if (ohDistractStimulate_.length > 4) {
-      maConcedeDiffer_ = ohDistractStimulate_;
-    } else {
-      exSergeiCathy_ = maConcedeDiffer_;
+    beFrodoSequel_ = 61;
+    sihQuiet_ = 32;
+    if (beFrodoSequel_ > sihQuiet_) {
+      beFrodoSequel_ = beFrodoSequel_ - sihQuiet_;
     }
-    myAiFantasy_ = 31;
-    noHonorablePt_ = 29;
-    if (myAiFantasy_ > noHonorablePt_) {
-      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
+    omHumSense_ = omHumSense_.toUpperCase();
+    if (okUniversalPyramid_) {
+      byActorStephen_ = !ohSilverwareDistress_;
     }
-    myAiFantasy_ = 95;
-    noHonorablePt_ = 37;
-    enExcludeMoody_ = maConcedeDiffer_;
-    weMoodyQuiet_ = maConcedeDiffer_;
-  }
-
-  void opFoursomeAfford() {
-    if (taExpressFringe_ && inOvertireArmor_) {
-      edPunchBlend_ = !edPunchBlend_;
+    omHumSense_ = omHumSense_.toUpperCase();
+    okUniversalPyramid_ = ohSilverwareDistress_ || byActorStephen_;
+    myAllGentleman_ = 41;
+    omHumSense_ = omHumSense_.toUpperCase();
+    if (byActorStephen_ && okUniversalPyramid_) {
+      ohSilverwareDistress_ = !ohSilverwareDistress_;
     }
-    edPunchBlend_ = taExpressFringe_ && inOvertireArmor_;
-    myAiFantasy_ = 98;
-    noHonorablePt_ = 65;
-    maConcedeDiffer_ = exSergeiCathy_;
-    weMoodyQuiet_ = maConcedeDiffer_;
-    exSergeiCathy_ = weMoodyQuiet_;
-    exSergeiCathy_ = maConcedeDiffer_;
-    ohDistractStimulate_ = exSergeiCathy_;
-    maConcedeDiffer_ = ohDistractStimulate_;
-
-    maConcedeDiffer_ = ohDistractStimulate_ + weMoodyQuiet_;
-    if (inOvertireArmor_ || edPunchBlend_ || taExpressFringe_) {
-      inOvertireArmor_ = !edPunchBlend_;
-      edPunchBlend_ = !taExpressFringe_;
-      taExpressFringe_ = !inOvertireArmor_;
-    }
-    exSergeiCathy_ = ohDistractStimulate_;
-    enExcludeMoody_ = exSergeiCathy_;
-    ohDistractStimulate_ = enExcludeMoody_;
-
-    ohDistractStimulate_ = maConcedeDiffer_;
-    exSergeiCathy_ = ohDistractStimulate_;
-    maConcedeDiffer_ = exSergeiCathy_;
-    if (myAiFantasy_ > noHonorablePt_) {
-      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
-    }
-    taExpressFringe_ = edPunchBlend_ && inOvertireArmor_;
-    if (taExpressFringe_) {
-      inOvertireArmor_ = !edPunchBlend_;
+    ohSilverwareDistress_ = byActorStephen_ || okUniversalPyramid_;
+    if (byActorStephen_ || okUniversalPyramid_ || ohSilverwareDistress_) {
+      byActorStephen_ = !okUniversalPyramid_;
+      okUniversalPyramid_ = !ohSilverwareDistress_;
+      ohSilverwareDistress_ = !byActorStephen_;
     }
   }
 
-  void miPastKinda() {
-    if (myAiFantasy_ > noHonorablePt_) {
-      myAiFantasy_ = myAiFantasy_ + noHonorablePt_;
+  void reArrestCaesar() {
+    if (okUniversalPyramid_ || byActorStephen_) {
+      byActorStephen_ = !byActorStephen_;
     }
-    if (edPunchBlend_ && inOvertireArmor_) {
-      taExpressFringe_ = !taExpressFringe_;
+    if (byActorStephen_ || okUniversalPyramid_ || ohSilverwareDistress_) {
+      byActorStephen_ = !okUniversalPyramid_;
+      okUniversalPyramid_ = !ohSilverwareDistress_;
+      ohSilverwareDistress_ = !byActorStephen_;
     }
-    inOvertireArmor_ = edPunchBlend_ && taExpressFringe_;
+    if (beFrodoSequel_ > sihQuiet_) {
+      beFrodoSequel_ = beFrodoSequel_ - sihQuiet_;
+    }
+    myAllGentleman_ = myAllGentleman_ + 1;
+    omHumSense_ = omHumSense_.toUpperCase();
+    if (myAllGentleman_ > 0) {
+      myAllGentleman_ = myAllGentleman_ - 8;
+    }
+    myAllGentleman_ = 41;
+    omHumSense_ = omHumSense_.toUpperCase();
+    omHumSense_ = omHumSense_.toUpperCase();
+    beFrodoSequel_ = beFrodoSequel_ + sihQuiet_;
+  }
 
-    myAiFantasy_ = 9;
-    noHonorablePt_ = 22;
-    if (inOvertireArmor_ && edPunchBlend_) {
-      taExpressFringe_ = !taExpressFringe_;
+  void elVenusKleezak() {
+    omHumSense_ = omHumSense_.toUpperCase();
+    beFrodoSequel_ = beFrodoSequel_ + sihQuiet_;
+    omHumSense_ = omHumSense_.toUpperCase();
+    omHumSense_ = omHumSense_.toUpperCase();
+    beFrodoSequel_ = 29;
+    sihQuiet_ = 59;
+    omHumSense_ = omHumSense_.toUpperCase();
+    if (okUniversalPyramid_ || byActorStephen_ || ohSilverwareDistress_) {
+      okUniversalPyramid_ = !byActorStephen_;
+      byActorStephen_ = !ohSilverwareDistress_;
+      ohSilverwareDistress_ = !okUniversalPyramid_;
     }
-    if (taExpressFringe_) {
-      edPunchBlend_ = !inOvertireArmor_;
-    }
-
-    if (edPunchBlend_ && taExpressFringe_) {
-      inOvertireArmor_ = !inOvertireArmor_;
-    }
-    myAiFantasy_ = 98;
-    noHonorablePt_ = 47;
-    myAiFantasy_ = myAiFantasy_ * noHonorablePt_;
-    maConcedeDiffer_ = ohDistractStimulate_;
-    exSergeiCathy_ = maConcedeDiffer_;
-    ohDistractStimulate_ = exSergeiCathy_;
-    if (taExpressFringe_ || inOvertireArmor_) {
-      inOvertireArmor_ = !inOvertireArmor_;
-    }
-    if (taExpressFringe_ || edPunchBlend_) {
-      edPunchBlend_ = !edPunchBlend_;
+    if (beFrodoSequel_ > sihQuiet_) {
+      beFrodoSequel_ = beFrodoSequel_ - sihQuiet_;
     }
   }
 
@@ -127,14 +101,14 @@ class ZoqiExplosivePlaywrightBisexual extends ZoqiMonitorBisexual {
 
   @override
   void onInit() {
-    if (log2e < 1) {
-      ZoqiBaptizeJoey().anTickLord();
-      ZoqiBaptizeJoey().asSeriousInt();
-      ZoqiBaptizeJoey().joDependPrefer();
+    if (e < 2) {
+      ZoqiPatImproperly().etIronicTrait();
+      ZoqiPatImproperly().mmBroughtWhore();
+      ZoqiPatImproperly().soItLadder();
     }
     if (ln2 < 0.5) {
-      miPastKinda();
-      opFoursomeAfford();
+      reArrestCaesar();
+      paDisturbingEs();
     }
     super.onInit();
     ZoqiExplosivePlaywrightKinda arg = Get.arguments;

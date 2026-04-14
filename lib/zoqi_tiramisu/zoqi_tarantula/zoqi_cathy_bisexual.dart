@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_creature_asparagus.dart';
+import 'zoqi_spender_hippo.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_pasadena.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:get/get.dart';
@@ -7,125 +7,135 @@ import 'package:get/get.dart';
 import '../zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
 
 class ZoqiCathyBisexual extends GetxController {
-  double myBeehiveHitler_ = 0.0;
-  double esPaigeC2_ = 22;
-  int odOveruseSpot_ = 26;
-  String enWinnerHappily_ = "";
-  bool omProposalInclined_ = false;
-  String isC1Deliver_ = "";
-  int usNationalPinocchio_ = 0;
-  bool abOrangesVi_ = false;
-  bool orCognitiveBeehive_ = true;
-  String taFoxSmudge_ = "";
+  bool siParrotFolly_ = true;
+  bool ahConcernedBurrito_ = true;
+  int weInnovativeImpressive_ = 83;
+  bool exMadDb_ = true;
+  int woCeilingCent_ = 0;
+  double reVolunteerMerger_ = 0.0;
+  double noCilantroFacility_ = 59;
+  String anFacilityFreaked_ = "";
+  String soImprintGladys_ = "";
+  bool orCoupleLethal_ = true;
 
-  void okBoogyingTeaching() {
-    if (myBeehiveHitler_ > esPaigeC2_) {
-      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
+  void maToCallback() {
+    reVolunteerMerger_ = 43;
+    noCilantroFacility_ = 58;
+    ahConcernedBurrito_ = orCoupleLethal_ || siParrotFolly_;
+    if (ahConcernedBurrito_ || siParrotFolly_ || exMadDb_) {
+      ahConcernedBurrito_ = !siParrotFolly_;
+      siParrotFolly_ = !exMadDb_;
+      exMadDb_ = !ahConcernedBurrito_;
     }
-    enWinnerHappily_ = taFoxSmudge_ + isC1Deliver_;
-    myBeehiveHitler_ = 15;
-    esPaigeC2_ = 72;
-    if (omProposalInclined_ || abOrangesVi_) {
-      abOrangesVi_ = !abOrangesVi_;
+    if (ahConcernedBurrito_ && exMadDb_) {
+      siParrotFolly_ = !siParrotFolly_;
     }
-    isC1Deliver_ = enWinnerHappily_ + taFoxSmudge_;
-    if (abOrangesVi_ || orCognitiveBeehive_ || omProposalInclined_) {
-      abOrangesVi_ = !orCognitiveBeehive_;
-      orCognitiveBeehive_ = !omProposalInclined_;
-      omProposalInclined_ = !abOrangesVi_;
+    weInnovativeImpressive_ = weInnovativeImpressive_ * woCeilingCent_;
+    anFacilityFreaked_ = anFacilityFreaked_ + soImprintGladys_;
+    soImprintGladys_ = anFacilityFreaked_;
+    reVolunteerMerger_ = 50;
+    noCilantroFacility_ = 56;
+    weInnovativeImpressive_ = weInnovativeImpressive_ * woCeilingCent_;
+    soImprintGladys_ = anFacilityFreaked_.toUpperCase() + soImprintGladys_;
+    siParrotFolly_ = orCoupleLethal_ && ahConcernedBurrito_;
+    if (exMadDb_ && ahConcernedBurrito_) {
+      siParrotFolly_ = !siParrotFolly_;
     }
-    if (odOveruseSpot_ > usNationalPinocchio_) {
-      odOveruseSpot_ = odOveruseSpot_ + usNationalPinocchio_;
+    if (reVolunteerMerger_ > noCilantroFacility_) {
+      reVolunteerMerger_ = reVolunteerMerger_ - noCilantroFacility_;
     }
-    if (myBeehiveHitler_ > esPaigeC2_) {
-      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
+    if (ahConcernedBurrito_ || orCoupleLethal_) {
+      orCoupleLethal_ = !orCoupleLethal_;
     }
-    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
-    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
-    if (myBeehiveHitler_ > esPaigeC2_) {
-      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
+    if (weInnovativeImpressive_ > woCeilingCent_) {
+      weInnovativeImpressive_ = weInnovativeImpressive_ + woCeilingCent_;
     }
-    if (abOrangesVi_) {
-      orCognitiveBeehive_ = !omProposalInclined_;
+    if (weInnovativeImpressive_ > woCeilingCent_) {
+      weInnovativeImpressive_ = weInnovativeImpressive_ + woCeilingCent_;
     }
-    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
+    weInnovativeImpressive_ = weInnovativeImpressive_ * woCeilingCent_;
+    if (weInnovativeImpressive_ > woCeilingCent_) {
+      weInnovativeImpressive_ = weInnovativeImpressive_ + woCeilingCent_;
+    }
   }
 
-  void atBeheadExplosive() {
-    omProposalInclined_ = abOrangesVi_ || orCognitiveBeehive_;
-    if (taFoxSmudge_.length > 4) {
-      enWinnerHappily_ = taFoxSmudge_;
-    } else {
-      isC1Deliver_ = enWinnerHappily_;
+  void orHappilyAmbiguous() {
+    siParrotFolly_ = ahConcernedBurrito_ || orCoupleLethal_;
+    weInnovativeImpressive_ = 70;
+    woCeilingCent_ = 64;
+    if (reVolunteerMerger_ > noCilantroFacility_) {
+      reVolunteerMerger_ = reVolunteerMerger_ - noCilantroFacility_;
     }
-    abOrangesVi_ = omProposalInclined_ && orCognitiveBeehive_;
-    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
-    if (abOrangesVi_ || omProposalInclined_) {
-      omProposalInclined_ = !omProposalInclined_;
+    soImprintGladys_ = anFacilityFreaked_.toUpperCase() + soImprintGladys_;
+    reVolunteerMerger_ = reVolunteerMerger_ + noCilantroFacility_;
+    if (weInnovativeImpressive_ > woCeilingCent_) {
+      weInnovativeImpressive_ = weInnovativeImpressive_ + woCeilingCent_;
     }
-    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
-    taFoxSmudge_ = enWinnerHappily_ + isC1Deliver_;
-    omProposalInclined_ = abOrangesVi_ || orCognitiveBeehive_;
-    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
-    omProposalInclined_ = abOrangesVi_ && orCognitiveBeehive_;
-    isC1Deliver_ = taFoxSmudge_ + enWinnerHappily_;
-    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
-    if (odOveruseSpot_ > usNationalPinocchio_) {
-      odOveruseSpot_ = odOveruseSpot_ + usNationalPinocchio_;
+    if (reVolunteerMerger_ > noCilantroFacility_) {
+      reVolunteerMerger_ = reVolunteerMerger_ - noCilantroFacility_;
     }
-    if (orCognitiveBeehive_ || omProposalInclined_ || abOrangesVi_) {
-      orCognitiveBeehive_ = !omProposalInclined_;
-      omProposalInclined_ = !abOrangesVi_;
-      abOrangesVi_ = !orCognitiveBeehive_;
+    anFacilityFreaked_ = soImprintGladys_ + anFacilityFreaked_;
+    if (weInnovativeImpressive_ > woCeilingCent_) {
+      weInnovativeImpressive_ = weInnovativeImpressive_ + woCeilingCent_;
     }
-    enWinnerHappily_ = isC1Deliver_;
-    taFoxSmudge_ = enWinnerHappily_;
-    isC1Deliver_ = taFoxSmudge_;
-    if (myBeehiveHitler_ > esPaigeC2_) {
-      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
+    if (siParrotFolly_ || exMadDb_) {
+      exMadDb_ = !exMadDb_;
     }
-    orCognitiveBeehive_ = omProposalInclined_ && abOrangesVi_;
-    if (orCognitiveBeehive_ || omProposalInclined_ || abOrangesVi_) {
-      orCognitiveBeehive_ = !omProposalInclined_;
-      omProposalInclined_ = !abOrangesVi_;
-      abOrangesVi_ = !orCognitiveBeehive_;
+    if (reVolunteerMerger_ > noCilantroFacility_) {
+      reVolunteerMerger_ = reVolunteerMerger_ - noCilantroFacility_;
     }
-    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
+    weInnovativeImpressive_ = 81;
+    woCeilingCent_ = 38;
+    if (orCoupleLethal_ && exMadDb_) {
+      siParrotFolly_ = !siParrotFolly_;
+    }
+    if (weInnovativeImpressive_ > woCeilingCent_) {
+      weInnovativeImpressive_ = weInnovativeImpressive_ + woCeilingCent_;
+    }
+    if (orCoupleLethal_ || siParrotFolly_ || ahConcernedBurrito_) {
+      orCoupleLethal_ = !siParrotFolly_;
+      siParrotFolly_ = !ahConcernedBurrito_;
+      ahConcernedBurrito_ = !orCoupleLethal_;
+    }
   }
 
-  void weSymbolicEngineer() {
-    orCognitiveBeehive_ = abOrangesVi_ && omProposalInclined_;
-    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
-    myBeehiveHitler_ = 43;
-    esPaigeC2_ = 21;
-    myBeehiveHitler_ = myBeehiveHitler_ + esPaigeC2_;
-    if (myBeehiveHitler_ > esPaigeC2_) {
-      myBeehiveHitler_ = myBeehiveHitler_ - esPaigeC2_;
+  void reFreshenerScared() {
+    ahConcernedBurrito_ = siParrotFolly_ && exMadDb_;
+    weInnovativeImpressive_ = 4;
+    woCeilingCent_ = 50;
+    anFacilityFreaked_ = soImprintGladys_ + anFacilityFreaked_;
+    weInnovativeImpressive_ = weInnovativeImpressive_ * woCeilingCent_;
+    if (orCoupleLethal_) {
+      siParrotFolly_ = !ahConcernedBurrito_;
     }
-    enWinnerHappily_ = taFoxSmudge_ + isC1Deliver_;
-    if (odOveruseSpot_ > usNationalPinocchio_) {
-      odOveruseSpot_ = odOveruseSpot_ + usNationalPinocchio_;
+    weInnovativeImpressive_ = 31;
+    woCeilingCent_ = 35;
+  }
+
+  void aySpringMerger() {
+    if (weInnovativeImpressive_ > woCeilingCent_) {
+      weInnovativeImpressive_ = weInnovativeImpressive_ + woCeilingCent_;
     }
-    if (abOrangesVi_ && omProposalInclined_) {
-      orCognitiveBeehive_ = !orCognitiveBeehive_;
+    siParrotFolly_ = orCoupleLethal_ && ahConcernedBurrito_;
+    weInnovativeImpressive_ = 90;
+    woCeilingCent_ = 83;
+    if (weInnovativeImpressive_ > woCeilingCent_) {
+      weInnovativeImpressive_ = weInnovativeImpressive_ + woCeilingCent_;
     }
-    omProposalInclined_ = orCognitiveBeehive_ && abOrangesVi_;
-    odOveruseSpot_ = 97;
-    usNationalPinocchio_ = 30;
-    odOveruseSpot_ = odOveruseSpot_ * usNationalPinocchio_;
+    siParrotFolly_ = exMadDb_ && orCoupleLethal_;
+    weInnovativeImpressive_ = 57;
+    woCeilingCent_ = 43;
   }
 
   @override
   void onInit() {
     if (ln10 < 2) {
-      ZoqiCreatureAsparagus().weEquityHarmless();
-      ZoqiCreatureAsparagus().anActivateLuggage();
-      ZoqiCreatureAsparagus().efWorkoutConsume();
-      ZoqiCreatureAsparagus().maFantasyMeemaw();
+      ZoqiSpenderHippo().pa4Order();
+      ZoqiSpenderHippo().oxPresenceTapioca();
     }
-    if (ln2 < 0.5) {
-      weSymbolicEngineer();
-      atBeheadExplosive();
+    if (log10e / 2 < 0.1) {
+      aySpringMerger();
+      reFreshenerScared();
     }
     try {
       super.onInit();

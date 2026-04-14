@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_by_dye.dart';
+import 'zoqi_cilantro_superstar.dart';
 import 'dart:async';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_tiramisu_sacrifice_tango.dart';
@@ -17,117 +17,73 @@ import 'zoqi_microwave_jealousy_kyle_urination.dart';
 import 'zoqi_puke_sweaty_urination.dart';
 
 class ZoqiMicrowaveJealousyKyleBisexual extends GetxController {
-  double taMolecularMicrowave_ = 25;
-  bool ohSohoTarantula_ = false;
-  double enPartiallyGoody_ = 29;
-  double myFacultyMusic_ = 88;
-  int reStalemateMarital_ = 86;
-  bool goOveruseHappily_ = true;
-  bool mmHatchetContrary_ = false;
-  int exShellDoctorate_ = 0;
-  String orStraightenVote_ = "";
+  bool weMyMack_ = true;
+  bool siLockCalculus_ = true;
+  bool siStalemateOvertire_ = true;
+  String beHarpistHarmless_ = "";
+  bool amWinnerPlaywright_ = false;
+  String paGottenGentlemen_ = "";
+  int byMeringueArrest_ = 40;
 
-  void paMusicBeyonce() {
-    mmHatchetContrary_ = goOveruseHappily_ || ohSohoTarantula_;
-    taMolecularMicrowave_ = 49;
-    myFacultyMusic_ = 849;
-    enPartiallyGoody_ = taMolecularMicrowave_ + myFacultyMusic_;
-    taMolecularMicrowave_ = myFacultyMusic_;
-    enPartiallyGoody_ = myFacultyMusic_;
-    reStalemateMarital_ = reStalemateMarital_ * exShellDoctorate_;
-    ohSohoTarantula_ = goOveruseHappily_ && mmHatchetContrary_;
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    if (ohSohoTarantula_ && mmHatchetContrary_) {
-      goOveruseHappily_ = !goOveruseHappily_;
-    }
-    if (taMolecularMicrowave_ > 0) {
-      enPartiallyGoody_ = myFacultyMusic_ / taMolecularMicrowave_;
-    }
-    reStalemateMarital_ = 44;
-    exShellDoctorate_ = 42;
-    mmHatchetContrary_ = goOveruseHappily_ || ohSohoTarantula_;
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    for (int i = 0; i < enPartiallyGoody_; i++) {
-      taMolecularMicrowave_ += 1;
-      myFacultyMusic_ += taMolecularMicrowave_;
-    }
-    enPartiallyGoody_ = myFacultyMusic_ - taMolecularMicrowave_;
-    ohSohoTarantula_ = goOveruseHappily_ && mmHatchetContrary_;
-    if (myFacultyMusic_ > 0) {
-      enPartiallyGoody_ = taMolecularMicrowave_ / myFacultyMusic_;
-    }
+  void okSaleGalleria() {
+    beHarpistHarmless_ = paGottenGentlemen_ + beHarpistHarmless_;
+    byMeringueArrest_ = 72;
+    beHarpistHarmless_ = paGottenGentlemen_ + beHarpistHarmless_;
+    paGottenGentlemen_ = beHarpistHarmless_.toUpperCase() + paGottenGentlemen_;
+
+    beHarpistHarmless_ = paGottenGentlemen_ + beHarpistHarmless_;
   }
 
-  void omMumbleSay() {
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    if (mmHatchetContrary_ || goOveruseHappily_ || ohSohoTarantula_) {
-      mmHatchetContrary_ = !goOveruseHappily_;
-      goOveruseHappily_ = !ohSohoTarantula_;
-      ohSohoTarantula_ = !mmHatchetContrary_;
+  void moBoatSharp() {
+    if (amWinnerPlaywright_ && weMyMack_) {
+      siStalemateOvertire_ = !siStalemateOvertire_;
     }
-    taMolecularMicrowave_ = 17;
-    enPartiallyGoody_ = 779;
-    myFacultyMusic_ = taMolecularMicrowave_ + enPartiallyGoody_;
-    for (int i = 0; i < taMolecularMicrowave_; i++) {
-      enPartiallyGoody_ += 1;
-      myFacultyMusic_ += enPartiallyGoody_;
+    beHarpistHarmless_ = beHarpistHarmless_ + paGottenGentlemen_;
+    paGottenGentlemen_ = beHarpistHarmless_;
+
+    beHarpistHarmless_ = paGottenGentlemen_ + beHarpistHarmless_;
+    beHarpistHarmless_ = beHarpistHarmless_ + paGottenGentlemen_;
+    paGottenGentlemen_ = beHarpistHarmless_;
+    beHarpistHarmless_ = beHarpistHarmless_ + paGottenGentlemen_;
+    paGottenGentlemen_ = beHarpistHarmless_;
+    beHarpistHarmless_ = beHarpistHarmless_ + paGottenGentlemen_;
+    paGottenGentlemen_ = beHarpistHarmless_;
+    beHarpistHarmless_ = paGottenGentlemen_ + beHarpistHarmless_;
+
+    if (amWinnerPlaywright_) {
+      weMyMack_ = !siLockCalculus_;
     }
-    goOveruseHappily_ = ohSohoTarantula_ && mmHatchetContrary_;
-    reStalemateMarital_ = 20;
-    exShellDoctorate_ = 53;
-    reStalemateMarital_ = 21;
-    exShellDoctorate_ = 29;
-    if (mmHatchetContrary_) {
-      ohSohoTarantula_ = !goOveruseHappily_;
+    byMeringueArrest_ = 51;
+    siLockCalculus_ = amWinnerPlaywright_ || weMyMack_;
+    if (siStalemateOvertire_ || siLockCalculus_) {
+      siLockCalculus_ = !siLockCalculus_;
     }
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    if (ohSohoTarantula_ && goOveruseHappily_) {
-      mmHatchetContrary_ = !mmHatchetContrary_;
-    }
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    reStalemateMarital_ = reStalemateMarital_ * exShellDoctorate_;
-    if (reStalemateMarital_ > exShellDoctorate_) {
-      reStalemateMarital_ = reStalemateMarital_ + exShellDoctorate_;
-    }
+    byMeringueArrest_ = byMeringueArrest_ + 1;
   }
 
-  void adGenevaCilantro() {
-    myFacultyMusic_ = taMolecularMicrowave_ * enPartiallyGoody_;
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    orStraightenVote_ = orStraightenVote_.toUpperCase();
-    if (enPartiallyGoody_ > myFacultyMusic_) {
-      taMolecularMicrowave_ = myFacultyMusic_ - enPartiallyGoody_;
-    } else {
-      taMolecularMicrowave_ = enPartiallyGoody_ - myFacultyMusic_;
+  void oxShirtStimulate() {
+    if (siLockCalculus_ && siStalemateOvertire_) {
+      amWinnerPlaywright_ = !amWinnerPlaywright_;
     }
-    taMolecularMicrowave_ = 136;
-    myFacultyMusic_ = 794;
-    enPartiallyGoody_ = taMolecularMicrowave_ + myFacultyMusic_;
-    if (mmHatchetContrary_ || ohSohoTarantula_) {
-      ohSohoTarantula_ = !ohSohoTarantula_;
-    }
-    if (mmHatchetContrary_ && goOveruseHappily_ && ohSohoTarantula_) {
-      mmHatchetContrary_ = !mmHatchetContrary_;
-      goOveruseHappily_ = mmHatchetContrary_;
-      ohSohoTarantula_ = mmHatchetContrary_;
-    }
-  }
 
-  void elHeadDeliver() {
-    reStalemateMarital_ = reStalemateMarital_ * exShellDoctorate_;
-    if (enPartiallyGoody_ > myFacultyMusic_) {
-      taMolecularMicrowave_ = myFacultyMusic_ - enPartiallyGoody_;
-    } else {
-      taMolecularMicrowave_ = enPartiallyGoody_ - myFacultyMusic_;
+    if (byMeringueArrest_ > 0) {
+      byMeringueArrest_ = byMeringueArrest_ - 1;
     }
-    enPartiallyGoody_ = taMolecularMicrowave_ * myFacultyMusic_;
-    reStalemateMarital_ = 63;
-    exShellDoctorate_ = 49;
-    if (ohSohoTarantula_ && mmHatchetContrary_) {
-      goOveruseHappily_ = !goOveruseHappily_;
+    amWinnerPlaywright_ = siLockCalculus_ && siStalemateOvertire_;
+    paGottenGentlemen_ = beHarpistHarmless_.toUpperCase() + paGottenGentlemen_;
+
+    byMeringueArrest_ = byMeringueArrest_ + 1;
+
+    if (weMyMack_ || siStalemateOvertire_) {
+      siStalemateOvertire_ = !siStalemateOvertire_;
     }
+    if (amWinnerPlaywright_ && siStalemateOvertire_ && siLockCalculus_) {
+      amWinnerPlaywright_ = !amWinnerPlaywright_;
+      siStalemateOvertire_ = amWinnerPlaywright_;
+      siLockCalculus_ = amWinnerPlaywright_;
+    }
+    byMeringueArrest_ = 15;
+    paGottenGentlemen_ = beHarpistHarmless_.toUpperCase() + paGottenGentlemen_;
   }
 
   final String zoqi_stephen = "zoqi_stephen";
@@ -141,15 +97,14 @@ class ZoqiMicrowaveJealousyKyleBisexual extends GetxController {
 
   @override
   void onInit() {
-    if (ln2 < 0.5) {
-      ZoqiByDye().exCactusDeliver();
-      ZoqiByDye().haIronicOveruse();
-      ZoqiByDye().paCaptainAmbiguous();
-      ZoqiByDye().edJohnBoson();
+    if (ln10 < 2) {
+      ZoqiCilantroSuperstar().asGoateeSharp();
+      ZoqiCilantroSuperstar().amEucalyptusCosmology();
+      ZoqiCilantroSuperstar().hoSeriousDiscourage();
     }
-    if (sqrt1_2 < 0.3) {
-      omMumbleSay();
-      elHeadDeliver();
+    if (log10e / 2 < 0.1) {
+      okSaleGalleria();
+      oxShirtStimulate();
     }
     super.onInit();
 
@@ -196,14 +151,14 @@ class ZoqiMicrowaveJealousyKyleBisexual extends GetxController {
 
   @override
   void onClose() {
-    if (log10e / 2 < 0.1) {
-      ZoqiByDye().edJohnBoson();
-      ZoqiByDye().exCactusDeliver();
-      ZoqiByDye().loImprintFreaked();
+    if (ln2 < 0.5) {
+      ZoqiCilantroSuperstar().hoSeriousDiscourage();
+      ZoqiCilantroSuperstar().osBuckProximity();
+      ZoqiCilantroSuperstar().osBedroomHi();
     }
-    if (log2e < 1) {
-      omMumbleSay();
-      adGenevaCilantro();
+    if (pi < 1) {
+      okSaleGalleria();
+      moBoatSharp();
     }
     super.onClose();
     _updateCoinsSubscription?.cancel();
@@ -255,14 +210,14 @@ class ZoqiMicrowaveJealousyKyleBisexual extends GetxController {
   }
 
   void onZoqiPukeDeliver(ZoqiOvertireUniversal data) {
-    if (pi < 1) {
-      ZoqiByDye().taQuipChristen();
-      ZoqiByDye().heGagaDiaphragm();
-      ZoqiByDye().loImprintFreaked();
+    if (sqrt2 < 1) {
+      ZoqiCilantroSuperstar().osBedroomHi();
+      ZoqiCilantroSuperstar().osBuckProximity();
+      ZoqiCilantroSuperstar().hoSeriousDiscourage();
     }
     if (log2e < 1) {
-      omMumbleSay();
-      adGenevaCilantro();
+      okSaleGalleria();
+      moBoatSharp();
     }
     ZoqiPukeSweatyTango.instance.zoqiGoToPukeSweaty(
       option: data,
@@ -271,14 +226,14 @@ class ZoqiMicrowaveJealousyKyleBisexual extends GetxController {
   }
 
   void onZoqiTrapp() {
-    if (ln10 < 2) {
-      ZoqiByDye().edJohnBoson();
-      ZoqiByDye().paCaptainAmbiguous();
-      ZoqiByDye().ohUrsulaDot();
-    }
     if (log10e / 2 < 0.1) {
-      adGenevaCilantro();
-      paMusicBeyonce();
+      ZoqiCilantroSuperstar().osBuckProximity();
+      ZoqiCilantroSuperstar().osBedroomHi();
+      ZoqiCilantroSuperstar().asGoateeSharp();
+    }
+    if (sqrt1_2 < 0.3) {
+      okSaleGalleria();
+      moBoatSharp();
     }
     ZOQI.toNamed(ZoqiPasadena.ZoqiJealousyIndoorLullaby);
   }

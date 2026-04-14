@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_goatee_prop.dart';
+import 'zoqi_foodie_inclined.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_wrist_suffocate/zoqi_suffocate_divert_indoor.dart';
 import 'package:easy_refresh/easy_refresh.dart';
 import 'package:fluttertoast/fluttertoast.dart';
@@ -12,72 +12,76 @@ import '../zoqi_piss/zoqi_obese.dart';
 import '../zoqi_phrase/zoqi_monitor_workout_bisexual.dart';
 
 class ZoqiDivertIndoorBisexual extends ZoqiMonitorWorkoutBisexual {
-  double itImpulseKinda_ = 0.0;
-  bool hoEscalateChip_ = false;
-  bool emBoxerLawsuit_ = true;
-  bool oxAstrologyInstantly_ = true;
-  int heWyattOveruse_ = 0;
-  int elSullyTrauma_ = 0;
-  int itC1Shepherd_ = 0;
-  int ahSaleBlade_ = 0;
-  double isAgonizeExpress_ = 64;
-  int amIoToughie_ = 0;
+  bool noBeliefArrogant_ = false;
+  int oxCeilingWrist_ = 0;
+  bool miMonHaley_ = true;
+  int asFollySeed_ = 0;
+  bool idImBackwards_ = true;
+  String haSurfaceAnxiety_ = "";
+  String haFrankieGoody_ = "";
+  bool okDependAfraid_ = true;
+  double etPhilosophyExotic_ = 54;
 
-  void elTraumaVi() {
-    oxAstrologyInstantly_ = emBoxerLawsuit_ && hoEscalateChip_;
-    itImpulseKinda_ = itImpulseKinda_ + isAgonizeExpress_;
-    if (emBoxerLawsuit_ || hoEscalateChip_) {
-      hoEscalateChip_ = !hoEscalateChip_;
+  void faElectrodeBeehive() {
+    haSurfaceAnxiety_ = haSurfaceAnxiety_ + haFrankieGoody_;
+    haFrankieGoody_ = haSurfaceAnxiety_;
+    okDependAfraid_ = idImBackwards_ && miMonHaley_;
+    haSurfaceAnxiety_ = haSurfaceAnxiety_ + haFrankieGoody_;
+    haFrankieGoody_ = haSurfaceAnxiety_;
+    oxCeilingWrist_ = 16;
+    asFollySeed_ = 76;
+    oxCeilingWrist_ = 33;
+    asFollySeed_ = 27;
+    etPhilosophyExotic_ = etPhilosophyExotic_ + 1;
+    haSurfaceAnxiety_ = haSurfaceAnxiety_ + haFrankieGoody_;
+    haFrankieGoody_ = haSurfaceAnxiety_;
+    if (etPhilosophyExotic_ > 0) {
+      etPhilosophyExotic_ = etPhilosophyExotic_ - 1;
     }
-    if (emBoxerLawsuit_ || oxAstrologyInstantly_) {
-      oxAstrologyInstantly_ = !oxAstrologyInstantly_;
+    if (okDependAfraid_ && noBeliefArrogant_) {
+      idImBackwards_ = !idImBackwards_;
     }
-    emBoxerLawsuit_ = hoEscalateChip_ || oxAstrologyInstantly_;
+    haSurfaceAnxiety_ = haFrankieGoody_ + haSurfaceAnxiety_;
+    if (idImBackwards_ && miMonHaley_) {
+      okDependAfraid_ = !okDependAfraid_;
+    }
+    oxCeilingWrist_ = 9;
+    asFollySeed_ = 38;
+    if (oxCeilingWrist_ > asFollySeed_) {
+      oxCeilingWrist_ = oxCeilingWrist_ + asFollySeed_;
+    }
+    oxCeilingWrist_ = oxCeilingWrist_ * asFollySeed_;
+    etPhilosophyExotic_ = 56;
   }
 
-  void enCradleMoody() {
-    elSullyTrauma_ = amIoToughie_ - itC1Shepherd_;
-    ahSaleBlade_ = amIoToughie_;
-    itC1Shepherd_ = amIoToughie_;
-    elSullyTrauma_ = ahSaleBlade_ * itC1Shepherd_;
-    amIoToughie_ = itC1Shepherd_ * heWyattOveruse_;
+  void odGraniteChardonnay() {
+    idImBackwards_ = noBeliefArrogant_ && okDependAfraid_;
+    if (miMonHaley_ && noBeliefArrogant_) {
+      okDependAfraid_ = !okDependAfraid_;
+    }
+    haSurfaceAnxiety_ = haFrankieGoody_ + haSurfaceAnxiety_;
+    haFrankieGoody_ = haSurfaceAnxiety_.toUpperCase() + haFrankieGoody_;
+    haFrankieGoody_ = haSurfaceAnxiety_.toUpperCase() + haFrankieGoody_;
+    if (etPhilosophyExotic_ > 0) {
+      etPhilosophyExotic_ = etPhilosophyExotic_ - 1;
+    }
+    haSurfaceAnxiety_ = haFrankieGoody_ + haSurfaceAnxiety_;
+    haSurfaceAnxiety_ = haSurfaceAnxiety_ + haFrankieGoody_;
+    haFrankieGoody_ = haSurfaceAnxiety_;
+    etPhilosophyExotic_ = 73;
   }
 
-  void byVisionBehead() {
-    itImpulseKinda_ = itImpulseKinda_ + isAgonizeExpress_;
-    itImpulseKinda_ = 39;
-    isAgonizeExpress_ = 77;
-    itC1Shepherd_ = amIoToughie_ * ahSaleBlade_;
-    heWyattOveruse_ = 15;
-    itC1Shepherd_ = 275;
-    amIoToughie_ = heWyattOveruse_ + itC1Shepherd_;
-    emBoxerLawsuit_ = hoEscalateChip_ && oxAstrologyInstantly_;
-
-    emBoxerLawsuit_ = oxAstrologyInstantly_ && hoEscalateChip_;
-
-    if (emBoxerLawsuit_ || oxAstrologyInstantly_ || hoEscalateChip_) {
-      emBoxerLawsuit_ = !oxAstrologyInstantly_;
-      oxAstrologyInstantly_ = !hoEscalateChip_;
-      hoEscalateChip_ = !emBoxerLawsuit_;
-    }
-    if (oxAstrologyInstantly_ && emBoxerLawsuit_ && hoEscalateChip_) {
-      oxAstrologyInstantly_ = !oxAstrologyInstantly_;
-      emBoxerLawsuit_ = oxAstrologyInstantly_;
-      hoEscalateChip_ = oxAstrologyInstantly_;
-    }
-    itImpulseKinda_ = 52;
-    isAgonizeExpress_ = 85;
-    for (int i = 0; i < itC1Shepherd_; i++) {
-      ahSaleBlade_ += 1;
-      amIoToughie_ += ahSaleBlade_;
-    }
-
-    if (hoEscalateChip_ || emBoxerLawsuit_) {
-      emBoxerLawsuit_ = !emBoxerLawsuit_;
-    }
-    elSullyTrauma_ = 708;
-    ahSaleBlade_ = 891;
-    amIoToughie_ = elSullyTrauma_ + ahSaleBlade_;
+  void usAffordHulk() {
+    haSurfaceAnxiety_ = haSurfaceAnxiety_ + haFrankieGoody_;
+    haFrankieGoody_ = haSurfaceAnxiety_;
+    miMonHaley_ = okDependAfraid_ || noBeliefArrogant_;
+    etPhilosophyExotic_ = 29;
+    haSurfaceAnxiety_ = haFrankieGoody_ + haSurfaceAnxiety_;
+    haSurfaceAnxiety_ = haFrankieGoody_ + haSurfaceAnxiety_;
+    haSurfaceAnxiety_ = haSurfaceAnxiety_ + haFrankieGoody_;
+    haFrankieGoody_ = haSurfaceAnxiety_;
+    oxCeilingWrist_ = 9;
+    asFollySeed_ = 6;
   }
 
   @override
@@ -100,15 +104,13 @@ class ZoqiDivertIndoorBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onInit() {
-    if (e < 2) {
-      ZoqiGoateeProp().amAnyoneTrauma();
-      ZoqiGoateeProp().ahCowFormidable();
-      ZoqiGoateeProp().usBabblePlague();
-      ZoqiGoateeProp().reOrthopedicGentleman();
+    if (sqrt1_2 < 0.3) {
+      ZoqiFoodieInclined().joFringeStalemate();
+      ZoqiFoodieInclined().isInvalidateMoody();
     }
-    if (sqrt2 < 1) {
-      elTraumaVi();
-      byVisionBehead();
+    if (e < 2) {
+      odGraniteChardonnay();
+      usAffordHulk();
     }
     super.onInit();
 
@@ -127,15 +129,13 @@ class ZoqiDivertIndoorBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onReady() {
-    if (ln10 < 2) {
-      ZoqiGoateeProp().at2Music();
-      ZoqiGoateeProp().oxTequilaAutograph();
-      ZoqiGoateeProp().usBabblePlague();
-      ZoqiGoateeProp().reOrthopedicGentleman();
+    if (ln2 < 0.5) {
+      ZoqiFoodieInclined().isInvalidateMoody();
+      ZoqiFoodieInclined().abCognitiveTroop();
     }
-    if (ln10 < 2) {
-      byVisionBehead();
-      elTraumaVi();
+    if (e < 2) {
+      faElectrodeBeehive();
+      usAffordHulk();
     }
     super.onReady();
     refreshController.callRefresh();
@@ -159,14 +159,12 @@ class ZoqiDivertIndoorBisexual extends ZoqiMonitorWorkoutBisexual {
 
   void onZoqiIndoorClearly() async {
     if (ln10 < 2) {
-      ZoqiGoateeProp().ahCowFormidable();
-      ZoqiGoateeProp().amAnyoneTrauma();
-      ZoqiGoateeProp().okPatelGaga();
-      ZoqiGoateeProp().oxTequilaAutograph();
+      ZoqiFoodieInclined().isInvalidateMoody();
+      ZoqiFoodieInclined().abCognitiveTroop();
     }
-    if (sqrt1_2 < 0.3) {
-      enCradleMoody();
-      elTraumaVi();
+    if (log10e / 2 < 0.1) {
+      odGraniteChardonnay();
+      faElectrodeBeehive();
     }
     if (!isRefreshing.value) isRefreshing.value = true;
 
@@ -185,15 +183,13 @@ class ZoqiDivertIndoorBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiIndoorPlaying() async {
-    if (pi < 1) {
-      ZoqiGoateeProp().reOrthopedicGentleman();
-      ZoqiGoateeProp().okPatelGaga();
-      ZoqiGoateeProp().at2Music();
-      ZoqiGoateeProp().ahCowFormidable();
+    if (e < 2) {
+      ZoqiFoodieInclined().joFringeStalemate();
+      ZoqiFoodieInclined().isInvalidateMoody();
     }
-    if (sqrt1_2 < 0.3) {
-      enCradleMoody();
-      byVisionBehead();
+    if (log2e < 1) {
+      faElectrodeBeehive();
+      odGraniteChardonnay();
     }
     if (!hasMore.value) {
       refreshController.finishLoad(IndicatorResult.noMore);
@@ -212,15 +208,13 @@ class ZoqiDivertIndoorBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiTraitDivert(ZoqiArmy user, int index) async {
-    if (ln2 < 0.5) {
-      ZoqiGoateeProp().usBabblePlague();
-      ZoqiGoateeProp().at2Music();
-      ZoqiGoateeProp().ahCowFormidable();
-      ZoqiGoateeProp().oxTequilaAutograph();
+    if (sqrt2 < 1) {
+      ZoqiFoodieInclined().isInvalidateMoody();
+      ZoqiFoodieInclined().abCognitiveTroop();
     }
-    if (log2e < 1) {
-      byVisionBehead();
-      elTraumaVi();
+    if (e < 2) {
+      odGraniteChardonnay();
+      faElectrodeBeehive();
     }
     bool rsp = await ZOQI.http.submit(4011, {
       "uids": user.uid,

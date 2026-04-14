@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_creature_asparagus.dart';
+import 'zoqi_motorize_menial.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_piss/zoqi_obese.dart';
 import 'package:get/get.dart';
 
@@ -17,103 +17,102 @@ import 'zoqi_broderick_kyle_urination.dart';
 import 'zoqi_broderick_solstice_scared.dart';
 
 class ZoqiBroderickKyleBisexual extends ZoqiMonitorWorkoutBisexual {
-  String meAnyoneMixer_ = "";
-  double odBananaWhatcha_ = 0.0;
-  bool anDistressMio_ = true;
-  double omBellPyramid_ = 0.0;
-  double miDumpUnfinished_ = 65;
-  bool ofGlennDuly_ = true;
-  bool myDefileFb_ = false;
+  double ifPalateStray_ = 62;
+  bool atTumbleStray_ = true;
+  double laVoyageBabysit_ = 0.0;
+  bool goThickBroderick_ = false;
+  bool anPrimitiveBurrito_ = true;
+  double weDreamtJury_ = 45;
+  int meInstantlyLord_ = 0;
+  int owPartiallyMarcus_ = 0;
+  int atStoleMug_ = 51;
 
-  void weStoleTick() {
-    myDefileFb_ = ofGlennDuly_ && anDistressMio_;
-    miDumpUnfinished_ = omBellPyramid_ * odBananaWhatcha_;
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
+  void itImprintBoxer() {
+    goThickBroderick_ = atTumbleStray_ && anPrimitiveBurrito_;
+    if (atTumbleStray_ && goThickBroderick_ && anPrimitiveBurrito_) {
+      atTumbleStray_ = !atTumbleStray_;
+      goThickBroderick_ = atTumbleStray_;
+      anPrimitiveBurrito_ = atTumbleStray_;
+    }
 
-    if (omBellPyramid_ > odBananaWhatcha_) {
-      miDumpUnfinished_ = odBananaWhatcha_ - omBellPyramid_;
+    if (ifPalateStray_ > weDreamtJury_) {
+      laVoyageBabysit_ = weDreamtJury_ - ifPalateStray_;
     } else {
-      miDumpUnfinished_ = omBellPyramid_ - odBananaWhatcha_;
+      laVoyageBabysit_ = ifPalateStray_ - weDreamtJury_;
     }
-    if (ofGlennDuly_ || anDistressMio_) {
-      anDistressMio_ = !anDistressMio_;
+    if (atTumbleStray_ && goThickBroderick_) {
+      anPrimitiveBurrito_ = !anPrimitiveBurrito_;
     }
-    if (ofGlennDuly_ || myDefileFb_ || anDistressMio_) {
-      ofGlennDuly_ = !myDefileFb_;
-      myDefileFb_ = !anDistressMio_;
-      anDistressMio_ = !ofGlennDuly_;
+    if (atStoleMug_ > 0) {
+      meInstantlyLord_ = owPartiallyMarcus_ ~/ atStoleMug_;
     }
-    ofGlennDuly_ = anDistressMio_ && myDefileFb_;
-
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-
-    if (myDefileFb_ || anDistressMio_) {
-      anDistressMio_ = !anDistressMio_;
+    meInstantlyLord_ = owPartiallyMarcus_;
+    atStoleMug_ = owPartiallyMarcus_;
+    for (int i = 0; i < meInstantlyLord_; i++) {
+      owPartiallyMarcus_ += 1;
+      atStoleMug_ += owPartiallyMarcus_;
     }
-    if (anDistressMio_) {
-      myDefileFb_ = !ofGlennDuly_;
-    }
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
+    goThickBroderick_ = atTumbleStray_ && anPrimitiveBurrito_;
   }
 
-  void esClearlyHmm() {
-    myDefileFb_ = anDistressMio_ && ofGlennDuly_;
+  void owSpeechSharp() {
+    atStoleMug_ = owPartiallyMarcus_ - meInstantlyLord_;
+    laVoyageBabysit_ = weDreamtJury_;
+    ifPalateStray_ = weDreamtJury_;
 
-    miDumpUnfinished_ = omBellPyramid_ + odBananaWhatcha_;
-    if (ofGlennDuly_ || myDefileFb_) {
-      myDefileFb_ = !myDefileFb_;
+    if (ifPalateStray_ > 0) {
+      weDreamtJury_ = laVoyageBabysit_ / ifPalateStray_;
     }
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    if (omBellPyramid_ > 0) {
-      miDumpUnfinished_ = odBananaWhatcha_ / omBellPyramid_;
+    atTumbleStray_ = goThickBroderick_ || anPrimitiveBurrito_;
+
+    if (atStoleMug_ > meInstantlyLord_) {
+      owPartiallyMarcus_ = meInstantlyLord_ - atStoleMug_;
+    } else {
+      owPartiallyMarcus_ = atStoleMug_ - meInstantlyLord_;
     }
+    for (int i = 0; i < ifPalateStray_; i++) {
+      weDreamtJury_ += 1;
+      laVoyageBabysit_ += weDreamtJury_;
+    }
+    ifPalateStray_ = 349;
+    laVoyageBabysit_ = 950;
+    weDreamtJury_ = ifPalateStray_ + laVoyageBabysit_;
+    laVoyageBabysit_ = weDreamtJury_ - ifPalateStray_;
+    meInstantlyLord_ = 952;
+    atStoleMug_ = 481;
+    owPartiallyMarcus_ = meInstantlyLord_ + atStoleMug_;
+    if (owPartiallyMarcus_ > 0) {
+      atStoleMug_ = meInstantlyLord_ ~/ owPartiallyMarcus_;
+    }
+    laVoyageBabysit_ = weDreamtJury_ * ifPalateStray_;
   }
 
-  void beaBehead() {
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
+  void elPhraseAroma() {
+    meInstantlyLord_ = owPartiallyMarcus_ - atStoleMug_;
 
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    odBananaWhatcha_ = omBellPyramid_ + miDumpUnfinished_;
-
-    omBellPyramid_ = 961;
-    miDumpUnfinished_ = 211;
-    odBananaWhatcha_ = omBellPyramid_ + miDumpUnfinished_;
-    odBananaWhatcha_ = omBellPyramid_;
-    miDumpUnfinished_ = omBellPyramid_;
-    miDumpUnfinished_ = odBananaWhatcha_ - omBellPyramid_;
-    if (ofGlennDuly_ || myDefileFb_) {
-      myDefileFb_ = !myDefileFb_;
-    }
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-  }
-
-  void odPeopleSmokey() {
-    if (omBellPyramid_ > 0) {
-      miDumpUnfinished_ = odBananaWhatcha_ / omBellPyramid_;
-    }
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-
-    if (anDistressMio_ && myDefileFb_ && ofGlennDuly_) {
-      anDistressMio_ = !anDistressMio_;
-      myDefileFb_ = anDistressMio_;
-      ofGlennDuly_ = anDistressMio_;
-    }
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-
-    if (odBananaWhatcha_ > 0) {
-      omBellPyramid_ = miDumpUnfinished_ / odBananaWhatcha_;
+    ifPalateStray_ = laVoyageBabysit_ * weDreamtJury_;
+    for (int i = 0; i < atStoleMug_; i++) {
+      meInstantlyLord_ += 1;
+      owPartiallyMarcus_ += meInstantlyLord_;
     }
 
-    anDistressMio_ = myDefileFb_ && ofGlennDuly_;
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    meAnyoneMixer_ = meAnyoneMixer_.toUpperCase();
-    ofGlennDuly_ = myDefileFb_ || anDistressMio_;
+    owPartiallyMarcus_ = meInstantlyLord_;
+    atStoleMug_ = meInstantlyLord_;
+    meInstantlyLord_ = owPartiallyMarcus_ + atStoleMug_;
+
+    ifPalateStray_ = weDreamtJury_ - laVoyageBabysit_;
+    atStoleMug_ = owPartiallyMarcus_ + meInstantlyLord_;
+    if (atStoleMug_ > meInstantlyLord_) {
+      owPartiallyMarcus_ = meInstantlyLord_ - atStoleMug_;
+    } else {
+      owPartiallyMarcus_ = atStoleMug_ - meInstantlyLord_;
+    }
+    if (laVoyageBabysit_ > 0) {
+      weDreamtJury_ = ifPalateStray_ / laVoyageBabysit_;
+    }
+    meInstantlyLord_ = 799;
+    owPartiallyMarcus_ = 806;
+    atStoleMug_ = meInstantlyLord_ + owPartiallyMarcus_;
   }
 
   final String zoqi_broderick_indoor = "zoqi_broderick_indoor";
@@ -136,14 +135,15 @@ class ZoqiBroderickKyleBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onInit() {
-    if (sqrt1_2 < 0.3) {
-      ZoqiCreatureAsparagus().anActivateLuggage();
-      ZoqiCreatureAsparagus().opVisitScan();
-      ZoqiCreatureAsparagus().esPieceYes();
+    if (sqrt2 < 1) {
+      ZoqiMotorizeMenial().efPastyPassport();
+      ZoqiMotorizeMenial().orJapaneseVenus();
+      ZoqiMotorizeMenial().okHarpistChick();
+      ZoqiMotorizeMenial().etSuspectBoson();
     }
     if (log2e < 1) {
-      weStoleTick();
-      esClearlyHmm();
+      itImprintBoxer();
+      elPhraseAroma();
     }
     super.onInit();
 
@@ -202,27 +202,28 @@ class ZoqiBroderickKyleBisexual extends ZoqiMonitorWorkoutBisexual {
   }
 
   void onZoqiGoProposal() {
-    if (log2e < 1) {
-      ZoqiCreatureAsparagus().esPieceYes();
-      ZoqiCreatureAsparagus().orDisturbingUp();
-      ZoqiCreatureAsparagus().efWorkoutConsume();
+    if (e < 2) {
+      ZoqiMotorizeMenial().efPastyPassport();
+      ZoqiMotorizeMenial().okWyattBurrito();
+      ZoqiMotorizeMenial().etSuspectBoson();
+      ZoqiMotorizeMenial().okHarpistChick();
     }
-    if (sqrt2 < 1) {
-      beaBehead();
-      weStoleTick();
+    if (sqrt1_2 < 0.3) {
+      owSpeechSharp();
+      elPhraseAroma();
     }
     Get.back();
   }
 
   void onZoqiPukeUniversal(ZoqiOvertireUniversal data) {
-    if (sqrt2 < 1) {
-      ZoqiCreatureAsparagus().esPieceYes();
-      ZoqiCreatureAsparagus().etLaughingHatchet();
-      ZoqiCreatureAsparagus().anActivateLuggage();
+    if (pi < 1) {
+      ZoqiMotorizeMenial().efPastyPassport();
+      ZoqiMotorizeMenial().orJapaneseVenus();
+      ZoqiMotorizeMenial().haTeacherTeaching();
     }
-    if (e < 2) {
-      weStoleTick();
-      odPeopleSmokey();
+    if (pi < 1) {
+      owSpeechSharp();
+      itImprintBoxer();
     }
     if (expireTime > 0) {
       ZoqiTroopBroderickDerailFoodie.show(

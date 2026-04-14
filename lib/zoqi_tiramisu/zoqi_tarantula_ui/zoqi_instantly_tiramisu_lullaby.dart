@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_flirty_cosmology.dart';
+import 'zoqi_quiet_dish.dart';
 import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_instantly_tiramisu_sting.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';

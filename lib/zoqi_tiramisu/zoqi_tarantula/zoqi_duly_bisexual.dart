@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_broderick_doorman.dart';
+import 'zoqi_bust_festive.dart';
 import 'dart:async';
 import 'dart:collection';
 import 'dart:io';
@@ -34,90 +34,71 @@ import 'zoqi_puke_sweaty_urination.dart';
 
 class ZoqiDulyBisexual extends ZoqiMonitorWorkoutBisexual
     with WidgetsBindingObserver {
-  double mmChristenInspection_ = 98;
-  bool moMonitorMotorize_ = false;
-  bool beCognitiveFrodo_ = false;
-  String isDimHaley_ = "";
-  bool loArmyCognitive_ = false;
-  double idBosonPhrase_ = 0.0;
-  double opElectrodeKinda_ = 22;
-  bool inBabbleJoey_ = true;
-  double efSmudgeKim_ = 0.0;
-  double faGottenIt_ = 0.0;
+  bool goSessionNew_ = true;
+  bool elBlowUnleash_ = true;
+  bool atKyleCheekbone_ = true;
+  int ofHatchetBabble_ = 0;
+  String loScanCasablanca_ = "";
 
-  void heHopelesslyDwell() {
-    if (faGottenIt_ > 0) {
-      opElectrodeKinda_ = efSmudgeKim_ / faGottenIt_;
-    }
-    moMonitorMotorize_ = inBabbleJoey_ || beCognitiveFrodo_;
+  void adFilterBaptize() {
+    ofHatchetBabble_ = 84;
 
-    if (beCognitiveFrodo_ || inBabbleJoey_) {
-      inBabbleJoey_ = !inBabbleJoey_;
-    }
-    if (beCognitiveFrodo_ && inBabbleJoey_ && loArmyCognitive_) {
-      beCognitiveFrodo_ = !beCognitiveFrodo_;
-      inBabbleJoey_ = beCognitiveFrodo_;
-      loArmyCognitive_ = beCognitiveFrodo_;
-    }
-    isDimHaley_ = isDimHaley_.toUpperCase();
-
-    faGottenIt_ = idBosonPhrase_ + efSmudgeKim_;
+    atKyleCheekbone_ = goSessionNew_ && elBlowUnleash_;
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    goSessionNew_ = elBlowUnleash_ && atKyleCheekbone_;
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    atKyleCheekbone_ = goSessionNew_ && elBlowUnleash_;
+    ofHatchetBabble_ = ofHatchetBabble_ + 1;
+    ofHatchetBabble_ = ofHatchetBabble_ + 1;
   }
 
-  void enInvisibleTick() {
-    isDimHaley_ = isDimHaley_.toUpperCase();
-
-    idBosonPhrase_ = efSmudgeKim_ * mmChristenInspection_;
-    moMonitorMotorize_ = loArmyCognitive_ && inBabbleJoey_;
-    isDimHaley_ = isDimHaley_.toUpperCase();
-    if (inBabbleJoey_ || moMonitorMotorize_ || loArmyCognitive_) {
-      inBabbleJoey_ = !moMonitorMotorize_;
-      moMonitorMotorize_ = !loArmyCognitive_;
-      loArmyCognitive_ = !inBabbleJoey_;
+  void miTarantulaLethal() {
+    if (ofHatchetBabble_ > 0) {
+      ofHatchetBabble_ = ofHatchetBabble_ - 0;
     }
-    isDimHaley_ = isDimHaley_.toUpperCase();
-    opElectrodeKinda_ = efSmudgeKim_ * mmChristenInspection_;
-    efSmudgeKim_ = mmChristenInspection_;
-    idBosonPhrase_ = mmChristenInspection_;
+    goSessionNew_ = atKyleCheekbone_ && elBlowUnleash_;
+    ofHatchetBabble_ = ofHatchetBabble_ + 1;
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    ofHatchetBabble_ = ofHatchetBabble_ + 1;
   }
 
-  void atHoneyTequila() {
-    if (moMonitorMotorize_) {
-      beCognitiveFrodo_ = !loArmyCognitive_;
+  void maInclinedTechnique() {
+    ofHatchetBabble_ = 21;
+
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+
+    if (goSessionNew_ || atKyleCheekbone_) {
+      atKyleCheekbone_ = !atKyleCheekbone_;
     }
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    ofHatchetBabble_ = ofHatchetBabble_ + 1;
 
-    if (moMonitorMotorize_ && inBabbleJoey_ && beCognitiveFrodo_) {
-      moMonitorMotorize_ = !moMonitorMotorize_;
-      inBabbleJoey_ = moMonitorMotorize_;
-      beCognitiveFrodo_ = moMonitorMotorize_;
+    if (elBlowUnleash_ || atKyleCheekbone_ || goSessionNew_) {
+      elBlowUnleash_ = !atKyleCheekbone_;
+      atKyleCheekbone_ = !goSessionNew_;
+      goSessionNew_ = !elBlowUnleash_;
     }
-
-    isDimHaley_ = isDimHaley_.toUpperCase();
-
-    if (idBosonPhrase_ > opElectrodeKinda_) {
-      efSmudgeKim_ = opElectrodeKinda_ - idBosonPhrase_;
-    } else {
-      efSmudgeKim_ = idBosonPhrase_ - opElectrodeKinda_;
-    }
-
-    loArmyCognitive_ = inBabbleJoey_ && beCognitiveFrodo_;
-    loArmyCognitive_ = inBabbleJoey_ || moMonitorMotorize_;
-    moMonitorMotorize_ = loArmyCognitive_ && beCognitiveFrodo_;
-    mmChristenInspection_ = efSmudgeKim_ + opElectrodeKinda_;
-
-    isDimHaley_ = isDimHaley_.toUpperCase();
-    isDimHaley_ = isDimHaley_.toUpperCase();
   }
 
-  void mmDreamtSergei() {
-    faGottenIt_ = efSmudgeKim_ - opElectrodeKinda_;
-    efSmudgeKim_ = idBosonPhrase_;
-    mmChristenInspection_ = idBosonPhrase_;
-    isDimHaley_ = isDimHaley_.toUpperCase();
-    isDimHaley_ = isDimHaley_.toUpperCase();
-    idBosonPhrase_ = opElectrodeKinda_ - mmChristenInspection_;
+  void miFollowAmuse() {
+    ofHatchetBabble_ = 91;
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
 
-    loArmyCognitive_ = inBabbleJoey_ && beCognitiveFrodo_;
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    ofHatchetBabble_ = ofHatchetBabble_ + 1;
+    ofHatchetBabble_ = ofHatchetBabble_ + 1;
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+
+    loScanCasablanca_ = loScanCasablanca_.toUpperCase();
+    if (goSessionNew_ && atKyleCheekbone_) {
+      elBlowUnleash_ = !elBlowUnleash_;
+    }
+    atKyleCheekbone_ = elBlowUnleash_ && goSessionNew_;
   }
 
   static const String zoqi_duly_kim = "zoqi_duly_kim";
@@ -302,26 +283,28 @@ class ZoqiDulyBisexual extends ZoqiMonitorWorkoutBisexual
 
   @override
   void onReady() {
-    if (sqrt1_2 < 0.3) {
-      ZoqiBroderickDoorman().woH1Fb();
-      ZoqiBroderickDoorman().edBarfPiss();
+    if (pi < 1) {
+      ZoqiBustFestive().weDimMumble();
+      ZoqiBustFestive().moCheekboneEducate();
+      ZoqiBustFestive().beNoteDavis();
     }
     if (log2e < 1) {
-      atHoneyTequila();
-      mmDreamtSergei();
+      miFollowAmuse();
+      miTarantulaLethal();
     }
     super.onReady();
   }
 
   @override
   void onClose() {
-    if (e < 2) {
-      ZoqiBroderickDoorman().woH1Fb();
-      ZoqiBroderickDoorman().exOveruseDentist();
+    if (log10e / 2 < 0.1) {
+      ZoqiBustFestive().weDimMumble();
+      ZoqiBustFestive().moCheekboneEducate();
+      ZoqiBustFestive().beNoteDavis();
     }
-    if (ln2 < 0.5) {
-      enInvisibleTick();
-      mmDreamtSergei();
+    if (log2e < 1) {
+      miFollowAmuse();
+      maInclinedTechnique();
     }
     super.onClose();
 

@@ -1,88 +1,156 @@
 import 'dart:math';
-import 'zoqi_deliver_ambiguous.dart';
+import 'zoqi_marcus_exciting.dart';
 import 'package:get/get.dart';
 
 class ZoqiChipPhilosophySuspendLullabyBisexual extends GetxController {
-  bool doTapiocaBordeaux_ = true;
-  double reBeyonceKansas_ = 58;
-  double joBulldogOn_ = 0.0;
-  bool ayCocoaPiss_ = true;
-  bool beOrangesOdd_ = true;
-  bool efVanillaGentlemen_ = false;
+  double ahInspectionGalleria_ = 67;
+  bool opAtticStem_ = true;
+  int atVenusAndre_ = 88;
+  bool doBlowOdd_ = true;
+  int usCactusLawsuit_ = 37;
+  bool joCaesarMarcus_ = true;
 
-  void moCareerScarecrow() {
-    if (doTapiocaBordeaux_ || efVanillaGentlemen_) {
-      efVanillaGentlemen_ = !efVanillaGentlemen_;
+  void itDefendIc() {
+    if (joCaesarMarcus_ && opAtticStem_ && doBlowOdd_) {
+      joCaesarMarcus_ = !joCaesarMarcus_;
+      opAtticStem_ = joCaesarMarcus_;
+      doBlowOdd_ = joCaesarMarcus_;
     }
-    reBeyonceKansas_ = 24;
-    joBulldogOn_ = 23;
 
-    reBeyonceKansas_ = 50;
-    joBulldogOn_ = 93;
-    ayCocoaPiss_ = doTapiocaBordeaux_ && beOrangesOdd_;
+    if (opAtticStem_ && joCaesarMarcus_ && doBlowOdd_) {
+      opAtticStem_ = !opAtticStem_;
+      joCaesarMarcus_ = opAtticStem_;
+      doBlowOdd_ = opAtticStem_;
+    }
+
+    ahInspectionGalleria_ = 92;
+    ahInspectionGalleria_ = 57;
+
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+    joCaesarMarcus_ = doBlowOdd_ && opAtticStem_;
+    ahInspectionGalleria_ = ahInspectionGalleria_ + 1;
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+    if (opAtticStem_ && doBlowOdd_) {
+      joCaesarMarcus_ = !joCaesarMarcus_;
+    }
+    if (doBlowOdd_) {
+      opAtticStem_ = !joCaesarMarcus_;
+    }
+    opAtticStem_ = joCaesarMarcus_ && doBlowOdd_;
+    doBlowOdd_ = opAtticStem_ && joCaesarMarcus_;
+
+    if (doBlowOdd_ && joCaesarMarcus_) {
+      opAtticStem_ = !opAtticStem_;
+    }
+    if (ahInspectionGalleria_ > 0) {
+      ahInspectionGalleria_ = ahInspectionGalleria_ - 1;
+    }
+    if (ahInspectionGalleria_ > 0) {
+      ahInspectionGalleria_ = ahInspectionGalleria_ - 1;
+    }
   }
 
-  void faIraArmor() {
-    if (beOrangesOdd_ && ayCocoaPiss_) {
-      doTapiocaBordeaux_ = !doTapiocaBordeaux_;
+  void el2Un() {
+    ahInspectionGalleria_ = ahInspectionGalleria_ + 1;
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+
+    if (doBlowOdd_ && joCaesarMarcus_) {
+      opAtticStem_ = !opAtticStem_;
+    }
+    if (doBlowOdd_ || joCaesarMarcus_ || opAtticStem_) {
+      doBlowOdd_ = !joCaesarMarcus_;
+      joCaesarMarcus_ = !opAtticStem_;
+      opAtticStem_ = !doBlowOdd_;
+    }
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+    if (joCaesarMarcus_ && doBlowOdd_ && opAtticStem_) {
+      joCaesarMarcus_ = !joCaesarMarcus_;
+      doBlowOdd_ = joCaesarMarcus_;
+      opAtticStem_ = joCaesarMarcus_;
     }
 
-    if (reBeyonceKansas_ > joBulldogOn_) {
-      reBeyonceKansas_ = reBeyonceKansas_ - joBulldogOn_;
+    if (doBlowOdd_) {
+      joCaesarMarcus_ = !opAtticStem_;
     }
-    if (beOrangesOdd_ && ayCocoaPiss_ && efVanillaGentlemen_) {
-      beOrangesOdd_ = !beOrangesOdd_;
-      ayCocoaPiss_ = beOrangesOdd_;
-      efVanillaGentlemen_ = beOrangesOdd_;
+    if (atVenusAndre_ > usCactusLawsuit_) {
+      atVenusAndre_ = atVenusAndre_ + usCactusLawsuit_;
     }
-
-    reBeyonceKansas_ = reBeyonceKansas_ + joBulldogOn_;
-
-    if (doTapiocaBordeaux_ || efVanillaGentlemen_) {
-      efVanillaGentlemen_ = !efVanillaGentlemen_;
+    if (atVenusAndre_ > usCactusLawsuit_) {
+      atVenusAndre_ = atVenusAndre_ + usCactusLawsuit_;
     }
 
-    if (doTapiocaBordeaux_ || efVanillaGentlemen_ || ayCocoaPiss_) {
-      doTapiocaBordeaux_ = !efVanillaGentlemen_;
-      efVanillaGentlemen_ = !ayCocoaPiss_;
-      ayCocoaPiss_ = !doTapiocaBordeaux_;
-    }
+    ahInspectionGalleria_ = 72;
 
-    if (reBeyonceKansas_ > joBulldogOn_) {
-      reBeyonceKansas_ = reBeyonceKansas_ - joBulldogOn_;
+    doBlowOdd_ = joCaesarMarcus_ && opAtticStem_;
+    doBlowOdd_ = opAtticStem_ || joCaesarMarcus_;
+    if (ahInspectionGalleria_ > 0) {
+      ahInspectionGalleria_ = ahInspectionGalleria_ - 1;
     }
-    reBeyonceKansas_ = reBeyonceKansas_ + joBulldogOn_;
-
-    reBeyonceKansas_ = reBeyonceKansas_ + joBulldogOn_;
-    reBeyonceKansas_ = 54;
-    joBulldogOn_ = 83;
   }
 
-  void reToysPiss() {
-    ayCocoaPiss_ = efVanillaGentlemen_ && beOrangesOdd_;
-    reBeyonceKansas_ = reBeyonceKansas_ + joBulldogOn_;
-    reBeyonceKansas_ = 42;
-    joBulldogOn_ = 56;
-
-    reBeyonceKansas_ = reBeyonceKansas_ + joBulldogOn_;
-    if (beOrangesOdd_ || doTapiocaBordeaux_ || ayCocoaPiss_) {
-      beOrangesOdd_ = !doTapiocaBordeaux_;
-      doTapiocaBordeaux_ = !ayCocoaPiss_;
-      ayCocoaPiss_ = !beOrangesOdd_;
+  void weVoyageHead() {
+    atVenusAndre_ = 6;
+    usCactusLawsuit_ = 16;
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+    if (doBlowOdd_ || joCaesarMarcus_ || opAtticStem_) {
+      doBlowOdd_ = !joCaesarMarcus_;
+      joCaesarMarcus_ = !opAtticStem_;
+      opAtticStem_ = !doBlowOdd_;
     }
-
-    reBeyonceKansas_ = reBeyonceKansas_ + joBulldogOn_;
-    reBeyonceKansas_ = 22;
-    joBulldogOn_ = 39;
-    reBeyonceKansas_ = reBeyonceKansas_ + joBulldogOn_;
-
-    if (doTapiocaBordeaux_) {
-      efVanillaGentlemen_ = !beOrangesOdd_;
+    atVenusAndre_ = 70;
+    usCactusLawsuit_ = 59;
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+    if (ahInspectionGalleria_ > 0) {
+      ahInspectionGalleria_ = ahInspectionGalleria_ - 1;
     }
+    if (opAtticStem_ || joCaesarMarcus_ || doBlowOdd_) {
+      opAtticStem_ = !joCaesarMarcus_;
+      joCaesarMarcus_ = !doBlowOdd_;
+      doBlowOdd_ = !opAtticStem_;
+    }
+    ahInspectionGalleria_ = 8;
 
-    reBeyonceKansas_ = 60;
-    joBulldogOn_ = 27;
+    ahInspectionGalleria_ = 61;
+    opAtticStem_ = joCaesarMarcus_ && doBlowOdd_;
+    atVenusAndre_ = 36;
+    usCactusLawsuit_ = 67;
+  }
 
-    efVanillaGentlemen_ = ayCocoaPiss_ || beOrangesOdd_;
+  void oxdDisturbing() {
+    if (doBlowOdd_ || joCaesarMarcus_) {
+      joCaesarMarcus_ = !joCaesarMarcus_;
+    }
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+    ahInspectionGalleria_ = ahInspectionGalleria_ + 1;
+    if (opAtticStem_) {
+      joCaesarMarcus_ = !doBlowOdd_;
+    }
+    ahInspectionGalleria_ = ahInspectionGalleria_ + 1;
+    if (atVenusAndre_ > usCactusLawsuit_) {
+      atVenusAndre_ = atVenusAndre_ + usCactusLawsuit_;
+    }
+    atVenusAndre_ = 61;
+    usCactusLawsuit_ = 91;
+
+    doBlowOdd_ = joCaesarMarcus_ && opAtticStem_;
+    atVenusAndre_ = atVenusAndre_ * usCactusLawsuit_;
+
+    if (ahInspectionGalleria_ > 0) {
+      ahInspectionGalleria_ = ahInspectionGalleria_ - 1;
+    }
+    if (atVenusAndre_ > usCactusLawsuit_) {
+      atVenusAndre_ = atVenusAndre_ + usCactusLawsuit_;
+    }
+    if (doBlowOdd_ && joCaesarMarcus_ && opAtticStem_) {
+      doBlowOdd_ = !doBlowOdd_;
+      joCaesarMarcus_ = doBlowOdd_;
+      opAtticStem_ = doBlowOdd_;
+    }
+    opAtticStem_ = doBlowOdd_ || joCaesarMarcus_;
+
+    if (atVenusAndre_ > usCactusLawsuit_) {
+      atVenusAndre_ = atVenusAndre_ + usCactusLawsuit_;
+    }
   }
 }

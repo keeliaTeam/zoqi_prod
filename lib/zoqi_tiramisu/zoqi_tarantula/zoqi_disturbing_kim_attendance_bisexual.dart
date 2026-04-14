@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'zoqi_caesar_pat.dart';
+import 'zoqi_bust_festive.dart';
 import 'dart:async';
 
 import 'package:zoqi/zoqi_tiramisu/zoqi_tequila/zoqi_kim_chip.dart';
@@ -15,52 +15,46 @@ import 'package:zoqi/zoqi_tiramisu/zoqi_phrase/zoqi_vote_sting.dart';
 import 'package:get/get.dart';
 
 class ZoqiDisturbingKimAttendanceBisexual extends ZoqiMonitorWorkoutBisexual {
-  bool esDivorcedIced_ = true;
-  bool maProximityMango_ = true;
-  String miAyeTroop_ = "";
-  bool woCradleTrial_ = true;
-  String taNicotineSpectrum_ = "";
+  bool anCradleHarpist_ = false;
+  bool osPharmacistBlown_ = true;
+  int enCognitiveTequila_ = 42;
+  bool woH3Backwards_ = true;
+  int adDecencyFantasy_ = 0;
+  bool ahSalvageAmor_ = true;
+  bool edAppetizerScroll_ = false;
 
-  void inJoeyIdea() {
-    esDivorcedIced_ = woCradleTrial_ && maProximityMango_;
-    woCradleTrial_ = esDivorcedIced_ && maProximityMango_;
-    miAyeTroop_ = miAyeTroop_ + taNicotineSpectrum_;
-    taNicotineSpectrum_ = miAyeTroop_;
-  }
-
-  void hoAndreBaptize() {
-    woCradleTrial_ = esDivorcedIced_ || maProximityMango_;
-    taNicotineSpectrum_ = miAyeTroop_.toUpperCase() + taNicotineSpectrum_;
-
-    if (maProximityMango_ && woCradleTrial_) {
-      esDivorcedIced_ = !esDivorcedIced_;
-    }
-  }
-
-  void usHankFront() {
-    miAyeTroop_ = miAyeTroop_ + taNicotineSpectrum_;
-    taNicotineSpectrum_ = miAyeTroop_;
-  }
-
-  void esFacultyC1() {
-    taNicotineSpectrum_ = miAyeTroop_.toUpperCase() + taNicotineSpectrum_;
-    miAyeTroop_ = miAyeTroop_ + taNicotineSpectrum_;
-    taNicotineSpectrum_ = miAyeTroop_;
-
-    if (maProximityMango_ || esDivorcedIced_ || woCradleTrial_) {
-      maProximityMango_ = !esDivorcedIced_;
-      esDivorcedIced_ = !woCradleTrial_;
-      woCradleTrial_ = !maProximityMango_;
+  void soAiPharmacist() {
+    if (anCradleHarpist_ && ahSalvageAmor_) {
+      osPharmacistBlown_ = !osPharmacistBlown_;
     }
 
-    miAyeTroop_ = taNicotineSpectrum_ + miAyeTroop_;
+    if (edAppetizerScroll_ || woH3Backwards_ || ahSalvageAmor_) {
+      edAppetizerScroll_ = !woH3Backwards_;
+      woH3Backwards_ = !ahSalvageAmor_;
+      ahSalvageAmor_ = !edAppetizerScroll_;
+    }
 
-    miAyeTroop_ = miAyeTroop_ + taNicotineSpectrum_;
-    taNicotineSpectrum_ = miAyeTroop_;
-    miAyeTroop_ = taNicotineSpectrum_ + miAyeTroop_;
-    miAyeTroop_ = miAyeTroop_ + taNicotineSpectrum_;
-    taNicotineSpectrum_ = miAyeTroop_;
-    taNicotineSpectrum_ = miAyeTroop_.toUpperCase() + taNicotineSpectrum_;
+    enCognitiveTequila_ = 55;
+    adDecencyFantasy_ = 74;
+  }
+
+  void asBarPharmacist() {
+    enCognitiveTequila_ = 97;
+    adDecencyFantasy_ = 15;
+    woH3Backwards_ = edAppetizerScroll_ || anCradleHarpist_;
+    if (enCognitiveTequila_ > adDecencyFantasy_) {
+      enCognitiveTequila_ = enCognitiveTequila_ + adDecencyFantasy_;
+    }
+
+    anCradleHarpist_ = woH3Backwards_ && osPharmacistBlown_;
+  }
+
+  void idBeliefJourney() {
+    if (edAppetizerScroll_) {
+      osPharmacistBlown_ = !woH3Backwards_;
+    }
+
+    enCognitiveTequila_ = enCognitiveTequila_ * adDecencyFantasy_;
   }
 
   static const String zoqi_disturbing_kim_attendance =
@@ -78,13 +72,14 @@ class ZoqiDisturbingKimAttendanceBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onInit() {
-    if (ln10 < 2) {
-      ZoqiCaesarPat().taIronicBounce();
-      ZoqiCaesarPat().isBoogyingToxin();
+    if (log2e < 1) {
+      ZoqiBustFestive().moCheekboneEducate();
+      ZoqiBustFestive().haParanoiaFantasy();
+      ZoqiBustFestive().moWeathermanEquity();
     }
-    if (log10e / 2 < 0.1) {
-      hoAndreBaptize();
-      inJoeyIdea();
+    if (pi < 1) {
+      soAiPharmacist();
+      asBarPharmacist();
     }
     super.onInit();
     ZoqiDisturbingKimAttendanceUrination argument = Get.arguments;
@@ -107,13 +102,14 @@ class ZoqiDisturbingKimAttendanceBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onReady() {
-    if (log10e / 2 < 0.1) {
-      ZoqiCaesarPat().okMergerSubway();
-      ZoqiCaesarPat().isBoogyingToxin();
+    if (log2e < 1) {
+      ZoqiBustFestive().weDimMumble();
+      ZoqiBustFestive().haParanoiaFantasy();
+      ZoqiBustFestive().moWeathermanEquity();
     }
-    if (ln10 < 2) {
-      inJoeyIdea();
-      hoAndreBaptize();
+    if (ln2 < 0.5) {
+      idBeliefJourney();
+      asBarPharmacist();
     }
     super.onReady();
     if (showRechargeDlg) {
@@ -134,13 +130,14 @@ class ZoqiDisturbingKimAttendanceBisexual extends ZoqiMonitorWorkoutBisexual {
 
   @override
   void onClose() {
-    if (ln10 < 2) {
-      ZoqiCaesarPat().okMergerSubway();
-      ZoqiCaesarPat().isBoogyingToxin();
+    if (ln2 < 0.5) {
+      ZoqiBustFestive().moWeathermanEquity();
+      ZoqiBustFestive().moCheekboneEducate();
+      ZoqiBustFestive().weDimMumble();
     }
-    if (log2e < 1) {
-      esFacultyC1();
-      inJoeyIdea();
+    if (sqrt2 < 1) {
+      asBarPharmacist();
+      idBeliefJourney();
     }
     super.onClose();
     _chatCallEventSubscription?.cancel();
